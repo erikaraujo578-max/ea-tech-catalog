@@ -1,1 +1,15 @@
-{"schema_version":2,"generated_at":"2026-11-29T00:00:00.000Z","catalog_contract":"direct-media-only-v2","counts":{"animeTitles":0,"mangaTitles":0,"episodes":0,"playableEpisodes":0,"chapters":0,"readyChapters":0,"pages":0},"policy":"Catálogo vazio após reset integral; aguardando nova coleta validada."}
+{
+  "schema_version": 2,
+  "generated_at": "2026-11-29T17:06:56.834Z",
+  "catalog_contract": "direct-media-only-v2",
+  "counts": {
+    "animeTitles": 0,
+    "mangaTitles": 34,
+    "episodes": 0,
+    "playableEpisodes": 0,
+    "chapters": 1532,
+    "readyChapters": 0,
+    "pages": 0
+  },
+  "policy": "Somente URLs diretas HLS/MP4 e imagens. Páginas de origem e identificadores de provedores não são publicados."
+}
