@@ -26,7 +26,7 @@
   "sources": [
     "animefire"
   ],
-  "updated_at": "2026-11-29T18:18:00.607Z",
+  "updated_at": "2026-11-29T20:26:37.324Z",
   "episodes": [
     {
       "id": "ep-28a54a614aeb4e61dfdbfafa",
@@ -37,7 +37,26 @@
       "thumbnail": "https://image.tmdb.org/t/p/original/tQLJ7h3XxIPwloSEhVUGHTVn4aE.jpg",
       "url": "https://animefire.one/episode/dPYZeXGp5eD",
       "audio": "Legendado",
-      "players": [],
+      "players": [
+        {
+          "label": "Player 1",
+          "type": "hls",
+          "url": "https://akumast.net/i/CNlSrSy_TItDF18kjVi4lCD9VExXsvu8NwHsTigbgu6kNEeN0FZd5plp54b_COSGpE4KCJjDZka2Y5dQ-PT94rDbwetGx2CmV00FGugj0qbzkuwyUxFlumrzC-5c7fvWKa4/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one"
+          },
+          "quality": "720p",
+          "qualities": [
+            "480p",
+            "720p"
+          ],
+          "audio": "legendado",
+          "audio_type": "legendado",
+          "source": "animefire",
+          "verified_at": "2026-11-29T20:26:31.950Z"
+        }
+      ],
       "sources": [
         {
           "provider": "animefire",
@@ -50,9 +69,9 @@
           "source_page": "https://animefire.one/episode/dPYZeXGp5eD"
         }
       ],
-      "state": "pending",
-      "player_state": "pending",
-      "players_valid": 0
+      "state": "resolved",
+      "player_state": "resolved",
+      "players_valid": 1
     },
     {
       "id": "ep-3c145660dcff28e6669470a2",
@@ -63,7 +82,26 @@
       "thumbnail": "https://image.tmdb.org/t/p/original/6GCVImS5QXTqE1HXEP03QnvkLM0.jpg",
       "url": "https://animefire.one/episode/Vlesdzg4Hoa",
       "audio": "Legendado",
-      "players": [],
+      "players": [
+        {
+          "label": "Player 1",
+          "type": "hls",
+          "url": "https://akumast.net/i/_vGEM5GqmBJYP5WQDpf6jmwM9JFv-dda_9PavIFwHah0sVBYk4y7Wi8PnmmRtjDRz644Y5LTqHQXjg7KCU8hI3jYgHMxOPTLCHIeKrSm25D3lvisJWU6PtkPJ0JpHhUKVqk/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one"
+          },
+          "quality": "720p",
+          "qualities": [
+            "480p",
+            "720p"
+          ],
+          "audio": "legendado",
+          "audio_type": "legendado",
+          "source": "animefire",
+          "verified_at": "2026-11-29T20:26:34.701Z"
+        }
+      ],
       "sources": [
         {
           "provider": "animefire",
@@ -76,9 +114,9 @@
           "source_page": "https://animefire.one/episode/Vlesdzg4Hoa"
         }
       ],
-      "state": "pending",
-      "player_state": "pending",
-      "players_valid": 0
+      "state": "resolved",
+      "player_state": "resolved",
+      "players_valid": 1
     },
     {
       "id": "ep-76cb431cfd72af668eb7685e",
@@ -89,7 +127,26 @@
       "thumbnail": "https://image.tmdb.org/t/p/original/nnX6lJXEL1et4KAYjD8544o08Ny.jpg",
       "url": "https://animefire.one/episode/utRcCxRHQFT",
       "audio": "Legendado",
-      "players": [],
+      "players": [
+        {
+          "label": "Player 1",
+          "type": "hls",
+          "url": "https://akumast.net/i/5dB5fkSc3Uw_nfd9wmal1urIGLKn5JC6OWSiXUSCacC0gJXabP8v3W8mBKEbmLjpRTnPOeqULq4O6Vcp2n3NLhGq6L7rbyJ33l7hOIk9qimS1mh-Z6uQvq96qeNWor4vLt4/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one"
+          },
+          "quality": "720p",
+          "qualities": [
+            "480p",
+            "720p"
+          ],
+          "audio": "legendado",
+          "audio_type": "legendado",
+          "source": "animefire",
+          "verified_at": "2026-11-29T20:26:37.323Z"
+        }
+      ],
       "sources": [
         {
           "provider": "animefire",
@@ -102,9 +159,9 @@
           "source_page": "https://animefire.one/episode/utRcCxRHQFT"
         }
       ],
-      "state": "pending",
-      "player_state": "pending",
-      "players_valid": 0
+      "state": "resolved",
+      "player_state": "resolved",
+      "players_valid": 1
     },
     {
       "id": "ep-ec66d0ae7eb4bcd228b8a82d",
