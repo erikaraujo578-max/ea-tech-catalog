@@ -2,9 +2,12 @@
   "schema_version": 3,
   "type": "anime",
   "slug": "one-punch-man-8e2224c",
-  "title": "One Punch Man",
-  "original_title": "",
-  "alt_titles": [],
+  "title": "One-Punch Man",
+  "original_title": "One Punch Man",
+  "alt_titles": [
+    "One-Punch Man",
+    "One Punch Man"
+  ],
   "synopsis": "Nesta nova comédia de ação, tudo sobre o jovem chamado Saitama parece ser \"NA MÉDIA\", desde sua expressão sem vida, sua cabeça careca e seu físico nada impressionante. No entanto, esse cara que parece normal não tem seu problema normal... Na verdade ele é um super-herói que está procurando oponentes poderosos! O problema é que toda vez que encontra um candidato promissor, ele acaba com sua raça em apenas um soco. Será que Saitama conseguirá finalmente encontrar um vilão forte o bastante para desafiá-lo? Siga Saitama em suas bagunças hilárias enquanto busca por malvados para desafiar!",
   "genres": [
     "Ação",
@@ -15,27 +18,32 @@
     "Sobrenatural",
     "Super Poderes",
     "Ficção Científica",
-    "Superpoder"
+    "Superpoder",
+    "Aventura",
+    "Fantasia",
+    "Ficção científica"
   ],
   "year": 2017,
-  "status": "",
-  "audio": "Dublado",
-  "cover": "https://animesdigital.org/wp-content/uploads/2022/10/one-punch-man.jpg",
+  "status": "completed",
+  "audio": "Dublado & Legendado",
+  "cover": "https://image.tmdb.org/t/p/original/dT10AxJIXVvRwFAew4tt2RhzJrD.jpg",
   "covers": [
     "https://animesdigital.org/wp-content/uploads/2021/10/assistir-one-punch-man-dublado-todos-os-episodios-online-animesdigital.jpg",
-    "https://animesdigital.org/wp-content/uploads/2022/10/one-punch-man.jpg"
+    "https://animesdigital.org/wp-content/uploads/2022/10/one-punch-man.jpg",
+    "https://image.tmdb.org/t/p/original/dT10AxJIXVvRwFAew4tt2RhzJrD.jpg"
   ],
   "cover_fallback": false,
   "sources": [
-    "animesdigital"
+    "animesdigital",
+    "animefire"
   ],
-  "updated_at": "2026-11-29T21:07:33.274Z",
+  "updated_at": "2026-11-29T21:24:59.767Z",
   "episodes": [
     {
       "id": "ep-667b748d669b5f35752e6889",
       "number": 1,
       "season": 1,
-      "title": "Episódio 01",
+      "title": "O Homem Mais Poderoso do Mundo",
       "kind": "episode",
       "thumbnail": "https://animesdigital.org/wp-content/uploads/2021/10/assistir-one-punch-man-dublado-todos-os-episodios-online-animesdigital.jpg",
       "url": "https://animesdigital.org/video/a/19967z002b",
@@ -61,6 +69,16 @@
           "title": "One Punch Man Episódio 01",
           "thumbnail": "https://animesdigital.org/wp-content/uploads/2022/10/one-punch-man.jpg",
           "source_page": "https://animesdigital.org/video/a/19938z001a"
+        },
+        {
+          "provider": "animefire",
+          "source_id": "sOUxA1VE0M0",
+          "source_item": "6kITDqnqX3P",
+          "url": "https://animefire.one/episode/sOUxA1VE0M0",
+          "audio": "Dublado & Legendado",
+          "title": "O Homem Mais Poderoso do Mundo",
+          "thumbnail": "https://image.tmdb.org/t/p/original/r5LjUXSYANLC5f6X9qgvAjeEP2X.jpg",
+          "source_page": "https://animefire.one/episode/sOUxA1VE0M0"
         }
       ],
       "state": "pending",
@@ -71,7 +89,7 @@
       "id": "ep-1a5dd637bf33af90a68732af",
       "number": 2,
       "season": 1,
-      "title": "Episódio 02",
+      "title": "O Ciborgue Solitário",
       "kind": "episode",
       "thumbnail": "https://animesdigital.org/wp-content/uploads/2021/10/assistir-one-punch-man-dublado-todos-os-episodios-online-animesdigital.jpg",
       "url": "https://animesdigital.org/video/a/19966/",
@@ -97,6 +115,16 @@
           "title": "One Punch Man Episódio 02",
           "thumbnail": "https://animesdigital.org/wp-content/uploads/2022/10/one-punch-man.jpg",
           "source_page": "https://animesdigital.org/video/a/19937/"
+        },
+        {
+          "provider": "animefire",
+          "source_id": "o42cSBkSuwI",
+          "source_item": "6kITDqnqX3P",
+          "url": "https://animefire.one/episode/o42cSBkSuwI",
+          "audio": "Dublado & Legendado",
+          "title": "O Ciborgue Solitário",
+          "thumbnail": "https://image.tmdb.org/t/p/original/mps2UuPnmkxOco5oQePVlwioZKG.jpg",
+          "source_page": "https://animefire.one/episode/o42cSBkSuwI"
         }
       ],
       "state": "pending",
@@ -107,7 +135,7 @@
       "id": "ep-3b83494273ca19b79b686dc1",
       "number": 3,
       "season": 1,
-      "title": "Episódio 03",
+      "title": "O Cientista Obstinado",
       "kind": "episode",
       "thumbnail": "https://animesdigital.org/wp-content/uploads/2021/10/assistir-one-punch-man-dublado-todos-os-episodios-online-animesdigital.jpg",
       "url": "https://animesdigital.org/video/a/19965/",
@@ -133,6 +161,16 @@
           "title": "One Punch Man Episódio 03",
           "thumbnail": "https://animesdigital.org/wp-content/uploads/2022/10/one-punch-man.jpg",
           "source_page": "https://animesdigital.org/video/a/19936fsz"
+        },
+        {
+          "provider": "animefire",
+          "source_id": "unaCcfdrAuU",
+          "source_item": "6kITDqnqX3P",
+          "url": "https://animefire.one/episode/unaCcfdrAuU",
+          "audio": "Dublado & Legendado",
+          "title": "O Cientista Obstinado",
+          "thumbnail": "https://image.tmdb.org/t/p/original/ywv8d7mCxSnmnS56LNUBjfPzFRd.jpg",
+          "source_page": "https://animefire.one/episode/unaCcfdrAuU"
         }
       ],
       "state": "pending",
@@ -143,7 +181,7 @@
       "id": "ep-3f4b65e295117a4aaf215d37",
       "number": 4,
       "season": 1,
-      "title": "Episódio 04",
+      "title": "O Ninja Moderno",
       "kind": "episode",
       "thumbnail": "https://animesdigital.org/wp-content/uploads/2021/10/assistir-one-punch-man-dublado-todos-os-episodios-online-animesdigital.jpg",
       "url": "https://animesdigital.org/video/a/19964/",
@@ -169,6 +207,16 @@
           "title": "One Punch Man Episódio 04",
           "thumbnail": "https://animesdigital.org/wp-content/uploads/2022/10/one-punch-man.jpg",
           "source_page": "https://animesdigital.org/video/a/19935/"
+        },
+        {
+          "provider": "animefire",
+          "source_id": "fy85e107czQ",
+          "source_item": "6kITDqnqX3P",
+          "url": "https://animefire.one/episode/fy85e107czQ",
+          "audio": "Dublado & Legendado",
+          "title": "O Ninja Moderno",
+          "thumbnail": "https://image.tmdb.org/t/p/original/kHLdWCkIwT8tw7HPZaNXYoYMpeL.jpg",
+          "source_page": "https://animefire.one/episode/fy85e107czQ"
         }
       ],
       "state": "pending",
@@ -179,7 +227,7 @@
       "id": "ep-d903ddc658de2cd80be26b57",
       "number": 5,
       "season": 1,
-      "title": "Episódio 05",
+      "title": "O Professor Supremo",
       "kind": "episode",
       "thumbnail": "https://animesdigital.org/wp-content/uploads/2021/10/assistir-one-punch-man-dublado-todos-os-episodios-online-animesdigital.jpg",
       "url": "https://animesdigital.org/video/a/19963/",
@@ -205,6 +253,16 @@
           "title": "One Punch Man Episódio 05",
           "thumbnail": "https://animesdigital.org/wp-content/uploads/2022/10/one-punch-man.jpg",
           "source_page": "https://animesdigital.org/video/a/19934fsd"
+        },
+        {
+          "provider": "animefire",
+          "source_id": "6r-rutXrtpX",
+          "source_item": "6kITDqnqX3P",
+          "url": "https://animefire.one/episode/6r-rutXrtpX",
+          "audio": "Dublado & Legendado",
+          "title": "O Professor Supremo",
+          "thumbnail": "https://image.tmdb.org/t/p/original/5xdo0OwyWm9oNv2tX6aKj9Gr3Tw.jpg",
+          "source_page": "https://animefire.one/episode/6r-rutXrtpX"
         }
       ],
       "state": "pending",
@@ -215,7 +273,7 @@
       "id": "ep-ca571e31143bcc7b61ecabcd",
       "number": 6,
       "season": 1,
-      "title": "Episódio 06",
+      "title": "A Cidade Aterrorizante",
       "kind": "episode",
       "thumbnail": "https://animesdigital.org/wp-content/uploads/2021/10/assistir-one-punch-man-dublado-todos-os-episodios-online-animesdigital.jpg",
       "url": "https://animesdigital.org/video/a/19962z001",
@@ -241,6 +299,16 @@
           "title": "One Punch Man Episódio 06",
           "thumbnail": "https://animesdigital.org/wp-content/uploads/2022/10/one-punch-man.jpg",
           "source_page": "https://animesdigital.org/video/a/19933/"
+        },
+        {
+          "provider": "animefire",
+          "source_id": "Inr2bemTare",
+          "source_item": "6kITDqnqX3P",
+          "url": "https://animefire.one/episode/Inr2bemTare",
+          "audio": "Dublado & Legendado",
+          "title": "A Cidade Aterrorizante",
+          "thumbnail": "https://image.tmdb.org/t/p/original/oApEUMM4nfTqyXvaVozqCa3B5uQ.jpg",
+          "source_page": "https://animefire.one/episode/Inr2bemTare"
         }
       ],
       "state": "pending",
@@ -251,7 +319,7 @@
       "id": "ep-5146da79f7ae519d38247b28",
       "number": 7,
       "season": 1,
-      "title": "Episódio 07",
+      "title": "O Aprendiz Supremo",
       "kind": "episode",
       "thumbnail": "https://animesdigital.org/wp-content/uploads/2021/10/assistir-one-punch-man-dublado-todos-os-episodios-online-animesdigital.jpg",
       "url": "https://animesdigital.org/video/a/19961/",
@@ -277,6 +345,16 @@
           "title": "One Punch Man Episódio 07",
           "thumbnail": "https://animesdigital.org/wp-content/uploads/2022/10/one-punch-man.jpg",
           "source_page": "https://animesdigital.org/video/a/19932/"
+        },
+        {
+          "provider": "animefire",
+          "source_id": "cpo8sCpQmva",
+          "source_item": "6kITDqnqX3P",
+          "url": "https://animefire.one/episode/cpo8sCpQmva",
+          "audio": "Dublado & Legendado",
+          "title": "O Aprendiz Supremo",
+          "thumbnail": "https://image.tmdb.org/t/p/original/z1Nxh00HGfLCHHPuJ1FcunsR6DY.jpg",
+          "source_page": "https://animefire.one/episode/cpo8sCpQmva"
         }
       ],
       "state": "pending",
@@ -287,7 +365,7 @@
       "id": "ep-cf11385b9264c56ef5ed661c",
       "number": 8,
       "season": 1,
-      "title": "Episódio 08",
+      "title": "Rei das Profundezas do Mar",
       "kind": "episode",
       "thumbnail": "https://animesdigital.org/wp-content/uploads/2021/10/assistir-one-punch-man-dublado-todos-os-episodios-online-animesdigital.jpg",
       "url": "https://animesdigital.org/video/a/19960/",
@@ -313,6 +391,16 @@
           "title": "One Punch Man Episódio 08",
           "thumbnail": "https://animesdigital.org/wp-content/uploads/2022/10/one-punch-man.jpg",
           "source_page": "https://animesdigital.org/video/a/19931z002"
+        },
+        {
+          "provider": "animefire",
+          "source_id": "dwqo6UbBUKa",
+          "source_item": "6kITDqnqX3P",
+          "url": "https://animefire.one/episode/dwqo6UbBUKa",
+          "audio": "Dublado & Legendado",
+          "title": "Rei das Profundezas do Mar",
+          "thumbnail": "https://image.tmdb.org/t/p/original/vFT8L7RU6U5Il9SvTS1oEU9nhj8.jpg",
+          "source_page": "https://animefire.one/episode/dwqo6UbBUKa"
         }
       ],
       "state": "pending",
@@ -323,7 +411,7 @@
       "id": "ep-8efacc50d6c4bf38d178109c",
       "number": 9,
       "season": 1,
-      "title": "Episódio 09",
+      "title": "Justiça Indomável",
       "kind": "episode",
       "thumbnail": "https://animesdigital.org/wp-content/uploads/2021/10/assistir-one-punch-man-dublado-todos-os-episodios-online-animesdigital.jpg",
       "url": "https://animesdigital.org/video/a/19959z001",
@@ -349,6 +437,16 @@
           "title": "One Punch Man Episódio 09",
           "thumbnail": "https://animesdigital.org/wp-content/uploads/2022/10/one-punch-man.jpg",
           "source_page": "https://animesdigital.org/video/a/19930/"
+        },
+        {
+          "provider": "animefire",
+          "source_id": "4UpZYzxdxrI",
+          "source_item": "6kITDqnqX3P",
+          "url": "https://animefire.one/episode/4UpZYzxdxrI",
+          "audio": "Dublado & Legendado",
+          "title": "Justiça Indomável",
+          "thumbnail": "https://image.tmdb.org/t/p/original/d5h1EgV1xIjlioPnb0exwLYy1ev.jpg",
+          "source_page": "https://animefire.one/episode/4UpZYzxdxrI"
         }
       ],
       "state": "pending",
@@ -359,7 +457,7 @@
       "id": "ep-292d286818ff80fcb8302f09",
       "number": 10,
       "season": 1,
-      "title": "Episódio 10",
+      "title": "Perigo Sem Precedentes",
       "kind": "episode",
       "thumbnail": "https://animesdigital.org/wp-content/uploads/2021/10/assistir-one-punch-man-dublado-todos-os-episodios-online-animesdigital.jpg",
       "url": "https://animesdigital.org/video/a/19958z001",
@@ -385,6 +483,16 @@
           "title": "One Punch Man Episódio 10",
           "thumbnail": "https://animesdigital.org/wp-content/uploads/2022/10/one-punch-man.jpg",
           "source_page": "https://animesdigital.org/video/a/19929cwe"
+        },
+        {
+          "provider": "animefire",
+          "source_id": "ssar13ZLPjw",
+          "source_item": "6kITDqnqX3P",
+          "url": "https://animefire.one/episode/ssar13ZLPjw",
+          "audio": "Dublado & Legendado",
+          "title": "Perigo Sem Precedentes",
+          "thumbnail": "https://image.tmdb.org/t/p/original/AbWf8PdF1stcXiOwQXCAP7qGo8u.jpg",
+          "source_page": "https://animefire.one/episode/ssar13ZLPjw"
         }
       ],
       "state": "pending",
@@ -395,7 +503,7 @@
       "id": "ep-9a278d1c77cb73f48c896b6f",
       "number": 11,
       "season": 1,
-      "title": "Episódio 11",
+      "title": "Conquistador do Universo",
       "kind": "episode",
       "thumbnail": "https://animesdigital.org/wp-content/uploads/2021/10/assistir-one-punch-man-dublado-todos-os-episodios-online-animesdigital.jpg",
       "url": "https://animesdigital.org/video/a/19957/",
@@ -421,6 +529,16 @@
           "title": "One Punch Man Episódio 11",
           "thumbnail": "https://animesdigital.org/wp-content/uploads/2022/10/one-punch-man.jpg",
           "source_page": "https://animesdigital.org/video/a/19928/"
+        },
+        {
+          "provider": "animefire",
+          "source_id": "JlpGanMKXhp",
+          "source_item": "6kITDqnqX3P",
+          "url": "https://animefire.one/episode/JlpGanMKXhp",
+          "audio": "Dublado & Legendado",
+          "title": "Conquistador do Universo",
+          "thumbnail": "https://image.tmdb.org/t/p/original/5QqxkbKwSCQOW2XXaoyEpMaKtiZ.jpg",
+          "source_page": "https://animefire.one/episode/JlpGanMKXhp"
         }
       ],
       "state": "pending",
@@ -431,7 +549,7 @@
       "id": "ep-7c0ba73f51dc541bcd0e2925",
       "number": 12,
       "season": 1,
-      "title": "Episódio 12",
+      "title": "O Herói Mais Forte do Mundo",
       "kind": "episode",
       "thumbnail": "https://animesdigital.org/wp-content/uploads/2021/10/assistir-one-punch-man-dublado-todos-os-episodios-online-animesdigital.jpg",
       "url": "https://animesdigital.org/video/a/19956/",
@@ -457,6 +575,640 @@
           "title": "One Punch Man Episódio 12",
           "thumbnail": "https://animesdigital.org/wp-content/uploads/2022/10/one-punch-man.jpg",
           "source_page": "https://animesdigital.org/video/a/19927xa"
+        },
+        {
+          "provider": "animefire",
+          "source_id": "Eek422ntde5",
+          "source_item": "6kITDqnqX3P",
+          "url": "https://animefire.one/episode/Eek422ntde5",
+          "audio": "Dublado & Legendado",
+          "title": "O Herói Mais Forte do Mundo",
+          "thumbnail": "https://image.tmdb.org/t/p/original/31qHOAENzfEmYmtbhSahPez9MkZ.jpg",
+          "source_page": "https://animefire.one/episode/Eek422ntde5"
+        }
+      ],
+      "state": "pending",
+      "player_state": "pending",
+      "players_valid": 0
+    },
+    {
+      "id": "ep-aeb0eb1da96e57f9af4af811",
+      "number": 1,
+      "season": 2,
+      "title": "O Retorno do Herói",
+      "kind": "episode",
+      "thumbnail": "https://image.tmdb.org/t/p/original/wNeKfTka6lIDQCGpZuOMATv0UJD.jpg",
+      "url": "https://animefire.one/episode/UV14vzQJ8fi",
+      "audio": "Dublado & Legendado",
+      "players": [],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "UV14vzQJ8fi",
+          "source_item": "6kITDqnqX3P",
+          "url": "https://animefire.one/episode/UV14vzQJ8fi",
+          "audio": "Dublado & Legendado",
+          "title": "O Retorno do Herói",
+          "thumbnail": "https://image.tmdb.org/t/p/original/wNeKfTka6lIDQCGpZuOMATv0UJD.jpg",
+          "source_page": "https://animefire.one/episode/UV14vzQJ8fi"
+        }
+      ],
+      "state": "pending",
+      "player_state": "pending",
+      "players_valid": 0
+    },
+    {
+      "id": "ep-18731bf7fe976f15826eee6b",
+      "number": 2,
+      "season": 2,
+      "title": "Criatura Humana",
+      "kind": "episode",
+      "thumbnail": "https://image.tmdb.org/t/p/original/9nGjuhRv0dcsR5Cjl7UWY0mTDvh.jpg",
+      "url": "https://animefire.one/episode/yos-wEcjgRE",
+      "audio": "Dublado & Legendado",
+      "players": [],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "yos-wEcjgRE",
+          "source_item": "6kITDqnqX3P",
+          "url": "https://animefire.one/episode/yos-wEcjgRE",
+          "audio": "Dublado & Legendado",
+          "title": "Criatura Humana",
+          "thumbnail": "https://image.tmdb.org/t/p/original/9nGjuhRv0dcsR5Cjl7UWY0mTDvh.jpg",
+          "source_page": "https://animefire.one/episode/yos-wEcjgRE"
+        }
+      ],
+      "state": "pending",
+      "player_state": "pending",
+      "players_valid": 0
+    },
+    {
+      "id": "ep-590b2331e662501ce33bf607",
+      "number": 3,
+      "season": 2,
+      "title": "O Começo da Caçada",
+      "kind": "episode",
+      "thumbnail": "https://image.tmdb.org/t/p/original/2WVKqRh0GRbNX2o7oxH9T8yrDcS.jpg",
+      "url": "https://animefire.one/episode/_fZIBtAgp7n",
+      "audio": "Dublado & Legendado",
+      "players": [],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "_fZIBtAgp7n",
+          "source_item": "6kITDqnqX3P",
+          "url": "https://animefire.one/episode/_fZIBtAgp7n",
+          "audio": "Dublado & Legendado",
+          "title": "O Começo da Caçada",
+          "thumbnail": "https://image.tmdb.org/t/p/original/2WVKqRh0GRbNX2o7oxH9T8yrDcS.jpg",
+          "source_page": "https://animefire.one/episode/_fZIBtAgp7n"
+        }
+      ],
+      "state": "pending",
+      "player_state": "pending",
+      "players_valid": 0
+    },
+    {
+      "id": "ep-c3ace87e9715b1aeff3ad5a6",
+      "number": 4,
+      "season": 2,
+      "title": "O Bastão de Metal",
+      "kind": "episode",
+      "thumbnail": "https://image.tmdb.org/t/p/original/tnHzGGd8RZDMny5yLGyNAiUwQeb.jpg",
+      "url": "https://animefire.one/episode/-mQD57HDqX7",
+      "audio": "Dublado & Legendado",
+      "players": [],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "-mQD57HDqX7",
+          "source_item": "6kITDqnqX3P",
+          "url": "https://animefire.one/episode/-mQD57HDqX7",
+          "audio": "Dublado & Legendado",
+          "title": "O Bastão de Metal",
+          "thumbnail": "https://image.tmdb.org/t/p/original/tnHzGGd8RZDMny5yLGyNAiUwQeb.jpg",
+          "source_page": "https://animefire.one/episode/-mQD57HDqX7"
+        }
+      ],
+      "state": "pending",
+      "player_state": "pending",
+      "players_valid": 0
+    },
+    {
+      "id": "ep-5cd7feb53552d8f839a7723c",
+      "number": 5,
+      "season": 2,
+      "title": "Torneio de Artes Marciais",
+      "kind": "episode",
+      "thumbnail": "https://image.tmdb.org/t/p/original/pPRIINuAddANX1ZweogEvwBbjQk.jpg",
+      "url": "https://animefire.one/episode/vAmOvLrWCW3",
+      "audio": "Dublado & Legendado",
+      "players": [],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "vAmOvLrWCW3",
+          "source_item": "6kITDqnqX3P",
+          "url": "https://animefire.one/episode/vAmOvLrWCW3",
+          "audio": "Dublado & Legendado",
+          "title": "Torneio de Artes Marciais",
+          "thumbnail": "https://image.tmdb.org/t/p/original/pPRIINuAddANX1ZweogEvwBbjQk.jpg",
+          "source_page": "https://animefire.one/episode/vAmOvLrWCW3"
+        }
+      ],
+      "state": "pending",
+      "player_state": "pending",
+      "players_valid": 0
+    },
+    {
+      "id": "ep-a91b0f328530bc537fd53edd",
+      "number": 6,
+      "season": 2,
+      "title": "A Rebelião dos Monstros",
+      "kind": "episode",
+      "thumbnail": "https://image.tmdb.org/t/p/original/lwaT58fCT4T4qhnQPz9RwTLGkIR.jpg",
+      "url": "https://animefire.one/episode/2i8V6a1RF6G",
+      "audio": "Dublado & Legendado",
+      "players": [],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "2i8V6a1RF6G",
+          "source_item": "6kITDqnqX3P",
+          "url": "https://animefire.one/episode/2i8V6a1RF6G",
+          "audio": "Dublado & Legendado",
+          "title": "A Rebelião dos Monstros",
+          "thumbnail": "https://image.tmdb.org/t/p/original/lwaT58fCT4T4qhnQPz9RwTLGkIR.jpg",
+          "source_page": "https://animefire.one/episode/2i8V6a1RF6G"
+        }
+      ],
+      "state": "pending",
+      "player_state": "pending",
+      "players_valid": 0
+    },
+    {
+      "id": "ep-b2a93c470d8ec56dbe45cd78",
+      "number": 7,
+      "season": 2,
+      "title": "Os Heróis Classe S",
+      "kind": "episode",
+      "thumbnail": "https://image.tmdb.org/t/p/original/7WKQhiwnwhWmUWTCNsStj767nsO.jpg",
+      "url": "https://animefire.one/episode/wF991BTkAWQ",
+      "audio": "Dublado & Legendado",
+      "players": [],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "wF991BTkAWQ",
+          "source_item": "6kITDqnqX3P",
+          "url": "https://animefire.one/episode/wF991BTkAWQ",
+          "audio": "Dublado & Legendado",
+          "title": "Os Heróis Classe S",
+          "thumbnail": "https://image.tmdb.org/t/p/original/7WKQhiwnwhWmUWTCNsStj767nsO.jpg",
+          "source_page": "https://animefire.one/episode/wF991BTkAWQ"
+        }
+      ],
+      "state": "pending",
+      "player_state": "pending",
+      "players_valid": 0
+    },
+    {
+      "id": "ep-a56b471657886ee4b6f2b900",
+      "number": 8,
+      "season": 2,
+      "title": "Os Fortes Revidam",
+      "kind": "episode",
+      "thumbnail": "https://image.tmdb.org/t/p/original/9G8SPh0CyzEeAzSEVKZepvnDRlc.jpg",
+      "url": "https://animefire.one/episode/GRMMePX9pls",
+      "audio": "Dublado & Legendado",
+      "players": [],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "GRMMePX9pls",
+          "source_item": "6kITDqnqX3P",
+          "url": "https://animefire.one/episode/GRMMePX9pls",
+          "audio": "Dublado & Legendado",
+          "title": "Os Fortes Revidam",
+          "thumbnail": "https://image.tmdb.org/t/p/original/9G8SPh0CyzEeAzSEVKZepvnDRlc.jpg",
+          "source_page": "https://animefire.one/episode/GRMMePX9pls"
+        }
+      ],
+      "state": "pending",
+      "player_state": "pending",
+      "players_valid": 0
+    },
+    {
+      "id": "ep-8c2c8520f2cfd901b645a225",
+      "number": 9,
+      "season": 2,
+      "title": "O Dilema Supremo",
+      "kind": "episode",
+      "thumbnail": "https://image.tmdb.org/t/p/original/on2YtDbgc6KdbKpRy2DFHShRZP3.jpg",
+      "url": "https://animefire.one/episode/Z_0OrIxqSqA",
+      "audio": "Dublado & Legendado",
+      "players": [],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "Z_0OrIxqSqA",
+          "source_item": "6kITDqnqX3P",
+          "url": "https://animefire.one/episode/Z_0OrIxqSqA",
+          "audio": "Dublado & Legendado",
+          "title": "O Dilema Supremo",
+          "thumbnail": "https://image.tmdb.org/t/p/original/on2YtDbgc6KdbKpRy2DFHShRZP3.jpg",
+          "source_page": "https://animefire.one/episode/Z_0OrIxqSqA"
+        }
+      ],
+      "state": "pending",
+      "player_state": "pending",
+      "players_valid": 0
+    },
+    {
+      "id": "ep-95102444f831aa33c34c0917",
+      "number": 10,
+      "season": 2,
+      "title": "A Rede Envolvente da Justiça",
+      "kind": "episode",
+      "thumbnail": "https://image.tmdb.org/t/p/original/lO4pAEXQ7GCogAnNvyzsmO5R6ZW.jpg",
+      "url": "https://animefire.one/episode/fh1olhYk9wI",
+      "audio": "Dublado & Legendado",
+      "players": [],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "fh1olhYk9wI",
+          "source_item": "6kITDqnqX3P",
+          "url": "https://animefire.one/episode/fh1olhYk9wI",
+          "audio": "Dublado & Legendado",
+          "title": "A Rede Envolvente da Justiça",
+          "thumbnail": "https://image.tmdb.org/t/p/original/lO4pAEXQ7GCogAnNvyzsmO5R6ZW.jpg",
+          "source_page": "https://animefire.one/episode/fh1olhYk9wI"
+        }
+      ],
+      "state": "pending",
+      "player_state": "pending",
+      "players_valid": 0
+    },
+    {
+      "id": "ep-581a6458906f19b392d27dd6",
+      "number": 11,
+      "season": 2,
+      "title": "A Dignidade de Todos",
+      "kind": "episode",
+      "thumbnail": "https://image.tmdb.org/t/p/original/gkpapTjLwcjejU1WrLdAhH8O2aG.jpg",
+      "url": "https://animefire.one/episode/8VgQlZsAtN5",
+      "audio": "Dublado & Legendado",
+      "players": [],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "8VgQlZsAtN5",
+          "source_item": "6kITDqnqX3P",
+          "url": "https://animefire.one/episode/8VgQlZsAtN5",
+          "audio": "Dublado & Legendado",
+          "title": "A Dignidade de Todos",
+          "thumbnail": "https://image.tmdb.org/t/p/original/gkpapTjLwcjejU1WrLdAhH8O2aG.jpg",
+          "source_page": "https://animefire.one/episode/8VgQlZsAtN5"
+        }
+      ],
+      "state": "pending",
+      "player_state": "pending",
+      "players_valid": 0
+    },
+    {
+      "id": "ep-29d7f6961a04fe9f033a0005",
+      "number": 12,
+      "season": 2,
+      "title": "Limpando a Bagunça do Discípulo",
+      "kind": "episode",
+      "thumbnail": "https://image.tmdb.org/t/p/original/vcZkOnTOa9d5K94DkO604RuRuMU.jpg",
+      "url": "https://animefire.one/episode/tVXraz9XOFX",
+      "audio": "Dublado & Legendado",
+      "players": [],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "tVXraz9XOFX",
+          "source_item": "6kITDqnqX3P",
+          "url": "https://animefire.one/episode/tVXraz9XOFX",
+          "audio": "Dublado & Legendado",
+          "title": "Limpando a Bagunça do Discípulo",
+          "thumbnail": "https://image.tmdb.org/t/p/original/vcZkOnTOa9d5K94DkO604RuRuMU.jpg",
+          "source_page": "https://animefire.one/episode/tVXraz9XOFX"
+        }
+      ],
+      "state": "pending",
+      "player_state": "pending",
+      "players_valid": 0
+    },
+    {
+      "id": "ep-4b4797168a6ef22b87cea6b5",
+      "number": 1,
+      "season": 3,
+      "title": "Encontro estratégico",
+      "kind": "episode",
+      "thumbnail": "https://image.tmdb.org/t/p/original/vcyxcIh8GeQBFaFlyDxhbEMB2Ta.jpg",
+      "url": "https://animefire.one/episode/fewzTWHYpDB",
+      "audio": "Dublado & Legendado",
+      "players": [],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "fewzTWHYpDB",
+          "source_item": "6kITDqnqX3P",
+          "url": "https://animefire.one/episode/fewzTWHYpDB",
+          "audio": "Dublado & Legendado",
+          "title": "Encontro estratégico",
+          "thumbnail": "https://image.tmdb.org/t/p/original/vcyxcIh8GeQBFaFlyDxhbEMB2Ta.jpg",
+          "source_page": "https://animefire.one/episode/fewzTWHYpDB"
+        }
+      ],
+      "state": "pending",
+      "player_state": "pending",
+      "players_valid": 0
+    },
+    {
+      "id": "ep-e88af41f6fb9c0767bb9a563",
+      "number": 2,
+      "season": 3,
+      "title": "Traços de monstro",
+      "kind": "episode",
+      "thumbnail": "https://image.tmdb.org/t/p/original/eCY9QrCeDElIPruX90uROhbhSRi.jpg",
+      "url": "https://animefire.one/episode/GawfUHN-xuH",
+      "audio": "Dublado & Legendado",
+      "players": [],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "GawfUHN-xuH",
+          "source_item": "6kITDqnqX3P",
+          "url": "https://animefire.one/episode/GawfUHN-xuH",
+          "audio": "Dublado & Legendado",
+          "title": "Traços de monstro",
+          "thumbnail": "https://image.tmdb.org/t/p/original/eCY9QrCeDElIPruX90uROhbhSRi.jpg",
+          "source_page": "https://animefire.one/episode/GawfUHN-xuH"
+        }
+      ],
+      "state": "pending",
+      "player_state": "pending",
+      "players_valid": 0
+    },
+    {
+      "id": "ep-2e30b75abf3feb011d6a3d4e",
+      "number": 3,
+      "season": 3,
+      "title": "Limites do organismo",
+      "kind": "episode",
+      "thumbnail": "https://image.tmdb.org/t/p/original/fibP3gymhfGFGpQSl4ShKKiwjy6.jpg",
+      "url": "https://animefire.one/episode/Lv8_wX--3UR",
+      "audio": "Dublado & Legendado",
+      "players": [],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "Lv8_wX--3UR",
+          "source_item": "6kITDqnqX3P",
+          "url": "https://animefire.one/episode/Lv8_wX--3UR",
+          "audio": "Dublado & Legendado",
+          "title": "Limites do organismo",
+          "thumbnail": "https://image.tmdb.org/t/p/original/fibP3gymhfGFGpQSl4ShKKiwjy6.jpg",
+          "source_page": "https://animefire.one/episode/Lv8_wX--3UR"
+        }
+      ],
+      "state": "pending",
+      "player_state": "pending",
+      "players_valid": 0
+    },
+    {
+      "id": "ep-137ff1e81ae302e574c59bcb",
+      "number": 4,
+      "season": 3,
+      "title": "Sinal para contra-atacar",
+      "kind": "episode",
+      "thumbnail": "https://image.tmdb.org/t/p/original/igc9g4lPXA9LfJJq6ljMzZZBTr8.jpg",
+      "url": "https://animefire.one/episode/gIV5q5gwvol",
+      "audio": "Dublado & Legendado",
+      "players": [],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "gIV5q5gwvol",
+          "source_item": "6kITDqnqX3P",
+          "url": "https://animefire.one/episode/gIV5q5gwvol",
+          "audio": "Dublado & Legendado",
+          "title": "Sinal para contra-atacar",
+          "thumbnail": "https://image.tmdb.org/t/p/original/igc9g4lPXA9LfJJq6ljMzZZBTr8.jpg",
+          "source_page": "https://animefire.one/episode/gIV5q5gwvol"
+        }
+      ],
+      "state": "pending",
+      "player_state": "pending",
+      "players_valid": 0
+    },
+    {
+      "id": "ep-976e0ffa9f4fddda08ade845",
+      "number": 5,
+      "season": 3,
+      "title": "Rei dos Monstros",
+      "kind": "episode",
+      "thumbnail": "https://image.tmdb.org/t/p/original/wH70Brocp4BYrGeXmIUkbm2JrU9.jpg",
+      "url": "https://animefire.one/episode/3guSosyedi_",
+      "audio": "Dublado & Legendado",
+      "players": [],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "3guSosyedi_",
+          "source_item": "6kITDqnqX3P",
+          "url": "https://animefire.one/episode/3guSosyedi_",
+          "audio": "Dublado & Legendado",
+          "title": "Rei dos Monstros",
+          "thumbnail": "https://image.tmdb.org/t/p/original/wH70Brocp4BYrGeXmIUkbm2JrU9.jpg",
+          "source_page": "https://animefire.one/episode/3guSosyedi_"
+        }
+      ],
+      "state": "pending",
+      "player_state": "pending",
+      "players_valid": 0
+    },
+    {
+      "id": "ep-87c444b27118dfd19adc3fc8",
+      "number": 6,
+      "season": 3,
+      "title": "Bagunça de Heróis",
+      "kind": "episode",
+      "thumbnail": "https://image.tmdb.org/t/p/original/kKSF9IqTMWdm4sGKCk47Lmt7UCl.jpg",
+      "url": "https://animefire.one/episode/kl7XC8gXhlU",
+      "audio": "Dublado & Legendado",
+      "players": [],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "kl7XC8gXhlU",
+          "source_item": "6kITDqnqX3P",
+          "url": "https://animefire.one/episode/kl7XC8gXhlU",
+          "audio": "Dublado & Legendado",
+          "title": "Bagunça de Heróis",
+          "thumbnail": "https://image.tmdb.org/t/p/original/kKSF9IqTMWdm4sGKCk47Lmt7UCl.jpg",
+          "source_page": "https://animefire.one/episode/kl7XC8gXhlU"
+        }
+      ],
+      "state": "pending",
+      "player_state": "pending",
+      "players_valid": 0
+    },
+    {
+      "id": "ep-55a3ad2a07189a2a638c4876",
+      "number": 7,
+      "season": 3,
+      "title": "Contra-Ataque",
+      "kind": "episode",
+      "thumbnail": "https://image.tmdb.org/t/p/original/6nLWHeOz01N71TSoYqmzyYNBbxg.jpg",
+      "url": "https://animefire.one/episode/4IPP5rZZl-4",
+      "audio": "Dublado & Legendado",
+      "players": [],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "4IPP5rZZl-4",
+          "source_item": "6kITDqnqX3P",
+          "url": "https://animefire.one/episode/4IPP5rZZl-4",
+          "audio": "Dublado & Legendado",
+          "title": "Contra-Ataque",
+          "thumbnail": "https://image.tmdb.org/t/p/original/6nLWHeOz01N71TSoYqmzyYNBbxg.jpg",
+          "source_page": "https://animefire.one/episode/4IPP5rZZl-4"
+        }
+      ],
+      "state": "pending",
+      "player_state": "pending",
+      "players_valid": 0
+    },
+    {
+      "id": "ep-fd1230b16b2c8fee313c7058",
+      "number": 8,
+      "season": 3,
+      "title": "Conto Ninja",
+      "kind": "episode",
+      "thumbnail": "https://image.tmdb.org/t/p/original/3vCNftYMhm5kBCpp4InjgKkYVV1.jpg",
+      "url": "https://animefire.one/episode/deIGyzv-Wh6",
+      "audio": "Dublado & Legendado",
+      "players": [],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "deIGyzv-Wh6",
+          "source_item": "6kITDqnqX3P",
+          "url": "https://animefire.one/episode/deIGyzv-Wh6",
+          "audio": "Dublado & Legendado",
+          "title": "Conto Ninja",
+          "thumbnail": "https://image.tmdb.org/t/p/original/3vCNftYMhm5kBCpp4InjgKkYVV1.jpg",
+          "source_page": "https://animefire.one/episode/deIGyzv-Wh6"
+        }
+      ],
+      "state": "pending",
+      "player_state": "pending",
+      "players_valid": 0
+    },
+    {
+      "id": "ep-332b4708f21224e4a904d108",
+      "number": 9,
+      "season": 3,
+      "title": "Criança Corajosa",
+      "kind": "episode",
+      "thumbnail": "https://image.tmdb.org/t/p/original/5MlU6IV9rJFKXLdi8psKHmIVqLP.jpg",
+      "url": "https://animefire.one/episode/fgezG4-8LhH",
+      "audio": "Dublado & Legendado",
+      "players": [],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "fgezG4-8LhH",
+          "source_item": "6kITDqnqX3P",
+          "url": "https://animefire.one/episode/fgezG4-8LhH",
+          "audio": "Dublado & Legendado",
+          "title": "Criança Corajosa",
+          "thumbnail": "https://image.tmdb.org/t/p/original/5MlU6IV9rJFKXLdi8psKHmIVqLP.jpg",
+          "source_page": "https://animefire.one/episode/fgezG4-8LhH"
+        }
+      ],
+      "state": "pending",
+      "player_state": "pending",
+      "players_valid": 0
+    },
+    {
+      "id": "ep-1c43bf36a9bf43cbe170d81b",
+      "number": 10,
+      "season": 3,
+      "title": "Banho de Sangue Imortal",
+      "kind": "episode",
+      "thumbnail": "https://image.tmdb.org/t/p/original/2vT7z3pLorH4HP6lsKiTLWX9Z5A.jpg",
+      "url": "https://animefire.one/episode/QC6l0LsogTe",
+      "audio": "Dublado & Legendado",
+      "players": [],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "QC6l0LsogTe",
+          "source_item": "6kITDqnqX3P",
+          "url": "https://animefire.one/episode/QC6l0LsogTe",
+          "audio": "Dublado & Legendado",
+          "title": "Banho de Sangue Imortal",
+          "thumbnail": "https://image.tmdb.org/t/p/original/2vT7z3pLorH4HP6lsKiTLWX9Z5A.jpg",
+          "source_page": "https://animefire.one/episode/QC6l0LsogTe"
+        }
+      ],
+      "state": "pending",
+      "player_state": "pending",
+      "players_valid": 0
+    },
+    {
+      "id": "ep-12726a06113ec765d62f5868",
+      "number": 11,
+      "season": 3,
+      "title": "Os Dragões mais Fortes",
+      "kind": "episode",
+      "thumbnail": "https://image.tmdb.org/t/p/original/iKDIfRto3cb6hgWvhdsNp7bxEKk.jpg",
+      "url": "https://animefire.one/episode/xD3vmcZElLK",
+      "audio": "Dublado & Legendado",
+      "players": [],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "xD3vmcZElLK",
+          "source_item": "6kITDqnqX3P",
+          "url": "https://animefire.one/episode/xD3vmcZElLK",
+          "audio": "Dublado & Legendado",
+          "title": "Os Dragões mais Fortes",
+          "thumbnail": "https://image.tmdb.org/t/p/original/iKDIfRto3cb6hgWvhdsNp7bxEKk.jpg",
+          "source_page": "https://animefire.one/episode/xD3vmcZElLK"
+        }
+      ],
+      "state": "pending",
+      "player_state": "pending",
+      "players_valid": 0
+    },
+    {
+      "id": "ep-f2310bdacfe42b02b0c19171",
+      "number": 12,
+      "season": 3,
+      "title": "Forma de Vida Suprema",
+      "kind": "episode",
+      "thumbnail": "https://image.tmdb.org/t/p/original/3CkzWbeQUXTxfIbNghEOZBfOhPY.jpg",
+      "url": "https://animefire.one/episode/VcyaZ2gAh13",
+      "audio": "Dublado & Legendado",
+      "players": [],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "VcyaZ2gAh13",
+          "source_item": "6kITDqnqX3P",
+          "url": "https://animefire.one/episode/VcyaZ2gAh13",
+          "audio": "Dublado & Legendado",
+          "title": "Forma de Vida Suprema",
+          "thumbnail": "https://image.tmdb.org/t/p/original/3CkzWbeQUXTxfIbNghEOZBfOhPY.jpg",
+          "source_page": "https://animefire.one/episode/VcyaZ2gAh13"
         }
       ],
       "state": "pending",
