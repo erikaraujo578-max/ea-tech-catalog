@@ -1,33 +1,25 @@
-name: Build catalog index
+name: Validate direct-media catalog
 on:
-  push:
-    branches: [main]
-    paths:
-      - 'anime/**/*.json'
-      - 'manga/**/*.json'
-      - 'scripts/build-catalog-index.js'
-      - '.github/workflows/build-catalog-index.yml'
+  workflow_dispatch:
 permissions:
-  contents: write
+  contents: read
 jobs:
-  index:
+  validate:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-        with:
-          ref: main
-          fetch-depth: 0
       - uses: actions/setup-node@v4
         with:
           node-version: 22
-      - name: Generate compact index
-        run: node scripts/build-catalog-index.js
-      - name: Commit index and manifest
+      - name: Validate catalog contract
         run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add catalog-index.json manifest.json
-          if ! git diff --cached --quiet; then
-            git commit -m "chore: refresh catalog index"
-            git push
-          fi
+          node scripts/build-catalog-index.js
+          node - <<'NODE'
+          const fs=require('fs');
+          const idx=JSON.parse(fs.readFileSync('catalog-index.json','utf8'));
+          if(idx.schema_version!==2) throw new Error('schema_version inválida');
+          for(const x of idx.items){
+            if(!x.catalog_path.startsWith('catalog/')) throw new Error('path fora do catálogo v2');
+          }
+          console.log('Catálogo v2 válido:',idx.total);
+          NODE

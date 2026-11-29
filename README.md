@@ -1,13 +1,9 @@
-# EA-TECH — Catálogo de Anime e Mangá
+# EA Catalog v2
 
-Repositório de dados estáticos para o aplicativo EA-TECH. Contém metadados e URLs de origem de animes, episódios, players e mangás/capítulos.
+Catálogo estático consumido diretamente pelos APKs.
 
-## Estrutura
-- `anime/animefire/`: catálogo AnimeFire
-- `anime/animesdigital/`: catálogo Animes Digital
-- `manga/mangas/`: catálogo de mangás e capítulos
-- `manifest.json`: contagens e versão do formato
-
-Somente metadados e links. Não hospeda vídeos, páginas/imagens de capítulos nem conteúdo protegido. URLs externas podem mudar ou expirar.
-
-Atualização e consumo pelo app serão documentados após configurar o repositório remoto.
+- Vídeos: apenas HLS/MP4 diretos validados.
+- Mangás: apenas URLs diretas de imagens.
+- Servidores mostrados como Player 1, Player 2, etc.
+- URLs temporárias são renovadas pelo scraper e republicadas.
+- Os APKs não consultam API própria nem páginas de origem.

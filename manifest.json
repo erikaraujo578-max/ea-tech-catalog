@@ -1,21 +1,15 @@
 {
-  "schema_version": 1,
-  "generated_at": "2026-11-29T12:59:37.769Z",
-  "source": "EA-TECH GitHub catalog index",
-  "records": {
-    "anime/animefire": {
-      "files": 3090,
-      "bytes": 36645581
-    },
-    "anime/animesdigital": {
-      "files": 3325,
-      "bytes": 60570064
-    },
-    "manga/mangas": {
-      "files": 1278,
-      "bytes": 42070744
-    }
+  "schema_version": 2,
+  "generated_at": "2026-11-29T14:54:13.798Z",
+  "catalog_contract": "direct-media-only-v2",
+  "counts": {
+    "animeTitles": 5142,
+    "mangaTitles": 1278,
+    "episodes": 97216,
+    "playableEpisodes": 36,
+    "chapters": 94550,
+    "readyChapters": 1,
+    "pages": 45
   },
-  "total_json_files": 7693,
-  "policy": "Metadata and source URLs only; excludes users, accounts, favorites, history, credentials, logs, backups, cache, images and media."
+  "policy": "Somente URLs diretas HLS/MP4 e imagens. Páginas de origem e identificadores de provedores não são publicados."
 }
