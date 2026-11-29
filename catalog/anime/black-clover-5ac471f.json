@@ -27,7 +27,7 @@
   "sources": [
     "animefire"
   ],
-  "updated_at": "2026-11-29T18:21:25.490Z",
+  "updated_at": "2026-11-29T18:26:27.173Z",
   "episodes": [
     {
       "id": "ep-d4448edb30285629fb8ae284",
@@ -2194,7 +2194,25 @@
       "thumbnail": "https://image.tmdb.org/t/p/original/n406mkiW6J0nH0m2qig1EYKsCeH.jpg",
       "url": "https://animefire.one/episode/GUmsxNtv1fm",
       "audio": "Dublado & Legendado",
-      "players": [],
+      "players": [
+        {
+          "label": "Player 1",
+          "type": "hls",
+          "url": "https://akumast.net/i/IIG1f93p0MFQ7FP8g9we4ebU6fCw_0Xf5ds_d5BfTICchNGg7MNgZ8JZuxc1Z5SDT6mBLoZKaL_-OO0AOzBa/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one"
+          },
+          "quality": "480p",
+          "qualities": [
+            "480p"
+          ],
+          "audio": "dublado",
+          "audio_type": "dublado",
+          "source": "animefire",
+          "verified_at": "2026-11-29T18:21:35.983Z"
+        }
+      ],
       "sources": [
         {
           "provider": "animefire",
@@ -2207,9 +2225,9 @@
           "source_page": "https://animefire.one/episode/GUmsxNtv1fm"
         }
       ],
-      "state": "pending",
-      "player_state": "pending",
-      "players_valid": 0
+      "state": "resolved",
+      "player_state": "resolved",
+      "players_valid": 1
     },
     {
       "id": "ep-a20dc62f437bdb3b85eea0c9",
@@ -2220,7 +2238,25 @@
       "thumbnail": "https://image.tmdb.org/t/p/original/tlvWEa9av79sLv3iG4wnUYH7nV7.jpg",
       "url": "https://animefire.one/episode/H-dZjJkQRB2",
       "audio": "Dublado & Legendado",
-      "players": [],
+      "players": [
+        {
+          "label": "Player 1",
+          "type": "hls",
+          "url": "https://akumast.net/i/glu3gRbBs94xZ1k0GJbzfMqy49CjY3koV7gpKJhkIDR-WK-SB1p2Y_Rz7qt4mwZB9S2FAJt9knY8dyoe7WvU/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one"
+          },
+          "quality": "480p",
+          "qualities": [
+            "480p"
+          ],
+          "audio": "dublado",
+          "audio_type": "dublado",
+          "source": "animefire",
+          "verified_at": "2026-11-29T18:21:38.936Z"
+        }
+      ],
       "sources": [
         {
           "provider": "animefire",
@@ -2233,9 +2269,9 @@
           "source_page": "https://animefire.one/episode/H-dZjJkQRB2"
         }
       ],
-      "state": "pending",
-      "player_state": "pending",
-      "players_valid": 0
+      "state": "resolved",
+      "player_state": "resolved",
+      "players_valid": 1
     },
     {
       "id": "ep-ed89b60a0b0eae99508209b7",
@@ -2246,7 +2282,27 @@
       "thumbnail": "https://image.tmdb.org/t/p/original/ytwnXZrEjxASActbNhm7fxYBxAC.jpg",
       "url": "https://animefire.one/episode/QwIiOwv55qn",
       "audio": "Dublado & Legendado",
-      "players": [],
+      "players": [
+        {
+          "label": "Player 1",
+          "type": "hls",
+          "url": "https://akumast.net/i/iF2gX-DTXCTb7WS7P33xCx_J47zOt3D7Ga963weO87igXSsqxkT95loXTZKHJuIqeXtWyVTvpmojE04O_Pj_3Om52_ywgkBVNLxW7rWUkQP5AGGa4UBnHIzSyy2SpatNlfQG-HjOhT-gmSHsOLAg7q4XiT9FBR-3v-x97tB60546zG9hGbU8onPV_1puRYugjVtQPJCMm_Knpg/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one"
+          },
+          "quality": "1080p",
+          "qualities": [
+            "480p",
+            "720p",
+            "1080p"
+          ],
+          "audio": "dublado",
+          "audio_type": "dublado",
+          "source": "animefire",
+          "verified_at": "2026-11-29T18:21:43.415Z"
+        }
+      ],
       "sources": [
         {
           "provider": "animefire",
@@ -2259,9 +2315,9 @@
           "source_page": "https://animefire.one/episode/QwIiOwv55qn"
         }
       ],
-      "state": "pending",
-      "player_state": "pending",
-      "players_valid": 0
+      "state": "resolved",
+      "player_state": "resolved",
+      "players_valid": 1
     },
     {
       "id": "ep-beea9a0171f6b08659f2fe48",
@@ -2272,7 +2328,27 @@
       "thumbnail": "https://image.tmdb.org/t/p/original/kZzMUux5MiSO4orwDWWNDOx5Z9k.jpg",
       "url": "https://animefire.one/episode/ZqrwEEsVDCA",
       "audio": "Dublado & Legendado",
-      "players": [],
+      "players": [
+        {
+          "label": "Player 1",
+          "type": "hls",
+          "url": "https://akumast.net/i/wcnbHh6qHysAVDuNQ1lxmnPwpHBgJY7-I8tjkhJB9Dk5c-2KwysWAkFiSfEEvVF6IOQfS6ZTQAmicfn6F-z5URC5c2GE1XIxSQcGlmobI4wi1ZYuJ5yAC70FQeQT5JEdG_kc9-KAqsvPfinejkam1P3HV9WYFeRuL75H6kpFLJx2lCaeJHz9qTBtG5D03dMXDi2itDBQqYWAkA/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one"
+          },
+          "quality": "1080p",
+          "qualities": [
+            "480p",
+            "720p",
+            "1080p"
+          ],
+          "audio": "dublado",
+          "audio_type": "dublado",
+          "source": "animefire",
+          "verified_at": "2026-11-29T18:21:46.361Z"
+        }
+      ],
       "sources": [
         {
           "provider": "animefire",
@@ -2285,9 +2361,9 @@
           "source_page": "https://animefire.one/episode/ZqrwEEsVDCA"
         }
       ],
-      "state": "pending",
-      "player_state": "pending",
-      "players_valid": 0
+      "state": "resolved",
+      "player_state": "resolved",
+      "players_valid": 1
     },
     {
       "id": "ep-872a3ada1c8fe62d58fe5a26",
@@ -2298,7 +2374,27 @@
       "thumbnail": "https://image.tmdb.org/t/p/original/zC0VhvhU8qCpZW7Mp7PyMtXmKyQ.jpg",
       "url": "https://animefire.one/episode/Jq6veaA3Fef",
       "audio": "Dublado & Legendado",
-      "players": [],
+      "players": [
+        {
+          "label": "Player 1",
+          "type": "hls",
+          "url": "https://akumast.net/i/k7194P7FqNuShEEaR__3lIQmHixlaD2XH4pjl8dkOWrEQev45ctiW2lBY04ftXECjkAifORvmiYgGOAss1S2wJKZQZlYPRzFpmUBSLDNF-4m1pekGXU98oklIuuUFhKbGHkKaxB0PlzvujatnO9qrd97K5-RbxN7HEMemtTK7OKCt67SIWGCe5fDSZ_VIN-qdBsFusNv_AzEcw/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one"
+          },
+          "quality": "1080p",
+          "qualities": [
+            "480p",
+            "720p",
+            "1080p"
+          ],
+          "audio": "dublado",
+          "audio_type": "dublado",
+          "source": "animefire",
+          "verified_at": "2026-11-29T18:21:49.673Z"
+        }
+      ],
       "sources": [
         {
           "provider": "animefire",
@@ -2311,9 +2407,9 @@
           "source_page": "https://animefire.one/episode/Jq6veaA3Fef"
         }
       ],
-      "state": "pending",
-      "player_state": "pending",
-      "players_valid": 0
+      "state": "resolved",
+      "player_state": "resolved",
+      "players_valid": 1
     },
     {
       "id": "ep-01f48bab0caac7bec214b46b",
@@ -2324,7 +2420,27 @@
       "thumbnail": "https://image.tmdb.org/t/p/original/34cvG4HHC9uup1KaYOchi7CI0XE.jpg",
       "url": "https://animefire.one/episode/5zp08vO3Twe",
       "audio": "Dublado & Legendado",
-      "players": [],
+      "players": [
+        {
+          "label": "Player 1",
+          "type": "hls",
+          "url": "https://akumast.net/i/JOCslk1Fnihi5nC_foXvLhc6tAz3oSghaxUboNSzq-g32Qvu3dPO5wB5nh23C9zfROVdJMx-9B7zLgVBE3cgay83pwBQw4kqVnuMNmcvg9xgnMAnkNf442xqXKtyNmhkc52DseW7GXdQeUstlfX2eSoObEu0JhhWJQGRZiuPf_F5fSWKt6oS5VQeXsHfAQcsNMGGKUY2hqvYhA/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one"
+          },
+          "quality": "1080p",
+          "qualities": [
+            "480p",
+            "720p",
+            "1080p"
+          ],
+          "audio": "dublado",
+          "audio_type": "dublado",
+          "source": "animefire",
+          "verified_at": "2026-11-29T18:21:53.400Z"
+        }
+      ],
       "sources": [
         {
           "provider": "animefire",
@@ -2337,9 +2453,9 @@
           "source_page": "https://animefire.one/episode/5zp08vO3Twe"
         }
       ],
-      "state": "pending",
-      "player_state": "pending",
-      "players_valid": 0
+      "state": "resolved",
+      "player_state": "resolved",
+      "players_valid": 1
     },
     {
       "id": "ep-df15163eb16d2765494d7fc6",
@@ -2350,7 +2466,27 @@
       "thumbnail": "https://image.tmdb.org/t/p/original/fqOrhYR8RSOZEkySSeSsmFANa4K.jpg",
       "url": "https://animefire.one/episode/zcfqLlwSCiZ",
       "audio": "Dublado & Legendado",
-      "players": [],
+      "players": [
+        {
+          "label": "Player 1",
+          "type": "hls",
+          "url": "https://akumast.net/i/T3IWC9a3e_LcwbCeQp5VuYSKbOz55KCz0P_jmHTbIHCJpj8P2gOn196jszVqRz6AcO4b15D-B9tIktuQ3clM7xAiDZtd6Kc9c_Nquk0aovqNAC2sNIKb7UlmjMnCe9nsh7j3X6uvm2ir7AhaVKJ-46bZFqKjnyMpldAex76VCQ6MqRkjo97P1F-YqGPcm1eT8vdtD4SxOUcOHQ/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one"
+          },
+          "quality": "1080p",
+          "qualities": [
+            "480p",
+            "720p",
+            "1080p"
+          ],
+          "audio": "dublado",
+          "audio_type": "dublado",
+          "source": "animefire",
+          "verified_at": "2026-11-29T18:21:55.697Z"
+        }
+      ],
       "sources": [
         {
           "provider": "animefire",
@@ -2363,9 +2499,9 @@
           "source_page": "https://animefire.one/episode/zcfqLlwSCiZ"
         }
       ],
-      "state": "pending",
-      "player_state": "pending",
-      "players_valid": 0
+      "state": "resolved",
+      "player_state": "resolved",
+      "players_valid": 1
     },
     {
       "id": "ep-bf1f9170c3723876aafa926e",
@@ -2376,7 +2512,27 @@
       "thumbnail": "https://image.tmdb.org/t/p/original/cej7ntwQK75nb6oLYCapxORQe9L.jpg",
       "url": "https://animefire.one/episode/0nx1nnc7uNr",
       "audio": "Dublado & Legendado",
-      "players": [],
+      "players": [
+        {
+          "label": "Player 1",
+          "type": "hls",
+          "url": "https://akumast.net/i/Gb2YlZ01SckvOmoKzQGV483R1xgf_v-G5hREW396rFXbQZPPjRJKn-cMuzyavVA5RGZX8MG0_wVHaak8lr05bUmQVLgWA0olxzMqNwWPaKUjzo0HcKYTY-Jlg59WQrYSVxPU9tFV66mqDCkiT5Tr4abDED7ZQXN4BchC07HlcWhjR5FlaCThdiHzwr8juVR7UR4Jepn8gCZlxw/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one"
+          },
+          "quality": "1080p",
+          "qualities": [
+            "480p",
+            "720p",
+            "1080p"
+          ],
+          "audio": "dublado",
+          "audio_type": "dublado",
+          "source": "animefire",
+          "verified_at": "2026-11-29T18:22:00.747Z"
+        }
+      ],
       "sources": [
         {
           "provider": "animefire",
@@ -2389,9 +2545,9 @@
           "source_page": "https://animefire.one/episode/0nx1nnc7uNr"
         }
       ],
-      "state": "pending",
-      "player_state": "pending",
-      "players_valid": 0
+      "state": "resolved",
+      "player_state": "resolved",
+      "players_valid": 1
     },
     {
       "id": "ep-779a0ec73403ab7844046641",
@@ -2402,7 +2558,27 @@
       "thumbnail": "https://image.tmdb.org/t/p/original/2VjXHRetfQX7KTtwMeXzJmpNyay.jpg",
       "url": "https://animefire.one/episode/o4NlCLYr-4S",
       "audio": "Dublado & Legendado",
-      "players": [],
+      "players": [
+        {
+          "label": "Player 1",
+          "type": "hls",
+          "url": "https://akumast.net/i/YwaXGrlNVdRfbeHTa_qJd2bkZSq3nr0Hoq_Zt7q_G3hMRQDmdfu8dBt27kLWTo9peFOx6MusGFH9hpkgyjySShAqs44VACsJqMFRTCvDlm2Hdb20NLzgAt-5W_wLU2NyDbKeQxtS2DwGkzP9B-ByKfPBn92y-VN6i5DLjOI3jGR1qpgSsEtQbV8q_kp5M0jdzQNJroPlQyO7MQ/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one"
+          },
+          "quality": "1080p",
+          "qualities": [
+            "480p",
+            "720p",
+            "1080p"
+          ],
+          "audio": "dublado",
+          "audio_type": "dublado",
+          "source": "animefire",
+          "verified_at": "2026-11-29T18:22:03.423Z"
+        }
+      ],
       "sources": [
         {
           "provider": "animefire",
@@ -2415,9 +2591,9 @@
           "source_page": "https://animefire.one/episode/o4NlCLYr-4S"
         }
       ],
-      "state": "pending",
-      "player_state": "pending",
-      "players_valid": 0
+      "state": "resolved",
+      "player_state": "resolved",
+      "players_valid": 1
     },
     {
       "id": "ep-af716921ad44155f2e28f2f6",
@@ -2428,7 +2604,27 @@
       "thumbnail": "https://image.tmdb.org/t/p/original/9VD8zGw9PMvdhbaksFGJpBMkLYM.jpg",
       "url": "https://animefire.one/episode/PFYv1xLlL3g",
       "audio": "Dublado & Legendado",
-      "players": [],
+      "players": [
+        {
+          "label": "Player 1",
+          "type": "hls",
+          "url": "https://akumast.net/i/5DpzH42G5m73za3xbC-MbNZ5VeAOY2eeOohw5lEzrHH51MKN0K0qYHeYSMvVrHUQrI0X5pBM8BqoDvW_nH956hJcWX6jNjHS15uS_Iq9PLqrPCKnbFeh_QgyG8WOPEQ0ZrJk-Vktnpi_XQIbQXvUjOLoxXi5ARaJ5U5Os4azUAsMRZ4mMVg5QAnKLFoS4LWRTv8cfDlJb4fLpQ/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one"
+          },
+          "quality": "1080p",
+          "qualities": [
+            "480p",
+            "720p",
+            "1080p"
+          ],
+          "audio": "dublado",
+          "audio_type": "dublado",
+          "source": "animefire",
+          "verified_at": "2026-11-29T18:22:06.747Z"
+        }
+      ],
       "sources": [
         {
           "provider": "animefire",
@@ -2441,9 +2637,9 @@
           "source_page": "https://animefire.one/episode/PFYv1xLlL3g"
         }
       ],
-      "state": "pending",
-      "player_state": "pending",
-      "players_valid": 0
+      "state": "resolved",
+      "player_state": "resolved",
+      "players_valid": 1
     },
     {
       "id": "ep-f2bad6e26f7b861221856610",
@@ -2454,7 +2650,27 @@
       "thumbnail": "https://image.tmdb.org/t/p/original/dRrBTP6iAGgIY88nBzZCpPauxBM.jpg",
       "url": "https://animefire.one/episode/5EpH7qjqizQ",
       "audio": "Dublado & Legendado",
-      "players": [],
+      "players": [
+        {
+          "label": "Player 1",
+          "type": "hls",
+          "url": "https://akumast.net/i/tup7qA9r3mjF2usFowF8KTS0b6nx96lrR2SOhud2hDoiystjZmPUM90jFo_doUb13XwBKxM7jXD346oZBNuq3XB-6_5VToBi7cLaVvJ6xGkOWHaITkJ7g0tCNubQ1lRqqTj-uzH1nXFmm1BYJBDtm3H4M_fy5S04izfzrPog4j4Y7tK1FxuBkoba1Bb83_WahixZhozk81gAVg/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one"
+          },
+          "quality": "1080p",
+          "qualities": [
+            "480p",
+            "720p",
+            "1080p"
+          ],
+          "audio": "dublado",
+          "audio_type": "dublado",
+          "source": "animefire",
+          "verified_at": "2026-11-29T18:22:11.410Z"
+        }
+      ],
       "sources": [
         {
           "provider": "animefire",
@@ -2467,9 +2683,9 @@
           "source_page": "https://animefire.one/episode/5EpH7qjqizQ"
         }
       ],
-      "state": "pending",
-      "player_state": "pending",
-      "players_valid": 0
+      "state": "resolved",
+      "player_state": "resolved",
+      "players_valid": 1
     },
     {
       "id": "ep-487d0ca9e4c8365a42ce1b88",
@@ -2480,7 +2696,27 @@
       "thumbnail": "https://image.tmdb.org/t/p/original/aJFuN2bjRiTdiWrO3TcaAdLnTS7.jpg",
       "url": "https://animefire.one/episode/jJNUyCaHf9C",
       "audio": "Dublado & Legendado",
-      "players": [],
+      "players": [
+        {
+          "label": "Player 1",
+          "type": "hls",
+          "url": "https://akumast.net/i/XLxA0i5Rg8TWWhdv8K28qA_ZZ7OoTmwYYsPFfyxBmNl2e7dnoVqZUC3HWM1r2HTH0oV7CVGRchWYKyOCgB5uFC9YaZcuyHbeXUrAT-4fNLHIqTk7eFHnFMekCDx0lWTZEPnfHAkTI1le5xq7k91VZy-YR7f3CRSbmUc7OnI32hXEzJ34Y6Coo9oh6-rmOJgplrffxe-TfKLgGw/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one"
+          },
+          "quality": "1080p",
+          "qualities": [
+            "480p",
+            "720p",
+            "1080p"
+          ],
+          "audio": "dublado",
+          "audio_type": "dublado",
+          "source": "animefire",
+          "verified_at": "2026-11-29T18:22:13.757Z"
+        }
+      ],
       "sources": [
         {
           "provider": "animefire",
@@ -2493,9 +2729,9 @@
           "source_page": "https://animefire.one/episode/jJNUyCaHf9C"
         }
       ],
-      "state": "pending",
-      "player_state": "pending",
-      "players_valid": 0
+      "state": "resolved",
+      "player_state": "resolved",
+      "players_valid": 1
     },
     {
       "id": "ep-670236a415d83dd5545da6e9",
@@ -2506,7 +2742,27 @@
       "thumbnail": "https://image.tmdb.org/t/p/original/mwa5FP0G4MARC7dGyYjfNy3zFpl.jpg",
       "url": "https://animefire.one/episode/kVLA-nXd8RK",
       "audio": "Dublado & Legendado",
-      "players": [],
+      "players": [
+        {
+          "label": "Player 1",
+          "type": "hls",
+          "url": "https://akumast.net/i/zFrID13ZoJVqhsbwWS8LebVGLJVPhgORr6xSxJpQBxXkB8HhcCQJ6JIETZR-WmP9_FUULU5zcCqwvyNKIY_n2ytrnGAsgpRGwz-ePHawU9nlyKJqwwxeoVpxcBSNkMBqWRSr0iaQfEuAIqxJW1FBem1OyUnUIW6VM84X6JmyKHYYtmzHrz-J3oEaUm2-JlFhn9cvTvXbJwuAHQ/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one"
+          },
+          "quality": "1080p",
+          "qualities": [
+            "480p",
+            "720p",
+            "1080p"
+          ],
+          "audio": "dublado",
+          "audio_type": "dublado",
+          "source": "animefire",
+          "verified_at": "2026-11-29T18:22:19.039Z"
+        }
+      ],
       "sources": [
         {
           "provider": "animefire",
@@ -2519,9 +2775,9 @@
           "source_page": "https://animefire.one/episode/kVLA-nXd8RK"
         }
       ],
-      "state": "pending",
-      "player_state": "pending",
-      "players_valid": 0
+      "state": "resolved",
+      "player_state": "resolved",
+      "players_valid": 1
     },
     {
       "id": "ep-8de36698a1e8cf3b3aaf6486",
@@ -2532,7 +2788,27 @@
       "thumbnail": "https://image.tmdb.org/t/p/original/lPEgBq7fClo10JSC1sqzJoQeNAF.jpg",
       "url": "https://animefire.one/episode/UryzntWWO6E",
       "audio": "Dublado & Legendado",
-      "players": [],
+      "players": [
+        {
+          "label": "Player 1",
+          "type": "hls",
+          "url": "https://akumast.net/i/15ATyqccvhrvuhsh-KcvX4E1s_So3NIDJnAuWV5jwmB9a3jpbdAbM6mwniA5r2WV710YfMtsE98rx7S_oQ2q9YKG1spjUho6At9O8W_LcuJ79FYu3rgqIU4ahnDighB71_oRQrrXRvVVMUj5kyr1CfyPvY091hGBbrW4YQX1iB4JiC7O_rx7AANR_USxAyAXNqXKXnGhgkpHzg/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one"
+          },
+          "quality": "1080p",
+          "qualities": [
+            "480p",
+            "720p",
+            "1080p"
+          ],
+          "audio": "dublado",
+          "audio_type": "dublado",
+          "source": "animefire",
+          "verified_at": "2026-11-29T18:22:20.854Z"
+        }
+      ],
       "sources": [
         {
           "provider": "animefire",
@@ -2545,9 +2821,9 @@
           "source_page": "https://animefire.one/episode/UryzntWWO6E"
         }
       ],
-      "state": "pending",
-      "player_state": "pending",
-      "players_valid": 0
+      "state": "resolved",
+      "player_state": "resolved",
+      "players_valid": 1
     },
     {
       "id": "ep-4bbd0156bcd579ddae8fccf5",
@@ -2558,7 +2834,27 @@
       "thumbnail": "https://image.tmdb.org/t/p/original/pbEcNdqGtkW3fnEToETnFFtIwNQ.jpg",
       "url": "https://animefire.one/episode/6SujTiJ9joL",
       "audio": "Dublado & Legendado",
-      "players": [],
+      "players": [
+        {
+          "label": "Player 1",
+          "type": "hls",
+          "url": "https://akumast.net/i/JK6Qes6Mzs_EBqQ6O28VejYmaPnYJpfm1jSV6pf2bAik2Sfju1plrRhhrv88f9yt6QK1b51M27jAjIo28LU7BhJA_98RA42eLLqse1Iiy4eaEH1DGFksriu8R1qptY2RKIrXKH61rveLpcoWdMo-I_tWyPQ0wCLjkbP2sWXoL7U4VH1e5ypouLPT5cQ1W6wojLWMjz8bRTvyrw/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one"
+          },
+          "quality": "1080p",
+          "qualities": [
+            "480p",
+            "720p",
+            "1080p"
+          ],
+          "audio": "dublado",
+          "audio_type": "dublado",
+          "source": "animefire",
+          "verified_at": "2026-11-29T18:22:33.724Z"
+        }
+      ],
       "sources": [
         {
           "provider": "animefire",
@@ -2571,9 +2867,9 @@
           "source_page": "https://animefire.one/episode/6SujTiJ9joL"
         }
       ],
-      "state": "pending",
-      "player_state": "pending",
-      "players_valid": 0
+      "state": "resolved",
+      "player_state": "resolved",
+      "players_valid": 1
     },
     {
       "id": "ep-2871f7738161573bd1b9ded7",
@@ -2584,7 +2880,27 @@
       "thumbnail": "https://image.tmdb.org/t/p/original/wznXXtrP2Fib68WhMuLi0bxwORd.jpg",
       "url": "https://animefire.one/episode/7m4-C7IJB3d",
       "audio": "Dublado & Legendado",
-      "players": [],
+      "players": [
+        {
+          "label": "Player 1",
+          "type": "hls",
+          "url": "https://akumast.net/i/7jD5tJo2_yGibO1bzYjprLYnYozHH63rSIg1NGmfHwE_eSZG7Z1_QsGhNWl1gqtR22NKcFQQMp5SI1ld7NVc1yOOm_Z_sghGWZNBaHK4PwECvBfFH9hqgz0iaZZF8WTghM_vNLLq_kGcRuXFHNDRejz_pWyhTSGh0whU_W65hTcWPVH2HCGUgt-S2dPYzOtluPRO68pYhvzRHQ/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one"
+          },
+          "quality": "1080p",
+          "qualities": [
+            "480p",
+            "720p",
+            "1080p"
+          ],
+          "audio": "dublado",
+          "audio_type": "dublado",
+          "source": "animefire",
+          "verified_at": "2026-11-29T18:22:32.179Z"
+        }
+      ],
       "sources": [
         {
           "provider": "animefire",
@@ -2597,9 +2913,9 @@
           "source_page": "https://animefire.one/episode/7m4-C7IJB3d"
         }
       ],
-      "state": "pending",
-      "player_state": "pending",
-      "players_valid": 0
+      "state": "resolved",
+      "player_state": "resolved",
+      "players_valid": 1
     },
     {
       "id": "ep-4aa01b634d1e654f33277ce1",
@@ -2610,7 +2926,27 @@
       "thumbnail": "https://image.tmdb.org/t/p/original/xc0sKTuYyaLK7xxJuQt2JuhKpX5.jpg",
       "url": "https://animefire.one/episode/Q-hpOaTnKCa",
       "audio": "Dublado & Legendado",
-      "players": [],
+      "players": [
+        {
+          "label": "Player 1",
+          "type": "hls",
+          "url": "https://akumast.net/i/Ch9D-HEvjJN8aVka1_cpW2BSOI9N1k3p-HEoGrDQ2q6Uxmy2XjVQ-86DETkEMtzHAjqKoHu1ZXz1EEG41j6zRgD_uLHboKP1jx2CDvoJMDkaqLG99BShn6gzsKIbqXulmVHu9GJA25IPtrnEww4lMeEwZJfGkFWdp2QT6oNaPjKeqYYbIpCuvEhpCFDAWYniQ7lVQmYkjjcguA/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one"
+          },
+          "quality": "1080p",
+          "qualities": [
+            "480p",
+            "720p",
+            "1080p"
+          ],
+          "audio": "dublado",
+          "audio_type": "dublado",
+          "source": "animefire",
+          "verified_at": "2026-11-29T18:22:37.519Z"
+        }
+      ],
       "sources": [
         {
           "provider": "animefire",
@@ -2623,9 +2959,9 @@
           "source_page": "https://animefire.one/episode/Q-hpOaTnKCa"
         }
       ],
-      "state": "pending",
-      "player_state": "pending",
-      "players_valid": 0
+      "state": "resolved",
+      "player_state": "resolved",
+      "players_valid": 1
     },
     {
       "id": "ep-3e3d6c6ee6c81e662f4bd1af",
@@ -2636,7 +2972,27 @@
       "thumbnail": "https://image.tmdb.org/t/p/original/maJslpBLvPiebrmeLUH3PRaPOfu.jpg",
       "url": "https://animefire.one/episode/eMI8YyU_3su",
       "audio": "Dublado & Legendado",
-      "players": [],
+      "players": [
+        {
+          "label": "Player 1",
+          "type": "hls",
+          "url": "https://akumast.net/i/UtGpmTxAJHRr4l6p9AKgzZ9XmTZ_iE-5_aMAyrDZqELbdyJuoKWfy7Y0lOovP25ml7V0tX2a0PhFWN9S9TcYiYh_V_lfYNd8sI4ZAjBg3NZEUEQI7HhnvKrAJ-unPB9cjnjjIjJ5hAHFNBMPMgDN6c5ZA0VTfiDpuFN0ubUVh87wre0itEp5UewR8-mf-Uk7P3g0Du1seDPD1A/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one"
+          },
+          "quality": "1080p",
+          "qualities": [
+            "480p",
+            "720p",
+            "1080p"
+          ],
+          "audio": "dublado",
+          "audio_type": "dublado",
+          "source": "animefire",
+          "verified_at": "2026-11-29T18:22:39.826Z"
+        }
+      ],
       "sources": [
         {
           "provider": "animefire",
@@ -2649,9 +3005,9 @@
           "source_page": "https://animefire.one/episode/eMI8YyU_3su"
         }
       ],
-      "state": "pending",
-      "player_state": "pending",
-      "players_valid": 0
+      "state": "resolved",
+      "player_state": "resolved",
+      "players_valid": 1
     },
     {
       "id": "ep-434f11dfd8b72e6835bd0da5",
@@ -2662,7 +3018,27 @@
       "thumbnail": "https://image.tmdb.org/t/p/original/8iJBZNECbTGY8My49C4QqhZtWNT.jpg",
       "url": "https://animefire.one/episode/swOqN-xqe_o",
       "audio": "Dublado & Legendado",
-      "players": [],
+      "players": [
+        {
+          "label": "Player 1",
+          "type": "hls",
+          "url": "https://akumast.net/i/cfv1WgYu1pWhx4WoPzMkH5lSvkB-b-uY4JWFTfRQBWJL0MswZvt7SVQDN6NSTO7ZfnhIXndaOxQVTParsFpx3HyyoP6ZC5IC25fky1lScBsfMgyvjrV_QptKRp0w8nhSD8SA13repdVo1PFmgYnKl1dbzIh33EeDwzV051OvggmN6nIvBNM2hyC-mTnwG9FDDl0b6KWL5xBbtw/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one"
+          },
+          "quality": "1080p",
+          "qualities": [
+            "480p",
+            "720p",
+            "1080p"
+          ],
+          "audio": "dublado",
+          "audio_type": "dublado",
+          "source": "animefire",
+          "verified_at": "2026-11-29T18:22:43.950Z"
+        }
+      ],
       "sources": [
         {
           "provider": "animefire",
@@ -2675,9 +3051,9 @@
           "source_page": "https://animefire.one/episode/swOqN-xqe_o"
         }
       ],
-      "state": "pending",
-      "player_state": "pending",
-      "players_valid": 0
+      "state": "resolved",
+      "player_state": "resolved",
+      "players_valid": 1
     },
     {
       "id": "ep-ebba768388dd512c1200b5c5",
@@ -2688,7 +3064,27 @@
       "thumbnail": "https://image.tmdb.org/t/p/original/rpI9hrw51WVmrafdwyiZU8Aa6Ki.jpg",
       "url": "https://animefire.one/episode/P407vmOiuBX",
       "audio": "Dublado & Legendado",
-      "players": [],
+      "players": [
+        {
+          "label": "Player 1",
+          "type": "hls",
+          "url": "https://akumast.net/i/9sc4l1JapXIzsetu_gM16uf7h-br0AK8xBINe8_hghqvlkltO4yFAolb_3GOibL5hBmHGNj36Os_FeY-4_aw-26o1oTPU5Im9ZMyRk07QNQkzv6DjLmXFaHkBZm-2WX6yrIVy93fQZ2pFTi5H1GLk6Nx6mO3_7L1uHxqDFHkzbqX9GWVnBAqZ62iutbSLcVD9rgVBzKSpa5reA/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one"
+          },
+          "quality": "1080p",
+          "qualities": [
+            "480p",
+            "720p",
+            "1080p"
+          ],
+          "audio": "dublado",
+          "audio_type": "dublado",
+          "source": "animefire",
+          "verified_at": "2026-11-29T18:22:45.673Z"
+        }
+      ],
       "sources": [
         {
           "provider": "animefire",
@@ -2701,9 +3097,9 @@
           "source_page": "https://animefire.one/episode/P407vmOiuBX"
         }
       ],
-      "state": "pending",
-      "player_state": "pending",
-      "players_valid": 0
+      "state": "resolved",
+      "player_state": "resolved",
+      "players_valid": 1
     },
     {
       "id": "ep-bdee47b93a81b9356bc04797",
@@ -2714,7 +3110,27 @@
       "thumbnail": "https://image.tmdb.org/t/p/original/3C0IWHeQQhv005JZCx30KVKifHF.jpg",
       "url": "https://animefire.one/episode/EgHA6G8m2f-",
       "audio": "Dublado & Legendado",
-      "players": [],
+      "players": [
+        {
+          "label": "Player 1",
+          "type": "hls",
+          "url": "https://akumast.net/i/Se9cckojUHfa2HMxeQIf60Pku9P3fCJvqZTno6ngNDeEPdmJK3NivSxnh2-M3xOeGA78M0baIpuEsHakA93gx90b_sxmiz09e8Bnrk6W8yc5Nc7eEhh2jNHtnX0bNNSCC9544gv98wQpCK_0iGBLDAe-CeNfFy_cavNQ9bH4GzZWXXchGgIJ9Y9PN3Mrn56Ng_An-VEOS3ROKQ/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one"
+          },
+          "quality": "1080p",
+          "qualities": [
+            "480p",
+            "720p",
+            "1080p"
+          ],
+          "audio": "dublado",
+          "audio_type": "dublado",
+          "source": "animefire",
+          "verified_at": "2026-11-29T18:22:49.643Z"
+        }
+      ],
       "sources": [
         {
           "provider": "animefire",
@@ -2727,9 +3143,9 @@
           "source_page": "https://animefire.one/episode/EgHA6G8m2f-"
         }
       ],
-      "state": "pending",
-      "player_state": "pending",
-      "players_valid": 0
+      "state": "resolved",
+      "player_state": "resolved",
+      "players_valid": 1
     },
     {
       "id": "ep-12ec9beb152a0506d1dfff6e",
@@ -2740,7 +3156,27 @@
       "thumbnail": "https://image.tmdb.org/t/p/original/2l0W3awVqHNu6ZvMjEy0IlfZUN4.jpg",
       "url": "https://animefire.one/episode/8sBd30WzR88",
       "audio": "Dublado & Legendado",
-      "players": [],
+      "players": [
+        {
+          "label": "Player 1",
+          "type": "hls",
+          "url": "https://akumast.net/i/B6HWPDIVLcyNz1pzXRxtXanwOfur3zhspATIhu_UH938gR2FWo5Btd3w4EEh9KgBsCTYkj_y6Ws35KeKfEbNyEjV_5rSoUQGPITAondRSbhdWmxER-UwDjYbs8avmWgJu2IWeawyigHJ7Q-V_XgiP-9rOJ5j2A9hJNoWUdpyho2NiByu_R1klMrvUsaoF7eYu2EaT0CZoB2CDA/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one"
+          },
+          "quality": "1080p",
+          "qualities": [
+            "480p",
+            "720p",
+            "1080p"
+          ],
+          "audio": "dublado",
+          "audio_type": "dublado",
+          "source": "animefire",
+          "verified_at": "2026-11-29T18:22:52.614Z"
+        }
+      ],
       "sources": [
         {
           "provider": "animefire",
@@ -2753,9 +3189,9 @@
           "source_page": "https://animefire.one/episode/8sBd30WzR88"
         }
       ],
-      "state": "pending",
-      "player_state": "pending",
-      "players_valid": 0
+      "state": "resolved",
+      "player_state": "resolved",
+      "players_valid": 1
     },
     {
       "id": "ep-09e37dab211a1329beca5dd1",
@@ -2766,7 +3202,27 @@
       "thumbnail": "https://image.tmdb.org/t/p/original/3R6fUcvJy1LVxzgUpLHGYfxAKFT.jpg",
       "url": "https://animefire.one/episode/GZHBoHWBOuI",
       "audio": "Dublado & Legendado",
-      "players": [],
+      "players": [
+        {
+          "label": "Player 1",
+          "type": "hls",
+          "url": "https://akumast.net/i/Gqkrdy8DRV31dLo8ej4iuq1SN1w5tHUzmoSgH3OCUqE7vu-TA_VGqf9rt_--0MOWlVCTh7U1SFoDkw6Lxa1zpsQGf3_cLVCuiY7xuLJ8ZCDB1P2R4zGbi3wEk8mXYj7CXNEaR6WIGWePi3t694uK9RpzcCj8w-hQhdYsHARCOWnL-kfNcyxdAthsEl0mI948x_Duxowc8h-a5Q/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one"
+          },
+          "quality": "1080p",
+          "qualities": [
+            "480p",
+            "720p",
+            "1080p"
+          ],
+          "audio": "dublado",
+          "audio_type": "dublado",
+          "source": "animefire",
+          "verified_at": "2026-11-29T18:22:59.326Z"
+        }
+      ],
       "sources": [
         {
           "provider": "animefire",
@@ -2779,9 +3235,9 @@
           "source_page": "https://animefire.one/episode/GZHBoHWBOuI"
         }
       ],
-      "state": "pending",
-      "player_state": "pending",
-      "players_valid": 0
+      "state": "resolved",
+      "player_state": "resolved",
+      "players_valid": 1
     },
     {
       "id": "ep-7b6e2dbaec72264c3cb5bf30",
@@ -2792,7 +3248,27 @@
       "thumbnail": "https://image.tmdb.org/t/p/original/y3ATxrLAmtPG1Mr9GqR1nwpUTxM.jpg",
       "url": "https://animefire.one/episode/GyeQW_s8bK7",
       "audio": "Dublado & Legendado",
-      "players": [],
+      "players": [
+        {
+          "label": "Player 1",
+          "type": "hls",
+          "url": "https://akumast.net/i/t72pd4xZtl1TWPmMa-YJrdaBbnq16FaO9X1WnjMYl0beZ9201EyT-E-V7cWcPbf6WZUgOO-bgC-sY3MvdzNDz2N8vhKRlTYTlHrTU-keJ0KCRX1dKqFU4IeRpdNalw3Ef5rbe3s69vx407wiOur0qQd8GD-cl5AYUdqZU4lJNu-6g_JgRXq4WnY-GhmlrFApEHZ381rIGQHEog/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one"
+          },
+          "quality": "1080p",
+          "qualities": [
+            "480p",
+            "720p",
+            "1080p"
+          ],
+          "audio": "dublado",
+          "audio_type": "dublado",
+          "source": "animefire",
+          "verified_at": "2026-11-29T18:23:00.749Z"
+        }
+      ],
       "sources": [
         {
           "provider": "animefire",
@@ -2805,9 +3281,9 @@
           "source_page": "https://animefire.one/episode/GyeQW_s8bK7"
         }
       ],
-      "state": "pending",
-      "player_state": "pending",
-      "players_valid": 0
+      "state": "resolved",
+      "player_state": "resolved",
+      "players_valid": 1
     },
     {
       "id": "ep-1a7c3f4d4681fd17218d0846",
@@ -2818,7 +3294,27 @@
       "thumbnail": "https://image.tmdb.org/t/p/original/jtsIUmzOtyPZQi7AeQ4tGpD7SW1.jpg",
       "url": "https://animefire.one/episode/5Iv-t0pWU5P",
       "audio": "Dublado & Legendado",
-      "players": [],
+      "players": [
+        {
+          "label": "Player 1",
+          "type": "hls",
+          "url": "https://akumast.net/i/hNUoW5O7VeBonbDMaFCDzsUuPc7kHGlADeWTtr4GTiWMDwzsgyUInmgSztR89Nvlcd2WxNciS4B66mwvjjHZiXzSX2KR9u6R4TlvN0I6kTqJx0iyDtUNkn2RSoTImFrblufJSKcBIkJc0x6iAwVU3OyeNCs85q5K0OSihNcPC3oVzgwlw8UiqxRs865lYxuQmbel0GGOedZWYA/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one"
+          },
+          "quality": "1080p",
+          "qualities": [
+            "480p",
+            "720p",
+            "1080p"
+          ],
+          "audio": "dublado",
+          "audio_type": "dublado",
+          "source": "animefire",
+          "verified_at": "2026-11-29T18:23:06.237Z"
+        }
+      ],
       "sources": [
         {
           "provider": "animefire",
@@ -2831,9 +3327,9 @@
           "source_page": "https://animefire.one/episode/5Iv-t0pWU5P"
         }
       ],
-      "state": "pending",
-      "player_state": "pending",
-      "players_valid": 0
+      "state": "resolved",
+      "player_state": "resolved",
+      "players_valid": 1
     },
     {
       "id": "ep-5314ed4733a13d8e38ebd67a",
@@ -2844,7 +3340,27 @@
       "thumbnail": "https://image.tmdb.org/t/p/original/49Csu7tXP03yqwrlxqu5CE7OSoA.jpg",
       "url": "https://animefire.one/episode/pTMrOT1bSEN",
       "audio": "Dublado & Legendado",
-      "players": [],
+      "players": [
+        {
+          "label": "Player 1",
+          "type": "hls",
+          "url": "https://akumast.net/i/9q9vjVk04rRrVvfH3cWjp1EDC5-TM8omP8o_rzUtAGaOZ6Ce8lD6vGT6nJxtU_zHja1YGWB5t2n5SRXBOZgTyZ9jAtqHqtgZ0XEB95zNMWdT92DRd2jBziDoEUZJnNLL_InhydP4xcFh0tfD_oZAlB3kpG3hssRQavVgj1jqxGqOCn_5D2S_VfonQIeIh85N5cVZKprxMqaJDQ/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one"
+          },
+          "quality": "1080p",
+          "qualities": [
+            "480p",
+            "720p",
+            "1080p"
+          ],
+          "audio": "dublado",
+          "audio_type": "dublado",
+          "source": "animefire",
+          "verified_at": "2026-11-29T18:23:08.107Z"
+        }
+      ],
       "sources": [
         {
           "provider": "animefire",
@@ -2857,9 +3373,9 @@
           "source_page": "https://animefire.one/episode/pTMrOT1bSEN"
         }
       ],
-      "state": "pending",
-      "player_state": "pending",
-      "players_valid": 0
+      "state": "resolved",
+      "player_state": "resolved",
+      "players_valid": 1
     },
     {
       "id": "ep-fd02056f608604be81be45a9",
@@ -2870,7 +3386,27 @@
       "thumbnail": "https://image.tmdb.org/t/p/original/3ypbkrgCjK8kKCzWzWp0f45PmZb.jpg",
       "url": "https://animefire.one/episode/LPJd6QraNmC",
       "audio": "Dublado & Legendado",
-      "players": [],
+      "players": [
+        {
+          "label": "Player 1",
+          "type": "hls",
+          "url": "https://akumast.net/i/0TGz02GIm6bzw46qEpVrv4tSTa0al5v0Xn7oDT1vYomvEtNrSgZnP8l_33NoAO_cPxvya8-MrXSKiY9g4Lw9YVW28gEKr-gGS_9zO8kZD404WZew7BDAJ5x_chr2K24gxROzkmn9VlsHO-N9eReEXvass0PbOfo_OvDezpFPJxmTRzSqaWJhKAVx4f7Id5aFsIrRKLXTI0dUaA/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one"
+          },
+          "quality": "1080p",
+          "qualities": [
+            "480p",
+            "720p",
+            "1080p"
+          ],
+          "audio": "dublado",
+          "audio_type": "dublado",
+          "source": "animefire",
+          "verified_at": "2026-11-29T18:23:09.166Z"
+        }
+      ],
       "sources": [
         {
           "provider": "animefire",
@@ -2883,9 +3419,9 @@
           "source_page": "https://animefire.one/episode/LPJd6QraNmC"
         }
       ],
-      "state": "pending",
-      "player_state": "pending",
-      "players_valid": 0
+      "state": "resolved",
+      "player_state": "resolved",
+      "players_valid": 1
     },
     {
       "id": "ep-1df4ddc5318b39662cc5b8dd",
@@ -2896,7 +3432,27 @@
       "thumbnail": "https://image.tmdb.org/t/p/original/lYfdIId9uxQ0OJgUY39RGMf8vgd.jpg",
       "url": "https://animefire.one/episode/tB86AldfReh",
       "audio": "Dublado & Legendado",
-      "players": [],
+      "players": [
+        {
+          "label": "Player 1",
+          "type": "hls",
+          "url": "https://akumast.net/i/9-0hQtBRWcCNj9HNS9AO--4VpStMf_AjvExi6JWBNlbiUis095ypmAvUz3U59oV1Ojl2TYNglvhFYt6UPpnPHYYpphnY5r_5-4R81P3nJk8vgjTQtnNqR8TCvVJ_9KviUeY0g7ugv9V7-SvfxLNHSw0kFO6Ux4rlLmyDcx7qo3MVcbAFvVG8Am-KQHv6aNi4mmT3pbQ7_5ei_w/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one"
+          },
+          "quality": "1080p",
+          "qualities": [
+            "480p",
+            "720p",
+            "1080p"
+          ],
+          "audio": "dublado",
+          "audio_type": "dublado",
+          "source": "animefire",
+          "verified_at": "2026-11-29T18:23:15.405Z"
+        }
+      ],
       "sources": [
         {
           "provider": "animefire",
@@ -2909,9 +3465,9 @@
           "source_page": "https://animefire.one/episode/tB86AldfReh"
         }
       ],
-      "state": "pending",
-      "player_state": "pending",
-      "players_valid": 0
+      "state": "resolved",
+      "player_state": "resolved",
+      "players_valid": 1
     },
     {
       "id": "ep-a4db1853f3cffea426277e5a",
@@ -2922,7 +3478,27 @@
       "thumbnail": "https://image.tmdb.org/t/p/original/zXNPqIJhgyfQnec0qIdBTozkuQn.jpg",
       "url": "https://animefire.one/episode/q7eioMAYOA6",
       "audio": "Dublado & Legendado",
-      "players": [],
+      "players": [
+        {
+          "label": "Player 1",
+          "type": "hls",
+          "url": "https://akumast.net/i/p8nQ3CxQ7N35TUY_x2dGBVcDD_ZEJdynylRXQ8RRYCGZDqfv9-_wPB3X8It_EXVqr31oGQGdOp_bO75Daw5kTHBuR514B1mB3L1vfwMMATNjOxCiBu1wBTRGsAeUSo_ayN1HzYpm1iZdLdIovhcDv0a2XrmGAUDr8Ijle5PTDeHL4WhSICF6WQZQO_UDv2YtsCRR-JJ-Nz30xg/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one"
+          },
+          "quality": "1080p",
+          "qualities": [
+            "480p",
+            "720p",
+            "1080p"
+          ],
+          "audio": "dublado",
+          "audio_type": "dublado",
+          "source": "animefire",
+          "verified_at": "2026-11-29T18:23:16.806Z"
+        }
+      ],
       "sources": [
         {
           "provider": "animefire",
@@ -2935,9 +3511,9 @@
           "source_page": "https://animefire.one/episode/q7eioMAYOA6"
         }
       ],
-      "state": "pending",
-      "player_state": "pending",
-      "players_valid": 0
+      "state": "resolved",
+      "player_state": "resolved",
+      "players_valid": 1
     },
     {
       "id": "ep-05fa1cbd8abf3296f84be29f",
@@ -2948,7 +3524,27 @@
       "thumbnail": "https://image.tmdb.org/t/p/original/dccJ1Gb9X7u7jK5ox8eMIRxsgT3.jpg",
       "url": "https://animefire.one/episode/h3zDkTGMuOg",
       "audio": "Dublado & Legendado",
-      "players": [],
+      "players": [
+        {
+          "label": "Player 1",
+          "type": "hls",
+          "url": "https://akumast.net/i/xHpx6FT0u0hKjO5DIM_zNdzxqsfRv2sAqKlX11uumYu6N4wDdejxVaAFOOqpBc-6uYWYAcezHBUr-Jb8avokG3eKGAuk--Xbi1wxUSKmaCeAkKTNl2VDRntKGnhMVH0hrZUCciLfZ0u08zovhT9UnrQRtbijBaoeXb9IwT2tCJBwlA1bRoPYW79cL4hMogrEDDkNNRxnCIYuEw/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one"
+          },
+          "quality": "1080p",
+          "qualities": [
+            "480p",
+            "720p",
+            "1080p"
+          ],
+          "audio": "dublado",
+          "audio_type": "dublado",
+          "source": "animefire",
+          "verified_at": "2026-11-29T18:23:22.020Z"
+        }
+      ],
       "sources": [
         {
           "provider": "animefire",
@@ -2961,9 +3557,9 @@
           "source_page": "https://animefire.one/episode/h3zDkTGMuOg"
         }
       ],
-      "state": "pending",
-      "player_state": "pending",
-      "players_valid": 0
+      "state": "resolved",
+      "player_state": "resolved",
+      "players_valid": 1
     },
     {
       "id": "ep-7c5cf4854349be26e3bbdf6b",
@@ -2974,7 +3570,27 @@
       "thumbnail": "https://image.tmdb.org/t/p/original/tWTrssrgy2wZfveTPNylBQgiUev.jpg",
       "url": "https://animefire.one/episode/-mPIlPQ8D_H",
       "audio": "Dublado & Legendado",
-      "players": [],
+      "players": [
+        {
+          "label": "Player 1",
+          "type": "hls",
+          "url": "https://akumast.net/i/Bio38k1xZ9WUi2MPdOXNYxRzcS58uFM_YTogQ2OMZCzpxVuvEIMNRiCkbiQMj1I31TpIgtxRBwn27jZp6tnAAoSY9EjxuAIC7lK0-LzgQlZVQxHQtz_6xojcjdOlJj90x5MIJDgMdj2Nkh__Sn9OiN-IEAsqlXjtMV7GBeZ9q2cC-bt8tEtX8u7D-AF_3bbtG1LPpPelTfpiAQ/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one"
+          },
+          "quality": "1080p",
+          "qualities": [
+            "480p",
+            "720p",
+            "1080p"
+          ],
+          "audio": "dublado",
+          "audio_type": "dublado",
+          "source": "animefire",
+          "verified_at": "2026-11-29T18:23:24.101Z"
+        }
+      ],
       "sources": [
         {
           "provider": "animefire",
@@ -2987,9 +3603,9 @@
           "source_page": "https://animefire.one/episode/-mPIlPQ8D_H"
         }
       ],
-      "state": "pending",
-      "player_state": "pending",
-      "players_valid": 0
+      "state": "resolved",
+      "player_state": "resolved",
+      "players_valid": 1
     },
     {
       "id": "ep-eefd779521b5b1040764c93c",
@@ -3000,7 +3616,27 @@
       "thumbnail": "https://image.tmdb.org/t/p/original/ndBa61YgX4ej3HOCTtOe8Vq6nQV.jpg",
       "url": "https://animefire.one/episode/HD2QtokQ43h",
       "audio": "Dublado & Legendado",
-      "players": [],
+      "players": [
+        {
+          "label": "Player 1",
+          "type": "hls",
+          "url": "https://akumast.net/i/ztlmstDTZzgZ3QwRFy9q4FnQDtG9nRLvPozZvYkTJDWgmf_NqhSRqvaK_KjHXM8tbN54--IUbarnaf-a1ZUuecoLTUYnjYqgm8kvXT1mN5ojs9LQ7JF7HULVvI2DzZyIU-CFoJCsXsZg6OLb7qpTzkZpclqskeqJex2FXD5ekugGLIj7VdfEwjNGPj2odoe1NVoOVJLSfYJYvA/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one"
+          },
+          "quality": "1080p",
+          "qualities": [
+            "480p",
+            "720p",
+            "1080p"
+          ],
+          "audio": "dublado",
+          "audio_type": "dublado",
+          "source": "animefire",
+          "verified_at": "2026-11-29T18:23:29.987Z"
+        }
+      ],
       "sources": [
         {
           "provider": "animefire",
@@ -3013,9 +3649,9 @@
           "source_page": "https://animefire.one/episode/HD2QtokQ43h"
         }
       ],
-      "state": "pending",
-      "player_state": "pending",
-      "players_valid": 0
+      "state": "resolved",
+      "player_state": "resolved",
+      "players_valid": 1
     },
     {
       "id": "ep-7b274aadde2ec1666cadadad",
@@ -3026,7 +3662,27 @@
       "thumbnail": "https://image.tmdb.org/t/p/original/fjOmOGI8qyVFU5eccjLqkLo2mi4.jpg",
       "url": "https://animefire.one/episode/0FKyse4ZQFc",
       "audio": "Dublado & Legendado",
-      "players": [],
+      "players": [
+        {
+          "label": "Player 1",
+          "type": "hls",
+          "url": "https://akumast.net/i/_3s8MjuZ6C5p_FaL8tatQOrBSBETGYw8rFOrbQtmeVcnqZyR5ZfGmUvhaqsAuky3poqcLS0pTRMbY0f2482zvJfJCdC3XlNRXEYbNbiYQ7Fe5-hBef81RdGq5PH9DwWtFwEIS3e8YRtWRM4fSI51kvDh-S_FeiTamd8L1EnW_9WPguC2jayFvi6H7dJ-75Sjr7OhIcbinag7UA/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one"
+          },
+          "quality": "1080p",
+          "qualities": [
+            "480p",
+            "720p",
+            "1080p"
+          ],
+          "audio": "dublado",
+          "audio_type": "dublado",
+          "source": "animefire",
+          "verified_at": "2026-11-29T18:23:32.201Z"
+        }
+      ],
       "sources": [
         {
           "provider": "animefire",
@@ -3039,9 +3695,9 @@
           "source_page": "https://animefire.one/episode/0FKyse4ZQFc"
         }
       ],
-      "state": "pending",
-      "player_state": "pending",
-      "players_valid": 0
+      "state": "resolved",
+      "player_state": "resolved",
+      "players_valid": 1
     },
     {
       "id": "ep-8050b4ff35ae462239038406",
@@ -3052,7 +3708,27 @@
       "thumbnail": "https://image.tmdb.org/t/p/original/kfWIJLdf1utUS5SLbqO7BK83495.jpg",
       "url": "https://animefire.one/episode/RCoj0UyyAeT",
       "audio": "Dublado & Legendado",
-      "players": [],
+      "players": [
+        {
+          "label": "Player 1",
+          "type": "hls",
+          "url": "https://akumast.net/i/AP8OOpdS-tuBEoCwOn88fl7gd_eMaLE2a7Lku9B1pYWpehW6QUWTJAHCykbSWx93z7wFFt30vIfulCvzUcyM2nnilkiA609nubkzdg7uQUKWKHxa2Cl2zSReo7dYeSJIGkeYH47D4S54EXLPohBQlXrMZxCfaBNs4JaEATtdOTN2EG6PSHizyYDQU31MtemEHC3hd7OlMQzPqQ/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one"
+          },
+          "quality": "1080p",
+          "qualities": [
+            "480p",
+            "720p",
+            "1080p"
+          ],
+          "audio": "dublado",
+          "audio_type": "dublado",
+          "source": "animefire",
+          "verified_at": "2026-11-29T18:23:39.513Z"
+        }
+      ],
       "sources": [
         {
           "provider": "animefire",
@@ -3065,9 +3741,9 @@
           "source_page": "https://animefire.one/episode/RCoj0UyyAeT"
         }
       ],
-      "state": "pending",
-      "player_state": "pending",
-      "players_valid": 0
+      "state": "resolved",
+      "player_state": "resolved",
+      "players_valid": 1
     },
     {
       "id": "ep-e7919056e1516b7c2223b51b",
@@ -3078,7 +3754,27 @@
       "thumbnail": "https://image.tmdb.org/t/p/original/ssqDBptQyoMGxGTGrGTlMGpW1x6.jpg",
       "url": "https://animefire.one/episode/aPCa3ocgglG",
       "audio": "Dublado & Legendado",
-      "players": [],
+      "players": [
+        {
+          "label": "Player 1",
+          "type": "hls",
+          "url": "https://akumast.net/i/k2Wm1vX-QFK2iokrg4aRv3DhJEnsME9lE2Z1nP8mrA7UdpTXQJ4-8ZoCYIjUpQPb0vxLaSZYLnSGIBrPeEOuBEDuXgKTRMBqT5mkJQMnLWTjsca6NIOIh9B7byEcXlqF4B4lUcqBerNLVswvFnn0tbcBr-XopmcPYdSEPA5eP2bKcAcVdhOyklZTvnMpxIYRpCWpqtYBSOy8UA/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one"
+          },
+          "quality": "1080p",
+          "qualities": [
+            "480p",
+            "720p",
+            "1080p"
+          ],
+          "audio": "dublado",
+          "audio_type": "dublado",
+          "source": "animefire",
+          "verified_at": "2026-11-29T18:23:42.260Z"
+        }
+      ],
       "sources": [
         {
           "provider": "animefire",
@@ -3091,9 +3787,9 @@
           "source_page": "https://animefire.one/episode/aPCa3ocgglG"
         }
       ],
-      "state": "pending",
-      "player_state": "pending",
-      "players_valid": 0
+      "state": "resolved",
+      "player_state": "resolved",
+      "players_valid": 1
     },
     {
       "id": "ep-28784fd848161d74c44f249e",
@@ -3104,7 +3800,27 @@
       "thumbnail": "https://image.tmdb.org/t/p/original/j8036xB728bq3vbigJLak1Z381F.jpg",
       "url": "https://animefire.one/episode/5okCrmCdXRZ",
       "audio": "Dublado & Legendado",
-      "players": [],
+      "players": [
+        {
+          "label": "Player 1",
+          "type": "hls",
+          "url": "https://akumast.net/i/H8y1edj25DWatp26EaMr-cGpV9S2FFQeV8AMxInjKCA8pWr8XFnBy6FVgLNE0wk66AYI2wNDOGJQ33tZkFlxa4BlLjqIfva2Oi_T1anhz69FdojUJwKXCuMxGKCDmVAbv5n8RFudWUS5vceLSH7j2pdRQomMCM2fitsEaYUvM5N--VhB83qCk2GWl_cTuq9l2oTmrxq4K1OkRw/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one"
+          },
+          "quality": "1080p",
+          "qualities": [
+            "480p",
+            "720p",
+            "1080p"
+          ],
+          "audio": "dublado",
+          "audio_type": "dublado",
+          "source": "animefire",
+          "verified_at": "2026-11-29T18:23:46.681Z"
+        }
+      ],
       "sources": [
         {
           "provider": "animefire",
@@ -3117,9 +3833,9 @@
           "source_page": "https://animefire.one/episode/5okCrmCdXRZ"
         }
       ],
-      "state": "pending",
-      "player_state": "pending",
-      "players_valid": 0
+      "state": "resolved",
+      "player_state": "resolved",
+      "players_valid": 1
     },
     {
       "id": "ep-2fdd656d80be7027615290f2",
@@ -3130,7 +3846,27 @@
       "thumbnail": "https://image.tmdb.org/t/p/original/lgeS3Py5sZNI4FqbTvza5PBTxFQ.jpg",
       "url": "https://animefire.one/episode/rZB9R9wOGLY",
       "audio": "Dublado & Legendado",
-      "players": [],
+      "players": [
+        {
+          "label": "Player 1",
+          "type": "hls",
+          "url": "https://akumast.net/i/P95pIss0VEEOUwrB2ptF1xTnLU_3CJ2eMA3qC-rhYqjXZJtVqRkdNMupaelS11p21OH6D5ThgsAArRMYRQZ6YqUokGOdEXLwb5lSGtIDkxyAPeGT8Mkx_Lo0z0GW8aM0wgkfZv1VoVn5_hMBeeBsMEabFbzNwMyVSdGhCyiOnahkMrupBAtd82K1vv0qxiR0b9HSYFJM-W1zxA/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one"
+          },
+          "quality": "1080p",
+          "qualities": [
+            "480p",
+            "720p",
+            "1080p"
+          ],
+          "audio": "dublado",
+          "audio_type": "dublado",
+          "source": "animefire",
+          "verified_at": "2026-11-29T18:23:50.352Z"
+        }
+      ],
       "sources": [
         {
           "provider": "animefire",
@@ -3143,9 +3879,9 @@
           "source_page": "https://animefire.one/episode/rZB9R9wOGLY"
         }
       ],
-      "state": "pending",
-      "player_state": "pending",
-      "players_valid": 0
+      "state": "resolved",
+      "player_state": "resolved",
+      "players_valid": 1
     },
     {
       "id": "ep-d52b7866440567a05b9d825e",
@@ -3156,7 +3892,27 @@
       "thumbnail": "https://image.tmdb.org/t/p/original/zoEYSZe33EBaeyEKa84stxpUONF.jpg",
       "url": "https://animefire.one/episode/9G0F022RLjt",
       "audio": "Dublado & Legendado",
-      "players": [],
+      "players": [
+        {
+          "label": "Player 1",
+          "type": "hls",
+          "url": "https://akumast.net/i/p6qRpZmMotfPrGEbzYLriK5DxU4mMskX3uqadV9jpow1XXZiTSKU8yejtY_vUVlacDZr8UbZiRDixGnwTE_kWTNor3mpGeZTXj_HBwRvrK2lhduW2GCzp6KGnZoxazJB4nAu7uK3wsgR69tD09aRNv15YZV-Je7-Pk9XgDNpRD7yW9_2uzlMN_gj2Yd6RdPVL1VkXROBZVWInw/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one"
+          },
+          "quality": "1080p",
+          "qualities": [
+            "480p",
+            "720p",
+            "1080p"
+          ],
+          "audio": "dublado",
+          "audio_type": "dublado",
+          "source": "animefire",
+          "verified_at": "2026-11-29T18:23:52.636Z"
+        }
+      ],
       "sources": [
         {
           "provider": "animefire",
@@ -3169,9 +3925,9 @@
           "source_page": "https://animefire.one/episode/9G0F022RLjt"
         }
       ],
-      "state": "pending",
-      "player_state": "pending",
-      "players_valid": 0
+      "state": "resolved",
+      "player_state": "resolved",
+      "players_valid": 1
     },
     {
       "id": "ep-386b8e8694f2ff0b27d543de",
@@ -3182,7 +3938,27 @@
       "thumbnail": "https://image.tmdb.org/t/p/original/usWTUBjToEOQlol469b3Mtt4VeA.jpg",
       "url": "https://animefire.one/episode/-Aq6ZY4rVxO",
       "audio": "Dublado & Legendado",
-      "players": [],
+      "players": [
+        {
+          "label": "Player 1",
+          "type": "hls",
+          "url": "https://akumast.net/i/NH8pcdJUYTdl9touMLDNTtBhKv_BUQTwj6XDfLecIxTCMM95K0KX2Jwp4QYGgLi9Tyw4Jst5I7kZmsXhB5uvkLCPSgV4TAxrUj_5ootVTvr8XF4Y1wayeV7gabYX5nNXmHbPCcu0oMMY6zQiHSWUnOBe4c-Eldk3qqjhQ7_Hq0MUdIQrzRJ96tpoa4NDkUb1iunhCYcbbXhbpA/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one"
+          },
+          "quality": "1080p",
+          "qualities": [
+            "480p",
+            "720p",
+            "1080p"
+          ],
+          "audio": "dublado",
+          "audio_type": "dublado",
+          "source": "animefire",
+          "verified_at": "2026-11-29T18:23:57.617Z"
+        }
+      ],
       "sources": [
         {
           "provider": "animefire",
@@ -3195,9 +3971,9 @@
           "source_page": "https://animefire.one/episode/-Aq6ZY4rVxO"
         }
       ],
-      "state": "pending",
-      "player_state": "pending",
-      "players_valid": 0
+      "state": "resolved",
+      "player_state": "resolved",
+      "players_valid": 1
     },
     {
       "id": "ep-15538bb337d7c04f411bfd6d",
@@ -3208,7 +3984,27 @@
       "thumbnail": "https://image.tmdb.org/t/p/original/3VXx5JBX1GbVMwsPJIXrqQchpZL.jpg",
       "url": "https://animefire.one/episode/DEjzcvErT_d",
       "audio": "Dublado & Legendado",
-      "players": [],
+      "players": [
+        {
+          "label": "Player 1",
+          "type": "hls",
+          "url": "https://akumast.net/i/d97F3m_Y2P0sho-9rJacDo4CtxCFqZWCArMRei24reIYSkib1SPB8pX5BW3-tCA325xFUtquZPnCZDOwxnZCAI3udIacuwqH9D7EdIGwXUbUTIAVpORJo0IOfD6LLps56e2o9z5xLk5KhBb9qO17rV32V7mEw07gUEgLsDSO-NIqV6W2tpKrXpiw7Kr5hqS2KwOmSS4_uG48Bw/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one"
+          },
+          "quality": "1080p",
+          "qualities": [
+            "480p",
+            "720p",
+            "1080p"
+          ],
+          "audio": "dublado",
+          "audio_type": "dublado",
+          "source": "animefire",
+          "verified_at": "2026-11-29T18:24:01.334Z"
+        }
+      ],
       "sources": [
         {
           "provider": "animefire",
@@ -3221,9 +4017,9 @@
           "source_page": "https://animefire.one/episode/DEjzcvErT_d"
         }
       ],
-      "state": "pending",
-      "player_state": "pending",
-      "players_valid": 0
+      "state": "resolved",
+      "player_state": "resolved",
+      "players_valid": 1
     },
     {
       "id": "ep-dab809a0cb3f76b5f9b7ef0e",
@@ -3234,7 +4030,27 @@
       "thumbnail": "https://image.tmdb.org/t/p/original/5fcbB3HVnxqzWnYkqXRMxgjGXWt.jpg",
       "url": "https://animefire.one/episode/EBeIGUQN_Yl",
       "audio": "Dublado & Legendado",
-      "players": [],
+      "players": [
+        {
+          "label": "Player 1",
+          "type": "hls",
+          "url": "https://akumast.net/i/_TingcA0rMNm58XdobUI8_m2fjfnEHTbTlxSYpKcjyQgMaZl2_Iik_lHxnrx4rxKEhWNusFzRqztWrw6LeySvCNja82uu0Wb_yHZAkF4Q1QEm3LyRD1adkVJ5k9tu6t8LIvO2yNLdkICtDmU5G1hM6gSQvOEYQyXuyZw8n3LT77WjeMsWm-a3HTHe_UVaasV1Smrx5Qdu9jfiA/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one"
+          },
+          "quality": "1080p",
+          "qualities": [
+            "480p",
+            "720p",
+            "1080p"
+          ],
+          "audio": "dublado",
+          "audio_type": "dublado",
+          "source": "animefire",
+          "verified_at": "2026-11-29T18:24:06.610Z"
+        }
+      ],
       "sources": [
         {
           "provider": "animefire",
@@ -3247,9 +4063,9 @@
           "source_page": "https://animefire.one/episode/EBeIGUQN_Yl"
         }
       ],
-      "state": "pending",
-      "player_state": "pending",
-      "players_valid": 0
+      "state": "resolved",
+      "player_state": "resolved",
+      "players_valid": 1
     },
     {
       "id": "ep-166b92ad47e3e28502c75d6d",
@@ -3260,7 +4076,27 @@
       "thumbnail": "https://image.tmdb.org/t/p/original/wqrCB7mbOlOWHaSIH0DPn6u8kNG.jpg",
       "url": "https://animefire.one/episode/6vXXEctWO0x",
       "audio": "Dublado & Legendado",
-      "players": [],
+      "players": [
+        {
+          "label": "Player 1",
+          "type": "hls",
+          "url": "https://akumast.net/i/uWYx6prv69H9xZVLfajimSMz7BzUIuXK1rcJPMC8Dj29QEmZL5mjBJL4tX25709wZjE7r_1shWHEwOSb8eRc9ycl448PHIh1g_ahUsYzLbcq9LBL9YbS7xv0gF9KvmhHsZPDllmsImU0UsG-BukYm6Lu-pZ4Lw40c_JoltMN3JJvT_7NlsUIfN8T0xEdgn0ffbqy4QQnhV-HZQ/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one"
+          },
+          "quality": "1080p",
+          "qualities": [
+            "480p",
+            "720p",
+            "1080p"
+          ],
+          "audio": "dublado",
+          "audio_type": "dublado",
+          "source": "animefire",
+          "verified_at": "2026-11-29T18:24:08.328Z"
+        }
+      ],
       "sources": [
         {
           "provider": "animefire",
@@ -3273,9 +4109,9 @@
           "source_page": "https://animefire.one/episode/6vXXEctWO0x"
         }
       ],
-      "state": "pending",
-      "player_state": "pending",
-      "players_valid": 0
+      "state": "resolved",
+      "player_state": "resolved",
+      "players_valid": 1
     },
     {
       "id": "ep-2ce2efcfb6bd7abc510ca13e",
@@ -3286,7 +4122,27 @@
       "thumbnail": "https://image.tmdb.org/t/p/original/e8S6xQv7CNmZTAZe4RrleXmHXl6.jpg",
       "url": "https://animefire.one/episode/Neu86p1qBkY",
       "audio": "Dublado & Legendado",
-      "players": [],
+      "players": [
+        {
+          "label": "Player 1",
+          "type": "hls",
+          "url": "https://akumast.net/i/xbzQMMlqC_YzqZFHRQulU_mQ0GB18rDjcWaFft5ASNlA4QBncJHDzNgMs7skmormIum7foXr_KTOxiytqIvBoCmfeOl8gCgBXcQcpciKe4J_jmcbFJ8MQsjEQAqhZjqHJ-36SjXgS6lY6sR_VrQVHBoCk12LvcYTRlw3xA-Hco75iZtdMBkoLasGQIpt7NwHemgChmkXgE8xzw/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one"
+          },
+          "quality": "1080p",
+          "qualities": [
+            "480p",
+            "720p",
+            "1080p"
+          ],
+          "audio": "dublado",
+          "audio_type": "dublado",
+          "source": "animefire",
+          "verified_at": "2026-11-29T18:24:15.026Z"
+        }
+      ],
       "sources": [
         {
           "provider": "animefire",
@@ -3299,9 +4155,9 @@
           "source_page": "https://animefire.one/episode/Neu86p1qBkY"
         }
       ],
-      "state": "pending",
-      "player_state": "pending",
-      "players_valid": 0
+      "state": "resolved",
+      "player_state": "resolved",
+      "players_valid": 1
     },
     {
       "id": "ep-b8b76aad1fec8bbcc7940ca8",
@@ -3312,7 +4168,27 @@
       "thumbnail": "https://image.tmdb.org/t/p/original/xklcUFWRYbRcNdcCL3KmEdus6WJ.jpg",
       "url": "https://animefire.one/episode/puhFRuhTGuN",
       "audio": "Dublado & Legendado",
-      "players": [],
+      "players": [
+        {
+          "label": "Player 1",
+          "type": "hls",
+          "url": "https://akumast.net/i/pPTmbw40oMF4FkL-m5zPjSVMhVlJaZG03dERpuqKP7O5nIkL70IAqA_T13tsaSHySqGuyf7N8zHLkd5WpNu4krjOauefFmU31jdhKLm39fYtbkLLYazqv5JBLv_RxO1Pg_Q6sIbM_w-9JwIrz1SFrdn8TXxU9zeVEFWPWqCvik7wgH1Kg2aV8msZzNP_VBv0JGmy3oifqH_wgg/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one"
+          },
+          "quality": "1080p",
+          "qualities": [
+            "480p",
+            "720p",
+            "1080p"
+          ],
+          "audio": "dublado",
+          "audio_type": "dublado",
+          "source": "animefire",
+          "verified_at": "2026-11-29T18:24:18.603Z"
+        }
+      ],
       "sources": [
         {
           "provider": "animefire",
@@ -3325,9 +4201,9 @@
           "source_page": "https://animefire.one/episode/puhFRuhTGuN"
         }
       ],
-      "state": "pending",
-      "player_state": "pending",
-      "players_valid": 0
+      "state": "resolved",
+      "player_state": "resolved",
+      "players_valid": 1
     },
     {
       "id": "ep-d109defb785ef7c4721e7647",
@@ -3338,7 +4214,27 @@
       "thumbnail": "https://image.tmdb.org/t/p/original/77KuRmcqU48mkTrgXWsCcCdYxL4.jpg",
       "url": "https://animefire.one/episode/kP1gvFA0h6d",
       "audio": "Dublado & Legendado",
-      "players": [],
+      "players": [
+        {
+          "label": "Player 1",
+          "type": "hls",
+          "url": "https://akumast.net/i/UNx5TFbzvYGJJTush18FZWdQZ2MVBBTxfjeXQw64T-WufpXE6YRS_qEOEsdy5gt-IsqfDcXwgwzAopJF4mOuEwf-OUKtdY97rZUWtEHRh0rsoyKardbs-wZAjtoZ-69Lq3cO_7EoiJYbRlvndZs2MQXrQwztu4DKxrW_6ko7fBm2hmH0-svkbQFRScfJH8Nwm8C7cJ2G4uiElw/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one"
+          },
+          "quality": "1080p",
+          "qualities": [
+            "480p",
+            "720p",
+            "1080p"
+          ],
+          "audio": "dublado",
+          "audio_type": "dublado",
+          "source": "animefire",
+          "verified_at": "2026-11-29T18:24:21.588Z"
+        }
+      ],
       "sources": [
         {
           "provider": "animefire",
@@ -3351,9 +4247,9 @@
           "source_page": "https://animefire.one/episode/kP1gvFA0h6d"
         }
       ],
-      "state": "pending",
-      "player_state": "pending",
-      "players_valid": 0
+      "state": "resolved",
+      "player_state": "resolved",
+      "players_valid": 1
     },
     {
       "id": "ep-f9aa3b3d82c1f26f89f8ccea",
@@ -3364,7 +4260,27 @@
       "thumbnail": "https://image.tmdb.org/t/p/original/zc6DFHP7vKg0gpnIN8p5jx1O8cQ.jpg",
       "url": "https://animefire.one/episode/4YN-RmwFPhc",
       "audio": "Dublado & Legendado",
-      "players": [],
+      "players": [
+        {
+          "label": "Player 1",
+          "type": "hls",
+          "url": "https://akumast.net/i/zz5LoDTe24Ac1eppaar77blhm-7A6AZiQAIW58V6h5PaiuPKg6KWK7It_90k2r9HHI6SarS2RXTOmKH40A-vKrSsC_M1PSTqvcr-GQb-8z-0mUYph-ZN5bsGENk-r9R2TSj5y6R0h76U5qHmR71kkPXgduKZN68g2Egika_YZOEdX4nFmzQhBz9sLO6WFqMhWRmcIKnZlAn5HA/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one"
+          },
+          "quality": "1080p",
+          "qualities": [
+            "480p",
+            "720p",
+            "1080p"
+          ],
+          "audio": "dublado",
+          "audio_type": "dublado",
+          "source": "animefire",
+          "verified_at": "2026-11-29T18:24:24.352Z"
+        }
+      ],
       "sources": [
         {
           "provider": "animefire",
@@ -3377,9 +4293,9 @@
           "source_page": "https://animefire.one/episode/4YN-RmwFPhc"
         }
       ],
-      "state": "pending",
-      "player_state": "pending",
-      "players_valid": 0
+      "state": "resolved",
+      "player_state": "resolved",
+      "players_valid": 1
     },
     {
       "id": "ep-25c542c5abfd61c796b311b7",
@@ -3390,7 +4306,27 @@
       "thumbnail": "https://image.tmdb.org/t/p/original/7fhP1cMS3xiFLCDTVyYCu3vWYR1.jpg",
       "url": "https://animefire.one/episode/zO3Ou61yyaG",
       "audio": "Dublado & Legendado",
-      "players": [],
+      "players": [
+        {
+          "label": "Player 1",
+          "type": "hls",
+          "url": "https://akumast.net/i/AUV9AbrbSJoxRZiRAsh8odreFg2t1kVmFcGo_syNIHJQkvMikrq83KRmUPkX0FTx79uQj5Wx7Baw5_r6ZCjcJmOwX8tNsu7ATc4kTfviOdsmKFBGU4d_rzOr22Xfykt5pfWAIsIvjpUDeCMxHXPMuK6dpaTfC7cjqdd8Aw-5f6EU8I3Q5xC6TOxoTQyDrCEPVagJPkycfioqjg/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one"
+          },
+          "quality": "1080p",
+          "qualities": [
+            "480p",
+            "720p",
+            "1080p"
+          ],
+          "audio": "dublado",
+          "audio_type": "dublado",
+          "source": "animefire",
+          "verified_at": "2026-11-29T18:24:27.387Z"
+        }
+      ],
       "sources": [
         {
           "provider": "animefire",
@@ -3403,9 +4339,9 @@
           "source_page": "https://animefire.one/episode/zO3Ou61yyaG"
         }
       ],
-      "state": "pending",
-      "player_state": "pending",
-      "players_valid": 0
+      "state": "resolved",
+      "player_state": "resolved",
+      "players_valid": 1
     },
     {
       "id": "ep-d7f9ca95d3e9e0bc70690c5c",
@@ -3416,7 +4352,27 @@
       "thumbnail": "https://image.tmdb.org/t/p/original/deKEWmFL2zzWq19gtWxKseZBDN1.jpg",
       "url": "https://animefire.one/episode/bD1J7gyKDg1",
       "audio": "Dublado & Legendado",
-      "players": [],
+      "players": [
+        {
+          "label": "Player 1",
+          "type": "hls",
+          "url": "https://akumast.net/i/C6P3OrW8LX4mn8CyeL2hh1xToaVMCqr3S-HbzIMJ5xj3m7hqRM6OkQj4yWTRsRB6wQ6aUk5glKqfAxRPPL60xG4pUn3qhQHzQQcFupGLdUGmNAZlOefjSOgf_wE6uO0Zvrx3G3TrR_fdzMROYA9CVdhP8sXZgbXBqsB6bFtk-_eBl1bFNvkOxqIBnBPk-g5myfX9Uun-13tPog/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one"
+          },
+          "quality": "1080p",
+          "qualities": [
+            "480p",
+            "720p",
+            "1080p"
+          ],
+          "audio": "dublado",
+          "audio_type": "dublado",
+          "source": "animefire",
+          "verified_at": "2026-11-29T18:24:30.400Z"
+        }
+      ],
       "sources": [
         {
           "provider": "animefire",
@@ -3429,9 +4385,9 @@
           "source_page": "https://animefire.one/episode/bD1J7gyKDg1"
         }
       ],
-      "state": "pending",
-      "player_state": "pending",
-      "players_valid": 0
+      "state": "resolved",
+      "player_state": "resolved",
+      "players_valid": 1
     },
     {
       "id": "ep-9d90b1ebe0537336c3fe2b0c",
@@ -3442,7 +4398,27 @@
       "thumbnail": "https://image.tmdb.org/t/p/original/icMR32cRWzS1DLkm0wMKPdklvLH.jpg",
       "url": "https://animefire.one/episode/v2_Kun7iIuF",
       "audio": "Dublado & Legendado",
-      "players": [],
+      "players": [
+        {
+          "label": "Player 1",
+          "type": "hls",
+          "url": "https://akumast.net/i/gVMj_NDVuDqrAGM0jV6m8BQn9sdyFhBmb2d31ZC6-90qd91xNyfelrh4P9PYsnCb_t3crf73DqqMWSDRq_mk-y7iS7VhgLTKIKgxwFJlFtaMakAyJhu_N9PH0PX5JNeJqlc4bqd69cNoabZ9tP19vgw8-wWbrwcUlpdMTI_lcFDmEGKjTVHpzxVvXMpcEO-t8P88lV3x68zQlA/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one"
+          },
+          "quality": "1080p",
+          "qualities": [
+            "480p",
+            "720p",
+            "1080p"
+          ],
+          "audio": "dublado",
+          "audio_type": "dublado",
+          "source": "animefire",
+          "verified_at": "2026-11-29T18:24:33.383Z"
+        }
+      ],
       "sources": [
         {
           "provider": "animefire",
@@ -3455,9 +4431,9 @@
           "source_page": "https://animefire.one/episode/v2_Kun7iIuF"
         }
       ],
-      "state": "pending",
-      "player_state": "pending",
-      "players_valid": 0
+      "state": "resolved",
+      "player_state": "resolved",
+      "players_valid": 1
     },
     {
       "id": "ep-9d86c611dcd5e8caddab0e2e",
@@ -3468,7 +4444,27 @@
       "thumbnail": "https://image.tmdb.org/t/p/original/jwDMho8AIpscE1cq8ThVsX4H9td.jpg",
       "url": "https://animefire.one/episode/oBYhcVCqCU2",
       "audio": "Dublado & Legendado",
-      "players": [],
+      "players": [
+        {
+          "label": "Player 1",
+          "type": "hls",
+          "url": "https://akumast.net/i/mL3RiBEopo_1gFAOD6DWNz4hF5lzaXDAwybVdqijxG8jTaK9mWXP4wMOdQ7do5x5-A8dGixsSvH2Do5fPLUvpzeS3KWomZq3AHIiYkxzGGGovFZMbvNpFtsTi2kTyiNwCRRIWWCrXxbZcZcAhz2X9rfRjvaPoaqUWaoU9r9qNqTxytBAlwfIjQt-WeYE3AAkSOct3b1BGAuh2A/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one"
+          },
+          "quality": "1080p",
+          "qualities": [
+            "480p",
+            "720p",
+            "1080p"
+          ],
+          "audio": "dublado",
+          "audio_type": "dublado",
+          "source": "animefire",
+          "verified_at": "2026-11-29T18:24:47.101Z"
+        }
+      ],
       "sources": [
         {
           "provider": "animefire",
@@ -3481,9 +4477,9 @@
           "source_page": "https://animefire.one/episode/oBYhcVCqCU2"
         }
       ],
-      "state": "pending",
-      "player_state": "pending",
-      "players_valid": 0
+      "state": "resolved",
+      "player_state": "resolved",
+      "players_valid": 1
     },
     {
       "id": "ep-cffb9d56a193a31dc982084e",
@@ -3494,7 +4490,27 @@
       "thumbnail": "https://image.tmdb.org/t/p/original/jYZV70cPPrdev8dmIAqS4ttj1WR.jpg",
       "url": "https://animefire.one/episode/5EGTyVIa-_4",
       "audio": "Dublado & Legendado",
-      "players": [],
+      "players": [
+        {
+          "label": "Player 1",
+          "type": "hls",
+          "url": "https://akumast.net/i/K-1GC9id_7C5g5MuOS-r97oJ1KZ62eQT25UcNwCoi0NlRmjPULdCNu8BRMhbTdiUFWKzVqWkDPjOeMMfJmWaRZm-3_1Loy74c3pAthVtAeF5tKC-yIfLJc2lkq1e7YsT_92Tq7O4dcleUNPnm2uBIbPA9-IMTyIbJTWkcudsXdkKcjb3r0xnC-OeGQR_8PcI32kodWRb7VebWtT_IA/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one"
+          },
+          "quality": "1080p",
+          "qualities": [
+            "480p",
+            "720p",
+            "1080p"
+          ],
+          "audio": "dublado",
+          "audio_type": "dublado",
+          "source": "animefire",
+          "verified_at": "2026-11-29T18:24:47.491Z"
+        }
+      ],
       "sources": [
         {
           "provider": "animefire",
@@ -3507,9 +4523,9 @@
           "source_page": "https://animefire.one/episode/5EGTyVIa-_4"
         }
       ],
-      "state": "pending",
-      "player_state": "pending",
-      "players_valid": 0
+      "state": "resolved",
+      "player_state": "resolved",
+      "players_valid": 1
     },
     {
       "id": "ep-54780ebedee5394abadbbdc4",
@@ -3520,7 +4536,27 @@
       "thumbnail": "https://image.tmdb.org/t/p/original/nmxwZ4IkfzdXDtoesVO6oorsoOF.jpg",
       "url": "https://animefire.one/episode/gU6QpOR-n-y",
       "audio": "Dublado & Legendado",
-      "players": [],
+      "players": [
+        {
+          "label": "Player 1",
+          "type": "hls",
+          "url": "https://akumast.net/i/YwBZ5INzdEMtuR81nJh76Xny4ZjPs4oGGNI5e32_cqNhOpmw45pzyUEYIYUwriKGj0E0gvB8YPJdtdV36PFngBaFFW6HzrXEhFGJ6NMQ43JFb4VkUU7vQwDXWriJM8J6_EiOBwA_TuPfPg1_o5dKwpsxC8d6-1pnacYMhdR5mOTThDfBpISMNWn0bdman4icr5Ce7kPc6EbjTPPWgA/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one"
+          },
+          "quality": "1080p",
+          "qualities": [
+            "480p",
+            "720p",
+            "1080p"
+          ],
+          "audio": "dublado",
+          "audio_type": "dublado",
+          "source": "animefire",
+          "verified_at": "2026-11-29T18:24:51.378Z"
+        }
+      ],
       "sources": [
         {
           "provider": "animefire",
@@ -3533,9 +4569,9 @@
           "source_page": "https://animefire.one/episode/gU6QpOR-n-y"
         }
       ],
-      "state": "pending",
-      "player_state": "pending",
-      "players_valid": 0
+      "state": "resolved",
+      "player_state": "resolved",
+      "players_valid": 1
     },
     {
       "id": "ep-13141bb45f92c8025d2d1cb4",
@@ -3546,7 +4582,27 @@
       "thumbnail": "https://image.tmdb.org/t/p/original/6RVcTPx1u8N1udkUZuNRltAwvU6.jpg",
       "url": "https://animefire.one/episode/w-pJmZg_Qr_",
       "audio": "Dublado & Legendado",
-      "players": [],
+      "players": [
+        {
+          "label": "Player 1",
+          "type": "hls",
+          "url": "https://akumast.net/i/7qPRtpMLsnROOSnP5vgGNSFW_lPpvFinPjOfrOWWSSvTl9ISiAKgQZe8tq4lViFQ8qveVgy6L1RIeaS2ot0gmUOmDmMolT85Mc5U-DFaVW8TCRnfXedjwR27ogALk0TipmaiCz9KN7Gbr0EHfNe7cb5BwsA7DVIJdlEOY6gIfucATI_3oePkdimuAZ3OSfCOiBZdeEByQVamFbRJ7A/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one"
+          },
+          "quality": "1080p",
+          "qualities": [
+            "480p",
+            "720p",
+            "1080p"
+          ],
+          "audio": "dublado",
+          "audio_type": "dublado",
+          "source": "animefire",
+          "verified_at": "2026-11-29T18:24:53.443Z"
+        }
+      ],
       "sources": [
         {
           "provider": "animefire",
@@ -3559,9 +4615,9 @@
           "source_page": "https://animefire.one/episode/w-pJmZg_Qr_"
         }
       ],
-      "state": "pending",
-      "player_state": "pending",
-      "players_valid": 0
+      "state": "resolved",
+      "player_state": "resolved",
+      "players_valid": 1
     },
     {
       "id": "ep-07cc62c02629bfedaa70ccf8",
@@ -3572,7 +4628,27 @@
       "thumbnail": "https://image.tmdb.org/t/p/original/AdBtD5KQdIDabAhG0cAULzQyE15.jpg",
       "url": "https://animefire.one/episode/DzFSauo98ck",
       "audio": "Dublado & Legendado",
-      "players": [],
+      "players": [
+        {
+          "label": "Player 1",
+          "type": "hls",
+          "url": "https://akumast.net/i/A-cDQCPjRAMyZxqP6yJ7kEvFX2qkFPty_UahOnyx24GgdJEHigL8i9URSaepblzjyIfyhGCtip5LoivpbFMotRoUL8M6nWRfNjYK4vNxeTTIHnJnycZc24udTCxU7D7EVjY03wymIyyvpIvt06JF1g2d04h5UsR6XSmncEpbGk58RjHWXvbtC5xEj98HTJcLsob7fkIithRWxM7Yjw/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one"
+          },
+          "quality": "1080p",
+          "qualities": [
+            "480p",
+            "720p",
+            "1080p"
+          ],
+          "audio": "dublado",
+          "audio_type": "dublado",
+          "source": "animefire",
+          "verified_at": "2026-11-29T18:24:59.184Z"
+        }
+      ],
       "sources": [
         {
           "provider": "animefire",
@@ -3585,9 +4661,9 @@
           "source_page": "https://animefire.one/episode/DzFSauo98ck"
         }
       ],
-      "state": "pending",
-      "player_state": "pending",
-      "players_valid": 0
+      "state": "resolved",
+      "player_state": "resolved",
+      "players_valid": 1
     },
     {
       "id": "ep-8f639ca97b5e61c31256d3dd",
@@ -3598,7 +4674,27 @@
       "thumbnail": "https://image.tmdb.org/t/p/original/mm665UsapBErlwzz33BpYPdz5wE.jpg",
       "url": "https://animefire.one/episode/HkuLzZ2GInA",
       "audio": "Dublado & Legendado",
-      "players": [],
+      "players": [
+        {
+          "label": "Player 1",
+          "type": "hls",
+          "url": "https://akumast.net/i/nhC9urxPoNs3khHSEt6pZI7GrWP0_HE94-QLa4npTHhW2M-6MF5MXsYshK4EjbbD5sfRrqj1MprTuwrOjPDIuOtf8asD0MkhQjfK3ykuHf71gcCTn-PxjHr5bTD3vQLcceK2C3GoHvAI90fHKlrttU69AG4Ue02EVvVo5UWyn56uZAy1br_McmU-Mji2beDdHOp88z7ZKqAMtzYw1Q/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one"
+          },
+          "quality": "1080p",
+          "qualities": [
+            "480p",
+            "720p",
+            "1080p"
+          ],
+          "audio": "dublado",
+          "audio_type": "dublado",
+          "source": "animefire",
+          "verified_at": "2026-11-29T18:25:01.544Z"
+        }
+      ],
       "sources": [
         {
           "provider": "animefire",
@@ -3611,9 +4707,9 @@
           "source_page": "https://animefire.one/episode/HkuLzZ2GInA"
         }
       ],
-      "state": "pending",
-      "player_state": "pending",
-      "players_valid": 0
+      "state": "resolved",
+      "player_state": "resolved",
+      "players_valid": 1
     },
     {
       "id": "ep-2d2bdd19a77a319aa3e4d3eb",
@@ -3624,7 +4720,27 @@
       "thumbnail": "https://image.tmdb.org/t/p/original/j5zkv8MbNhXPrzFnnt28fvPAWSN.jpg",
       "url": "https://animefire.one/episode/mj8OQFJzy-B",
       "audio": "Dublado & Legendado",
-      "players": [],
+      "players": [
+        {
+          "label": "Player 1",
+          "type": "hls",
+          "url": "https://akumast.net/i/tLZtTw7Hekji7gl2Nru77LaBc_KXvsK4XxRAgYtmBgdGklMebLbclcvzPWnG3rN6Fs0nY-iXqff-VsPUZNldI5FwFV8yMwnGWsiB1owIuMX8Z6JgcQFBi-9n91aGLybCjuxsKOO-2w-R1n1FxA3LyuQ7t8aET5ss3YDUUPkYICLvvandooXS5htlLJNOMTlKaVUIFUVCVWD7uHdtrQ/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one"
+          },
+          "quality": "1080p",
+          "qualities": [
+            "480p",
+            "720p",
+            "1080p"
+          ],
+          "audio": "dublado",
+          "audio_type": "dublado",
+          "source": "animefire",
+          "verified_at": "2026-11-29T18:25:05.509Z"
+        }
+      ],
       "sources": [
         {
           "provider": "animefire",
@@ -3637,9 +4753,9 @@
           "source_page": "https://animefire.one/episode/mj8OQFJzy-B"
         }
       ],
-      "state": "pending",
-      "player_state": "pending",
-      "players_valid": 0
+      "state": "resolved",
+      "player_state": "resolved",
+      "players_valid": 1
     },
     {
       "id": "ep-58a9a58e82323bc6befc718a",
@@ -3650,7 +4766,27 @@
       "thumbnail": "https://image.tmdb.org/t/p/original/kMaFdEcxYujKYyEhtkQtofucecs.jpg",
       "url": "https://animefire.one/episode/YD9nkE7UHUF",
       "audio": "Dublado & Legendado",
-      "players": [],
+      "players": [
+        {
+          "label": "Player 1",
+          "type": "hls",
+          "url": "https://akumast.net/i/FoqI3Y2M8Rz35ZTfIvXRZ5oBegzZXmZab_RbCfLs509Ti-ZLqP-77AQve1LXware48cucqJtoaY9rJJ6coBQWfgHEwc8ha_nNmdbK4sQCqUuuJl-7jcyogVqf10cs7CLxmGya_fXqg51H4cjl7XXRbgiU03OH8o7BcYHuPSbAYQTZdS1HWelDk7vfEeRVXq-Tq3EV4KYB0Kg8dhiDA/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one"
+          },
+          "quality": "1080p",
+          "qualities": [
+            "480p",
+            "720p",
+            "1080p"
+          ],
+          "audio": "dublado",
+          "audio_type": "dublado",
+          "source": "animefire",
+          "verified_at": "2026-11-29T18:25:08.492Z"
+        }
+      ],
       "sources": [
         {
           "provider": "animefire",
@@ -3663,9 +4799,9 @@
           "source_page": "https://animefire.one/episode/YD9nkE7UHUF"
         }
       ],
-      "state": "pending",
-      "player_state": "pending",
-      "players_valid": 0
+      "state": "resolved",
+      "player_state": "resolved",
+      "players_valid": 1
     },
     {
       "id": "ep-5d9107987b0d13270f8bc1bc",
@@ -3676,7 +4812,27 @@
       "thumbnail": "https://image.tmdb.org/t/p/original/7xyrmZLalMqhlakLm8qBEaWN6PX.jpg",
       "url": "https://animefire.one/episode/Mw4XwmgY4Ea",
       "audio": "Dublado & Legendado",
-      "players": [],
+      "players": [
+        {
+          "label": "Player 1",
+          "type": "hls",
+          "url": "https://akumast.net/i/OPLqwHeLGZjHhLvlDACOLtoOzJtPV1OPS9e2k_Xg1sPmyE6tfapAWCW_BUjTBRk9cOI26rW9Lotb0547xIyxrI-4DRasMe0vDvwx7lfRgorE6ZDtonM-TtC41ZdmJC8yOTFB0kw__Tx4tzlTOjBXvahay7oDs9nuq9tVAHQnWw8LeRjC7BM_hB1SO4voP1Jzjgv5FYv3QK4n3oAw2Q/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one"
+          },
+          "quality": "1080p",
+          "qualities": [
+            "480p",
+            "720p",
+            "1080p"
+          ],
+          "audio": "dublado",
+          "audio_type": "dublado",
+          "source": "animefire",
+          "verified_at": "2026-11-29T18:25:12.470Z"
+        }
+      ],
       "sources": [
         {
           "provider": "animefire",
@@ -3689,9 +4845,9 @@
           "source_page": "https://animefire.one/episode/Mw4XwmgY4Ea"
         }
       ],
-      "state": "pending",
-      "player_state": "pending",
-      "players_valid": 0
+      "state": "resolved",
+      "player_state": "resolved",
+      "players_valid": 1
     },
     {
       "id": "ep-a52158ef2535d3229a57e12a",
@@ -3702,7 +4858,27 @@
       "thumbnail": "https://image.tmdb.org/t/p/original/loCKQ5Mj1LZlSCQdLXSU9OdY0LD.jpg",
       "url": "https://animefire.one/episode/4ybNatcqhny",
       "audio": "Dublado & Legendado",
-      "players": [],
+      "players": [
+        {
+          "label": "Player 1",
+          "type": "hls",
+          "url": "https://akumast.net/i/nbeZfnnpS1gCJ4Vqcx7anQE1yGoFtiQpv3kkjNIMn_Mh-sX9ueU32eMRJ-v_nxQjrF0MLwj3LMpdVP-xTiPQj08SQst_9aqJl31DOUo-eL9xcPIgNJ8ZdRVItWjizycrxcb4NVo_9-Ms2LXQl6nCO5unzIHlPlIJ2Jh-NBViDAARxqnZul2YbCJqbR1YCcx4A2FxPvHfZLoCudWl2A/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one"
+          },
+          "quality": "1080p",
+          "qualities": [
+            "480p",
+            "720p",
+            "1080p"
+          ],
+          "audio": "dublado",
+          "audio_type": "dublado",
+          "source": "animefire",
+          "verified_at": "2026-11-29T18:25:15.499Z"
+        }
+      ],
       "sources": [
         {
           "provider": "animefire",
@@ -3715,9 +4891,9 @@
           "source_page": "https://animefire.one/episode/4ybNatcqhny"
         }
       ],
-      "state": "pending",
-      "player_state": "pending",
-      "players_valid": 0
+      "state": "resolved",
+      "player_state": "resolved",
+      "players_valid": 1
     },
     {
       "id": "ep-bf3096abbef32108ff666eac",
@@ -3728,7 +4904,27 @@
       "thumbnail": "https://image.tmdb.org/t/p/original/loA8H9kAmMr6guUZq5AE37U3iaL.jpg",
       "url": "https://animefire.one/episode/T5SU3NVSpEb",
       "audio": "Dublado & Legendado",
-      "players": [],
+      "players": [
+        {
+          "label": "Player 1",
+          "type": "hls",
+          "url": "https://akumast.net/i/dMQl5q5JT_nb1YEfEU5mM15cZpbO84cAW0aQCKawDfs7vk5yXLOJmN_LbOfyRoPuBKG376_Kw19yDbfphoa9yEzZg5r5QrxSu1_w6525Ud-d-S1DBQ-eHIuyUF6EZTQ-2sPVg5N8-nT6wK5s0uC34HakfJCDYx5F6MVGEvwL9upv3FYJtGR1Ni9hmEaYvQ3g_5M7_kCxl-LL2Aht-g/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one"
+          },
+          "quality": "1080p",
+          "qualities": [
+            "480p",
+            "720p",
+            "1080p"
+          ],
+          "audio": "dublado",
+          "audio_type": "dublado",
+          "source": "animefire",
+          "verified_at": "2026-11-29T18:25:18.568Z"
+        }
+      ],
       "sources": [
         {
           "provider": "animefire",
@@ -3741,9 +4937,9 @@
           "source_page": "https://animefire.one/episode/T5SU3NVSpEb"
         }
       ],
-      "state": "pending",
-      "player_state": "pending",
-      "players_valid": 0
+      "state": "resolved",
+      "player_state": "resolved",
+      "players_valid": 1
     },
     {
       "id": "ep-d4f229c0d3255f5318b975e0",
@@ -3754,7 +4950,27 @@
       "thumbnail": "https://image.tmdb.org/t/p/original/l8uA3Oj2HgxvUeEKYUnNHDmQlSf.jpg",
       "url": "https://animefire.one/episode/OEGvR7ebb_2",
       "audio": "Dublado & Legendado",
-      "players": [],
+      "players": [
+        {
+          "label": "Player 1",
+          "type": "hls",
+          "url": "https://akumast.net/i/vEm3XcC4RpFlvKqflwD83GxmU7rdfHQV1Y2JcC3sGjevNnSYwwzhHoJHaAYTgdKFi0O3N3fnKLPrteFKFT0NVa0FIXIkWYrETy_3OsJrfLArnzaH86Oth2uPZIOhy0QT_VEJtNh6y-Clj76qrfILMEknh4G0zgnvi_bRFCnscJ-7aO9oLKh1sQskzZrQYuzEbsoa-5cuSplbnXuaGg/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one"
+          },
+          "quality": "1080p",
+          "qualities": [
+            "480p",
+            "720p",
+            "1080p"
+          ],
+          "audio": "dublado",
+          "audio_type": "dublado",
+          "source": "animefire",
+          "verified_at": "2026-11-29T18:25:24.214Z"
+        }
+      ],
       "sources": [
         {
           "provider": "animefire",
@@ -3767,9 +4983,9 @@
           "source_page": "https://animefire.one/episode/OEGvR7ebb_2"
         }
       ],
-      "state": "pending",
-      "player_state": "pending",
-      "players_valid": 0
+      "state": "resolved",
+      "player_state": "resolved",
+      "players_valid": 1
     },
     {
       "id": "ep-1ff149dbfd8144c46b751796",
@@ -3780,7 +4996,27 @@
       "thumbnail": "https://image.tmdb.org/t/p/original/fv4FjqLvjMTXKmiaPWqn97xbiCQ.jpg",
       "url": "https://animefire.one/episode/KUYZB65rei8",
       "audio": "Dublado & Legendado",
-      "players": [],
+      "players": [
+        {
+          "label": "Player 1",
+          "type": "hls",
+          "url": "https://akumast.net/i/zc0CrFujInhycPfIyViFAseMYGbh19cZcSjKLav6KNY-QBXNMPaxYLd8IYwiYnbjbYF2BMtrbe2uncAuv1VeO-QoeA9gbzZZqwCzqJzLV2p8dV3BiBaQxveGFj787LV2r6HzgcI0gk3kdYgoUuFYg3c09NiThjsvoh1fHcu_CYddA6wS7jiEqae5RzIL-fq9inllhSIcdIGBYjrV5Q/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one"
+          },
+          "quality": "1080p",
+          "qualities": [
+            "480p",
+            "720p",
+            "1080p"
+          ],
+          "audio": "dublado",
+          "audio_type": "dublado",
+          "source": "animefire",
+          "verified_at": "2026-11-29T18:25:26.576Z"
+        }
+      ],
       "sources": [
         {
           "provider": "animefire",
@@ -3793,9 +5029,9 @@
           "source_page": "https://animefire.one/episode/KUYZB65rei8"
         }
       ],
-      "state": "pending",
-      "player_state": "pending",
-      "players_valid": 0
+      "state": "resolved",
+      "player_state": "resolved",
+      "players_valid": 1
     },
     {
       "id": "ep-051f3219521852dc3e55d209",
@@ -3806,7 +5042,27 @@
       "thumbnail": "https://image.tmdb.org/t/p/original/5l9Dtb32ylV0VoNhIromSo7Y9rs.jpg",
       "url": "https://animefire.one/episode/cgquhyvj6So",
       "audio": "Dublado & Legendado",
-      "players": [],
+      "players": [
+        {
+          "label": "Player 1",
+          "type": "hls",
+          "url": "https://akumast.net/i/yEduYNnvKGukzQZXmNLeTUwTOs3HQc7A24YSzMTw7QbdgNQ_-ij9jMcE_brFS_VlwempUcGGaT2f_kDUugZC9O6mcZC0t1LQ7AAgkdAnTxQYskbDRpo0IyRk_oyT5MOMUnlz1TyoAHb1jsks0AwPr4P6PeIkDTmCDLWQB05PaiS7_oiqlAAsjBgAtNypkzuAt7EcEzz7sixM7QZKDA/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one"
+          },
+          "quality": "1080p",
+          "qualities": [
+            "480p",
+            "720p",
+            "1080p"
+          ],
+          "audio": "dublado",
+          "audio_type": "dublado",
+          "source": "animefire",
+          "verified_at": "2026-11-29T18:25:28.647Z"
+        }
+      ],
       "sources": [
         {
           "provider": "animefire",
@@ -3819,9 +5075,9 @@
           "source_page": "https://animefire.one/episode/cgquhyvj6So"
         }
       ],
-      "state": "pending",
-      "player_state": "pending",
-      "players_valid": 0
+      "state": "resolved",
+      "player_state": "resolved",
+      "players_valid": 1
     },
     {
       "id": "ep-d5fdd77d7cdf066ecc67c190",
@@ -3832,7 +5088,27 @@
       "thumbnail": "https://image.tmdb.org/t/p/original/4L7IQoPcGqoggrkgNJumgkVNmUi.jpg",
       "url": "https://animefire.one/episode/Q1ELDADInEr",
       "audio": "Dublado & Legendado",
-      "players": [],
+      "players": [
+        {
+          "label": "Player 1",
+          "type": "hls",
+          "url": "https://akumast.net/i/tiVNzktPhvvP--lvKMenrVHPnM_Mgr7WacDizoTxjnOL5cMdWR2Wvevz2x-jyLmxg4oe6N5DI5kLvd9uI51yk_8rcf4o6XC012sHfkqwbFp9DUd4L3V_azDedbpQPQh1OobQY2JvAplHkp8-icz5RmsJ2FzZBid4qvFrnr-CLRLdEAxhxVVwl1b6P8XkFitYpslvfnFymyS-nwGE6Q/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one"
+          },
+          "quality": "1080p",
+          "qualities": [
+            "480p",
+            "720p",
+            "1080p"
+          ],
+          "audio": "dublado",
+          "audio_type": "dublado",
+          "source": "animefire",
+          "verified_at": "2026-11-29T18:25:33.613Z"
+        }
+      ],
       "sources": [
         {
           "provider": "animefire",
@@ -3845,9 +5121,9 @@
           "source_page": "https://animefire.one/episode/Q1ELDADInEr"
         }
       ],
-      "state": "pending",
-      "player_state": "pending",
-      "players_valid": 0
+      "state": "resolved",
+      "player_state": "resolved",
+      "players_valid": 1
     },
     {
       "id": "ep-5ae526dd4ba5679adb9255e6",
@@ -3858,7 +5134,27 @@
       "thumbnail": "https://image.tmdb.org/t/p/original/sNQU4dHGEc8WTxDZVAf1d3WUzrL.jpg",
       "url": "https://animefire.one/episode/WeQDhwG26xJ",
       "audio": "Dublado & Legendado",
-      "players": [],
+      "players": [
+        {
+          "label": "Player 1",
+          "type": "hls",
+          "url": "https://akumast.net/i/FHKbwFbeQbiIq1giBrQYTcFKamiHW_wgh0DUn9sqCtj_s0BGLehZN2DFJ00bNrijWKyj9YAoeb2p-k8luR_z0l-q9YpkgE2qO0dtwQv5P0gn0-oRGCscuek1og13Av46ggGrCFxDO6TEzW_Yle6TIw7Pfug96KZBp98VDJdRni5eWAT5JEqqjp_7istgmWESdtGdDNV8EN2kKIDEKg/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one"
+          },
+          "quality": "1080p",
+          "qualities": [
+            "480p",
+            "720p",
+            "1080p"
+          ],
+          "audio": "dublado",
+          "audio_type": "dublado",
+          "source": "animefire",
+          "verified_at": "2026-11-29T18:25:37.745Z"
+        }
+      ],
       "sources": [
         {
           "provider": "animefire",
@@ -3871,9 +5167,9 @@
           "source_page": "https://animefire.one/episode/WeQDhwG26xJ"
         }
       ],
-      "state": "pending",
-      "player_state": "pending",
-      "players_valid": 0
+      "state": "resolved",
+      "player_state": "resolved",
+      "players_valid": 1
     },
     {
       "id": "ep-f6eb7618ef8834a3878b431d",
@@ -3884,7 +5180,27 @@
       "thumbnail": "https://image.tmdb.org/t/p/original/bnnLEqmRFS7FFJEpKwa0AbnnL9a.jpg",
       "url": "https://animefire.one/episode/Ty6_qY1rge9",
       "audio": "Dublado & Legendado",
-      "players": [],
+      "players": [
+        {
+          "label": "Player 1",
+          "type": "hls",
+          "url": "https://akumast.net/i/Z7O7EzVA7K50-f_jKIrS0mcdpJ9HH57FxpoZWnk6Pikvcv9iuIe7uBw0YXplji69Jj2DUTYVaL821Z_cZzq3ndbNeUFbSzIyffp44PhphCY9TDBn4ppm2tltz5i4tuOLHMMtAi-D5zxxeCqpfoM-7bPYY4BxeGUxF_MqjsroohAVG2fl7pAgmKZonrT2zt5BCXfMj3pdtTf4h9o3Jg/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one"
+          },
+          "quality": "1080p",
+          "qualities": [
+            "480p",
+            "720p",
+            "1080p"
+          ],
+          "audio": "dublado",
+          "audio_type": "dublado",
+          "source": "animefire",
+          "verified_at": "2026-11-29T18:25:39.672Z"
+        }
+      ],
       "sources": [
         {
           "provider": "animefire",
@@ -3897,9 +5213,9 @@
           "source_page": "https://animefire.one/episode/Ty6_qY1rge9"
         }
       ],
-      "state": "pending",
-      "player_state": "pending",
-      "players_valid": 0
+      "state": "resolved",
+      "player_state": "resolved",
+      "players_valid": 1
     },
     {
       "id": "ep-0bc6266f7f96d8506b3034ec",
@@ -3910,7 +5226,27 @@
       "thumbnail": "https://image.tmdb.org/t/p/original/68qCFuEYeF5bjKH4ukOk8noXAGt.jpg",
       "url": "https://animefire.one/episode/e_y1POzxOew",
       "audio": "Dublado & Legendado",
-      "players": [],
+      "players": [
+        {
+          "label": "Player 1",
+          "type": "hls",
+          "url": "https://akumast.net/i/RFqvpuXwhGsoU7jZQtWsh5Z7CjsbV_OOru_FIgqU0Jq7PEGANIA7tIF8w2SsvJGZoDf_2Bs7lYpAIvYrPF8GCJg7swFgNGb9b95pwdMXzpUFMrz6l3Jn4bewccIOzUn3qhUZKg9zWS9xXyLq-wrvYWD3rN8Yg4XTqGh1Tb8mroVSJveRd0DkyPQ5JmQsgdw6PIdhrLWVjbcsjsXQ8A/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one"
+          },
+          "quality": "1080p",
+          "qualities": [
+            "480p",
+            "720p",
+            "1080p"
+          ],
+          "audio": "dublado",
+          "audio_type": "dublado",
+          "source": "animefire",
+          "verified_at": "2026-11-29T18:25:45.594Z"
+        }
+      ],
       "sources": [
         {
           "provider": "animefire",
@@ -3923,9 +5259,9 @@
           "source_page": "https://animefire.one/episode/e_y1POzxOew"
         }
       ],
-      "state": "pending",
-      "player_state": "pending",
-      "players_valid": 0
+      "state": "resolved",
+      "player_state": "resolved",
+      "players_valid": 1
     },
     {
       "id": "ep-d178a9bbfcff352741e2b22d",
@@ -3936,7 +5272,27 @@
       "thumbnail": "https://image.tmdb.org/t/p/original/pArp92rlvtsH0ih0A80zhqY7IXP.jpg",
       "url": "https://animefire.one/episode/kkKDQtEWTl6",
       "audio": "Dublado & Legendado",
-      "players": [],
+      "players": [
+        {
+          "label": "Player 1",
+          "type": "hls",
+          "url": "https://akumast.net/i/nvnMnGlxiAdG0UMJGfvbrz4UcOma48LLg-sNob4i-PrpGqRVkJqeNCQoN7k07aJQoZeot1RsLQfoo69VYgz4vteU6XBa62OjHq4vlkt9KL64V7KBw84i8q-cG4_0_aj8dBN8RRmF_mqbv8KwD7NtBDibmRCAAf0sFSM5uhDhaWoYVX30U1BE8xiiXQG4LFB8OH7G2eNjfQJS-vb0SA/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one"
+          },
+          "quality": "1080p",
+          "qualities": [
+            "480p",
+            "720p",
+            "1080p"
+          ],
+          "audio": "dublado",
+          "audio_type": "dublado",
+          "source": "animefire",
+          "verified_at": "2026-11-29T18:25:47.693Z"
+        }
+      ],
       "sources": [
         {
           "provider": "animefire",
@@ -3949,9 +5305,9 @@
           "source_page": "https://animefire.one/episode/kkKDQtEWTl6"
         }
       ],
-      "state": "pending",
-      "player_state": "pending",
-      "players_valid": 0
+      "state": "resolved",
+      "player_state": "resolved",
+      "players_valid": 1
     },
     {
       "id": "ep-95ab05fd2e6cfbc368a2c16e",
@@ -3962,7 +5318,27 @@
       "thumbnail": "https://image.tmdb.org/t/p/original/s8WX6jC0kV8wLtrS64FvMLTtsgr.jpg",
       "url": "https://animefire.one/episode/tC9nCMd2LqX",
       "audio": "Dublado & Legendado",
-      "players": [],
+      "players": [
+        {
+          "label": "Player 1",
+          "type": "hls",
+          "url": "https://akumast.net/i/hae6qgGuWDcK3GYIYMZXjnkIX8T1BYRj29to5QTuMXfWQpYMdh0_XyrM0y0yQhcu4GKA6gNQD4YVGoPK3H0GhszAumX_sQMZKx3oCOStSZt3Wxh5BKC3H3z0AoHYVePx0sX4fsiNFaT-J1bj6bjtYVr5mVZO_HbtoFJ27Da3VDe8hyX2zFqTjtqPlYtU6mT6Yo8D6tFr0M1xIbAIvw/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one"
+          },
+          "quality": "1080p",
+          "qualities": [
+            "480p",
+            "720p",
+            "1080p"
+          ],
+          "audio": "dublado",
+          "audio_type": "dublado",
+          "source": "animefire",
+          "verified_at": "2026-11-29T18:25:50.759Z"
+        }
+      ],
       "sources": [
         {
           "provider": "animefire",
@@ -3975,9 +5351,9 @@
           "source_page": "https://animefire.one/episode/tC9nCMd2LqX"
         }
       ],
-      "state": "pending",
-      "player_state": "pending",
-      "players_valid": 0
+      "state": "resolved",
+      "player_state": "resolved",
+      "players_valid": 1
     },
     {
       "id": "ep-3a1c7cba60ebd6cd33f72a6b",
@@ -3988,7 +5364,27 @@
       "thumbnail": "https://image.tmdb.org/t/p/original/oE9WkCeWswjxSuBxj0O4RT5GrtP.jpg",
       "url": "https://animefire.one/episode/CF4W5WIPQc-",
       "audio": "Dublado & Legendado",
-      "players": [],
+      "players": [
+        {
+          "label": "Player 1",
+          "type": "hls",
+          "url": "https://akumast.net/i/5yDdfTnuMxc3zhr-I48Z_vmrXJG0mX-FyJieMm7WZR7tiFrVe0acFmaon315l0x6bYr2sKudQJDfz3HIO0n4TmdPaSHY-coZRRt_HeMwsCX4nzr0L2LoapIGxonU8dpU8vABIWv2Qc4k_3uKUrwPPRz3axIACZE0gAcM2Xx7MMFe7Y7Xab3JAgc_gEZbD135HkZ-btcXLIh4x7wPEg/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one"
+          },
+          "quality": "1080p",
+          "qualities": [
+            "480p",
+            "720p",
+            "1080p"
+          ],
+          "audio": "dublado",
+          "audio_type": "dublado",
+          "source": "animefire",
+          "verified_at": "2026-11-29T18:25:53.662Z"
+        }
+      ],
       "sources": [
         {
           "provider": "animefire",
@@ -4001,9 +5397,9 @@
           "source_page": "https://animefire.one/episode/CF4W5WIPQc-"
         }
       ],
-      "state": "pending",
-      "player_state": "pending",
-      "players_valid": 0
+      "state": "resolved",
+      "player_state": "resolved",
+      "players_valid": 1
     },
     {
       "id": "ep-632101384734884168ec8795",
@@ -4014,7 +5410,27 @@
       "thumbnail": "https://image.tmdb.org/t/p/original/bnduzMHztL0iucZjvV5paVlIsSB.jpg",
       "url": "https://animefire.one/episode/1FMJU_BgdZn",
       "audio": "Dublado & Legendado",
-      "players": [],
+      "players": [
+        {
+          "label": "Player 1",
+          "type": "hls",
+          "url": "https://akumast.net/i/kCZdlLZSmvi9N7m5gZnwL9uKC_7LuBDQcsK75g3_L0XN9GvbRtB1jWJgBuu2HAI-BfktfyrE6KeMWAVMp-0aJHn2JYyhNrXii9PQYiJ4GrGenaB6SGLFAjVHZmyNpbEnNJ-ZRjvLdDLuFoEkBzpom5gcuQAg3vqBrJlPwspxGeG0z2fIXu3cMKZLguzavmMfn1y4myyEHEGyXmpcOg/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one"
+          },
+          "quality": "1080p",
+          "qualities": [
+            "480p",
+            "720p",
+            "1080p"
+          ],
+          "audio": "dublado",
+          "audio_type": "dublado",
+          "source": "animefire",
+          "verified_at": "2026-11-29T18:25:56.619Z"
+        }
+      ],
       "sources": [
         {
           "provider": "animefire",
@@ -4027,9 +5443,9 @@
           "source_page": "https://animefire.one/episode/1FMJU_BgdZn"
         }
       ],
-      "state": "pending",
-      "player_state": "pending",
-      "players_valid": 0
+      "state": "resolved",
+      "player_state": "resolved",
+      "players_valid": 1
     },
     {
       "id": "ep-8e1b81810488b170d7018664",
@@ -4040,7 +5456,27 @@
       "thumbnail": "https://image.tmdb.org/t/p/original/jV9HP2ojHs03X84cZYDV4OrirlY.jpg",
       "url": "https://animefire.one/episode/nfWQuiko2zB",
       "audio": "Dublado & Legendado",
-      "players": [],
+      "players": [
+        {
+          "label": "Player 1",
+          "type": "hls",
+          "url": "https://akumast.net/i/976ONctDoc6s7e9oDmllx4dwajL_7EAaKNrBQrfmvOLNRpBi7sMQ2SjZlU7ntc8kgXKsuCD6GlbIfSpVg5VymwTWGDEc8bbLlOFXkOqk0KbVQ2cckRHud1whaNWqSUbijr_HP7luyWoi25k33QlXDPSHYPQIlnuCpLupNjvDxbs9Xtc1lSVl2TKi0bHoDm_9Gxae6calehXMWzW0eQ/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one"
+          },
+          "quality": "1080p",
+          "qualities": [
+            "480p",
+            "720p",
+            "1080p"
+          ],
+          "audio": "dublado",
+          "audio_type": "dublado",
+          "source": "animefire",
+          "verified_at": "2026-11-29T18:26:01.699Z"
+        }
+      ],
       "sources": [
         {
           "provider": "animefire",
@@ -4053,9 +5489,9 @@
           "source_page": "https://animefire.one/episode/nfWQuiko2zB"
         }
       ],
-      "state": "pending",
-      "player_state": "pending",
-      "players_valid": 0
+      "state": "resolved",
+      "player_state": "resolved",
+      "players_valid": 1
     },
     {
       "id": "ep-6d8c9062704ee3aff977fc08",
@@ -4066,7 +5502,27 @@
       "thumbnail": "https://image.tmdb.org/t/p/original/sEjpXcSix7iyKvh44D8P45Ph9B8.jpg",
       "url": "https://animefire.one/episode/nDVAeshCz1x",
       "audio": "Dublado & Legendado",
-      "players": [],
+      "players": [
+        {
+          "label": "Player 1",
+          "type": "hls",
+          "url": "https://akumast.net/i/w1ghhd1z2yY4iQAim4e7CrI3Xsc9WQblYrlIq03Y619kiOT8LVGVJ4KqAfgK6fQY73fniTj3jOrfIhHqLThPMJWhyD6i-t6hceoLNuq-Owbd-b6hs1Wf0fN4MVLYLJmo03Qrm9_KKa0eNUQN7EjbUOFICxuIjdaf-De2oksoLeQyVeu-BP-xSr-OS7eeu_mHikLljopbepzINAb3VQ/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one"
+          },
+          "quality": "1080p",
+          "qualities": [
+            "480p",
+            "720p",
+            "1080p"
+          ],
+          "audio": "dublado",
+          "audio_type": "dublado",
+          "source": "animefire",
+          "verified_at": "2026-11-29T18:26:03.613Z"
+        }
+      ],
       "sources": [
         {
           "provider": "animefire",
@@ -4079,9 +5535,9 @@
           "source_page": "https://animefire.one/episode/nDVAeshCz1x"
         }
       ],
-      "state": "pending",
-      "player_state": "pending",
-      "players_valid": 0
+      "state": "resolved",
+      "player_state": "resolved",
+      "players_valid": 1
     },
     {
       "id": "ep-35d051101163b68335a01460",
@@ -4092,7 +5548,27 @@
       "thumbnail": "https://image.tmdb.org/t/p/original/f6cO8OLv0AwCpmFPk9XZz5kc4db.jpg",
       "url": "https://animefire.one/episode/aCZaFvHMEnR",
       "audio": "Dublado & Legendado",
-      "players": [],
+      "players": [
+        {
+          "label": "Player 1",
+          "type": "hls",
+          "url": "https://akumast.net/i/8sBsco6bcKbOn40dgHSKFSIaV0RxLzayiNJnTsxj7dR9ZOi3hTjmdAmYemlKpSDvXA2gjIQzTndapIwz0nnPjAaWf-j1AuPgReG-yTKTeSD9_pRw0pFKl0ekyq1qsLK1IB3CAkex5F_YF14gusAkYD8xaAOrq0Qq6Sa6baveTY9JT6brPml0hhyHmxZhigZ6qlr6-RmMaaWCPgNrbA/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one"
+          },
+          "quality": "1080p",
+          "qualities": [
+            "480p",
+            "720p",
+            "1080p"
+          ],
+          "audio": "dublado",
+          "audio_type": "dublado",
+          "source": "animefire",
+          "verified_at": "2026-11-29T18:26:07.799Z"
+        }
+      ],
       "sources": [
         {
           "provider": "animefire",
@@ -4105,9 +5581,9 @@
           "source_page": "https://animefire.one/episode/aCZaFvHMEnR"
         }
       ],
-      "state": "pending",
-      "player_state": "pending",
-      "players_valid": 0
+      "state": "resolved",
+      "player_state": "resolved",
+      "players_valid": 1
     },
     {
       "id": "ep-e2090c771c7243d268271360",
@@ -4118,7 +5594,27 @@
       "thumbnail": "https://image.tmdb.org/t/p/original/7HCCZixPnPmg5pTAJJVyOqTrZJ8.jpg",
       "url": "https://animefire.one/episode/4IOpaL3Dft_",
       "audio": "Dublado & Legendado",
-      "players": [],
+      "players": [
+        {
+          "label": "Player 1",
+          "type": "hls",
+          "url": "https://akumast.net/i/UKRH0fRZv_4fF9qlbgU1pYvnZiJ2U_nQgC7w6ePW6fJJ6ROLggFzFaW2JKRDKvMxLR1V7l1BrL6H99trQFAfd4uyLgYW2PRpx9Y7GpE-sVh-poh2zIBC9C-8IB0tzBKajmLClie42dgJqDECHND4WD-aGTiVPXUhc4lb6djE7r8v7xSLipaoFXF506sRQaET9ZiT121l-gAXwHaFVg/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one"
+          },
+          "quality": "1080p",
+          "qualities": [
+            "480p",
+            "720p",
+            "1080p"
+          ],
+          "audio": "dublado",
+          "audio_type": "dublado",
+          "source": "animefire",
+          "verified_at": "2026-11-29T18:26:10.858Z"
+        }
+      ],
       "sources": [
         {
           "provider": "animefire",
@@ -4131,9 +5627,9 @@
           "source_page": "https://animefire.one/episode/4IOpaL3Dft_"
         }
       ],
-      "state": "pending",
-      "player_state": "pending",
-      "players_valid": 0
+      "state": "resolved",
+      "player_state": "resolved",
+      "players_valid": 1
     },
     {
       "id": "ep-4c1784168eb3ac7e82a96c37",
@@ -4144,7 +5640,27 @@
       "thumbnail": "https://image.tmdb.org/t/p/original/4GlM3Ywt0mYRWTUYMEsKICBsQVT.jpg",
       "url": "https://animefire.one/episode/cIF757Gu39v",
       "audio": "Dublado & Legendado",
-      "players": [],
+      "players": [
+        {
+          "label": "Player 1",
+          "type": "hls",
+          "url": "https://akumast.net/i/aoNvAa6OA2mFQF5R4oKlGa_cUXRd9n45K9ervk9m718TWI0--GA_r9r8PuIcAMYC_Ty_N1NcFGG9jUEfPkgKo46LHTBuryAV3KsdlNHlxkOKl9fSl08W78cfrFQ5or_Z1D2SMk6Jyb3jI00nOCYPZ2AKvDf6YTkiOTH2IOSRSkJn7DDAlJ8lMdMs81pTYX4tSx1zVthpE-e1CIe-Pw/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one"
+          },
+          "quality": "1080p",
+          "qualities": [
+            "480p",
+            "720p",
+            "1080p"
+          ],
+          "audio": "dublado",
+          "audio_type": "dublado",
+          "source": "animefire",
+          "verified_at": "2026-11-29T18:26:13.783Z"
+        }
+      ],
       "sources": [
         {
           "provider": "animefire",
@@ -4157,9 +5673,9 @@
           "source_page": "https://animefire.one/episode/cIF757Gu39v"
         }
       ],
-      "state": "pending",
-      "player_state": "pending",
-      "players_valid": 0
+      "state": "resolved",
+      "player_state": "resolved",
+      "players_valid": 1
     },
     {
       "id": "ep-cd29a53e114fc2c7e7a91792",
@@ -4170,7 +5686,27 @@
       "thumbnail": "https://image.tmdb.org/t/p/original/yQgIz0OTokG155Z2jXmWoUvp03u.jpg",
       "url": "https://animefire.one/episode/qYntZmbfWtK",
       "audio": "Dublado & Legendado",
-      "players": [],
+      "players": [
+        {
+          "label": "Player 1",
+          "type": "hls",
+          "url": "https://akumast.net/i/P-eph_eMA_HRt6dz8AIECcLgUCnxI4rckBIDoPZlwHkpJJqEyjUGN0LQ5wbTZSScZB2r4RzkZ5vD9rdzcHFQCjBHEoAXxxqIzfxLPvdBM5sDtpaSH9lN-hm3i_bqsiblxgMPKV-Yt7vODUGUGDFQzhXF1Usyh88qzh-SqiKi12sog76hQtdHVrSqsXTYyh8kXCTeOGOniKo-ar_eZg/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one"
+          },
+          "quality": "1080p",
+          "qualities": [
+            "480p",
+            "720p",
+            "1080p"
+          ],
+          "audio": "dublado",
+          "audio_type": "dublado",
+          "source": "animefire",
+          "verified_at": "2026-11-29T18:26:19.529Z"
+        }
+      ],
       "sources": [
         {
           "provider": "animefire",
@@ -4183,9 +5719,9 @@
           "source_page": "https://animefire.one/episode/qYntZmbfWtK"
         }
       ],
-      "state": "pending",
-      "player_state": "pending",
-      "players_valid": 0
+      "state": "resolved",
+      "player_state": "resolved",
+      "players_valid": 1
     },
     {
       "id": "ep-ea45cd857f80a9c4ba2abdb4",
@@ -4196,7 +5732,27 @@
       "thumbnail": "https://image.tmdb.org/t/p/original/f2bUcumTMBLQLxjWbKpDrpb1o46.jpg",
       "url": "https://animefire.one/episode/m1qz0Nsv4J-",
       "audio": "Dublado & Legendado",
-      "players": [],
+      "players": [
+        {
+          "label": "Player 1",
+          "type": "hls",
+          "url": "https://akumast.net/i/IuIS30_2274Xs4f_5zanRHDYwxtZ9X-u8SWKvaKtSpcTYwDe9f5e1J6zxZD1UH4PHqtzoWZCawteMQFrWf3HPZRoTXoYzk05CmvNzgpux-4tZA1Mze8k6pcp0D3c6dgyxr2eunRXv6QYElCEhYbnPFXfccIHgIRgQrINAvJo7avqf51KSarPpOJ5CqoSv5sFBZ4f_BXmdct-wb84TA/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one"
+          },
+          "quality": "1080p",
+          "qualities": [
+            "480p",
+            "720p",
+            "1080p"
+          ],
+          "audio": "dublado",
+          "audio_type": "dublado",
+          "source": "animefire",
+          "verified_at": "2026-11-29T18:26:21.002Z"
+        }
+      ],
       "sources": [
         {
           "provider": "animefire",
@@ -4209,9 +5765,9 @@
           "source_page": "https://animefire.one/episode/m1qz0Nsv4J-"
         }
       ],
-      "state": "pending",
-      "player_state": "pending",
-      "players_valid": 0
+      "state": "resolved",
+      "player_state": "resolved",
+      "players_valid": 1
     },
     {
       "id": "ep-ac4471b27f5732b62c8a30e4",
@@ -4222,7 +5778,27 @@
       "thumbnail": "https://image.tmdb.org/t/p/original/F8xpWiWOYvIoNNGILu0IotIjJO.jpg",
       "url": "https://animefire.one/episode/myHw9fuJ72a",
       "audio": "Dublado & Legendado",
-      "players": [],
+      "players": [
+        {
+          "label": "Player 1",
+          "type": "hls",
+          "url": "https://akumast.net/i/QxjfHB5ktEQ-h9-4UUHA00FkvQVpwW44Mug0oSoWxm2n8UTn2cikzrFwpn6j7QkMK-J20w2e4xMRM92nEsqP53-kh9A3Aah8AMhWklhUphA-_Qim7gvj1KKRd5K0E6__XC-hxZ4afBPw2dbxLdHTbId-LCeW_eNSgg961mQqQe5xob9C7_0s8lmeDOChYSv5san-fuCtfLIxpCc3OQ/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one"
+          },
+          "quality": "1080p",
+          "qualities": [
+            "480p",
+            "720p",
+            "1080p"
+          ],
+          "audio": "dublado",
+          "audio_type": "dublado",
+          "source": "animefire",
+          "verified_at": "2026-11-29T18:26:22.949Z"
+        }
+      ],
       "sources": [
         {
           "provider": "animefire",
@@ -4235,9 +5811,9 @@
           "source_page": "https://animefire.one/episode/myHw9fuJ72a"
         }
       ],
-      "state": "pending",
-      "player_state": "pending",
-      "players_valid": 0
+      "state": "resolved",
+      "player_state": "resolved",
+      "players_valid": 1
     },
     {
       "id": "ep-62f65c01bb1cbe4b6df7aa37",
@@ -4248,7 +5824,27 @@
       "thumbnail": "https://image.tmdb.org/t/p/original/gGxgx8kLcN6Ns3W2G65SCFb2qlx.jpg",
       "url": "https://animefire.one/episode/Bqiu_SOBQFB",
       "audio": "Dublado & Legendado",
-      "players": [],
+      "players": [
+        {
+          "label": "Player 1",
+          "type": "hls",
+          "url": "https://akumast.net/i/KWfLBl4COyqZi-Yl8ORUjaX8ZndCQoMEdMtfTbv70Up81HV2npEFZMGKksZE4WkUKayKNlOsy-IzgmPkRK1e4kaZkqfv6EE8_SaWqy0bUqNWpcXha_FdEt8n6Oiz-uI-n96QzmFz99VmUq5WupUrhqteJNLSnk_ZFrq65zT6FZS2d8TvqVj5C9OmQYmf8wT-DHd8u0KVK-5SD0jsnA/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one"
+          },
+          "quality": "1080p",
+          "qualities": [
+            "480p",
+            "720p",
+            "1080p"
+          ],
+          "audio": "dublado",
+          "audio_type": "dublado",
+          "source": "animefire",
+          "verified_at": "2026-11-29T18:26:25.018Z"
+        }
+      ],
       "sources": [
         {
           "provider": "animefire",
@@ -4261,9 +5857,9 @@
           "source_page": "https://animefire.one/episode/Bqiu_SOBQFB"
         }
       ],
-      "state": "pending",
-      "player_state": "pending",
-      "players_valid": 0
+      "state": "resolved",
+      "player_state": "resolved",
+      "players_valid": 1
     },
     {
       "id": "ep-188c2f15a282eaf48e9ceefe",
@@ -4274,7 +5870,27 @@
       "thumbnail": "https://image.tmdb.org/t/p/original/f8JMOsn0AnmKZLou1tqRRbMMG9k.jpg",
       "url": "https://animefire.one/episode/lw8VnWNHoSU",
       "audio": "Dublado & Legendado",
-      "players": [],
+      "players": [
+        {
+          "label": "Player 1",
+          "type": "hls",
+          "url": "https://akumast.net/i/vgd873pmojJjTbx8OXdTlusMllUpHAyj1rjs0MWtjKDaAK6fwaqSikd8eRF0nCGgheweUy7A2XLSV2d4elvDUWdOUilkwsysbTfv30G_N_EPMMw17_M-RfwbITy3u78lJN0HZoBvdJjmJg7Ji-6GBYv1ABbv9wNes0KAbeqq1DZBq_d-OWvWlJ4HsFPbH_yAcUUWVflb5sAPjDsjMA/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one"
+          },
+          "quality": "1080p",
+          "qualities": [
+            "480p",
+            "720p",
+            "1080p"
+          ],
+          "audio": "dublado",
+          "audio_type": "dublado",
+          "source": "animefire",
+          "verified_at": "2026-11-29T18:26:27.172Z"
+        }
+      ],
       "sources": [
         {
           "provider": "animefire",
@@ -4287,9 +5903,9 @@
           "source_page": "https://animefire.one/episode/lw8VnWNHoSU"
         }
       ],
-      "state": "pending",
-      "player_state": "pending",
-      "players_valid": 0
+      "state": "resolved",
+      "player_state": "resolved",
+      "players_valid": 1
     },
     {
       "id": "ep-74cc5ffb6fecd603332b9d14",
