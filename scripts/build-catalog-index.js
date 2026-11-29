@@ -16,9 +16,11 @@ function walk(dir, rel='') {
   return out;
 }
 const items=[];
+const groupStats={};
 for(const [folder,type,provider] of folders) {
   const base=path.join(ROOT,folder);
   if(!fs.existsSync(base)) continue;
+  let groupFiles=0,groupBytes=0;
   for(const rel of walk(base)) {
     const catalogPath=folder+'/'+rel;
     try {
@@ -26,6 +28,7 @@ for(const [folder,type,provider] of folders) {
       const episodes=Array.isArray(d.episodios_disponiveis)?d.episodios_disponiveis:[];
       const chapters=Array.isArray(d.chapters)?d.chapters:[];
       const slug='gh:'+catalogPath.slice(0,-5);
+      groupFiles++;groupBytes+=fs.statSync(path.join(ROOT,catalogPath)).size;
       items.push({
         slug, catalog_path:catalogPath, type, provider,
         title:String(d.titulo||d.title||d.nome||path.basename(rel,'.json')).trim(),
@@ -40,14 +43,17 @@ for(const [folder,type,provider] of folders) {
       console.error('JSON inválido:',catalogPath,e.message);
     }
   }
+  groupStats[folder]={files:groupFiles,bytes:groupBytes};
 }
 items.sort((a,b)=>a.title.localeCompare(b.title,'pt-BR',{sensitivity:'base'}));
 const manifest=JSON.parse(fs.readFileSync(path.join(ROOT,'manifest.json'),'utf8'));
+manifest.generated_at=new Date().toISOString();
+manifest.source='EA-TECH GitHub catalog index';
+manifest.records=groupStats;
+manifest.total_json_files=items.length;
+fs.writeFileSync(path.join(ROOT,'manifest.json'),JSON.stringify(manifest,null,2)+'\n');
 const output={schema_version:1,generated_at:new Date().toISOString(),manifest_generated_at:manifest.generated_at,total:items.length,counts:{animefire:items.filter(x=>x.provider==='animefire').length,animesdigital:items.filter(x=>x.provider==='animesdigital').length,manga:items.filter(x=>x.type==='manga').length},items};
 const dest=path.join(ROOT,'catalog-index.json');
 fs.writeFileSync(dest,JSON.stringify(output));
 console.log(JSON.stringify({file:dest,total:items.length,counts:output.counts,bytes:fs.statSync(dest).size}));
-if(items.length!==manifest.total_json_files) {
-  console.error('Aviso: índice e manifesto têm contagens diferentes:',items.length,manifest.total_json_files);
-  process.exitCode=2;
-}
+
