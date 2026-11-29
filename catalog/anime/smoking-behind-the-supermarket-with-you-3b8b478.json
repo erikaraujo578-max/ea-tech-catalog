@@ -26,7 +26,7 @@
   "sources": [
     "animefire"
   ],
-  "updated_at": "2026-11-29T20:41:39.052Z",
+  "updated_at": "2026-11-29T20:41:49.344Z",
   "episodes": [
     {
       "id": "ep-fc4e64739823d4f3e581803d",
@@ -572,7 +572,46 @@
       "thumbnail": "https://image.tmdb.org/t/p/original/45eV0UoKoGucWHfTPtGBGxy4trg.jpg",
       "url": "https://animefire.one/episode/tMYmvAb2AGq",
       "audio": "Dublado & Legendado",
-      "players": [],
+      "players": [
+        {
+          "label": "Player 1",
+          "type": "hls",
+          "url": "https://akumast.net/i/AeE13ppbcCv3i8bo8rJOanTg6akee_Ql9p0R_UvAeQ6HZab0Ik0N45_pItF-EXRcqfJC8s458hK7RBk4W8BAm85sfO-EMQfFfQmdKKogTnBCfos/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one"
+          },
+          "quality": "1080p",
+          "qualities": [
+            "480p",
+            "720p",
+            "1080p"
+          ],
+          "audio": "dublado",
+          "audio_type": "dublado",
+          "source": "animefire",
+          "verified_at": "2026-11-29T20:41:48.323Z"
+        },
+        {
+          "label": "Player 2",
+          "type": "hls",
+          "url": "https://akumast.net/i/4sfTz2TimJ9cdDbg-zQh_SdqyVNHXvKs4Z3bFmCIiMhthLxKwyQAUaEH7nmpXcxN3ESkOLrrYxp_o4SNafh6Viti3E_9KL_iexKiq5dN9oyLNiM/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one"
+          },
+          "quality": "1080p",
+          "qualities": [
+            "480p",
+            "720p",
+            "1080p"
+          ],
+          "audio": "legendado",
+          "audio_type": "legendado",
+          "source": "animefire",
+          "verified_at": "2026-11-29T20:41:49.344Z"
+        }
+      ],
       "sources": [
         {
           "provider": "animefire",
@@ -585,9 +624,9 @@
           "source_page": "https://animefire.one/episode/tMYmvAb2AGq"
         }
       ],
-      "state": "pending",
-      "player_state": "pending",
-      "players_valid": 0
+      "state": "resolved",
+      "player_state": "resolved",
+      "players_valid": 2
     }
   ],
   "chapters": []
