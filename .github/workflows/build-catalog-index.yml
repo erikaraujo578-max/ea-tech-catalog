@@ -1,4 +1,4 @@
-name: Validate direct-media catalog
+name: Validate EA TECH catalog v3
 on:
   workflow_dispatch:
 permissions:
@@ -11,15 +11,39 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
-      - name: Validate catalog contract
+      - name: Rebuild catalog index
+        run: node scripts/build-catalog-index.js
+      - name: Validate catalog v3 contract
         run: |
-          node scripts/build-catalog-index.js
           node - <<'NODE'
-          const fs=require('fs');
-          const idx=JSON.parse(fs.readFileSync('catalog-index.json','utf8'));
-          if(idx.schema_version!==2) throw new Error('schema_version inválida');
-          for(const x of idx.items){
-            if(!x.catalog_path.startsWith('catalog/')) throw new Error('path fora do catálogo v2');
+          const fs = require('fs');
+          const idx = JSON.parse(fs.readFileSync('catalog-index.json', 'utf8'));
+          const manifest = JSON.parse(fs.readFileSync('manifest.json', 'utf8'));
+          if (idx.schema_version !== 3) throw new Error('catalog-index schema_version must be 3');
+          if (manifest.schema_version !== 3) throw new Error('manifest schema_version must be 3');
+          if (!Array.isArray(idx.items)) throw new Error('items must be an array');
+          for (const item of idx.items) {
+            if (!item.catalog_path.startsWith('catalog/anime/') && !item.catalog_path.startsWith('catalog/manga/')) {
+              throw new Error('Invalid catalog path: ' + item.catalog_path);
+            }
+            if (!/^https?:\/\//i.test(item.cover || '')) throw new Error('Missing fallback/cover: ' + item.title);
+            const file = JSON.parse(fs.readFileSync(item.catalog_path, 'utf8'));
+            if (file.schema_version !== 3) throw new Error('Bad title schema: ' + item.title);
+            if (item.type === 'anime') {
+              if (!Array.isArray(file.episodes)) throw new Error('Anime episodes must be an array: ' + item.title);
+              for (const episode of file.episodes) {
+                if (!Array.isArray(episode.players)) throw new Error('Episode players must be an array: ' + item.title);
+                for (const player of episode.players) {
+                  if (!/^https?:\/\//i.test(player.url || '')) throw new Error('Invalid player URL: ' + item.title);
+                  if (!['hls', 'mp4', 'embed'].includes(String(player.type || '').toLowerCase())) {
+                    throw new Error('Unsupported player type: ' + player.type);
+                  }
+                }
+              }
+            }
+            if (item.type === 'manga' && !Array.isArray(file.chapters)) {
+              throw new Error('Manga chapters must be an array: ' + item.title);
+            }
           }
-          console.log('Catálogo v2 válido:',idx.total);
+          console.log('EA TECH catalog v3 valid:', idx.total, 'titles');
           NODE
