@@ -10,9 +10,8 @@ for(const [folder,type] of [['catalog/anime','anime'],['catalog/manga','manga']]
       counts.animeTitles++;
       for(const e of d.episodes||[]){
         counts.episodes++;
-        const p=(e.players||[]);
-        if(p.some(x=>x&&x.type!=='embed'))counts.playableEpisodes++;
-        else if(p.some(x=>x&&x.type==='embed'))counts.embedOnlyEpisodes++;
+        const p=(e.players||[]).filter(x=>x&&['hls','mp4'].includes(String(x.type||'').toLowerCase()));
+        if(p.length)counts.playableEpisodes++;
         else counts.episodesWithoutPlayers++;
       }
     }else{
@@ -30,7 +29,7 @@ items.sort((a,b)=>a.title.localeCompare(b.title,'pt-BR',{sensitivity:'base'}));
 const generated_at=new Date().toISOString();
 const manifest={schema_version:3,generated_at,catalog_contract:'ea-tech-catalog-v3',
   counts,cover_policy:'Every record has a cover URL. If three source image strategies fail, the EA TECH branded SVG is used.',
-  episode_policy:'Episodes are grouped by season and number; resolved direct links and supported public embeds are stored in players.',
+  episode_policy:'Episodes are grouped by season and number; only verified direct HLS/MP4 players are exported. Embeds and source-site metadata are omitted.',
   safety_policy:'Only records that pass the configurable adult-content filter are exported.'};
 fs.writeFileSync(path.join(ROOT,'manifest.json'),JSON.stringify(manifest,null,2)+'\n');
 fs.writeFileSync(path.join(ROOT,'catalog-index.json'),JSON.stringify({schema_version:3,generated_at,total:items.length,counts,items}));
