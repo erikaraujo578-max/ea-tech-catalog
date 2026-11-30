@@ -28,9 +28,6 @@
     "https://image.tmdb.org/t/p/original/aRwmcX36r1ZpR5Xq5mmFcpUDQ8J.jpg"
   ],
   "cover_fallback": false,
-  "sources": [
-    "animefire"
-  ],
   "updated_at": "2026-11-29T20:34:49.267Z",
   "episodes": [
     {
@@ -40,54 +37,31 @@
       "title": "O Fim do Começo e o Começo do Fim",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/zBedgiKgI3jBjMalp3Sopfs3XtR.jpg",
-      "url": "https://animefire.one/episode/ekrGrEu-DmS",
       "audio": "Dublado & Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/5yXhDTRgc5ZqOiO1PvRkoT9cd2j1r-LT8gSd8GmP07PN7D05-EvKkf7TLsbYA2w2zPxa4TrvrAZRwbU2fg/h.jpg",
-          "headers": {
-            "Referer": "https://animefire.one/",
-            "Origin": "https://animefire.one"
-          },
           "quality": "360p",
           "qualities": [
             "360p"
           ],
           "audio": "dublado",
           "audio_type": "dublado",
-          "source": "animefire",
           "verified_at": "2026-11-29T20:29:17.385Z"
         },
         {
           "label": "Player 2",
           "type": "hls",
           "url": "https://akumast.net/i/jg5a2V0TR8LaszR3t36RZZqKnlwY2hUtkR7Cuqk7sh-uEyT45cY2t2DmlT9wn5eTdOKiWS_bCHktUHBoDQ/h.jpg",
-          "headers": {
-            "Referer": "https://animefire.one/",
-            "Origin": "https://animefire.one"
-          },
           "quality": "360p",
           "qualities": [
             "360p"
           ],
           "audio": "legendado",
           "audio_type": "legendado",
-          "source": "animefire",
           "verified_at": "2026-11-29T20:29:19.032Z"
-        }
-      ],
-      "sources": [
-        {
-          "provider": "animefire",
-          "source_id": "ekrGrEu-DmS",
-          "source_item": "2zNM8MElbeP",
-          "url": "https://animefire.one/episode/ekrGrEu-DmS",
-          "audio": "Dublado & Legendado",
-          "title": "O Fim do Começo e o Começo do Fim",
-          "thumbnail": "https://image.tmdb.org/t/p/original/zBedgiKgI3jBjMalp3Sopfs3XtR.jpg",
-          "source_page": "https://animefire.one/episode/ekrGrEu-DmS"
         }
       ],
       "state": "resolved",
@@ -101,54 +75,31 @@
       "title": "Reunião com a Bruxa",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/jzwRWS5GynZHLDEAnXQjBd3qzXv.jpg",
-      "url": "https://animefire.one/episode/_aqwSHhrhj8",
       "audio": "Dublado & Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/NnKw9_2TG-38B6S8yca5ZuU1viGHD7qfKf0yc5w1nCgg-x4v4-qTc5PDTcLCj15PLmYxnpOO4h0mmzo7yg/h.jpg",
-          "headers": {
-            "Referer": "https://animefire.one/",
-            "Origin": "https://animefire.one"
-          },
           "quality": "360p",
           "qualities": [
             "360p"
           ],
           "audio": "dublado",
           "audio_type": "dublado",
-          "source": "animefire",
           "verified_at": "2026-11-29T20:29:21.719Z"
         },
         {
           "label": "Player 2",
           "type": "hls",
           "url": "https://akumast.net/i/McsLoo2CpZD7gygCkzPaQCsgDyW_fsZrLug_atMUCuCr5XH2XF1rCC9vpMRzwlAsJ5_Dh30UurUnUdR1vg/h.jpg",
-          "headers": {
-            "Referer": "https://animefire.one/",
-            "Origin": "https://animefire.one"
-          },
           "quality": "360p",
           "qualities": [
             "360p"
           ],
           "audio": "legendado",
           "audio_type": "legendado",
-          "source": "animefire",
           "verified_at": "2026-11-29T20:29:22.776Z"
-        }
-      ],
-      "sources": [
-        {
-          "provider": "animefire",
-          "source_id": "_aqwSHhrhj8",
-          "source_item": "2zNM8MElbeP",
-          "url": "https://animefire.one/episode/_aqwSHhrhj8",
-          "audio": "Dublado & Legendado",
-          "title": "Reunião com a Bruxa",
-          "thumbnail": "https://image.tmdb.org/t/p/original/jzwRWS5GynZHLDEAnXQjBd3qzXv.jpg",
-          "source_page": "https://animefire.one/episode/_aqwSHhrhj8"
         }
       ],
       "state": "resolved",
@@ -162,54 +113,31 @@
       "title": "Começando a Vida do Zero em Outro Mundo",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/tz13dPFVYnHxdAyq7P4PvS3mDkw.jpg",
-      "url": "https://animefire.one/episode/cs_Owj8Z7R4",
       "audio": "Dublado & Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/wCJDKtyTpKqvlSuvdB-KbmL7dGxPSBiibrVlq3vjAEebiIUEH2wYZNMFVFfqdiTdzjeccQfmzp0aWewVCg/h.jpg",
-          "headers": {
-            "Referer": "https://animefire.one/",
-            "Origin": "https://animefire.one"
-          },
           "quality": "360p",
           "qualities": [
             "360p"
           ],
           "audio": "dublado",
           "audio_type": "dublado",
-          "source": "animefire",
           "verified_at": "2026-11-29T20:29:24.563Z"
         },
         {
           "label": "Player 2",
           "type": "hls",
           "url": "https://akumast.net/i/M8z-P5xG6acBl9HsRD06BOkXu97zxM3J_4w5yuExtThlAAJmVNYe3l7ykOsSh2vKwi9Qs6hSg4UBRhGLKw/h.jpg",
-          "headers": {
-            "Referer": "https://animefire.one/",
-            "Origin": "https://animefire.one"
-          },
           "quality": "360p",
           "qualities": [
             "360p"
           ],
           "audio": "legendado",
           "audio_type": "legendado",
-          "source": "animefire",
           "verified_at": "2026-11-29T20:29:25.834Z"
-        }
-      ],
-      "sources": [
-        {
-          "provider": "animefire",
-          "source_id": "cs_Owj8Z7R4",
-          "source_item": "2zNM8MElbeP",
-          "url": "https://animefire.one/episode/cs_Owj8Z7R4",
-          "audio": "Dublado & Legendado",
-          "title": "Começando a Vida do Zero em Outro Mundo",
-          "thumbnail": "https://image.tmdb.org/t/p/original/tz13dPFVYnHxdAyq7P4PvS3mDkw.jpg",
-          "source_page": "https://animefire.one/episode/cs_Owj8Z7R4"
         }
       ],
       "state": "resolved",
@@ -223,54 +151,31 @@
       "title": "A Família Feliz da Mansão Roswaal",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/727cwDQrkzpx2XoFTBsTSRMAEnr.jpg",
-      "url": "https://animefire.one/episode/bsNAHgDyZiG",
       "audio": "Dublado & Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/vxQFJHBWhqoREAjBMHdp5IDVNlh-EpJ96lkL2hxEyGyiMTprgDHvZmp6mcJRBVHkhbD0ebugB0Schk7tig/h.jpg",
-          "headers": {
-            "Referer": "https://animefire.one/",
-            "Origin": "https://animefire.one"
-          },
           "quality": "360p",
           "qualities": [
             "360p"
           ],
           "audio": "dublado",
           "audio_type": "dublado",
-          "source": "animefire",
           "verified_at": "2026-11-29T20:29:28.489Z"
         },
         {
           "label": "Player 2",
           "type": "hls",
           "url": "https://akumast.net/i/XZEjqXGpVRRNhWXuCnPXnZLd8p8vQKtZXZD3Xr_rS6bsrwYdjShRHu_bmini9y90xLe7bdNZZNeXB-EMPA/h.jpg",
-          "headers": {
-            "Referer": "https://animefire.one/",
-            "Origin": "https://animefire.one"
-          },
           "quality": "360p",
           "qualities": [
             "360p"
           ],
           "audio": "legendado",
           "audio_type": "legendado",
-          "source": "animefire",
           "verified_at": "2026-11-29T20:29:29.494Z"
-        }
-      ],
-      "sources": [
-        {
-          "provider": "animefire",
-          "source_id": "bsNAHgDyZiG",
-          "source_item": "2zNM8MElbeP",
-          "url": "https://animefire.one/episode/bsNAHgDyZiG",
-          "audio": "Dublado & Legendado",
-          "title": "A Família Feliz da Mansão Roswaal",
-          "thumbnail": "https://image.tmdb.org/t/p/original/727cwDQrkzpx2XoFTBsTSRMAEnr.jpg",
-          "source_page": "https://animefire.one/episode/bsNAHgDyZiG"
         }
       ],
       "state": "resolved",
@@ -284,34 +189,24 @@
       "title": "A Manhã da Nossa Promessa Ainda Está Longe",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/wqJfmVhZl2VqRgO1WdpDQAZl3Dm.jpg",
-      "url": "https://animefire.one/episode/mrGybdF7GFm",
       "audio": "Dublado & Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/b4peOhrcv-RiRpvn8s7zn1VLBLMtiW85y83H8bXdtEE7dcsHkvNk9XSLLih70leTYCY9ROwEgivYCZbj_g/h.jpg",
-          "headers": {
-            "Referer": "https://animefire.one/",
-            "Origin": "https://animefire.one"
-          },
           "quality": "360p",
           "qualities": [
             "360p"
           ],
           "audio": "dublado",
           "audio_type": "dublado",
-          "source": "animefire",
           "verified_at": "2026-11-29T20:29:32.865Z"
         },
         {
           "label": "Player 2",
           "type": "hls",
           "url": "https://akumast.net/i/OD04vHyJ6QnLb-UXEkZU1mVqRxOPmVFyC4fodT1R8GFy_wYgfvCM3chCsVOZE586B-cp47vm47CrZHGoLx0mBXe7/h.jpg",
-          "headers": {
-            "Referer": "https://animefire.one/",
-            "Origin": "https://animefire.one"
-          },
           "quality": "480p",
           "qualities": [
             "360p",
@@ -319,20 +214,7 @@
           ],
           "audio": "legendado",
           "audio_type": "legendado",
-          "source": "animefire",
           "verified_at": "2026-11-29T20:29:34.584Z"
-        }
-      ],
-      "sources": [
-        {
-          "provider": "animefire",
-          "source_id": "mrGybdF7GFm",
-          "source_item": "2zNM8MElbeP",
-          "url": "https://animefire.one/episode/mrGybdF7GFm",
-          "audio": "Dublado & Legendado",
-          "title": "A Manhã da Nossa Promessa Ainda Está Longe",
-          "thumbnail": "https://image.tmdb.org/t/p/original/wqJfmVhZl2VqRgO1WdpDQAZl3Dm.jpg",
-          "source_page": "https://animefire.one/episode/mrGybdF7GFm"
         }
       ],
       "state": "resolved",
@@ -346,54 +228,31 @@
       "title": "O Som das Correntes",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/49DCnWuWFORqtF6hlHxIY2g5F5d.jpg",
-      "url": "https://animefire.one/episode/k0N2NJiZs4J",
       "audio": "Dublado & Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/APWvO4aJnT06Et_gWn-LP_Qqc6X0M9nkVQA9tn90q-Jx5DUF1hcayLPV-BBwrDamsY8FdWyLQeZDZDveIg/h.jpg",
-          "headers": {
-            "Referer": "https://animefire.one/",
-            "Origin": "https://animefire.one"
-          },
           "quality": "360p",
           "qualities": [
             "360p"
           ],
           "audio": "dublado",
           "audio_type": "dublado",
-          "source": "animefire",
           "verified_at": "2026-11-29T20:29:36.522Z"
         },
         {
           "label": "Player 2",
           "type": "hls",
           "url": "https://akumast.net/i/DfTwa8D6XR0eszFV9ZY6gTMro6Ndf-dXVfw5gXLd6p4BPOaT4-h4oThbe3sjMdwMbxEf5jZk2RdJv4fh2A/h.jpg",
-          "headers": {
-            "Referer": "https://animefire.one/",
-            "Origin": "https://animefire.one"
-          },
           "quality": "360p",
           "qualities": [
             "360p"
           ],
           "audio": "legendado",
           "audio_type": "legendado",
-          "source": "animefire",
           "verified_at": "2026-11-29T20:29:43.601Z"
-        }
-      ],
-      "sources": [
-        {
-          "provider": "animefire",
-          "source_id": "k0N2NJiZs4J",
-          "source_item": "2zNM8MElbeP",
-          "url": "https://animefire.one/episode/k0N2NJiZs4J",
-          "audio": "Dublado & Legendado",
-          "title": "O Som das Correntes ",
-          "thumbnail": "https://image.tmdb.org/t/p/original/49DCnWuWFORqtF6hlHxIY2g5F5d.jpg",
-          "source_page": "https://animefire.one/episode/k0N2NJiZs4J"
         }
       ],
       "state": "resolved",
@@ -407,54 +266,31 @@
       "title": "O Recomeço de Natsuki Subaru",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/zc4Cu3Mqp5caZ8HDRPaQXFSUl5.jpg",
-      "url": "https://animefire.one/episode/dZ2eFkFqhtp",
       "audio": "Dublado & Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/UNHRpVTt9eaiIDJdtG4NXtS_Gtls608g6Z1XcVMxu1T43d9I_VjQnQ96YGADm3iV-cgTZQb9ptpK0OfjqA/h.jpg",
-          "headers": {
-            "Referer": "https://animefire.one/",
-            "Origin": "https://animefire.one"
-          },
           "quality": "360p",
           "qualities": [
             "360p"
           ],
           "audio": "dublado",
           "audio_type": "dublado",
-          "source": "animefire",
           "verified_at": "2026-11-29T20:29:45.650Z"
         },
         {
           "label": "Player 2",
           "type": "hls",
           "url": "https://akumast.net/i/9NqAGJptqeLEt31yIs6eyCXJS26Vj3manifX5tZP13V2ZWNIZc-hsF5ebL9MnYrRBw1AEGjK89in3jt3Nw/h.jpg",
-          "headers": {
-            "Referer": "https://animefire.one/",
-            "Origin": "https://animefire.one"
-          },
           "quality": "360p",
           "qualities": [
             "360p"
           ],
           "audio": "legendado",
           "audio_type": "legendado",
-          "source": "animefire",
           "verified_at": "2026-11-29T20:29:46.608Z"
-        }
-      ],
-      "sources": [
-        {
-          "provider": "animefire",
-          "source_id": "dZ2eFkFqhtp",
-          "source_item": "2zNM8MElbeP",
-          "url": "https://animefire.one/episode/dZ2eFkFqhtp",
-          "audio": "Dublado & Legendado",
-          "title": "O Recomeço de Natsuki Subaru",
-          "thumbnail": "https://image.tmdb.org/t/p/original/zc4Cu3Mqp5caZ8HDRPaQXFSUl5.jpg",
-          "source_page": "https://animefire.one/episode/dZ2eFkFqhtp"
         }
       ],
       "state": "resolved",
@@ -468,54 +304,31 @@
       "title": "Chorei, Chorei Até Ficar sem Ar, Então Parei de Chorar",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/gRCrAAwQlos9NqMDiDvdC5ksCBG.jpg",
-      "url": "https://animefire.one/episode/cJ1XBL0c4Z0",
       "audio": "Dublado & Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/KR98MWbIEq4Q02upDsBk716IiYlHf8zccKG_RVcgLUqwGdQN-aon31ZKnvgc5rBJl3ZfQg4ktdkmm2M1Pw/h.jpg",
-          "headers": {
-            "Referer": "https://animefire.one/",
-            "Origin": "https://animefire.one"
-          },
           "quality": "360p",
           "qualities": [
             "360p"
           ],
           "audio": "dublado",
           "audio_type": "dublado",
-          "source": "animefire",
           "verified_at": "2026-11-29T20:29:48.943Z"
         },
         {
           "label": "Player 2",
           "type": "hls",
           "url": "https://akumast.net/i/-S7-3F1YvHFOMWzcQA7XqT35MtYgp31-8U4WFo5F3OIG3XPgu8byHodWxorGxzt9j0GHiRrHDAjgkTZ-fw/h.jpg",
-          "headers": {
-            "Referer": "https://animefire.one/",
-            "Origin": "https://animefire.one"
-          },
           "quality": "360p",
           "qualities": [
             "360p"
           ],
           "audio": "legendado",
           "audio_type": "legendado",
-          "source": "animefire",
           "verified_at": "2026-11-29T20:29:49.985Z"
-        }
-      ],
-      "sources": [
-        {
-          "provider": "animefire",
-          "source_id": "cJ1XBL0c4Z0",
-          "source_item": "2zNM8MElbeP",
-          "url": "https://animefire.one/episode/cJ1XBL0c4Z0",
-          "audio": "Dublado & Legendado",
-          "title": "Chorei, Chorei Até Ficar sem Ar, Então Parei de Chorar",
-          "thumbnail": "https://image.tmdb.org/t/p/original/gRCrAAwQlos9NqMDiDvdC5ksCBG.jpg",
-          "source_page": "https://animefire.one/episode/cJ1XBL0c4Z0"
         }
       ],
       "state": "resolved",
@@ -529,54 +342,31 @@
       "title": "O Significado da Coragem",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/k9ZmQVVACOzb2Nq1idtHxibNyTO.jpg",
-      "url": "https://animefire.one/episode/PGD6Wck67Y0",
       "audio": "Dublado & Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/J0ZmrYShKrrP6joe-TC3XzkS391OtlIZUJnbSR8SmgMfcXsIQnxDHz3RcF5ix4PBabkC0PM6WtcqdT-OHg/h.jpg",
-          "headers": {
-            "Referer": "https://animefire.one/",
-            "Origin": "https://animefire.one"
-          },
           "quality": "360p",
           "qualities": [
             "360p"
           ],
           "audio": "dublado",
           "audio_type": "dublado",
-          "source": "animefire",
           "verified_at": "2026-11-29T20:29:51.891Z"
         },
         {
           "label": "Player 2",
           "type": "hls",
           "url": "https://akumast.net/i/xXJbl-Rh3zL8qsH5KyGRQiIk7_Ia3faX8zjLihMVJx2odpGYEbzYUS5OOvI0cdfI7CcwwPPnFFAUYF6A1A/h.jpg",
-          "headers": {
-            "Referer": "https://animefire.one/",
-            "Origin": "https://animefire.one"
-          },
           "quality": "360p",
           "qualities": [
             "360p"
           ],
           "audio": "legendado",
           "audio_type": "legendado",
-          "source": "animefire",
           "verified_at": "2026-11-29T20:29:53.293Z"
-        }
-      ],
-      "sources": [
-        {
-          "provider": "animefire",
-          "source_id": "PGD6Wck67Y0",
-          "source_item": "2zNM8MElbeP",
-          "url": "https://animefire.one/episode/PGD6Wck67Y0",
-          "audio": "Dublado & Legendado",
-          "title": "O Significado da Coragem",
-          "thumbnail": "https://image.tmdb.org/t/p/original/k9ZmQVVACOzb2Nq1idtHxibNyTO.jpg",
-          "source_page": "https://animefire.one/episode/PGD6Wck67Y0"
         }
       ],
       "state": "resolved",
@@ -590,54 +380,31 @@
       "title": "Métodos Fanáticos Como o de Um Demônio",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/9YYo9E2wTBTDfYGzativNWZrMve.jpg",
-      "url": "https://animefire.one/episode/3-YxcJBhTiS",
       "audio": "Dublado & Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/2xxJhpmUMye1SLwWgNqcoB4FJF4gxGjqsisXCfmWjm7vDn70Q1qMMThXMCRrfCI7XnlPes4VvdMavqEc8g/h.jpg",
-          "headers": {
-            "Referer": "https://animefire.one/",
-            "Origin": "https://animefire.one"
-          },
           "quality": "360p",
           "qualities": [
             "360p"
           ],
           "audio": "dublado",
           "audio_type": "dublado",
-          "source": "animefire",
           "verified_at": "2026-11-29T20:29:55.772Z"
         },
         {
           "label": "Player 2",
           "type": "hls",
           "url": "https://akumast.net/i/uEPFQ5BV7stfLuilEpt8nXKBWUllUldpBnyGQRYuJQiU4-gjk8py1ZykiJ55XfOyrHFWEGmrmT-Shr4NkQ/h.jpg",
-          "headers": {
-            "Referer": "https://animefire.one/",
-            "Origin": "https://animefire.one"
-          },
           "quality": "360p",
           "qualities": [
             "360p"
           ],
           "audio": "legendado",
           "audio_type": "legendado",
-          "source": "animefire",
           "verified_at": "2026-11-29T20:30:01.366Z"
-        }
-      ],
-      "sources": [
-        {
-          "provider": "animefire",
-          "source_id": "3-YxcJBhTiS",
-          "source_item": "2zNM8MElbeP",
-          "url": "https://animefire.one/episode/3-YxcJBhTiS",
-          "audio": "Dublado & Legendado",
-          "title": "Métodos Fanáticos Como o de Um Demônio",
-          "thumbnail": "https://image.tmdb.org/t/p/original/9YYo9E2wTBTDfYGzativNWZrMve.jpg",
-          "source_page": "https://animefire.one/episode/3-YxcJBhTiS"
         }
       ],
       "state": "resolved",
@@ -651,54 +418,31 @@
       "title": "Rem",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/vAQVrknjhd7ciPXlaaOLAgw3mZ4.jpg",
-      "url": "https://animefire.one/episode/SHGUFr7yZwB",
       "audio": "Dublado & Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/UOP-CN_QnOfNUjXaBds4SRApSNDRzoDrlEO2DMa4fwjyc24UloeZVKBX2CU0JOgyoNYIk_Oji7IRCMJqfQ/h.jpg",
-          "headers": {
-            "Referer": "https://animefire.one/",
-            "Origin": "https://animefire.one"
-          },
           "quality": "360p",
           "qualities": [
             "360p"
           ],
           "audio": "dublado",
           "audio_type": "dublado",
-          "source": "animefire",
           "verified_at": "2026-11-29T20:30:04.592Z"
         },
         {
           "label": "Player 2",
           "type": "hls",
           "url": "https://akumast.net/i/ZqdGdmAu9jisVhu1gC7m2zVw4mLz8QdqhXbnOA_Q8DKSPlUWeWf792n4x5aSIZSxzA0F86d43BhOWQ3_MQ/h.jpg",
-          "headers": {
-            "Referer": "https://animefire.one/",
-            "Origin": "https://animefire.one"
-          },
           "quality": "360p",
           "qualities": [
             "360p"
           ],
           "audio": "legendado",
           "audio_type": "legendado",
-          "source": "animefire",
           "verified_at": "2026-11-29T20:30:06.934Z"
-        }
-      ],
-      "sources": [
-        {
-          "provider": "animefire",
-          "source_id": "SHGUFr7yZwB",
-          "source_item": "2zNM8MElbeP",
-          "url": "https://animefire.one/episode/SHGUFr7yZwB",
-          "audio": "Dublado & Legendado",
-          "title": "Rem",
-          "thumbnail": "https://image.tmdb.org/t/p/original/vAQVrknjhd7ciPXlaaOLAgw3mZ4.jpg",
-          "source_page": "https://animefire.one/episode/SHGUFr7yZwB"
         }
       ],
       "state": "resolved",
@@ -712,54 +456,31 @@
       "title": "Retorno à Capital",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/jn10cDK6ELFD7KYdYxmyTDjiUmQ.jpg",
-      "url": "https://animefire.one/episode/VRJWpFBxQHN",
       "audio": "Dublado & Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/CGcLQXQXgHyXxIiX0CDjFlwhmT0U_sgM8wtG3jYODbEuyb21OCy67LIGvo5KAGe_YXUGM0TuPcvH7q9fyg/h.jpg",
-          "headers": {
-            "Referer": "https://animefire.one/",
-            "Origin": "https://animefire.one"
-          },
           "quality": "360p",
           "qualities": [
             "360p"
           ],
           "audio": "dublado",
           "audio_type": "dublado",
-          "source": "animefire",
           "verified_at": "2026-11-29T20:30:05.988Z"
         },
         {
           "label": "Player 2",
           "type": "hls",
           "url": "https://akumast.net/i/iYeXqcpw2Ftu4Ace3FxmgWvCuLmdpcg9g8QSHf0Yan_TyCAK6hATBp35--A0EASR2fh9r48Rzy7yoTqapw/h.jpg",
-          "headers": {
-            "Referer": "https://animefire.one/",
-            "Origin": "https://animefire.one"
-          },
           "quality": "360p",
           "qualities": [
             "360p"
           ],
           "audio": "legendado",
           "audio_type": "legendado",
-          "source": "animefire",
           "verified_at": "2026-11-29T20:30:07.011Z"
-        }
-      ],
-      "sources": [
-        {
-          "provider": "animefire",
-          "source_id": "VRJWpFBxQHN",
-          "source_item": "2zNM8MElbeP",
-          "url": "https://animefire.one/episode/VRJWpFBxQHN",
-          "audio": "Dublado & Legendado",
-          "title": "Retorno à Capital",
-          "thumbnail": "https://image.tmdb.org/t/p/original/jn10cDK6ELFD7KYdYxmyTDjiUmQ.jpg",
-          "source_page": "https://animefire.one/episode/VRJWpFBxQHN"
         }
       ],
       "state": "resolved",
@@ -773,17 +494,12 @@
       "title": "Cavaleiro Autointitulado Natsuki Subaru",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/9pCau2MNoKdtoAEyjt4H5XgdkMG.jpg",
-      "url": "https://animefire.one/episode/ufv9B-hNWtZ",
       "audio": "Dublado & Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/dRP89tTErGYPq3_2AcHDCLNXkJjimmCZ5E4uwvFb1bNzGxw84VwS89etQnzIpP2NLOrTGf1BH1XKUr5CHFq9JYos/h.jpg",
-          "headers": {
-            "Referer": "https://animefire.one/",
-            "Origin": "https://animefire.one"
-          },
           "quality": "720p",
           "qualities": [
             "360p",
@@ -791,37 +507,19 @@
           ],
           "audio": "dublado",
           "audio_type": "dublado",
-          "source": "animefire",
           "verified_at": "2026-11-29T20:30:09.449Z"
         },
         {
           "label": "Player 2",
           "type": "hls",
           "url": "https://akumast.net/i/D0fzoMSLFBMH8BDmBIlxHBhY5V9ox-oroym5VSAb68fH6-1pREh9s62BcpnlHeV543pgEzyb_HNF9_ONfw/h.jpg",
-          "headers": {
-            "Referer": "https://animefire.one/",
-            "Origin": "https://animefire.one"
-          },
           "quality": "360p",
           "qualities": [
             "360p"
           ],
           "audio": "legendado",
           "audio_type": "legendado",
-          "source": "animefire",
           "verified_at": "2026-11-29T20:30:10.759Z"
-        }
-      ],
-      "sources": [
-        {
-          "provider": "animefire",
-          "source_id": "ufv9B-hNWtZ",
-          "source_item": "2zNM8MElbeP",
-          "url": "https://animefire.one/episode/ufv9B-hNWtZ",
-          "audio": "Dublado & Legendado",
-          "title": "Cavaleiro Autointitulado Natsuki Subaru",
-          "thumbnail": "https://image.tmdb.org/t/p/original/9pCau2MNoKdtoAEyjt4H5XgdkMG.jpg",
-          "source_page": "https://animefire.one/episode/ufv9B-hNWtZ"
         }
       ],
       "state": "resolved",
@@ -835,17 +533,12 @@
       "title": "A Doença Chamada Desespero",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/rPghbYigOqQX64czXT4UkxTWJuS.jpg",
-      "url": "https://animefire.one/episode/YxPWFXlGMcz",
       "audio": "Dublado & Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/vMEgNC9N4PKHIsblW5sSwPWycO_CrX5M3cC9rPeaUZPRdYowqe7sWpW_VtWaGmIMc5LngXM6YIfIC4UBj1bmvF-x/h.jpg",
-          "headers": {
-            "Referer": "https://animefire.one/",
-            "Origin": "https://animefire.one"
-          },
           "quality": "720p",
           "qualities": [
             "360p",
@@ -853,37 +546,19 @@
           ],
           "audio": "dublado",
           "audio_type": "dublado",
-          "source": "animefire",
           "verified_at": "2026-11-29T20:30:13.050Z"
         },
         {
           "label": "Player 2",
           "type": "hls",
           "url": "https://akumast.net/i/tGlXhclbw97YTVk712v_KhDqxYwh-ram70mZz01yK1rJ_V_LaPcCyje3lzjJHKM5GS_5Y9fC_JBdi6N_fw/h.jpg",
-          "headers": {
-            "Referer": "https://animefire.one/",
-            "Origin": "https://animefire.one"
-          },
           "quality": "360p",
           "qualities": [
             "360p"
           ],
           "audio": "legendado",
           "audio_type": "legendado",
-          "source": "animefire",
           "verified_at": "2026-11-29T20:30:14.070Z"
-        }
-      ],
-      "sources": [
-        {
-          "provider": "animefire",
-          "source_id": "YxPWFXlGMcz",
-          "source_item": "2zNM8MElbeP",
-          "url": "https://animefire.one/episode/YxPWFXlGMcz",
-          "audio": "Dublado & Legendado",
-          "title": "A Doença Chamada Desespero ",
-          "thumbnail": "https://image.tmdb.org/t/p/original/rPghbYigOqQX64czXT4UkxTWJuS.jpg",
-          "source_page": "https://animefire.one/episode/YxPWFXlGMcz"
         }
       ],
       "state": "resolved",
@@ -897,17 +572,12 @@
       "title": "A Face da Loucura",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/sALceb067XFys781wlI2TdlBFdr.jpg",
-      "url": "https://animefire.one/episode/YGXpjDFd2YF",
       "audio": "Dublado & Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/6R7-oaHpfWQ_qbvg9no9sllrPAJzLFWHaQH7XJfRHX8MHKhxZYSRkxWV5kljw3AQoqyPDqhcSjnc4HExQMs2AeJ_/h.jpg",
-          "headers": {
-            "Referer": "https://animefire.one/",
-            "Origin": "https://animefire.one"
-          },
           "quality": "720p",
           "qualities": [
             "360p",
@@ -915,37 +585,19 @@
           ],
           "audio": "dublado",
           "audio_type": "dublado",
-          "source": "animefire",
           "verified_at": "2026-11-29T20:30:17.714Z"
         },
         {
           "label": "Player 2",
           "type": "hls",
           "url": "https://akumast.net/i/21o-RbY71XxFMBU3VeXrs04xT5bVdlTkDWUiVqVKDolwCrvUHneVrRVB4AYK_GgTw6DgoZwrdLFBJ1N2Xg/h.jpg",
-          "headers": {
-            "Referer": "https://animefire.one/",
-            "Origin": "https://animefire.one"
-          },
           "quality": "360p",
           "qualities": [
             "360p"
           ],
           "audio": "legendado",
           "audio_type": "legendado",
-          "source": "animefire",
           "verified_at": "2026-11-29T20:30:22.185Z"
-        }
-      ],
-      "sources": [
-        {
-          "provider": "animefire",
-          "source_id": "YGXpjDFd2YF",
-          "source_item": "2zNM8MElbeP",
-          "url": "https://animefire.one/episode/YGXpjDFd2YF",
-          "audio": "Dublado & Legendado",
-          "title": "A Face da Loucura",
-          "thumbnail": "https://image.tmdb.org/t/p/original/sALceb067XFys781wlI2TdlBFdr.jpg",
-          "source_page": "https://animefire.one/episode/YGXpjDFd2YF"
         }
       ],
       "state": "resolved",
@@ -959,17 +611,12 @@
       "title": "A Ganância de Um Porco",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/3q68XkBaz3GwwpwoWZ9SwxtXQLX.jpg",
-      "url": "https://animefire.one/episode/fG8_Bgy2_hH",
       "audio": "Dublado & Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/SmrhSfjVV-UaQuqJ2uAvHrKe9JiHkocEHk9UUq16Dy2lq-F5YauM0SvlynncUr67WLUlTL2KN4t_39c5JOd_Fhbu/h.jpg",
-          "headers": {
-            "Referer": "https://animefire.one/",
-            "Origin": "https://animefire.one"
-          },
           "quality": "720p",
           "qualities": [
             "360p",
@@ -977,37 +624,19 @@
           ],
           "audio": "dublado",
           "audio_type": "dublado",
-          "source": "animefire",
           "verified_at": "2026-11-29T20:30:21.833Z"
         },
         {
           "label": "Player 2",
           "type": "hls",
           "url": "https://akumast.net/i/JtPNpittNxrsvCN6mhptLS0fHL8Lk0kQLLPGmd6pbx-kkwPEEKf5EGj-y80aR7qE68bLRegJ4Qe2St3EFA/h.jpg",
-          "headers": {
-            "Referer": "https://animefire.one/",
-            "Origin": "https://animefire.one"
-          },
           "quality": "360p",
           "qualities": [
             "360p"
           ],
           "audio": "legendado",
           "audio_type": "legendado",
-          "source": "animefire",
           "verified_at": "2026-11-29T20:30:23.201Z"
-        }
-      ],
-      "sources": [
-        {
-          "provider": "animefire",
-          "source_id": "fG8_Bgy2_hH",
-          "source_item": "2zNM8MElbeP",
-          "url": "https://animefire.one/episode/fG8_Bgy2_hH",
-          "audio": "Dublado & Legendado",
-          "title": "A Ganância de Um Porco",
-          "thumbnail": "https://image.tmdb.org/t/p/original/3q68XkBaz3GwwpwoWZ9SwxtXQLX.jpg",
-          "source_page": "https://animefire.one/episode/fG8_Bgy2_hH"
         }
       ],
       "state": "resolved",
@@ -1021,17 +650,12 @@
       "title": "Desgraça ao Extremo",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/7xaosHOjQyEwD40CR99iaKxK1ZY.jpg",
-      "url": "https://animefire.one/episode/nYawh3p_9oK",
       "audio": "Dublado & Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/XugSi5NmD-JzlApwbgoFpLSt7NFx0v9W-4z2_NwVA1TfIlNCRiH6zmbT_pMBtcnrozTceAcRXEHMGUlScdry3yZ5/h.jpg",
-          "headers": {
-            "Referer": "https://animefire.one/",
-            "Origin": "https://animefire.one"
-          },
           "quality": "720p",
           "qualities": [
             "360p",
@@ -1039,37 +663,19 @@
           ],
           "audio": "dublado",
           "audio_type": "dublado",
-          "source": "animefire",
           "verified_at": "2026-11-29T20:30:25.085Z"
         },
         {
           "label": "Player 2",
           "type": "hls",
           "url": "https://akumast.net/i/WGUoEZ5X_UAwQeNyEleoulgI3aQzY7Zl3_SomOeNHhuTNv2LGl1YBwIqrFV4TXl5jCtBOgchud5otiHKUQ/h.jpg",
-          "headers": {
-            "Referer": "https://animefire.one/",
-            "Origin": "https://animefire.one"
-          },
           "quality": "360p",
           "qualities": [
             "360p"
           ],
           "audio": "legendado",
           "audio_type": "legendado",
-          "source": "animefire",
           "verified_at": "2026-11-29T20:30:26.186Z"
-        }
-      ],
-      "sources": [
-        {
-          "provider": "animefire",
-          "source_id": "nYawh3p_9oK",
-          "source_item": "2zNM8MElbeP",
-          "url": "https://animefire.one/episode/nYawh3p_9oK",
-          "audio": "Dublado & Legendado",
-          "title": "Desgraça ao Extremo",
-          "thumbnail": "https://image.tmdb.org/t/p/original/7xaosHOjQyEwD40CR99iaKxK1ZY.jpg",
-          "source_page": "https://animefire.one/episode/nYawh3p_9oK"
         }
       ],
       "state": "resolved",
@@ -1083,17 +689,12 @@
       "title": "Do Zero",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/oCI81Irn3sDz27Qo7QjspRmFmNA.jpg",
-      "url": "https://animefire.one/episode/0LupWkXvD5Z",
       "audio": "Dublado & Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/OZYWnX3ZGkb9EJEbfW8tnAMtSxl7l1Gf4RUu1dD5G5Y1NjSP6xHS31qPTc6VMIyL8YUz-xZByoSrF5UmeHTvHP-h/h.jpg",
-          "headers": {
-            "Referer": "https://animefire.one/",
-            "Origin": "https://animefire.one"
-          },
           "quality": "720p",
           "qualities": [
             "360p",
@@ -1101,37 +702,19 @@
           ],
           "audio": "dublado",
           "audio_type": "dublado",
-          "source": "animefire",
           "verified_at": "2026-11-29T20:30:29.846Z"
         },
         {
           "label": "Player 2",
           "type": "hls",
           "url": "https://akumast.net/i/OEAf2DQHTS1gXs4WKXrC5IZrytDebjG9zCoHHbgPumwNASo7BdtIHCvKIVSgMYTtiBcKHWZtx-WKw-o8HQ/h.jpg",
-          "headers": {
-            "Referer": "https://animefire.one/",
-            "Origin": "https://animefire.one"
-          },
           "quality": "360p",
           "qualities": [
             "360p"
           ],
           "audio": "legendado",
           "audio_type": "legendado",
-          "source": "animefire",
           "verified_at": "2026-11-29T20:30:32.711Z"
-        }
-      ],
-      "sources": [
-        {
-          "provider": "animefire",
-          "source_id": "0LupWkXvD5Z",
-          "source_item": "2zNM8MElbeP",
-          "url": "https://animefire.one/episode/0LupWkXvD5Z",
-          "audio": "Dublado & Legendado",
-          "title": "Do Zero",
-          "thumbnail": "https://image.tmdb.org/t/p/original/oCI81Irn3sDz27Qo7QjspRmFmNA.jpg",
-          "source_page": "https://animefire.one/episode/0LupWkXvD5Z"
         }
       ],
       "state": "resolved",
@@ -1145,17 +728,12 @@
       "title": "Batalha Contra a Baleia Branca",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/kADOBIp7p8whbgpN5M580vr5ViG.jpg",
-      "url": "https://animefire.one/episode/1aQDmADRMaG",
       "audio": "Dublado & Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/QXr4kqPlG5nzMZbVDsKGRlmnsXRIXkP1tE-nR3hpvs3d8sjdVbOk2ybE76zM5jxBgXg3qCVjwHcEqJyOA0iYavbB/h.jpg",
-          "headers": {
-            "Referer": "https://animefire.one/",
-            "Origin": "https://animefire.one"
-          },
           "quality": "720p",
           "qualities": [
             "360p",
@@ -1163,17 +741,12 @@
           ],
           "audio": "dublado",
           "audio_type": "dublado",
-          "source": "animefire",
           "verified_at": "2026-11-29T20:30:33.920Z"
         },
         {
           "label": "Player 2",
           "type": "hls",
           "url": "https://akumast.net/i/J2g6V486MGS1m5H-3ESZuDMWekWbzwxsTNwGFi8BjyZzW8sEi4UM9xIuKrRikYAYWVl1BxxzAaUNS91nO5opvO97/h.jpg",
-          "headers": {
-            "Referer": "https://animefire.one/",
-            "Origin": "https://animefire.one"
-          },
           "quality": "480p",
           "qualities": [
             "360p",
@@ -1181,20 +754,7 @@
           ],
           "audio": "legendado",
           "audio_type": "legendado",
-          "source": "animefire",
           "verified_at": "2026-11-29T20:30:34.927Z"
-        }
-      ],
-      "sources": [
-        {
-          "provider": "animefire",
-          "source_id": "1aQDmADRMaG",
-          "source_item": "2zNM8MElbeP",
-          "url": "https://animefire.one/episode/1aQDmADRMaG",
-          "audio": "Dublado & Legendado",
-          "title": "Batalha Contra a Baleia Branca",
-          "thumbnail": "https://image.tmdb.org/t/p/original/kADOBIp7p8whbgpN5M580vr5ViG.jpg",
-          "source_page": "https://animefire.one/episode/1aQDmADRMaG"
         }
       ],
       "state": "resolved",
@@ -1208,17 +768,12 @@
       "title": "Wilhelm van Astrea",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/ctSXTUu8BFvibyAryGG1u8mRKU3.jpg",
-      "url": "https://animefire.one/episode/1DiHm-78faI",
       "audio": "Dublado & Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/GygOFUwCeuxuTAguBCsotsaF5r930Cg6ZWqTvwXcnryJiophvhCkpDBM-OkXupIyLvYpoOTrWjimVCxnL1rexYv7/h.jpg",
-          "headers": {
-            "Referer": "https://animefire.one/",
-            "Origin": "https://animefire.one"
-          },
           "quality": "720p",
           "qualities": [
             "360p",
@@ -1226,37 +781,19 @@
           ],
           "audio": "dublado",
           "audio_type": "dublado",
-          "source": "animefire",
           "verified_at": "2026-11-29T20:30:39.184Z"
         },
         {
           "label": "Player 2",
           "type": "hls",
           "url": "https://akumast.net/i/CH_I_YUPMbaM051o451FwiA0p5dAhTAMHpAVV1vwBrfazgkTlUAEvBH5JcaqBBWdifTo1oG0NGemSGVAxA/h.jpg",
-          "headers": {
-            "Referer": "https://animefire.one/",
-            "Origin": "https://animefire.one"
-          },
           "quality": "360p",
           "qualities": [
             "360p"
           ],
           "audio": "legendado",
           "audio_type": "legendado",
-          "source": "animefire",
           "verified_at": "2026-11-29T20:30:40.603Z"
-        }
-      ],
-      "sources": [
-        {
-          "provider": "animefire",
-          "source_id": "1DiHm-78faI",
-          "source_item": "2zNM8MElbeP",
-          "url": "https://animefire.one/episode/1DiHm-78faI",
-          "audio": "Dublado & Legendado",
-          "title": "Wilhelm van Astrea",
-          "thumbnail": "https://image.tmdb.org/t/p/original/ctSXTUu8BFvibyAryGG1u8mRKU3.jpg",
-          "source_page": "https://animefire.one/episode/1DiHm-78faI"
         }
       ],
       "state": "resolved",
@@ -1270,17 +807,12 @@
       "title": "Uma Aposta Que Desafia o Desespero",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/qhxPFjwP79qJPjr0EDylp0F5FSX.jpg",
-      "url": "https://animefire.one/episode/0SK1yEEIlb4",
       "audio": "Dublado & Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/O7i1PEj-BJcaIoBvWGweB0znMQ3kX3Bu38sQVdM9GMhNTh4m0EbBBlwey4uCUGovyqWc7uBWrv6Q0AJ8afePD6Y6/h.jpg",
-          "headers": {
-            "Referer": "https://animefire.one/",
-            "Origin": "https://animefire.one"
-          },
           "quality": "720p",
           "qualities": [
             "360p",
@@ -1288,37 +820,19 @@
           ],
           "audio": "dublado",
           "audio_type": "dublado",
-          "source": "animefire",
           "verified_at": "2026-11-29T20:30:43.539Z"
         },
         {
           "label": "Player 2",
           "type": "hls",
           "url": "https://akumast.net/i/BIPIsH6BEBNpuMlLZprrE67cCA7ZiQ-55a_05Sxm6TvRHakxYdzUX5XXMoXBYJp8niebDMcMS9v0AQwgtA/h.jpg",
-          "headers": {
-            "Referer": "https://animefire.one/",
-            "Origin": "https://animefire.one"
-          },
           "quality": "360p",
           "qualities": [
             "360p"
           ],
           "audio": "legendado",
           "audio_type": "legendado",
-          "source": "animefire",
           "verified_at": "2026-11-29T20:30:45.280Z"
-        }
-      ],
-      "sources": [
-        {
-          "provider": "animefire",
-          "source_id": "0SK1yEEIlb4",
-          "source_item": "2zNM8MElbeP",
-          "url": "https://animefire.one/episode/0SK1yEEIlb4",
-          "audio": "Dublado & Legendado",
-          "title": "Uma Aposta Que Desafia o Desespero",
-          "thumbnail": "https://image.tmdb.org/t/p/original/qhxPFjwP79qJPjr0EDylp0F5FSX.jpg",
-          "source_page": "https://animefire.one/episode/0SK1yEEIlb4"
         }
       ],
       "state": "resolved",
@@ -1332,17 +846,12 @@
       "title": "Um Instante de Preguiça",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/smglUlv8IK4RUjlazYzwstT0hUG.jpg",
-      "url": "https://animefire.one/episode/iINTpE4veI0",
       "audio": "Dublado & Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/n4KTFg6-uNc06kBgvvFy886Rbh0LFsdfu4i2sHDsAWZ7pAHZE1ki0gbyn0lvingfX1PsvtoJhuhP0EWw6FV0lXnD/h.jpg",
-          "headers": {
-            "Referer": "https://animefire.one/",
-            "Origin": "https://animefire.one"
-          },
           "quality": "720p",
           "qualities": [
             "360p",
@@ -1350,37 +859,19 @@
           ],
           "audio": "dublado",
           "audio_type": "dublado",
-          "source": "animefire",
           "verified_at": "2026-11-29T20:30:45.953Z"
         },
         {
           "label": "Player 2",
           "type": "hls",
           "url": "https://akumast.net/i/lFkirHyzD557n5OC3FysSUNYJejXbqS5-7SjNLIl0tXeQMWD_SAbNLhxlnuJMlwB3_ga0tyI-EyRjAiAhA/h.jpg",
-          "headers": {
-            "Referer": "https://animefire.one/",
-            "Origin": "https://animefire.one"
-          },
           "quality": "360p",
           "qualities": [
             "360p"
           ],
           "audio": "legendado",
           "audio_type": "legendado",
-          "source": "animefire",
           "verified_at": "2026-11-29T20:30:46.984Z"
-        }
-      ],
-      "sources": [
-        {
-          "provider": "animefire",
-          "source_id": "iINTpE4veI0",
-          "source_item": "2zNM8MElbeP",
-          "url": "https://animefire.one/episode/iINTpE4veI0",
-          "audio": "Dublado & Legendado",
-          "title": "Um Instante de Preguiça",
-          "thumbnail": "https://image.tmdb.org/t/p/original/smglUlv8IK4RUjlazYzwstT0hUG.jpg",
-          "source_page": "https://animefire.one/episode/iINTpE4veI0"
         }
       ],
       "state": "resolved",
@@ -1394,17 +885,12 @@
       "title": "Abominável Preguiça",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/huOwECkeKwDRmYqc7Zqp96rZGF2.jpg",
-      "url": "https://animefire.one/episode/msqMUfjQuwm",
       "audio": "Dublado & Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/raJCfJTLB6FP5feobBMkFl-ZH3_qWP2RavZZ-pSk1CB-JF5TJHkcedxlcVpCekdSMnzLQlvphKja_8RceLRfzfHB/h.jpg",
-          "headers": {
-            "Referer": "https://animefire.one/",
-            "Origin": "https://animefire.one"
-          },
           "quality": "720p",
           "qualities": [
             "360p",
@@ -1412,37 +898,19 @@
           ],
           "audio": "dublado",
           "audio_type": "dublado",
-          "source": "animefire",
           "verified_at": "2026-11-29T20:30:49.597Z"
         },
         {
           "label": "Player 2",
           "type": "hls",
           "url": "https://akumast.net/i/-6LkM1R-pK9hqptMZX5tUB4ODDGLJPvjArXdd2PcfJf89JprONNfTs_D2m9RTFqwXAhJnq0VyXDeR3H2JQ/h.jpg",
-          "headers": {
-            "Referer": "https://animefire.one/",
-            "Origin": "https://animefire.one"
-          },
           "quality": "360p",
           "qualities": [
             "360p"
           ],
           "audio": "legendado",
           "audio_type": "legendado",
-          "source": "animefire",
           "verified_at": "2026-11-29T20:30:50.625Z"
-        }
-      ],
-      "sources": [
-        {
-          "provider": "animefire",
-          "source_id": "msqMUfjQuwm",
-          "source_item": "2zNM8MElbeP",
-          "url": "https://animefire.one/episode/msqMUfjQuwm",
-          "audio": "Dublado & Legendado",
-          "title": "Abominável Preguiça",
-          "thumbnail": "https://image.tmdb.org/t/p/original/huOwECkeKwDRmYqc7Zqp96rZGF2.jpg",
-          "source_page": "https://animefire.one/episode/msqMUfjQuwm"
         }
       ],
       "state": "resolved",
@@ -1456,17 +924,12 @@
       "title": "O Cavaleiro Autoproclamado e o Cavaleiro da Piedade",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/rfMg2uYwgtKWbJCkhIVHbL6NxGr.jpg",
-      "url": "https://animefire.one/episode/TkSh1bbs__C",
       "audio": "Dublado & Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/SF-jVwTqvjzqwQt1Bgt8FH-Lp4r_dzFOKmph6TICI4I0ww2OEDkcoZyXbMhEmmi1fZk0BqRzUoKI71BpLpyJWaL4/h.jpg",
-          "headers": {
-            "Referer": "https://animefire.one/",
-            "Origin": "https://animefire.one"
-          },
           "quality": "720p",
           "qualities": [
             "360p",
@@ -1474,37 +937,19 @@
           ],
           "audio": "dublado",
           "audio_type": "dublado",
-          "source": "animefire",
           "verified_at": "2026-11-29T20:30:53.014Z"
         },
         {
           "label": "Player 2",
           "type": "hls",
           "url": "https://akumast.net/i/tF3VyQG3tT79Wgh_EC9F-i9e9GQo3dmmDZdj7Cwx34vyzigc7pKIGg_ozmn3TkuRNzFNqR82esgj0MtG1A/h.jpg",
-          "headers": {
-            "Referer": "https://animefire.one/",
-            "Origin": "https://animefire.one"
-          },
           "quality": "360p",
           "qualities": [
             "360p"
           ],
           "audio": "legendado",
           "audio_type": "legendado",
-          "source": "animefire",
           "verified_at": "2026-11-29T20:30:54.994Z"
-        }
-      ],
-      "sources": [
-        {
-          "provider": "animefire",
-          "source_id": "TkSh1bbs__C",
-          "source_item": "2zNM8MElbeP",
-          "url": "https://animefire.one/episode/TkSh1bbs__C",
-          "audio": "Dublado & Legendado",
-          "title": "O Cavaleiro Autoproclamado e o Cavaleiro da Piedade",
-          "thumbnail": "https://image.tmdb.org/t/p/original/rfMg2uYwgtKWbJCkhIVHbL6NxGr.jpg",
-          "source_page": "https://animefire.one/episode/TkSh1bbs__C"
         }
       ],
       "state": "resolved",
@@ -1518,17 +963,12 @@
       "title": "E é Sobre Isso Que Essa História se Trata",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/m554AMfgFA3NnShsGmIGAKHQbvD.jpg",
-      "url": "https://animefire.one/episode/3-Ig3yPPJ89",
       "audio": "Dublado & Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/CjwTRFEqry-21P9xFxX8nwybgav5sEO_HUIJgIbzm0F2Q67c5Rs0vM-pzi1J0QRlyi4NmVGsQm-r4S7gL2z8eaKh/h.jpg",
-          "headers": {
-            "Referer": "https://animefire.one/",
-            "Origin": "https://animefire.one"
-          },
           "quality": "720p",
           "qualities": [
             "360p",
@@ -1536,37 +976,19 @@
           ],
           "audio": "dublado",
           "audio_type": "dublado",
-          "source": "animefire",
           "verified_at": "2026-11-29T20:30:57.634Z"
         },
         {
           "label": "Player 2",
           "type": "hls",
           "url": "https://akumast.net/i/lTgkFu0jDatqp8h9ddrfzpPi2yEZOX7CMZZYlpcclwKIeSJzZe5NyP9FAUfCDzT3CRXCFpHoblANXWGHnQ/h.jpg",
-          "headers": {
-            "Referer": "https://animefire.one/",
-            "Origin": "https://animefire.one"
-          },
           "quality": "360p",
           "qualities": [
             "360p"
           ],
           "audio": "legendado",
           "audio_type": "legendado",
-          "source": "animefire",
           "verified_at": "2026-11-29T20:31:01.728Z"
-        }
-      ],
-      "sources": [
-        {
-          "provider": "animefire",
-          "source_id": "3-Ig3yPPJ89",
-          "source_item": "2zNM8MElbeP",
-          "url": "https://animefire.one/episode/3-Ig3yPPJ89",
-          "audio": "Dublado & Legendado",
-          "title": "E é Sobre Isso Que Essa História se Trata",
-          "thumbnail": "https://image.tmdb.org/t/p/original/m554AMfgFA3NnShsGmIGAKHQbvD.jpg",
-          "source_page": "https://animefire.one/episode/3-Ig3yPPJ89"
         }
       ],
       "state": "resolved",
@@ -1580,17 +1002,12 @@
       "title": "A Promessa de Cada Um",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/4Ax0yW91pqQfppw86GVDgV81PZ7.jpg",
-      "url": "https://animefire.one/episode/XTUs1E-ZhYw",
       "audio": "Dublado & Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/w6w3JI1DVGCYAOGU0KwR2cWSjavioKlgASe2h-RroD10udsiBjL7VkObm4fd6DU6RgR0vKKSKS7xmzelCnhH5qX7WnPcbDJR4f6xQ3_sW49oUjwmxkMbKb6akMmAN1Xn24yNBm_AfdO0NHG3KwJ1IvKwO9oxBEnqTkpitCKrKCwN1CGhkg5OjLTTkqqIgy7uqKOe7UGCy4vwECIjibh9Q0aW0Qcp8n6csBarxiQjl7f3SxcRTIFgdTKU9jWNckQhjYFPJjslHAtKoiMY0avjuih2OZU0UHbUfuPvpWwC8pg7MUmGoUVgZu90YCK9q3HF5zT5LtlTLnGEYs8qCcqRT7-wLA/h.jpg",
-          "headers": {
-            "Referer": "https://animefire.one/",
-            "Origin": "https://animefire.one"
-          },
           "quality": "1080p",
           "qualities": [
             "480p",
@@ -1599,17 +1016,12 @@
           ],
           "audio": "dublado",
           "audio_type": "dublado",
-          "source": "animefire",
           "verified_at": "2026-11-29T20:31:02.268Z"
         },
         {
           "label": "Player 2",
           "type": "hls",
           "url": "https://akumast.net/i/mJlW6KIshnd8dvn-Yjto-6w2YLTmwZkP3gcTDqWvZOLKYfH3yFBUHNNszhQkjM8NvV5naUYMGefXdGxh7Cqkav4-eNTKT6SYNcB4bVXvB9oJZBQSNSipAOcYWKK-znXmJ4UfahgVX7_on0sRjuKIU76aFemxKfy0seTjBti_Mpr_OCP1QzhNXIntiKDggF8fmEQAL5WRCMecJbdtXOtSpQ/h.jpg",
-          "headers": {
-            "Referer": "https://animefire.one/",
-            "Origin": "https://animefire.one"
-          },
           "quality": "720p",
           "qualities": [
             "480p",
@@ -1617,20 +1029,7 @@
           ],
           "audio": "legendado",
           "audio_type": "legendado",
-          "source": "animefire",
           "verified_at": "2026-11-29T20:31:03.612Z"
-        }
-      ],
-      "sources": [
-        {
-          "provider": "animefire",
-          "source_id": "XTUs1E-ZhYw",
-          "source_item": "2zNM8MElbeP",
-          "url": "https://animefire.one/episode/XTUs1E-ZhYw",
-          "audio": "Dublado & Legendado",
-          "title": "A Promessa de Cada Um",
-          "thumbnail": "https://image.tmdb.org/t/p/original/4Ax0yW91pqQfppw86GVDgV81PZ7.jpg",
-          "source_page": "https://animefire.one/episode/XTUs1E-ZhYw"
         }
       ],
       "state": "resolved",
@@ -1644,17 +1043,12 @@
       "title": "O Próximo Local",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/97BfnzOu3FlnLHM7PBCN3ncgFB7.jpg",
-      "url": "https://animefire.one/episode/_ZnJ1J1GWzd",
       "audio": "Dublado & Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/kQw0MDvNUgSwM2aDj0S1yhRq07xD1nd7UBHsx2OE6D8HMrfOWEhqUNeZ0i4qA_S5HsooFvopsqZOhyV3-Ntq-dpJ1YXpoCkrJQIdPUXw6w09odsIdwb5DM5c6cSbsWEEvlpQM-a0_9RolLpUyveW3POj4jXwI0wb5rhXa0Fv69sM0LLqJGFaeW6u91SL-fi81u6dD5DxsLkcdL1vgukgsHf72GLWAn1MdSrzX4enz_dLth2Z0qEXaXr2XY7B7Bc6sTZPYrbWZCoiq24lvIOhv0jjmDS3M532xiBsb9_SIMOEdICRyZ6r9raKLNYNIS3WkwgkwV19qrv51J4QX7xgporgHA/h.jpg",
-          "headers": {
-            "Referer": "https://animefire.one/",
-            "Origin": "https://animefire.one"
-          },
           "quality": "1080p",
           "qualities": [
             "480p",
@@ -1663,17 +1057,12 @@
           ],
           "audio": "dublado",
           "audio_type": "dublado",
-          "source": "animefire",
           "verified_at": "2026-11-29T20:31:06.629Z"
         },
         {
           "label": "Player 2",
           "type": "hls",
           "url": "https://akumast.net/i/Ql075V8p1a2cWe0rcMWjJaOe49PZ3GayTVOmmIsUzEmWJRxBjK49u6hixiJM77euo2W4GvcWF4qL6xk47zAwJlhB0hMcFiMQtGTD2W29pUTi0bWbOXuH-_KQTRH4F2rZPQ1okrPj6splwUnSkjYjD7N0InGhqG6IMwhWs9iw4oq20-BY2XoK40hvo3tYXGWQ1l1FTTHp1A97OnfOxUcGOWi2/h.jpg",
-          "headers": {
-            "Referer": "https://animefire.one/",
-            "Origin": "https://animefire.one"
-          },
           "quality": "720p",
           "qualities": [
             "480p",
@@ -1681,20 +1070,7 @@
           ],
           "audio": "legendado",
           "audio_type": "legendado",
-          "source": "animefire",
           "verified_at": "2026-11-29T20:31:07.723Z"
-        }
-      ],
-      "sources": [
-        {
-          "provider": "animefire",
-          "source_id": "_ZnJ1J1GWzd",
-          "source_item": "2zNM8MElbeP",
-          "url": "https://animefire.one/episode/_ZnJ1J1GWzd",
-          "audio": "Dublado & Legendado",
-          "title": "O Próximo Local",
-          "thumbnail": "https://image.tmdb.org/t/p/original/97BfnzOu3FlnLHM7PBCN3ncgFB7.jpg",
-          "source_page": "https://animefire.one/episode/_ZnJ1J1GWzd"
         }
       ],
       "state": "resolved",
@@ -1708,17 +1084,12 @@
       "title": "A Tão Esperada Reunião",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/2b6u1pTgHXDhhNIsbqxvaJuTj8l.jpg",
-      "url": "https://animefire.one/episode/sS9FATd7zBs",
       "audio": "Dublado & Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/jnVlpmzHypitTRdF-OoccJk7AcmYuy1jX7sdGwxr5CMVOmlBdREzy4FxVMfJs07NSjYhIqY3xwg1Z5sXePZxHdMhMbGzJa4agOwGLVkS4fapnE-vHlVDcFoauJS4fyi64fMvJZLDpfNS9DWJ1bKp7PSUcQtYJLIslZ4bZnRte1jLmCQBOPCwk9D-SiLGEXn4V7BYZHOyXW9ydjiZV8pXnR88-63OlDzc7RD0o-qlk39fc2PzzYRTVEEgAcIRyZY7jP2gTNNluNdSTHRi43BpYS3dKlRcPp8-dgZn0G97pKcwduuaeosPrLCzz0rpPXzc5-KFFhxGmtOfKmSavSttWV58AA/h.jpg",
-          "headers": {
-            "Referer": "https://animefire.one/",
-            "Origin": "https://animefire.one"
-          },
           "quality": "1080p",
           "qualities": [
             "480p",
@@ -1727,17 +1098,12 @@
           ],
           "audio": "dublado",
           "audio_type": "dublado",
-          "source": "animefire",
           "verified_at": "2026-11-29T20:31:09.944Z"
         },
         {
           "label": "Player 2",
           "type": "hls",
           "url": "https://akumast.net/i/8fuIIRkZBaOsfGfCnIz8ZexQHzoC1MZRDIJsqoZz6wWZfeW_3CEOqnhB-vbWfKlDD4QTykRFeb6f51UwdUTeSUtonheed6wqUzEbvzuBtkJiJKzg3xjkyKXPi37cMK8piDEyCua8OqYNZwhb8677h7IK_6PySVvsytNqkocs8E2ifJt3XXbOi2ZjhCzwH3mvyqNoATgLIw8xicf5wLljbUh0/h.jpg",
-          "headers": {
-            "Referer": "https://animefire.one/",
-            "Origin": "https://animefire.one"
-          },
           "quality": "720p",
           "qualities": [
             "480p",
@@ -1745,20 +1111,7 @@
           ],
           "audio": "legendado",
           "audio_type": "legendado",
-          "source": "animefire",
           "verified_at": "2026-11-29T20:31:12.015Z"
-        }
-      ],
-      "sources": [
-        {
-          "provider": "animefire",
-          "source_id": "sS9FATd7zBs",
-          "source_item": "2zNM8MElbeP",
-          "url": "https://animefire.one/episode/sS9FATd7zBs",
-          "audio": "Dublado & Legendado",
-          "title": "A Tão Esperada Reunião",
-          "thumbnail": "https://image.tmdb.org/t/p/original/2b6u1pTgHXDhhNIsbqxvaJuTj8l.jpg",
-          "source_page": "https://animefire.one/episode/sS9FATd7zBs"
         }
       ],
       "state": "resolved",
@@ -1772,17 +1125,12 @@
       "title": "Pais e filhos",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/gzU5YpQnwZ8cqKWAAYjYtTqCQ1x.jpg",
-      "url": "https://animefire.one/episode/bV5QWPglr7D",
       "audio": "Dublado & Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/V0zwxfwqT6u-w9dGBIOkljdH_pbdltIQwq7ffy-Ts0c5i1o1_xc3HpqWv87VuoTGMOxjC-xE75-2qyNV2gWWCzJXWtsr2fdAyR2fbKbFFUnjX0VhFIuMXxIJxh4uxh6HXwO6bovrEYOfRsclBMT1vLKF9fYWR7tEM1P49n4NzIwyJY269aNGcou9Al1EW5Zoxtl16LDk4rj5YiJFst174kZGv_WWQBM50QUmNBXopBAjmeltBQ70r74o-tRfmTuKmw_T411csUb0eaL3L_kgZNwT2UIL3qd9RZAv8mqIoIPtJYD2ld5s3KuNWiihfdTemw1lIBfjwWJoyh6yD7Cuo1muhw/h.jpg",
-          "headers": {
-            "Referer": "https://animefire.one/",
-            "Origin": "https://animefire.one"
-          },
           "quality": "1080p",
           "qualities": [
             "480p",
@@ -1791,17 +1139,12 @@
           ],
           "audio": "dublado",
           "audio_type": "dublado",
-          "source": "animefire",
           "verified_at": "2026-11-29T20:31:14.025Z"
         },
         {
           "label": "Player 2",
           "type": "hls",
           "url": "https://akumast.net/i/H_Ay_Lr4d1-74c3vzgI5sPLc1KXXHhqpWWCbRhl66rCoa83NYpIZIlBFPjbBgyYz9V8LcgKd4yvGsRRzICom57xhCg_Pawr5yJ8MOpxZLYbLbGCTBMWZC_XQxV7fXzU9WSVC_50MU-iaxGhsSnofIrS88LabUnEV5zQYpoYlzb4O2fl7zRdPVUJhIRoWg3sHT9z5lWDia3ZUQTmZ376Ca3y7/h.jpg",
-          "headers": {
-            "Referer": "https://animefire.one/",
-            "Origin": "https://animefire.one"
-          },
           "quality": "720p",
           "qualities": [
             "480p",
@@ -1809,20 +1152,7 @@
           ],
           "audio": "legendado",
           "audio_type": "legendado",
-          "source": "animefire",
           "verified_at": "2026-11-29T20:31:15.247Z"
-        }
-      ],
-      "sources": [
-        {
-          "provider": "animefire",
-          "source_id": "bV5QWPglr7D",
-          "source_item": "2zNM8MElbeP",
-          "url": "https://animefire.one/episode/bV5QWPglr7D",
-          "audio": "Dublado & Legendado",
-          "title": "Pais e filhos",
-          "thumbnail": "https://image.tmdb.org/t/p/original/gzU5YpQnwZ8cqKWAAYjYtTqCQ1x.jpg",
-          "source_page": "https://animefire.one/episode/bV5QWPglr7D"
         }
       ],
       "state": "resolved",
@@ -1836,17 +1166,12 @@
       "title": "Um passo à frente",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/oKCTUnvPKbDIPcz7aFtLhIhVdyB.jpg",
-      "url": "https://animefire.one/episode/n0a8SPkJlwt",
       "audio": "Dublado & Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/wmKY8G-yx-QleGfCXfaiT6uEqQbSZSCeXSb8AUEeoKruX-Nwo9h52k3UAGq0ws4IjrzHnHP0kMSsjSw5R79ZBmjpiB23Umfvu_2BvlYJokc4xQDmYY1qKG_SfIXqxkEo__sTrshthYDGcDGa-vH_NlV1drMqMhiiNgNRtpU-CXpEPc57xTt4kN-Ni_A7b1G7uzhLdxCxjDZVUJWih3ZeMX4z7Gj_wk994YNWu9lNLA7S5h9UiyBMUjcsJCJ-N6KzfiKCxFMJ-atqH6ebh1hQ2Ju-bOohhkpb35ct6mmRl2vU4s-5ojRL9kmn4HqbJ1Xr_kwWlKJCKGzIO3hWS-WWnkBpfw/h.jpg",
-          "headers": {
-            "Referer": "https://animefire.one/",
-            "Origin": "https://animefire.one"
-          },
           "quality": "1080p",
           "qualities": [
             "480p",
@@ -1855,17 +1180,12 @@
           ],
           "audio": "dublado",
           "audio_type": "dublado",
-          "source": "animefire",
           "verified_at": "2026-11-29T20:31:16.952Z"
         },
         {
           "label": "Player 2",
           "type": "hls",
           "url": "https://akumast.net/i/tjLNdBih-RdCQti6c8wCZJSvIgfIUBbkJtTO6n1oBybVNexxQg1CZxW91oXBaqK0WT9g7PsopZZCWl-pEQwn83buVfn6ZRRImOGhiPfjPpEAKPz4FwobT-b40_XQuJ0NVRbxeVO_8l0VFBcKgdonXH3JS_yhQboH9vPG5dsz7WLjSDge2PanXn5CERrRxIpwe85-aQ5Mg8ECZbfI8Zp8tsQh/h.jpg",
-          "headers": {
-            "Referer": "https://animefire.one/",
-            "Origin": "https://animefire.one"
-          },
           "quality": "720p",
           "qualities": [
             "480p",
@@ -1873,20 +1193,7 @@
           ],
           "audio": "legendado",
           "audio_type": "legendado",
-          "source": "animefire",
           "verified_at": "2026-11-29T20:31:19.655Z"
-        }
-      ],
-      "sources": [
-        {
-          "provider": "animefire",
-          "source_id": "n0a8SPkJlwt",
-          "source_item": "2zNM8MElbeP",
-          "url": "https://animefire.one/episode/n0a8SPkJlwt",
-          "audio": "Dublado & Legendado",
-          "title": "Um passo à frente",
-          "thumbnail": "https://image.tmdb.org/t/p/original/oKCTUnvPKbDIPcz7aFtLhIhVdyB.jpg",
-          "source_page": "https://animefire.one/episode/n0a8SPkJlwt"
         }
       ],
       "state": "resolved",
@@ -1900,17 +1207,12 @@
       "title": "O Evangelho da Garota",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/slQBGcnAMBHOpAtdT8YbRea8MRj.jpg",
-      "url": "https://animefire.one/episode/pYJvjNAkP8b",
       "audio": "Dublado & Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/X7POAOOKIRiPMKM4EGbDyhoaybItimkML1pjEqJ4bVOTdFTItBAhGErPpEO6reW_JUst_PVh77VgCj2Xi5StMnfiklqxgmrjR49RrGJrLePsFg3zSLr_W45drgQGerBczbnh7TwnM6-T5m1AcFRZorvZq5lX9KGC6SNsLj0PU8_FRMgzCl8wsrGy3LDGNxH60bCul7e6w2PP4HO4mVAZlbmbuKxIUTH_6P5E_NM_25cdU0ZMaOZgnJVbxVtkQ43fSsChNPjHwHSQSsB1bzSJpHhhB85w0FkywQMsN_DdYcVb_P8YgfoNTnUIP4SN_fUj-70yzAFZGe4axYmdhAaYTagGUg/h.jpg",
-          "headers": {
-            "Referer": "https://animefire.one/",
-            "Origin": "https://animefire.one"
-          },
           "quality": "1080p",
           "qualities": [
             "480p",
@@ -1919,17 +1221,12 @@
           ],
           "audio": "dublado",
           "audio_type": "dublado",
-          "source": "animefire",
           "verified_at": "2026-11-29T20:31:22.692Z"
         },
         {
           "label": "Player 2",
           "type": "hls",
           "url": "https://akumast.net/i/KAiGrh11IxCOV4vYeJ8pWZt0EjpR6fWXsegsd-vPMNox_9_DvZbReFtlxG8iVs_tPrASTcb4Ph2ooPOzcxGwH39uLZYF4OuWmsw-B2JAND8Lj3heP6RELVqi6zCz3Bbgho_lN_1lRwCDaOwymNf-WvLjcpUrm1eVZOMa_d9QRK4zYn3aAbfBE8OhqKICo6U3Uy2IoXAqchlp6N0zmlRXNoxM/h.jpg",
-          "headers": {
-            "Referer": "https://animefire.one/",
-            "Origin": "https://animefire.one"
-          },
           "quality": "720p",
           "qualities": [
             "480p",
@@ -1937,20 +1234,7 @@
           ],
           "audio": "legendado",
           "audio_type": "legendado",
-          "source": "animefire",
           "verified_at": "2026-11-29T20:31:25.651Z"
-        }
-      ],
-      "sources": [
-        {
-          "provider": "animefire",
-          "source_id": "pYJvjNAkP8b",
-          "source_item": "2zNM8MElbeP",
-          "url": "https://animefire.one/episode/pYJvjNAkP8b",
-          "audio": "Dublado & Legendado",
-          "title": "O Evangelho da Garota",
-          "thumbnail": "https://image.tmdb.org/t/p/original/slQBGcnAMBHOpAtdT8YbRea8MRj.jpg",
-          "source_page": "https://animefire.one/episode/pYJvjNAkP8b"
         }
       ],
       "state": "resolved",
@@ -1964,17 +1248,12 @@
       "title": "Amigo",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/4QBbtr4MHPq8L3qpd0PBjw9YpcO.jpg",
-      "url": "https://animefire.one/episode/C1128JzoCgT",
       "audio": "Dublado & Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/Cx1nKJTH72auliJIuYStVo2PK4UvUcODPseIsUhipxBF98-aJqNHC8lb_iMtdwBPrp0U0I6M2QGuDimDZJRO1ovJMg4Ooz7exBRGsQFg-cwLHP16zP7kj_3ciS722OqyciDkaLOfwCfrCm-UmhPDW991ttGkNUNq4Zlm7-1Eu8pCVoMwXX0qgWYG4v6q7jR57ebbP-vYpYJN38u8ZnO7LsVD-b9Aui91iAOlfLRAr_6WtUTtrsKxHAx6sQhBn9Fwe7Mnu1axCpsz6L-nasdgP56UIVKiJkmpas8sf8AgwP_NCKyo6AE1obOCoNKBMgle9uwomJFiKbyMwH6LpwK3FnQ1BQ/h.jpg",
-          "headers": {
-            "Referer": "https://animefire.one/",
-            "Origin": "https://animefire.one"
-          },
           "quality": "1080p",
           "qualities": [
             "480p",
@@ -1983,17 +1262,12 @@
           ],
           "audio": "dublado",
           "audio_type": "dublado",
-          "source": "animefire",
           "verified_at": "2026-11-29T20:31:28.676Z"
         },
         {
           "label": "Player 2",
           "type": "hls",
           "url": "https://akumast.net/i/T39bbvuGDj0B_zpBiIimLBB9GdnPJFWJmAQUqSvgHizyAiISakdeVfYKh8_SbnOFZOTjjiOKJD6XUZVzURz1Tsm_vBKeKq-cZaRtfFVSTxqaMA0v1bxY4T3oB8hQook4mGuKX32krkqwbWMZ_65zfkPUGR977fu0-PW-wFubdsYPn-yOCAPhLDinWAMtpRtolgqA0uZE2HbtqaK-OI9ptsEi/h.jpg",
-          "headers": {
-            "Referer": "https://animefire.one/",
-            "Origin": "https://animefire.one"
-          },
           "quality": "720p",
           "qualities": [
             "480p",
@@ -2001,20 +1275,7 @@
           ],
           "audio": "legendado",
           "audio_type": "legendado",
-          "source": "animefire",
           "verified_at": "2026-11-29T20:31:29.685Z"
-        }
-      ],
-      "sources": [
-        {
-          "provider": "animefire",
-          "source_id": "C1128JzoCgT",
-          "source_item": "2zNM8MElbeP",
-          "url": "https://animefire.one/episode/C1128JzoCgT",
-          "audio": "Dublado & Legendado",
-          "title": "Amigo",
-          "thumbnail": "https://image.tmdb.org/t/p/original/4QBbtr4MHPq8L3qpd0PBjw9YpcO.jpg",
-          "source_page": "https://animefire.one/episode/C1128JzoCgT"
         }
       ],
       "state": "resolved",
@@ -2028,17 +1289,12 @@
       "title": "O Valor da Vida",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/vlQMUlQ5Rj4KuUgMtfPplhfPb0v.jpg",
-      "url": "https://animefire.one/episode/787WeAgOx2M",
       "audio": "Dublado & Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/MSYf1ee_YWrQLiz9bMv1XkIeOLEuybVTQiIu1na9u1AmRoScRKulAlDC0ttmII4zAbqtujb_Zq1f1LwJKq7s_jjiLPmOMi4j0t1Yidtk8QVhfB30JkL7yr63IVSNRFzqnawQ2XceLWg5gvjWA27mYqVcmdsz_HRFwAApX4ybup4sxSM3agpmxBmD_SLiBcFXRIfjrVI-vpoRwmDO9Dfz-IpN4gfNH4PmyV_1oqPWv-jYOxlFFYc_hLvKC1LrNnnz-cpMsYyV2e6SyHTmepJJmacOe-_xpBPjGU9DqIc--GsAIDVP-Iu8093r2Az18rKJSuiwsauwGLf5FcRkSEq0oj9-Vg/h.jpg",
-          "headers": {
-            "Referer": "https://animefire.one/",
-            "Origin": "https://animefire.one"
-          },
           "quality": "1080p",
           "qualities": [
             "480p",
@@ -2047,17 +1303,12 @@
           ],
           "audio": "dublado",
           "audio_type": "dublado",
-          "source": "animefire",
           "verified_at": "2026-11-29T20:31:36.629Z"
         },
         {
           "label": "Player 2",
           "type": "hls",
           "url": "https://akumast.net/i/JK9zO45WHU7ChvxMeK_DxkHtnrK3K-JbldGLBjrie5QIG1HTP24F_CrPpWmkZplMEWPEpjhlKQa3sLZoHYttnv82/h.jpg",
-          "headers": {
-            "Referer": "https://animefire.one/",
-            "Origin": "https://animefire.one"
-          },
           "quality": "720p",
           "qualities": [
             "360p",
@@ -2065,20 +1316,7 @@
           ],
           "audio": "legendado",
           "audio_type": "legendado",
-          "source": "animefire",
           "verified_at": "2026-11-29T20:31:37.696Z"
-        }
-      ],
-      "sources": [
-        {
-          "provider": "animefire",
-          "source_id": "787WeAgOx2M",
-          "source_item": "2zNM8MElbeP",
-          "url": "https://animefire.one/episode/787WeAgOx2M",
-          "audio": "Dublado & Legendado",
-          "title": "O Valor da Vida",
-          "thumbnail": "https://image.tmdb.org/t/p/original/vlQMUlQ5Rj4KuUgMtfPplhfPb0v.jpg",
-          "source_page": "https://animefire.one/episode/787WeAgOx2M"
         }
       ],
       "state": "resolved",
@@ -2092,17 +1330,12 @@
       "title": "Amo Amo Amo Amo Amo Amo Você",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/lVpbvwFmbENEBhjgWDTU1vW9KNa.jpg",
-      "url": "https://animefire.one/episode/JtII4kYH2tH",
       "audio": "Dublado & Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/a4ihmwH6TXDkDcZvMSd0ELdZzHygva9MK3VdcflS1eyCpPhRMflZCN6oZLJ3J0YAHNq3lSisUiMst1J06-XAzV45mfK2tRi6NbxqYXYMQX8msyCOOxmLK-_dXsgSddhkONuFiH0bEorEz6HxdfOZqoJ8DaM9ukv6fHwSdT6pqxIHfkxjfTUX9XuqHP1_wr5r8LD44Ue6KxIpzKBAhGtGtuhGlOfgM-YOBzPA-J-eit4ExeKwFdzypzZRUF-PPrT2VITkBkDnu_qGWjXs5SyIjunyCnu1GV6ssRxhQLdK6Qrp_OS9jwfyyYwD-iIRYCEbTTV3LEzGJZV5KQWMazrlwIQSzg/h.jpg",
-          "headers": {
-            "Referer": "https://animefire.one/",
-            "Origin": "https://animefire.one"
-          },
           "quality": "1080p",
           "qualities": [
             "480p",
@@ -2111,17 +1344,12 @@
           ],
           "audio": "dublado",
           "audio_type": "dublado",
-          "source": "animefire",
           "verified_at": "2026-11-29T20:31:36.066Z"
         },
         {
           "label": "Player 2",
           "type": "hls",
           "url": "https://akumast.net/i/SnjHdpaWBQxwie1s-xL9K0oCO_-spb7JGVcy_s-g3ScKPBE6W-AbNMCB8J5SJC15RaomX6dNE60vMMa4H1eyad5O/h.jpg",
-          "headers": {
-            "Referer": "https://animefire.one/",
-            "Origin": "https://animefire.one"
-          },
           "quality": "720p",
           "qualities": [
             "360p",
@@ -2129,20 +1357,7 @@
           ],
           "audio": "legendado",
           "audio_type": "legendado",
-          "source": "animefire",
           "verified_at": "2026-11-29T20:31:37.279Z"
-        }
-      ],
-      "sources": [
-        {
-          "provider": "animefire",
-          "source_id": "JtII4kYH2tH",
-          "source_item": "2zNM8MElbeP",
-          "url": "https://animefire.one/episode/JtII4kYH2tH",
-          "audio": "Dublado & Legendado",
-          "title": "Amo Amo Amo Amo Amo Amo Você",
-          "thumbnail": "https://image.tmdb.org/t/p/original/lVpbvwFmbENEBhjgWDTU1vW9KNa.jpg",
-          "source_page": "https://animefire.one/episode/JtII4kYH2tH"
         }
       ],
       "state": "resolved",
@@ -2156,17 +1371,12 @@
       "title": "Eu conheço o Inferno",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/rKWzV6mPh0bDx6UwNjxEXlmwvDH.jpg",
-      "url": "https://animefire.one/episode/J2OlJTwlARa",
       "audio": "Dublado & Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/F3wZOVS4ZuFUGS_6gl7Gy6OlLlmTfP0uPqbswc_CuGkp1FlfG5tDKSts89wHksRoo7UXmgKgtxDAmo8cd96Mgm079HUVOcQnWkjCtTnh5c36-0I9z2OfloqLvNVK5M-6nOqhiV-rFtgiNuOXXkQv4T4sC0H-7B_30bedfvw8ZMBhp43_CODIzvXxgiwidacMBiyDeJcZDqvaEOigRYXAx_i9YEFpjAe04k-0nIjnX8plOwfTCGCY3paKuDFDxPhN1ZMCANpwVBZcCSWIMZmxA8rU1HG-VItFITVjvvghA7cLZToGp3KfIj98LrOlgMYpbkJTRcHwK20QFHGlBbpKn6uIVkxDgw/h.jpg",
-          "headers": {
-            "Referer": "https://animefire.one/",
-            "Origin": "https://animefire.one"
-          },
           "quality": "1080p",
           "qualities": [
             "480p",
@@ -2175,17 +1385,12 @@
           ],
           "audio": "dublado",
           "audio_type": "dublado",
-          "source": "animefire",
           "verified_at": "2026-11-29T20:31:48.104Z"
         },
         {
           "label": "Player 2",
           "type": "hls",
           "url": "https://akumast.net/i/2tPTiYeg_hPHozT8A5gzWSOtzKqGRJR1IDcqfiqCETQe7WhhmCL4tl10A5OWlp0G1eTE3AkmRQCjAK-Cl27WaH_8/h.jpg",
-          "headers": {
-            "Referer": "https://animefire.one/",
-            "Origin": "https://animefire.one"
-          },
           "quality": "720p",
           "qualities": [
             "360p",
@@ -2193,20 +1398,7 @@
           ],
           "audio": "legendado",
           "audio_type": "legendado",
-          "source": "animefire",
           "verified_at": "2026-11-29T20:31:50.255Z"
-        }
-      ],
-      "sources": [
-        {
-          "provider": "animefire",
-          "source_id": "J2OlJTwlARa",
-          "source_item": "2zNM8MElbeP",
-          "url": "https://animefire.one/episode/J2OlJTwlARa",
-          "audio": "Dublado & Legendado",
-          "title": "Eu conheço o Inferno",
-          "thumbnail": "https://image.tmdb.org/t/p/original/rKWzV6mPh0bDx6UwNjxEXlmwvDH.jpg",
-          "source_page": "https://animefire.one/episode/J2OlJTwlARa"
         }
       ],
       "state": "resolved",
@@ -2220,17 +1412,12 @@
       "title": "O sabor da morte",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/eM6P6RkOxUb3q60GPUQT5hIUzUK.jpg",
-      "url": "https://animefire.one/episode/8NL04SjFv3m",
       "audio": "Dublado & Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/kA27BfCkh3R_3N2JLqADzWWnRP8x8_8Zg8yX6ckN8YIOapwutg61h7bfuXQoQ5f56TJyY3aJLqwNf9FoVmVVdavtvDIPx-t4yAr5AaN6_T9DoFT8hCCUscxMKnWpnXaygKgCEoDAx-jK0CzuEhoyVxVBhll4Nhp8xMewzAOrm-m-RpyCjLqQ8XoI976XW21oI9QwWCI99ZskAEMkQ85K02_qldMe0PBcRuK3vBlyXg5a0t-UhdegIBtfOpyjiSWVkfNFwjSFBnoFAJQgnBX-CCgTKZMZ-8xjz7liHEy6pPDljh2EDiANJMVp_x7xwEaSJa1cPAFniBGDOaImrbnv62eJGMy9GA/h.jpg",
-          "headers": {
-            "Referer": "https://animefire.one/",
-            "Origin": "https://animefire.one"
-          },
           "quality": "1080p",
           "qualities": [
             "480p",
@@ -2239,17 +1426,12 @@
           ],
           "audio": "dublado",
           "audio_type": "dublado",
-          "source": "animefire",
           "verified_at": "2026-11-29T20:31:52.621Z"
         },
         {
           "label": "Player 2",
           "type": "hls",
           "url": "https://akumast.net/i/FtAofTB_ddXHGm1f0jd2N2J5YNU4N2pfeeQ7hr-MU5PjkHZlvr_xMEOLHXVNZp5l8Cd__PH4bUHmcZr-9Ao3BVrAa3kcjFT92qirHkL7WsoNQXpvX26LoqRRFWdxbmaz9HrrjP9fqEsr2-kxCR-fV9KTmop_7dux6vtSKIhH4avOEVgweV_xRqJnoqqGwARtLxlfHjGx11hlgOxeu1ToFH7SyOI/h.jpg",
-          "headers": {
-            "Referer": "https://animefire.one/",
-            "Origin": "https://animefire.one"
-          },
           "quality": "720p",
           "qualities": [
             "480p",
@@ -2257,20 +1439,7 @@
           ],
           "audio": "legendado",
           "audio_type": "legendado",
-          "source": "animefire",
           "verified_at": "2026-11-29T20:31:53.591Z"
-        }
-      ],
-      "sources": [
-        {
-          "provider": "animefire",
-          "source_id": "8NL04SjFv3m",
-          "source_item": "2zNM8MElbeP",
-          "url": "https://animefire.one/episode/8NL04SjFv3m",
-          "audio": "Dublado & Legendado",
-          "title": "O sabor da morte",
-          "thumbnail": "https://image.tmdb.org/t/p/original/eM6P6RkOxUb3q60GPUQT5hIUzUK.jpg",
-          "source_page": "https://animefire.one/episode/8NL04SjFv3m"
         }
       ],
       "state": "resolved",
@@ -2284,17 +1453,12 @@
       "title": "A Festa do Chá das Bruxas",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/5eb3TMXR4890dyvOP9mAYixvYK4.jpg",
-      "url": "https://animefire.one/episode/mgygyCDi2L7",
       "audio": "Dublado & Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/oV7LeMFfSU-ODAaT-aqCaJPcW1CIRRwZ-RqzeZ86qPZ-qLkpFQLrVRXMPQZqIL6xkPhvuFFqicGOMD7QL-jiWMtKKKeFJHetuLab4Tg2ifAje6goHECyomSgV_tdXEzLG_JKohIeKqw5Eag0hq2M0X50JXFCZ6owEEjdQQx23f9t00HQYobRBurTrR5K-NLAUs185GRsH4cZeg93WIxfETNScvoL5JJ6M_6zSt7XtxwuKN1Q0tST9pb3buj23DG9gFrRxwB0MMbpW_A-41C0D4SYn8QxMaqg9Hg5B9XzPMPqtolL5qhNzR0ExRuaoqdkRds_gjNHbib9ktIMz-BeU9Ctd1NCZg/h.jpg",
-          "headers": {
-            "Referer": "https://animefire.one/",
-            "Origin": "https://animefire.one"
-          },
           "quality": "1080p",
           "qualities": [
             "480p",
@@ -2303,17 +1467,12 @@
           ],
           "audio": "dublado",
           "audio_type": "dublado",
-          "source": "animefire",
           "verified_at": "2026-11-29T20:31:55.282Z"
         },
         {
           "label": "Player 2",
           "type": "hls",
           "url": "https://akumast.net/i/a2ue2xyD3UtR5VT79KDW6MBz6VdenDBgnEcJ5I5V5o2yX7svQ74MJo4SHvkd2XE5MMI-rTJeukZvWsPykseDOfinunQxm_UMT-bRLK2FtB2EpPWvznuV-RVm1CaZvvLbxy5ZhaLihJHggV_qwJd21Y9qdntDqnIBJmzbfqxupGlWIha65AUqHSqi3bwztnxiwj94bYPTeJ4S5gJYAGaL2kDftkM/h.jpg",
-          "headers": {
-            "Referer": "https://animefire.one/",
-            "Origin": "https://animefire.one"
-          },
           "quality": "720p",
           "qualities": [
             "480p",
@@ -2321,20 +1480,7 @@
           ],
           "audio": "legendado",
           "audio_type": "legendado",
-          "source": "animefire",
           "verified_at": "2026-11-29T20:31:56.987Z"
-        }
-      ],
-      "sources": [
-        {
-          "provider": "animefire",
-          "source_id": "mgygyCDi2L7",
-          "source_item": "2zNM8MElbeP",
-          "url": "https://animefire.one/episode/mgygyCDi2L7",
-          "audio": "Dublado & Legendado",
-          "title": "A Festa do Chá das Bruxas",
-          "thumbnail": "https://image.tmdb.org/t/p/original/5eb3TMXR4890dyvOP9mAYixvYK4.jpg",
-          "source_page": "https://animefire.one/episode/mgygyCDi2L7"
         }
       ],
       "state": "resolved",
@@ -2348,17 +1494,12 @@
       "title": "O som que me dá vontade de chorar",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/ySxi6gmNumkDHzgHUkL9BS3W6o6.jpg",
-      "url": "https://animefire.one/episode/6RLFpF0Lusi",
       "audio": "Dublado & Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/RD3IZHate8qzBP_VRpzr2RRhPB5oDdAJnxRFuJgOEVqzMfXO_hzShp4uMMZCT8SAjfIO7GTif8rBp-9DC3J16nW6LmeMlNqbY6vMcrc2jf0qpikWNkyUF1wTQltXrMsDAbydZfrS-hFRp4443hFDbDAUf3NisRfOLUGOSGudmx1xYzW54_zRwPMNK8SLqoToI5F8rzrgXHgoOcGoLyVB7PPCGGN-a56KwK7CP9Lsz2jvO3yztjXqRA-CTnFY38e07Np3GWeRaf6O73CqHDzCsGldSDeTyWLUOCNtz1fczef6MaHVxEmCy9FoizBI7tfVJFQltxQBSPvxFx4CIJW3YmjUekEx4g/h.jpg",
-          "headers": {
-            "Referer": "https://animefire.one/",
-            "Origin": "https://animefire.one"
-          },
           "quality": "1080p",
           "qualities": [
             "480p",
@@ -2367,17 +1508,12 @@
           ],
           "audio": "dublado",
           "audio_type": "dublado",
-          "source": "animefire",
           "verified_at": "2026-11-29T20:31:59.382Z"
         },
         {
           "label": "Player 2",
           "type": "hls",
           "url": "https://akumast.net/i/dOBJcYwSyhtqMQAxvUQ4aPEHyOACchfs94Mym2B2uaLcDeNEVdHXSwYbjFzdUr25jkEZO5ODdNwPofLDOgZWFft-/h.jpg",
-          "headers": {
-            "Referer": "https://animefire.one/",
-            "Origin": "https://animefire.one"
-          },
           "quality": "720p",
           "qualities": [
             "360p",
@@ -2385,20 +1521,7 @@
           ],
           "audio": "legendado",
           "audio_type": "legendado",
-          "source": "animefire",
           "verified_at": "2026-11-29T20:32:00.980Z"
-        }
-      ],
-      "sources": [
-        {
-          "provider": "animefire",
-          "source_id": "6RLFpF0Lusi",
-          "source_item": "2zNM8MElbeP",
-          "url": "https://animefire.one/episode/6RLFpF0Lusi",
-          "audio": "Dublado & Legendado",
-          "title": "O som que me dá vontade de chorar",
-          "thumbnail": "https://image.tmdb.org/t/p/original/ySxi6gmNumkDHzgHUkL9BS3W6o6.jpg",
-          "source_page": "https://animefire.one/episode/6RLFpF0Lusi"
         }
       ],
       "state": "resolved",
@@ -2412,17 +1535,12 @@
       "title": "Aposta Direta",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/ieqkxifPvz7fT4zzK9MYyloWoVw.jpg",
-      "url": "https://animefire.one/episode/N_Pj20mmeHX",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/Mq3g9Tu7Ru_UUoXI0IPonqhJ5hS6JQ_froR-2mngRtu3OtSTaoUCYoFftczoR4kzVsf14MKr5b9t3TLj7R9bQK60/h.jpg",
-          "headers": {
-            "Referer": "https://animefire.one/",
-            "Origin": "https://animefire.one"
-          },
           "quality": "720p",
           "qualities": [
             "360p",
@@ -2430,20 +1548,7 @@
           ],
           "audio": "legendado",
           "audio_type": "legendado",
-          "source": "animefire",
           "verified_at": "2026-11-29T20:32:03.340Z"
-        }
-      ],
-      "sources": [
-        {
-          "provider": "animefire",
-          "source_id": "N_Pj20mmeHX",
-          "source_item": "2zNM8MElbeP",
-          "url": "https://animefire.one/episode/N_Pj20mmeHX",
-          "audio": "Legendado",
-          "title": "Aposta Direta",
-          "thumbnail": "https://image.tmdb.org/t/p/original/ieqkxifPvz7fT4zzK9MYyloWoVw.jpg",
-          "source_page": "https://animefire.one/episode/N_Pj20mmeHX"
         }
       ],
       "state": "resolved",
@@ -2457,17 +1562,12 @@
       "title": "Otto Suwen/Razão para Acreditar",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/rmKd9JKjAN8wnTMksHZ7Jr4q9wI.jpg",
-      "url": "https://animefire.one/episode/AmaUUsBIHUX",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/F5OPHZpWnO-3jMg5pjQXab7BWR3fFZvw1hNvECttcUx_K6gNQPN2SLU1C8Dlgc3ebV01KyRkTUyp1Csvp3VNXAEK/h.jpg",
-          "headers": {
-            "Referer": "https://animefire.one/",
-            "Origin": "https://animefire.one"
-          },
           "quality": "720p",
           "qualities": [
             "360p",
@@ -2475,20 +1575,7 @@
           ],
           "audio": "legendado",
           "audio_type": "legendado",
-          "source": "animefire",
           "verified_at": "2026-11-29T20:32:05.414Z"
-        }
-      ],
-      "sources": [
-        {
-          "provider": "animefire",
-          "source_id": "AmaUUsBIHUX",
-          "source_item": "2zNM8MElbeP",
-          "url": "https://animefire.one/episode/AmaUUsBIHUX",
-          "audio": "Legendado",
-          "title": "Otto Suwen/Razão para Acreditar",
-          "thumbnail": "https://image.tmdb.org/t/p/original/rmKd9JKjAN8wnTMksHZ7Jr4q9wI.jpg",
-          "source_page": "https://animefire.one/episode/AmaUUsBIHUX"
         }
       ],
       "state": "resolved",
@@ -2502,17 +1589,12 @@
       "title": "Não Dá Pra Levantar uma Pedra Quayne Sozinho",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/A4qc87L99wftz4yfeJPr5S4Hs7r.jpg",
-      "url": "https://animefire.one/episode/GzClOdiA6O9",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/A2KebArXnJjPG6-vd7uaY6n1K9dslIW9NpcqcGnxe7iLoBvc6fEMUK8TuxY9J7k6SqrGtJcNI7gDCKW9mgVlm2aj/h.jpg",
-          "headers": {
-            "Referer": "https://animefire.one/",
-            "Origin": "https://animefire.one"
-          },
           "quality": "720p",
           "qualities": [
             "360p",
@@ -2520,20 +1602,7 @@
           ],
           "audio": "legendado",
           "audio_type": "legendado",
-          "source": "animefire",
           "verified_at": "2026-11-29T20:32:13.089Z"
-        }
-      ],
-      "sources": [
-        {
-          "provider": "animefire",
-          "source_id": "GzClOdiA6O9",
-          "source_item": "2zNM8MElbeP",
-          "url": "https://animefire.one/episode/GzClOdiA6O9",
-          "audio": "Legendado",
-          "title": "Não Dá Pra Levantar uma Pedra Quayne Sozinho",
-          "thumbnail": "https://image.tmdb.org/t/p/original/A4qc87L99wftz4yfeJPr5S4Hs7r.jpg",
-          "source_page": "https://animefire.one/episode/GzClOdiA6O9"
         }
       ],
       "state": "resolved",
@@ -2547,17 +1616,12 @@
       "title": "Jornada pelas Memórias",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/mJXVPwm5eOm7LveQGcylnq7htY7.jpg",
-      "url": "https://animefire.one/episode/Ytm83qK5nyU",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/aeLbx7cTWtcQN3eloyrjoktBzt7roFIzun48yq1PQMXWdohWvlGkI1vKYXLnFCbkNWpgkR5zotxQRAnxP9bNSpjv/h.jpg",
-          "headers": {
-            "Referer": "https://animefire.one/",
-            "Origin": "https://animefire.one"
-          },
           "quality": "720p",
           "qualities": [
             "360p",
@@ -2565,20 +1629,7 @@
           ],
           "audio": "legendado",
           "audio_type": "legendado",
-          "source": "animefire",
           "verified_at": "2026-11-29T20:32:15.754Z"
-        }
-      ],
-      "sources": [
-        {
-          "provider": "animefire",
-          "source_id": "Ytm83qK5nyU",
-          "source_item": "2zNM8MElbeP",
-          "url": "https://animefire.one/episode/Ytm83qK5nyU",
-          "audio": "Legendado",
-          "title": "Jornada pelas Memórias",
-          "thumbnail": "https://image.tmdb.org/t/p/original/mJXVPwm5eOm7LveQGcylnq7htY7.jpg",
-          "source_page": "https://animefire.one/episode/Ytm83qK5nyU"
         }
       ],
       "state": "resolved",
@@ -2592,17 +1643,12 @@
       "title": "O Dia em que Betelgeuse Riu",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/awrCsT11Uk54rqj2WXYpDRzwcwl.jpg",
-      "url": "https://animefire.one/episode/IJ_d777Vjt-",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/Y01xl6IhwadnlUixyx5wtUUAKe07fpbmjALp0lbtAXxqr_KGOX7hNpmw-RSDlJ3GLqjm7Mhe9nDxafXTrPziiwcU/h.jpg",
-          "headers": {
-            "Referer": "https://animefire.one/",
-            "Origin": "https://animefire.one"
-          },
           "quality": "720p",
           "qualities": [
             "360p",
@@ -2610,20 +1656,7 @@
           ],
           "audio": "legendado",
           "audio_type": "legendado",
-          "source": "animefire",
           "verified_at": "2026-11-29T20:32:19.752Z"
-        }
-      ],
-      "sources": [
-        {
-          "provider": "animefire",
-          "source_id": "IJ_d777Vjt-",
-          "source_item": "2zNM8MElbeP",
-          "url": "https://animefire.one/episode/IJ_d777Vjt-",
-          "audio": "Legendado",
-          "title": "O Dia em que Betelgeuse Riu",
-          "thumbnail": "https://image.tmdb.org/t/p/original/awrCsT11Uk54rqj2WXYpDRzwcwl.jpg",
-          "source_page": "https://animefire.one/episode/IJ_d777Vjt-"
         }
       ],
       "state": "resolved",
@@ -2637,17 +1670,12 @@
       "title": "O Gelo Perene Da Floresta Elior",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/orF0naCWcbyfAYscdX0nNPFUDdt.jpg",
-      "url": "https://animefire.one/episode/xdOb7fKWdV9",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/o85psIGijAWzrTWqbQoHIJ6_YDQfBRzPUV3C_NbQ2ZPWbVu1Bu7eA1x-REMrWcpNi0wHXOGKkwYTZEx6EerHDhe-/h.jpg",
-          "headers": {
-            "Referer": "https://animefire.one/",
-            "Origin": "https://animefire.one"
-          },
           "quality": "720p",
           "qualities": [
             "360p",
@@ -2655,20 +1683,7 @@
           ],
           "audio": "legendado",
           "audio_type": "legendado",
-          "source": "animefire",
           "verified_at": "2026-11-29T20:32:23.143Z"
-        }
-      ],
-      "sources": [
-        {
-          "provider": "animefire",
-          "source_id": "xdOb7fKWdV9",
-          "source_item": "2zNM8MElbeP",
-          "url": "https://animefire.one/episode/xdOb7fKWdV9",
-          "audio": "Legendado",
-          "title": "O Gelo Perene Da Floresta Elior",
-          "thumbnail": "https://image.tmdb.org/t/p/original/orF0naCWcbyfAYscdX0nNPFUDdt.jpg",
-          "source_page": "https://animefire.one/episode/xdOb7fKWdV9"
         }
       ],
       "state": "resolved",
@@ -2682,17 +1697,12 @@
       "title": "O Começo Do Santuário E O Começo Do Colapso",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/lydrQyG86OYm3Flh8CCHZvAFoFi.jpg",
-      "url": "https://animefire.one/episode/_OolynIN730",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/38oUCk3O5ZHeBhe72S3TuNsIcG3ErwqmcF8vSsZUvftVBbeLnMcxIJHsb3PFl3-GugeGSmep2ir8RPAFOLfeDzzc/h.jpg",
-          "headers": {
-            "Referer": "https://animefire.one/",
-            "Origin": "https://animefire.one"
-          },
           "quality": "720p",
           "qualities": [
             "360p",
@@ -2700,20 +1710,7 @@
           ],
           "audio": "legendado",
           "audio_type": "legendado",
-          "source": "animefire",
           "verified_at": "2026-11-29T20:32:23.453Z"
-        }
-      ],
-      "sources": [
-        {
-          "provider": "animefire",
-          "source_id": "_OolynIN730",
-          "source_item": "2zNM8MElbeP",
-          "url": "https://animefire.one/episode/_OolynIN730",
-          "audio": "Legendado",
-          "title": "O Começo Do Santuário E O Começo Do Colapso",
-          "thumbnail": "https://image.tmdb.org/t/p/original/lydrQyG86OYm3Flh8CCHZvAFoFi.jpg",
-          "source_page": "https://animefire.one/episode/_OolynIN730"
         }
       ],
       "state": "resolved",
@@ -2727,17 +1724,12 @@
       "title": "A Reunião Dos Rugidos",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/cboSoG4x6Mimu93UDPzvW39sMtY.jpg",
-      "url": "https://animefire.one/episode/Fx0xxzHeZG_",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/foG-serftllct2I62Lufbcr7TV22urzWDQVI-JPqeh0LYQa1efog6Qu_uMhT8VqdaDK77D77USPGdJ-SzZwJNRSO/h.jpg",
-          "headers": {
-            "Referer": "https://animefire.one/",
-            "Origin": "https://animefire.one"
-          },
           "quality": "720p",
           "qualities": [
             "360p",
@@ -2745,20 +1737,7 @@
           ],
           "audio": "legendado",
           "audio_type": "legendado",
-          "source": "animefire",
           "verified_at": "2026-11-29T20:32:25.574Z"
-        }
-      ],
-      "sources": [
-        {
-          "provider": "animefire",
-          "source_id": "Fx0xxzHeZG_",
-          "source_item": "2zNM8MElbeP",
-          "url": "https://animefire.one/episode/Fx0xxzHeZG_",
-          "audio": "Legendado",
-          "title": "A Reunião Dos Rugidos",
-          "thumbnail": "https://image.tmdb.org/t/p/original/cboSoG4x6Mimu93UDPzvW39sMtY.jpg",
-          "source_page": "https://animefire.one/episode/Fx0xxzHeZG_"
         }
       ],
       "state": "resolved",
@@ -2772,21 +1751,8 @@
       "title": "A Felicidade Refletida Na Superfície Da Água",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/tqggLcfQMu2tdTXATUl01jH1eGP.jpg",
-      "url": "https://animefire.one/episode/EZQwR1O_DM2",
       "audio": "Legendado",
       "players": [],
-      "sources": [
-        {
-          "provider": "animefire",
-          "source_id": "EZQwR1O_DM2",
-          "source_item": "2zNM8MElbeP",
-          "url": "https://animefire.one/episode/EZQwR1O_DM2",
-          "audio": "Legendado",
-          "title": "A Felicidade Refletida Na Superfície Da Água",
-          "thumbnail": "https://image.tmdb.org/t/p/original/tqggLcfQMu2tdTXATUl01jH1eGP.jpg",
-          "source_page": "https://animefire.one/episode/EZQwR1O_DM2"
-        }
-      ],
       "state": "unavailable",
       "player_state": "unavailable",
       "players_valid": 0
@@ -2798,17 +1764,12 @@
       "title": "Ame Até Meu Sangue e Entranhas",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/eLqGkjfvEVsXzbhxinaTs8XC0rP.jpg",
-      "url": "https://animefire.one/episode/7uKGWMELqls",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/na0SKXaFUmTqBcJRV7TdK-Podgb_Wq_JtCS1NeWHL9Wun-0qD4MpCw0PxHhPrp-yUZKy4HXtvPmcnX41sTiSCCLb/h.jpg",
-          "headers": {
-            "Referer": "https://animefire.one/",
-            "Origin": "https://animefire.one"
-          },
           "quality": "720p",
           "qualities": [
             "360p",
@@ -2816,20 +1777,7 @@
           ],
           "audio": "legendado",
           "audio_type": "legendado",
-          "source": "animefire",
           "verified_at": "2026-11-29T20:32:34.177Z"
-        }
-      ],
-      "sources": [
-        {
-          "provider": "animefire",
-          "source_id": "7uKGWMELqls",
-          "source_item": "2zNM8MElbeP",
-          "url": "https://animefire.one/episode/7uKGWMELqls",
-          "audio": "Legendado",
-          "title": "Ame Até Meu Sangue e Entranhas",
-          "thumbnail": "https://image.tmdb.org/t/p/original/eLqGkjfvEVsXzbhxinaTs8XC0rP.jpg",
-          "source_page": "https://animefire.one/episode/7uKGWMELqls"
         }
       ],
       "state": "resolved",
@@ -2843,17 +1791,12 @@
       "title": "Me Escolha",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/gEaBLYZYl2CHYRyT78GF6hdO84C.jpg",
-      "url": "https://animefire.one/episode/keCF-XgZcZD",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/DTltaIVSmoSsE5x3uRzHiw0w4M2mcKdeRfHtYZxl1wT2r2Dtnla46l4U8-bJZKsh7Iv10n3PYNchGdL3aR9wpdww22NJQrROgfUHhS2VmNo8Jwbfi7Ityb-uU86NkFmQf54WzjneVrcvxTInC22r86tlIVMK44L5NkkS_lPIb2JaASyPkrfCQ_3JZtQJ3vWTpL0d0wIGvVdphDBiUkU5lfXPhtNNPSqtxqm3cg1yB4Mnmg/h.jpg",
-          "headers": {
-            "Referer": "https://animefire.one/",
-            "Origin": "https://animefire.one"
-          },
           "quality": "720p",
           "qualities": [
             "480p",
@@ -2861,20 +1804,7 @@
           ],
           "audio": "legendado",
           "audio_type": "legendado",
-          "source": "animefire",
           "verified_at": "2026-11-29T20:32:39.272Z"
-        }
-      ],
-      "sources": [
-        {
-          "provider": "animefire",
-          "source_id": "keCF-XgZcZD",
-          "source_item": "2zNM8MElbeP",
-          "url": "https://animefire.one/episode/keCF-XgZcZD",
-          "audio": "Legendado",
-          "title": "Me Escolha",
-          "thumbnail": "https://image.tmdb.org/t/p/original/gEaBLYZYl2CHYRyT78GF6hdO84C.jpg",
-          "source_page": "https://animefire.one/episode/keCF-XgZcZD"
         }
       ],
       "state": "resolved",
@@ -2888,17 +1818,12 @@
       "title": "Um Passo Imprudente Sob a Lua",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/qVefGvdd7apaf9chk17eirjFOU0.jpg",
-      "url": "https://animefire.one/episode/W0Zf0xBv9H3",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/A_I14zkafAG58pbK4AewMcAU3wtYHyM6kp37DgFfHjzdkSJgeXmdaoq2PBYAWhT53ZLQh2pH0ORQ8eAxuIFdrUad6NOAtPTSarVtmm5abNfemefiAGfd8dssDdpAaLw0rbIu2pHLU2muhPEekpxqviaQxdswhFYu6hx2JxSwJPEnZN4vsznSS0am7zqvZpF8RrrGYCP9cPWiF_dDTJAxoAgxQfQJOeUwwRL6F99f-0GTiQ/h.jpg",
-          "headers": {
-            "Referer": "https://animefire.one/",
-            "Origin": "https://animefire.one"
-          },
           "quality": "720p",
           "qualities": [
             "480p",
@@ -2906,20 +1831,7 @@
           ],
           "audio": "legendado",
           "audio_type": "legendado",
-          "source": "animefire",
           "verified_at": "2026-11-29T20:32:40.538Z"
-        }
-      ],
-      "sources": [
-        {
-          "provider": "animefire",
-          "source_id": "W0Zf0xBv9H3",
-          "source_item": "2zNM8MElbeP",
-          "url": "https://animefire.one/episode/W0Zf0xBv9H3",
-          "audio": "Legendado",
-          "title": "Um Passo Imprudente Sob a Lua",
-          "thumbnail": "https://image.tmdb.org/t/p/original/qVefGvdd7apaf9chk17eirjFOU0.jpg",
-          "source_page": "https://animefire.one/episode/W0Zf0xBv9H3"
         }
       ],
       "state": "resolved",
@@ -2933,17 +1845,12 @@
       "title": "Malícia Teatral",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/97JOUVouYlwlS0LuC46s41klYlf.jpg",
-      "url": "https://animefire.one/episode/zUvtaO4FkCO",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/oYjPSbxwHUnbKaL1Q5HbGFMoJFERbq2yxgPn0fOqX0U-XL9EoQc60SX_LvHzRArCjwghvrwFHVZH7B0wgitfTzGXPBLm2fjVCsd7rs7D_r0GHluzJU-ErIYuQVunV7KtkuAM84btzZKtqf5iYJ6aDLtJwEvaTacLci5eEILiDKwGihQG92UgWHCaDyP3uwki8_JrWPGcsGblD_T-JjQVzG18/h.jpg",
-          "headers": {
-            "Referer": "https://animefire.one/",
-            "Origin": "https://animefire.one"
-          },
           "quality": "720p",
           "qualities": [
             "480p",
@@ -2951,20 +1858,7 @@
           ],
           "audio": "legendado",
           "audio_type": "legendado",
-          "source": "animefire",
           "verified_at": "2026-11-29T20:32:47.940Z"
-        }
-      ],
-      "sources": [
-        {
-          "provider": "animefire",
-          "source_id": "zUvtaO4FkCO",
-          "source_item": "2zNM8MElbeP",
-          "url": "https://animefire.one/episode/zUvtaO4FkCO",
-          "audio": "Legendado",
-          "title": "Malícia Teatral",
-          "thumbnail": "https://image.tmdb.org/t/p/original/97JOUVouYlwlS0LuC46s41klYlf.jpg",
-          "source_page": "https://animefire.one/episode/zUvtaO4FkCO"
         }
       ],
       "state": "resolved",
@@ -2978,17 +1872,12 @@
       "title": "Um Confronto de Fogo e Gelo",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/bGjCn49AxhCmXW3YBAcXMZuavi2.jpg",
-      "url": "https://animefire.one/episode/ozeIOWnr5UK",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/z7YrhSx1KysHKe4oipXiMxjfT0kVOT3t5Gx1NGegpWMNthSf2vnB86dTTwf3agyCzLBScnvnXlDrWhKdkA-UkqFu5cqj78teayCI3OaUYEhMlu023I7SWKKA4i4VDXED_OQDLhbZilN96Wy_w8BBgGpLfCl7Fa7aknMsd7tqHYTYxzSt_u_GqpMCzpD-9SlWSXo5XXbWqp7zzNCASIROTgcr/h.jpg",
-          "headers": {
-            "Referer": "https://animefire.one/",
-            "Origin": "https://animefire.one"
-          },
           "quality": "720p",
           "qualities": [
             "480p",
@@ -2996,20 +1885,7 @@
           ],
           "audio": "legendado",
           "audio_type": "legendado",
-          "source": "animefire",
           "verified_at": "2026-11-29T20:32:50.533Z"
-        }
-      ],
-      "sources": [
-        {
-          "provider": "animefire",
-          "source_id": "ozeIOWnr5UK",
-          "source_item": "2zNM8MElbeP",
-          "url": "https://animefire.one/episode/ozeIOWnr5UK",
-          "audio": "Legendado",
-          "title": "Um Confronto de Fogo e Gelo",
-          "thumbnail": "https://image.tmdb.org/t/p/original/bGjCn49AxhCmXW3YBAcXMZuavi2.jpg",
-          "source_page": "https://animefire.one/episode/ozeIOWnr5UK"
         }
       ],
       "state": "resolved",
@@ -3023,17 +1899,12 @@
       "title": "Tigre Deslumbrante",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/9gKbOknNvekhqx4HCDmijhtWZVK.jpg",
-      "url": "https://animefire.one/episode/D7l7XNjU5fO",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/KkxNHjjQTYbUccpBltYyJKYzcxK3GMcbmTKu0425BOc7jGLm0GRZYvX5m4-hVEmxIWnum8r90xaCz2BigDmKCyzkBph-DWWnF89oxLkMlznbn-4EZPMN75PmN01ioOjKKLEMrBuO5KM9B-sbw5oz189UXcVz1p7pofiVaF5T9LnpeuoFrP4gjzBRTPUF0w2WiY-dGsoi-vSWrvHIMRPugWhP/h.jpg",
-          "headers": {
-            "Referer": "https://animefire.one/",
-            "Origin": "https://animefire.one"
-          },
           "quality": "720p",
           "qualities": [
             "480p",
@@ -3041,20 +1912,7 @@
           ],
           "audio": "legendado",
           "audio_type": "legendado",
-          "source": "animefire",
           "verified_at": "2026-11-29T20:32:55.938Z"
-        }
-      ],
-      "sources": [
-        {
-          "provider": "animefire",
-          "source_id": "D7l7XNjU5fO",
-          "source_item": "2zNM8MElbeP",
-          "url": "https://animefire.one/episode/D7l7XNjU5fO",
-          "audio": "Legendado",
-          "title": "Tigre Deslumbrante",
-          "thumbnail": "https://image.tmdb.org/t/p/original/9gKbOknNvekhqx4HCDmijhtWZVK.jpg",
-          "source_page": "https://animefire.one/episode/D7l7XNjU5fO"
         }
       ],
       "state": "resolved",
@@ -3068,17 +1926,12 @@
       "title": "Operação Retomando o Gabinete do Governo",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/tBzLMO20vKHKdjymZDz9vqm0f0u.jpg",
-      "url": "https://animefire.one/episode/OhrE8_-wtuD",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/IbvwpzY-hYRx_IvfZD9DXaG-uyo2RVsBrHgwSz8lD_8EBExjNO1F0D8IDquYy92hFLvHbztgkkwbsNPdwErWUym-gMqg2aCGZJgaAFi2pw0BFlStF99c-S7w9VgFmqA1GZMDyqcPg4CZoRZmNIvPU0lSZDNO0N_30l68YymGPhSio0UcfQWUNZmECQ8g0P17hWYm8NQRjt4hOQrEwKF6WyAF/h.jpg",
-          "headers": {
-            "Referer": "https://animefire.one/",
-            "Origin": "https://animefire.one"
-          },
           "quality": "720p",
           "qualities": [
             "480p",
@@ -3086,20 +1939,7 @@
           ],
           "audio": "legendado",
           "audio_type": "legendado",
-          "source": "animefire",
           "verified_at": "2026-11-29T20:33:07.422Z"
-        }
-      ],
-      "sources": [
-        {
-          "provider": "animefire",
-          "source_id": "OhrE8_-wtuD",
-          "source_item": "2zNM8MElbeP",
-          "url": "https://animefire.one/episode/OhrE8_-wtuD",
-          "audio": "Legendado",
-          "title": "Operação Retomando o Gabinete do Governo",
-          "thumbnail": "https://image.tmdb.org/t/p/original/tBzLMO20vKHKdjymZDz9vqm0f0u.jpg",
-          "source_page": "https://animefire.one/episode/OhrE8_-wtuD"
         }
       ],
       "state": "resolved",
@@ -3113,17 +1953,12 @@
       "title": "Torrente Turva",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/6MGvrGcPlJGwuaDp1jlaRCc70o3.jpg",
-      "url": "https://animefire.one/episode/FBbxVqe55Z6",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/70gqbFrZyi2xkfKLdYQ-g3tDHsw6-gMeXAnQ9nGpUHOv9M0nLVdvOsQkOql2mADfmGg-87CYAw5z-IS2IVQdO6vlcKHld7BDSpoVmof9_6qVBfsSFCwEcw7deCRfUaoGbMiAWmoQtFF006pRMGGduzegqc4x8jmHsjyMDekx9Mrc95I0Ikpn8x28MSemrvrc7ly3CM_FsDqDf42xbkkdMqpw/h.jpg",
-          "headers": {
-            "Referer": "https://animefire.one/",
-            "Origin": "https://animefire.one"
-          },
           "quality": "720p",
           "qualities": [
             "480p",
@@ -3131,20 +1966,7 @@
           ],
           "audio": "legendado",
           "audio_type": "legendado",
-          "source": "animefire",
           "verified_at": "2026-11-29T20:33:00.736Z"
-        }
-      ],
-      "sources": [
-        {
-          "provider": "animefire",
-          "source_id": "FBbxVqe55Z6",
-          "source_item": "2zNM8MElbeP",
-          "url": "https://animefire.one/episode/FBbxVqe55Z6",
-          "audio": "Legendado",
-          "title": "Torrente Turva",
-          "thumbnail": "https://image.tmdb.org/t/p/original/6MGvrGcPlJGwuaDp1jlaRCc70o3.jpg",
-          "source_page": "https://animefire.one/episode/FBbxVqe55Z6"
         }
       ],
       "state": "resolved",
@@ -3158,17 +1980,12 @@
       "title": "As Exigências do Cavaleiro",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/cP3VxXQx6yjdMWP8FPFPoHj2ToI.jpg",
-      "url": "https://animefire.one/episode/yFmB4a6PDb6",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/h1IgTJiD4_cxTBb-95IxpMbttJYTZZp7kEOhblo3g9WwWtAYwApcyXE22A36ty8h33jDA0HAcCONWaUySIZDPsYrOSPdyzSQcWjGiYNAwGr83a9luPoOeeqPr4-FwApQOmUnL9bzvR7vil75mURxVkNh5RDK9ImHGjenf6cGkLMmPDvoVCIYq-OHNnJeEnPdbnUgewv-YxfEnFXy6JxMiCLz/h.jpg",
-          "headers": {
-            "Referer": "https://animefire.one/",
-            "Origin": "https://animefire.one"
-          },
           "quality": "720p",
           "qualities": [
             "480p",
@@ -3176,20 +1993,7 @@
           ],
           "audio": "legendado",
           "audio_type": "legendado",
-          "source": "animefire",
           "verified_at": "2026-11-29T20:33:08.680Z"
-        }
-      ],
-      "sources": [
-        {
-          "provider": "animefire",
-          "source_id": "yFmB4a6PDb6",
-          "source_item": "2zNM8MElbeP",
-          "url": "https://animefire.one/episode/yFmB4a6PDb6",
-          "audio": "Legendado",
-          "title": "As Exigências do Cavaleiro",
-          "thumbnail": "https://image.tmdb.org/t/p/original/cP3VxXQx6yjdMWP8FPFPoHj2ToI.jpg",
-          "source_page": "https://animefire.one/episode/yFmB4a6PDb6"
         }
       ],
       "state": "resolved",
@@ -3203,17 +2007,12 @@
       "title": "O Mais Novo dos Heróis e o Mais Antigo dos Heróis",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/4J98QEMJ0iQHoJCchrWXFdvtCTM.jpg",
-      "url": "https://animefire.one/episode/GzTWa88wI5V",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/whoPkcxZ0yc8mkE0Q1DjxDcZwNL_cbIqhOGe7jbWmmoCedTFz95M2-tkuYq_NX3fAuLU1y56ePIbwytcsVU5nomHlY73nAc6SljeDanOE6fUiUrhZudGyk5WyF5jmk6vALR6V6j5KjQltbG9Ov71Skv4A-Tk24j3HrI3NZ74Ldsu3aZpOaaKYGyoPcE15y8B9zNbKO9o1JPx_jcYO5Nu_-7J/h.jpg",
-          "headers": {
-            "Referer": "https://animefire.one/",
-            "Origin": "https://animefire.one"
-          },
           "quality": "720p",
           "qualities": [
             "480p",
@@ -3221,20 +2020,7 @@
           ],
           "audio": "legendado",
           "audio_type": "legendado",
-          "source": "animefire",
           "verified_at": "2026-11-29T20:33:10.797Z"
-        }
-      ],
-      "sources": [
-        {
-          "provider": "animefire",
-          "source_id": "GzTWa88wI5V",
-          "source_item": "2zNM8MElbeP",
-          "url": "https://animefire.one/episode/GzTWa88wI5V",
-          "audio": "Legendado",
-          "title": "O Mais Novo dos Heróis e o Mais Antigo dos Heróis",
-          "thumbnail": "https://image.tmdb.org/t/p/original/4J98QEMJ0iQHoJCchrWXFdvtCTM.jpg",
-          "source_page": "https://animefire.one/episode/GzTWa88wI5V"
         }
       ],
       "state": "resolved",
@@ -3248,17 +2034,12 @@
       "title": "Aquele que eu amarei algum dia",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/gP8AMtc8PWY2puuDGqTWCS2CPy8.jpg",
-      "url": "https://animefire.one/episode/2Rmrg2S7NuF",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/4Is4QLK2O8Vh5LALsfcC6CKndvNs1ARy-BdysYjCIaXkiaU9RHIj5z0-56FO4GPmbz0djebtoIWJ4NSWEYA_KQAemRR4VIC4mfQOkJreHAbJKLhcc7CyEIufJo290i47TV6hjMO12tQ6-5YAKgHd--cQFUSbSx_a4b9aGNdxI2JtNfxbxC2ofZb2lJdiimluQw-M-2NQe1fVBM3Kp-Tv8Mgd/h.jpg",
-          "headers": {
-            "Referer": "https://animefire.one/",
-            "Origin": "https://animefire.one"
-          },
           "quality": "720p",
           "qualities": [
             "480p",
@@ -3266,20 +2047,7 @@
           ],
           "audio": "legendado",
           "audio_type": "legendado",
-          "source": "animefire",
           "verified_at": "2026-11-29T20:33:12.791Z"
-        }
-      ],
-      "sources": [
-        {
-          "provider": "animefire",
-          "source_id": "2Rmrg2S7NuF",
-          "source_item": "2zNM8MElbeP",
-          "url": "https://animefire.one/episode/2Rmrg2S7NuF",
-          "audio": "Legendado",
-          "title": "Aquele que eu amarei algum dia",
-          "thumbnail": "https://image.tmdb.org/t/p/original/gP8AMtc8PWY2puuDGqTWCS2CPy8.jpg",
-          "source_page": "https://animefire.one/episode/2Rmrg2S7NuF"
         }
       ],
       "state": "resolved",
@@ -3293,17 +2061,12 @@
       "title": "Cidade em Luta Caótica",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/qLyUPEFYwwnTVrX1kTObvzHLTmP.jpg",
-      "url": "https://animefire.one/episode/7JM7QpvCoCd",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/RB15rQEqbS2opT-qPJ7bjVgOdq-BtM1VFUVK2zsqmMAES7pEoM7gpDiioELtUEWML7wo7WNBk5DQ11BrCxBRcSAiel7D0tXhjWwNzGY879S1cT6evKm9ct7WD_qnPu6n-9KdGnQZYYGxdKc7VzsO8QuRt8uZdH_iwT3S9gYbwyAvyMxcDTsv-efATcMnaYShnBg8lF5r7zkU5M0twoAaSJZz/h.jpg",
-          "headers": {
-            "Referer": "https://animefire.one/",
-            "Origin": "https://animefire.one"
-          },
           "quality": "720p",
           "qualities": [
             "480p",
@@ -3311,20 +2074,7 @@
           ],
           "audio": "legendado",
           "audio_type": "legendado",
-          "source": "animefire",
           "verified_at": "2026-11-29T20:33:18.481Z"
-        }
-      ],
-      "sources": [
-        {
-          "provider": "animefire",
-          "source_id": "7JM7QpvCoCd",
-          "source_item": "2zNM8MElbeP",
-          "url": "https://animefire.one/episode/7JM7QpvCoCd",
-          "audio": "Legendado",
-          "title": "Cidade em Luta Caótica",
-          "thumbnail": "https://image.tmdb.org/t/p/original/qLyUPEFYwwnTVrX1kTObvzHLTmP.jpg",
-          "source_page": "https://animefire.one/episode/7JM7QpvCoCd"
         }
       ],
       "state": "resolved",
@@ -3338,17 +2088,12 @@
       "title": "O Plano para Conquistar o Avareza",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/fsPUdtrt3GPae4lVbhf01tEykTM.jpg",
-      "url": "https://animefire.one/episode/zNXthHZYnJ6",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/WdLVeVcQo_fXsuEFK5IYo7oVw4g1ggykjtCezG7i13QZQq7ATA5gXRmfyrgYbM2B9jjt6X0FkNZ9B2TFyStjshcihH99VbdQNbaUOxzMmZqnQQ3nlUd6pKzx2fswh4pcErY5jwwfXujwy9-qRxJbi52ymJGgD9yxTyTX8qDGTM6Psf2vDmlX0EPt4dStPfS_dtzUKx6Dunc6TaiLVlxXPJ5sg5o/h.jpg",
-          "headers": {
-            "Referer": "https://animefire.one/",
-            "Origin": "https://animefire.one"
-          },
           "quality": "720p",
           "qualities": [
             "480p",
@@ -3356,20 +2101,7 @@
           ],
           "audio": "legendado",
           "audio_type": "legendado",
-          "source": "animefire",
           "verified_at": "2026-11-29T20:33:20.934Z"
-        }
-      ],
-      "sources": [
-        {
-          "provider": "animefire",
-          "source_id": "zNXthHZYnJ6",
-          "source_item": "2zNM8MElbeP",
-          "url": "https://animefire.one/episode/zNXthHZYnJ6",
-          "audio": "Legendado",
-          "title": "O Plano para Conquistar o Avareza",
-          "thumbnail": "https://image.tmdb.org/t/p/original/fsPUdtrt3GPae4lVbhf01tEykTM.jpg",
-          "source_page": "https://animefire.one/episode/zNXthHZYnJ6"
         }
       ],
       "state": "resolved",
@@ -3383,17 +2115,12 @@
       "title": "Liliana Masquerade",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/2AJZsIyPOgXQMFVUfvGOGEdH6oE.jpg",
-      "url": "https://animefire.one/episode/NnrEzuLkD2u",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/PzqGjZdh93HP0RKtOtl1z1cLgTTbEv3VaW8w4bPg78wohPZelbihXFBpKRs27BgzOJEh0606fTNByjtDT9rIhUUrCPSqA7Y1RcY7AAJIeIo9dWlIxSdvxWaKZj8uWhK6xBl7yZUYg3v_ljcQBf7o2JHet56MIj_3jLzQJfX5-9SrnVTkyp96nmzk2eMGP2FnNCpUUPMKpFhJNM78QTsjRlUDRQI/h.jpg",
-          "headers": {
-            "Referer": "https://animefire.one/",
-            "Origin": "https://animefire.one"
-          },
           "quality": "720p",
           "qualities": [
             "480p",
@@ -3401,20 +2128,7 @@
           ],
           "audio": "legendado",
           "audio_type": "legendado",
-          "source": "animefire",
           "verified_at": "2026-11-29T20:33:22.796Z"
-        }
-      ],
-      "sources": [
-        {
-          "provider": "animefire",
-          "source_id": "NnrEzuLkD2u",
-          "source_item": "2zNM8MElbeP",
-          "url": "https://animefire.one/episode/NnrEzuLkD2u",
-          "audio": "Legendado",
-          "title": "Liliana Masquerade",
-          "thumbnail": "https://image.tmdb.org/t/p/original/2AJZsIyPOgXQMFVUfvGOGEdH6oE.jpg",
-          "source_page": "https://animefire.one/episode/NnrEzuLkD2u"
         }
       ],
       "state": "resolved",
@@ -3428,17 +2142,12 @@
       "title": "Regulus Corneas",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/A4T95l9S5yofsRH0dVlAQq23K3r.jpg",
-      "url": "https://animefire.one/episode/-qGAKJLYbQV",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/E14d0d3RZxY6s3ANwTWDYfBr_2TSxt2pe9IUcsZIYCyjdWcqKTjdlH6bvMf_aTfdhlHzImChXOCCpsu-E1Bk5KyWl3mqifKKiwPEJJnICw5OKjrTje9dJEPLFLw2YJthCa1KTwAQqaoBi0Mp1EK-le26YZebro52kpCknVJ4GYtIjoRoXEOK_pilWnOnKNxuxi-9ePAQ5zsevQ4HcW-5BttDaKo/h.jpg",
-          "headers": {
-            "Referer": "https://animefire.one/",
-            "Origin": "https://animefire.one"
-          },
           "quality": "720p",
           "qualities": [
             "480p",
@@ -3446,20 +2155,7 @@
           ],
           "audio": "legendado",
           "audio_type": "legendado",
-          "source": "animefire",
           "verified_at": "2026-11-29T20:33:25.416Z"
-        }
-      ],
-      "sources": [
-        {
-          "provider": "animefire",
-          "source_id": "-qGAKJLYbQV",
-          "source_item": "2zNM8MElbeP",
-          "url": "https://animefire.one/episode/-qGAKJLYbQV",
-          "audio": "Legendado",
-          "title": "Regulus Corneas",
-          "thumbnail": "https://image.tmdb.org/t/p/original/A4T95l9S5yofsRH0dVlAQq23K3r.jpg",
-          "source_page": "https://animefire.one/episode/-qGAKJLYbQV"
         }
       ],
       "state": "resolved",
@@ -3473,17 +2169,12 @@
       "title": "Reconhecimento de um Guerreiro",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/lE7YY1Dkt1hREv2Jt4cP4G2MTSf.jpg",
-      "url": "https://animefire.one/episode/HfFHmChERrf",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/t8-CBLpICOQO6rfJ40RwOFxfSFm2_Bo8Thm_DZPJiMqW5FMIS8hcqouOnpmrMGkTrpUJtTSXH6gfxzdtZRJC4DhrzNDcVLxo9KN_11bPgs34wyOFLCFqXPQs9T-SzoSmNvBbu_OTlprrX-MrNTEeS034SM9TrSxW9UXbn8r1Ucb-ONxXpqcZlxt6wi_OA6Bh7IYvCkKixYLoN7pqBrfpdNyKLjM/h.jpg",
-          "headers": {
-            "Referer": "https://animefire.one/",
-            "Origin": "https://animefire.one"
-          },
           "quality": "720p",
           "qualities": [
             "480p",
@@ -3491,20 +2182,7 @@
           ],
           "audio": "legendado",
           "audio_type": "legendado",
-          "source": "animefire",
           "verified_at": "2026-11-29T20:33:27.728Z"
-        }
-      ],
-      "sources": [
-        {
-          "provider": "animefire",
-          "source_id": "HfFHmChERrf",
-          "source_item": "2zNM8MElbeP",
-          "url": "https://animefire.one/episode/HfFHmChERrf",
-          "audio": "Legendado",
-          "title": "Reconhecimento de um Guerreiro",
-          "thumbnail": "https://image.tmdb.org/t/p/original/lE7YY1Dkt1hREv2Jt4cP4G2MTSf.jpg",
-          "source_page": "https://animefire.one/episode/HfFHmChERrf"
         }
       ],
       "state": "resolved",
@@ -3518,17 +2196,12 @@
       "title": "Theresia van Astrea",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/AmNeCTnphoQNRnJzQVNqFucZbzR.jpg",
-      "url": "https://animefire.one/episode/W9rwWp9O6IX",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/kHnhxbF9P1EYTeyTdjgNLeElWVfRCnhNjx2KJGUoZNMjPPYDh8nZ9SQFkdxLvaxbgC1d9k6CDjl6RQIlUb8yt4wV/h.jpg",
-          "headers": {
-            "Referer": "https://animefire.one/",
-            "Origin": "https://animefire.one"
-          },
           "quality": "720p",
           "qualities": [
             "360p",
@@ -3536,20 +2209,7 @@
           ],
           "audio": "legendado",
           "audio_type": "legendado",
-          "source": "animefire",
           "verified_at": "2026-11-29T20:33:32.452Z"
-        }
-      ],
-      "sources": [
-        {
-          "provider": "animefire",
-          "source_id": "W9rwWp9O6IX",
-          "source_item": "2zNM8MElbeP",
-          "url": "https://animefire.one/episode/W9rwWp9O6IX",
-          "audio": "Legendado",
-          "title": "Theresia van Astrea",
-          "thumbnail": "https://image.tmdb.org/t/p/original/AmNeCTnphoQNRnJzQVNqFucZbzR.jpg",
-          "source_page": "https://animefire.one/episode/W9rwWp9O6IX"
         }
       ],
       "state": "resolved",
@@ -3563,17 +2223,12 @@
       "title": "Um Banquete Tenebroso",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/A34Wlvc2VMnFvczpgXTXvlLVFfQ.jpg",
-      "url": "https://animefire.one/episode/hjrtb9YEkkR",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/N_8Q37DE7_IuPD6V6OjYNGknG8v-LNy8TDaoRswgmENP37ZkVeRIQsLTQlkwtqozt1cWupwFcYeVNSQVCJPfyNNeHWnwuqvmdiOtuFXhWqP0aGIKiJ1JCgKXoXoeFF_xEpq57BRgkMV8gyj4m045KPTsYYJGvWWyjSz_wDaumvHrW4tV2imr3ebred9Wha_ARE0dhi3MJrYRy9AAEraFmDvRJ8s/h.jpg",
-          "headers": {
-            "Referer": "https://animefire.one/",
-            "Origin": "https://animefire.one"
-          },
           "quality": "720p",
           "qualities": [
             "480p",
@@ -3581,20 +2236,7 @@
           ],
           "audio": "legendado",
           "audio_type": "legendado",
-          "source": "animefire",
           "verified_at": "2026-11-29T20:33:34.898Z"
-        }
-      ],
-      "sources": [
-        {
-          "provider": "animefire",
-          "source_id": "hjrtb9YEkkR",
-          "source_item": "2zNM8MElbeP",
-          "url": "https://animefire.one/episode/hjrtb9YEkkR",
-          "audio": "Legendado",
-          "title": "Um Banquete Tenebroso",
-          "thumbnail": "https://image.tmdb.org/t/p/original/A34Wlvc2VMnFvczpgXTXvlLVFfQ.jpg",
-          "source_page": "https://animefire.one/episode/hjrtb9YEkkR"
         }
       ],
       "state": "resolved",
@@ -3608,17 +2250,12 @@
       "title": "O Desfecho da Batalha por Priestella",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/4g5uIaStnOUugwpOtjeZAP57aJe.jpg",
-      "url": "https://animefire.one/episode/0B8CcqYuyRr",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/0xSf0vYVkTcShnld_5GTWsuT65RStgH4SVxgh1Hu_9h1TFg6NdlbUwz7yC-eFMKslV1OLazsgoGhAu_OU69TCwe_1jXhaJC1KaHqhk_gvDYCyETlJdYnGU-QkU06wO9Qxr3w3RBPOYxPA7Uk3dkoTbAZN-3_xG7GPZKOwIppM-IugNaBUnDpESas44UkJqOUGMQiTaj88F5bgx1tXkVg5F8-VoY/h.jpg",
-          "headers": {
-            "Referer": "https://animefire.one/",
-            "Origin": "https://animefire.one"
-          },
           "quality": "720p",
           "qualities": [
             "480p",
@@ -3626,20 +2263,7 @@
           ],
           "audio": "legendado",
           "audio_type": "legendado",
-          "source": "animefire",
           "verified_at": "2026-11-29T20:33:36.874Z"
-        }
-      ],
-      "sources": [
-        {
-          "provider": "animefire",
-          "source_id": "0B8CcqYuyRr",
-          "source_item": "2zNM8MElbeP",
-          "url": "https://animefire.one/episode/0B8CcqYuyRr",
-          "audio": "Legendado",
-          "title": "O Desfecho da Batalha por Priestella",
-          "thumbnail": "https://image.tmdb.org/t/p/original/4g5uIaStnOUugwpOtjeZAP57aJe.jpg",
-          "source_page": "https://animefire.one/episode/0B8CcqYuyRr"
         }
       ],
       "state": "resolved",
@@ -3653,17 +2277,12 @@
       "title": "O Motivo pelo qual Estou Levando Você Comigo / Tigre Deslumbrante Recarregado",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/6BZt6rt5m8PEI8lenqL1b89MwpE.jpg",
-      "url": "https://animefire.one/episode/U9cbEscH8M1",
       "audio": "Dublado & Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/fYD6IzYtlV_IibIOIMVD_FaeXMGxXvjHuu693uFrRQvsDZlNACOvTuQ_72mSK4pc0ExCqvO4L3pJyCcmyikmbS1m/h.jpg",
-          "headers": {
-            "Referer": "https://animefire.one/",
-            "Origin": "https://animefire.one"
-          },
           "quality": "720p",
           "qualities": [
             "360p",
@@ -3671,17 +2290,12 @@
           ],
           "audio": "dublado",
           "audio_type": "dublado",
-          "source": "animefire",
           "verified_at": "2026-11-29T20:33:40.934Z"
         },
         {
           "label": "Player 2",
           "type": "hls",
           "url": "https://akumast.net/i/Q7pcBz8Mt9CCxDWE715MjhFiZ5EJc4h8Fc9Dcap6xwC0owe17pNwWfdeEfr-soTdz60WwqVgHVzKHOYWJaDr4y72S5g1PBbAh3sk2ICtm0gb1ZrCY8hs7x8YhsiKPZqE36-tn3tqvrpi9q9Y59G8Pd6GevsIocS3D9sGExwyq9ibgYgIMnb_Du9UHW1Yj6gol0-wNRoOwf44U9hkJ9KnUW_x/h.jpg",
-          "headers": {
-            "Referer": "https://animefire.one/",
-            "Origin": "https://animefire.one"
-          },
           "quality": "720p",
           "qualities": [
             "480p",
@@ -3689,20 +2303,7 @@
           ],
           "audio": "legendado",
           "audio_type": "legendado",
-          "source": "animefire",
           "verified_at": "2026-11-29T20:33:42.507Z"
-        }
-      ],
-      "sources": [
-        {
-          "provider": "animefire",
-          "source_id": "U9cbEscH8M1",
-          "source_item": "2zNM8MElbeP",
-          "url": "https://animefire.one/episode/U9cbEscH8M1",
-          "audio": "Dublado & Legendado",
-          "title": "O Motivo pelo qual Estou Levando Você Comigo / Tigre Deslumbrante Recarregado",
-          "thumbnail": "https://image.tmdb.org/t/p/original/6BZt6rt5m8PEI8lenqL1b89MwpE.jpg",
-          "source_page": "https://animefire.one/episode/U9cbEscH8M1"
         }
       ],
       "state": "resolved",
@@ -3716,17 +2317,12 @@
       "title": "Superando a Hora da Areia",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/m1KcDxqnPgcQp1vJRFnLfEEcM82.jpg",
-      "url": "https://animefire.one/episode/015KuD-DdYK",
       "audio": "Dublado & Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/MDlk7lZhx8nwXPthdq2Lse7QN8lWfMnjsck53t9GbDvuOAmUTDjTlG8nYvG2eymGaq4idgtsDvhV5GkxJvs-3TU9qA/h.jpg",
-          "headers": {
-            "Referer": "https://animefire.one/",
-            "Origin": "https://animefire.one"
-          },
           "quality": "720p",
           "qualities": [
             "360p",
@@ -3734,17 +2330,12 @@
           ],
           "audio": "dublado",
           "audio_type": "dublado",
-          "source": "animefire",
           "verified_at": "2026-11-29T20:33:44.972Z"
         },
         {
           "label": "Player 2",
           "type": "hls",
           "url": "https://akumast.net/i/kXKgHToouQtWalJ2fX2bjcQeC6akKF4fisAL4x67L6vmeBwlbQaHNXWPsC3DYVtMZtYtSm5IDiF_gGBggPd1uv1namEyYLhfe-GZvhvz6w46D-e5rO3dLCEkl9_xDxjafQKbqaLq_0VhF0kcOn54gHa8IxGDwQUuu_xOf5Ggs0zpCijduqLCVNscyov983XmnK5bzri6goDglpk4uHfc1Rmy/h.jpg",
-          "headers": {
-            "Referer": "https://animefire.one/",
-            "Origin": "https://animefire.one"
-          },
           "quality": "720p",
           "qualities": [
             "480p",
@@ -3752,20 +2343,7 @@
           ],
           "audio": "legendado",
           "audio_type": "legendado",
-          "source": "animefire",
           "verified_at": "2026-11-29T20:33:47.280Z"
-        }
-      ],
-      "sources": [
-        {
-          "provider": "animefire",
-          "source_id": "015KuD-DdYK",
-          "source_item": "2zNM8MElbeP",
-          "url": "https://animefire.one/episode/015KuD-DdYK",
-          "audio": "Dublado & Legendado",
-          "title": "Superando a Hora da Areia",
-          "thumbnail": "https://image.tmdb.org/t/p/original/m1KcDxqnPgcQp1vJRFnLfEEcM82.jpg",
-          "source_page": "https://animefire.one/episode/015KuD-DdYK"
         }
       ],
       "state": "resolved",
@@ -3779,17 +2357,12 @@
       "title": "A Vigia da Torre",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/aLlGZUv4n890CsZVXrJwcjrIKCh.jpg",
-      "url": "https://animefire.one/episode/MdIcGLPAkIA",
       "audio": "Dublado & Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/ptj3e0xKheH4ma9EEPj2FIoNE4MHBq4cxuvFEK5Ds2XKIcyAdwJGbaUVypLjEi_wDp1t-Vq1h4IOhNuom3YWKs30JQ/h.jpg",
-          "headers": {
-            "Referer": "https://animefire.one/",
-            "Origin": "https://animefire.one"
-          },
           "quality": "720p",
           "qualities": [
             "360p",
@@ -3797,17 +2370,12 @@
           ],
           "audio": "dublado",
           "audio_type": "dublado",
-          "source": "animefire",
           "verified_at": "2026-11-29T20:33:48.124Z"
         },
         {
           "label": "Player 2",
           "type": "hls",
           "url": "https://akumast.net/i/IBjQz2n-V9psikFs_4ogOfs1J9EbFKpbvwNVQ8lRaIFNRQIQKD2yOCpNwhG7fgLWb59vghgPLAhsRkZS5QW3fRIFXqDTvOaij6tvhPdXw8BKm7o4UXlLYNbLd9o4gBL9xI0Vthfk4loPhzT9lE7c1O9NHZvlH4dSsF5p9yPErukL8bTwayVrnMXRijo-ZNiQF9D5jw029e3_eKzEqk1Lv_k_/h.jpg",
-          "headers": {
-            "Referer": "https://animefire.one/",
-            "Origin": "https://animefire.one"
-          },
           "quality": "720p",
           "qualities": [
             "480p",
@@ -3815,20 +2383,7 @@
           ],
           "audio": "legendado",
           "audio_type": "legendado",
-          "source": "animefire",
           "verified_at": "2026-11-29T20:33:49.378Z"
-        }
-      ],
-      "sources": [
-        {
-          "provider": "animefire",
-          "source_id": "MdIcGLPAkIA",
-          "source_item": "2zNM8MElbeP",
-          "url": "https://animefire.one/episode/MdIcGLPAkIA",
-          "audio": "Dublado & Legendado",
-          "title": "A Vigia da Torre",
-          "thumbnail": "https://image.tmdb.org/t/p/original/aLlGZUv4n890CsZVXrJwcjrIKCh.jpg",
-          "source_page": "https://animefire.one/episode/MdIcGLPAkIA"
         }
       ],
       "state": "resolved",
@@ -3842,17 +2397,12 @@
       "title": "Asterismo no Céu Branco",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/ez7dHDqZJ9zXiT80vJdxDLKKrZk.jpg",
-      "url": "https://animefire.one/episode/wvQ7ODSxZ6Q",
       "audio": "Dublado & Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/K8-4PkkOJnhknPi23M3_YxE-q3Uo-p6dXvwoDJj2QaUGNCVw2Z7HfRZopgtz7hxFA8tX1xSNcFxKnzYQhZ0h92WdXg/h.jpg",
-          "headers": {
-            "Referer": "https://animefire.one/",
-            "Origin": "https://animefire.one"
-          },
           "quality": "720p",
           "qualities": [
             "360p",
@@ -3860,17 +2410,12 @@
           ],
           "audio": "dublado",
           "audio_type": "dublado",
-          "source": "animefire",
           "verified_at": "2026-11-29T20:33:51.803Z"
         },
         {
           "label": "Player 2",
           "type": "hls",
           "url": "https://akumast.net/i/fJyo0Iqk0Trnm4J9oA67E8TmDe-4v3iQKsjYE88KhkgpA9SuNMkMZfG2wWHLjEERCUsZvmiFAkrupPS6QfCI_Oa0w-698fhlasg3cUfjq_cPYenxlHP1qAkE2vc-tF-kCljEzJUcY4wDh-WlGbKaOzRBCp5J7ai6U0FmGcHKWXFnHUJLFy293bHYhInutYvZPSPA9F7yKR6LxBxGR_jpmzp8/h.jpg",
-          "headers": {
-            "Referer": "https://animefire.one/",
-            "Origin": "https://animefire.one"
-          },
           "quality": "720p",
           "qualities": [
             "480p",
@@ -3878,20 +2423,7 @@
           ],
           "audio": "legendado",
           "audio_type": "legendado",
-          "source": "animefire",
           "verified_at": "2026-11-29T20:33:55.187Z"
-        }
-      ],
-      "sources": [
-        {
-          "provider": "animefire",
-          "source_id": "wvQ7ODSxZ6Q",
-          "source_item": "2zNM8MElbeP",
-          "url": "https://animefire.one/episode/wvQ7ODSxZ6Q",
-          "audio": "Dublado & Legendado",
-          "title": "Asterismo no Céu Branco",
-          "thumbnail": "https://image.tmdb.org/t/p/original/ez7dHDqZJ9zXiT80vJdxDLKKrZk.jpg",
-          "source_page": "https://animefire.one/episode/wvQ7ODSxZ6Q"
         }
       ],
       "state": "resolved",
@@ -3905,17 +2437,12 @@
       "title": "Brandidor de Bastões",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/jrnIZluGgco1u6doK9tOuGJwqVd.jpg",
-      "url": "https://animefire.one/episode/zrz0YV9iZZb",
       "audio": "Dublado & Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/21mEEKewwAOl4i0-IfqoWMf3RAI5VYpe1aPp9HuogXke5f6OzglFiG1-IqVCXdDB_ylFvOqvfIlboQ6LQ4q0TME5DQ/h.jpg",
-          "headers": {
-            "Referer": "https://animefire.one/",
-            "Origin": "https://animefire.one"
-          },
           "quality": "720p",
           "qualities": [
             "360p",
@@ -3923,17 +2450,12 @@
           ],
           "audio": "dublado",
           "audio_type": "dublado",
-          "source": "animefire",
           "verified_at": "2026-11-29T20:33:57.769Z"
         },
         {
           "label": "Player 2",
           "type": "hls",
           "url": "https://akumast.net/i/llvngTIi6cLUwMcmdsQrmFyM-ZVgtui8_p2fmgkbI_BkLAKSxyJYaPCDRBdE72b8GXzZks11zejeFMY6WK7FCrtJ95wqE_Ogkujy-I_EMrm442MQFc940ayv9CtlBFHvj2Xhm4CpMETxc4I2zhEqiJPjtnJYyeOaccLQaE2FVlMwTUdFMVyWpG-Ewd_O8VkLpn6afI1l8jBRrQV5ovxKSouQ/h.jpg",
-          "headers": {
-            "Referer": "https://animefire.one/",
-            "Origin": "https://animefire.one"
-          },
           "quality": "720p",
           "qualities": [
             "480p",
@@ -3941,20 +2463,7 @@
           ],
           "audio": "legendado",
           "audio_type": "legendado",
-          "source": "animefire",
           "verified_at": "2026-11-29T20:33:59.900Z"
-        }
-      ],
-      "sources": [
-        {
-          "provider": "animefire",
-          "source_id": "zrz0YV9iZZb",
-          "source_item": "2zNM8MElbeP",
-          "url": "https://animefire.one/episode/zrz0YV9iZZb",
-          "audio": "Dublado & Legendado",
-          "title": "Brandidor de Bastões",
-          "thumbnail": "https://image.tmdb.org/t/p/original/jrnIZluGgco1u6doK9tOuGJwqVd.jpg",
-          "source_page": "https://animefire.one/episode/zrz0YV9iZZb"
         }
       ],
       "state": "resolved",
@@ -3968,17 +2477,12 @@
       "title": "Julius Euclius",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/uFw6Kq4oxPwUolK1mZSPR76yeD3.jpg",
-      "url": "https://animefire.one/episode/Gn1GzMj6rWt",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/iVo82vhKLO_NBHW0NXBiaAKtpAiWppzeo7Nub9-5Qrq6kGd8hWpPSwyoIe2Io0XpzYzTklXmkuGs_CfxW3_tsJevKz-8FSB_zXcFqwr03XO0lC-XLfSzvCIBfTEt3BRk0Msyk_tKLYYFkw0aAAK_7fAd8cBh9jbUBNzarVLIu0Qza0u3YKZaeDvCeCMJ_NboZUlIud6Ox434EQAsyRoIgq2B/h.jpg",
-          "headers": {
-            "Referer": "https://animefire.one/",
-            "Origin": "https://animefire.one"
-          },
           "quality": "720p",
           "qualities": [
             "480p",
@@ -3986,20 +2490,7 @@
           ],
           "audio": "legendado",
           "audio_type": "legendado",
-          "source": "animefire",
           "verified_at": "2026-11-29T20:34:02.028Z"
-        }
-      ],
-      "sources": [
-        {
-          "provider": "animefire",
-          "source_id": "Gn1GzMj6rWt",
-          "source_item": "2zNM8MElbeP",
-          "url": "https://animefire.one/episode/Gn1GzMj6rWt",
-          "audio": "Legendado",
-          "title": "Julius Euclius",
-          "thumbnail": "https://image.tmdb.org/t/p/original/uFw6Kq4oxPwUolK1mZSPR76yeD3.jpg",
-          "source_page": "https://animefire.one/episode/Gn1GzMj6rWt"
         }
       ],
       "state": "resolved",
@@ -4013,17 +2504,12 @@
       "title": "Eu Saí da Loja de Conveniência e Fui Parar no Mundo das Maravilhas",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/hSSStOJp45yDArowFsYm7kAbXRq.jpg",
-      "url": "https://animefire.one/episode/BE6CRxxDyB2",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/GJIzJ-qpNXafYpOF4NBWK_judv4Cc9u3XQxkmmAuOratFi53ivWuX3E9gnj5teW21sjW6ypOOk0U4lRDjsR9BXVk-gQcf7bLUcPgrFqI4_jmVAoPesZrAHaPjnbFzd2vU4kkZqN-K9zT5el2ZCXYLFigxod_ZyxkCTXU9yif0_V2iiFF9qAhLkNijfw5D3BMyz-IboIUYQL3manjZzVwFwH3/h.jpg",
-          "headers": {
-            "Referer": "https://animefire.one/",
-            "Origin": "https://animefire.one"
-          },
           "quality": "720p",
           "qualities": [
             "480p",
@@ -4031,20 +2517,7 @@
           ],
           "audio": "legendado",
           "audio_type": "legendado",
-          "source": "animefire",
           "verified_at": "2026-11-29T20:34:04.128Z"
-        }
-      ],
-      "sources": [
-        {
-          "provider": "animefire",
-          "source_id": "BE6CRxxDyB2",
-          "source_item": "2zNM8MElbeP",
-          "url": "https://animefire.one/episode/BE6CRxxDyB2",
-          "audio": "Legendado",
-          "title": "Eu Saí da Loja de Conveniência e Fui Parar no Mundo das Maravilhas",
-          "thumbnail": "https://image.tmdb.org/t/p/original/hSSStOJp45yDArowFsYm7kAbXRq.jpg",
-          "source_page": "https://animefire.one/episode/BE6CRxxDyB2"
         }
       ],
       "state": "resolved",
@@ -4058,17 +2531,12 @@
       "title": "Quem é Você?",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/wjgYuffa6PwImsbtoTZjUL1H8kV.jpg",
-      "url": "https://animefire.one/episode/-DIwNJWnWaQ",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/kQ53O-tT72W0IzGszaANlLnx3FBChm9aTjSRAgdVQ9ogYBYfbHsmIoD7nB2rzl1rVyVSqTDKDl3RSmafhZT-608to-I6RU01TZoT-F4WPSSArEGJmkCrLPVwimkQ_epfBm-zf5u7zzNj3fingwwlgH6x1WAESNhnJ9CfPLBuMZqBzWqo-No5YtcEbHkTbtMeQ3FeUf7GUNS89AcoTI_EGXPB/h.jpg",
-          "headers": {
-            "Referer": "https://animefire.one/",
-            "Origin": "https://animefire.one"
-          },
           "quality": "720p",
           "qualities": [
             "480p",
@@ -4076,20 +2544,7 @@
           ],
           "audio": "legendado",
           "audio_type": "legendado",
-          "source": "animefire",
           "verified_at": "2026-11-29T20:34:06.438Z"
-        }
-      ],
-      "sources": [
-        {
-          "provider": "animefire",
-          "source_id": "-DIwNJWnWaQ",
-          "source_item": "2zNM8MElbeP",
-          "url": "https://animefire.one/episode/-DIwNJWnWaQ",
-          "audio": "Legendado",
-          "title": "Quem é Você?",
-          "thumbnail": "https://image.tmdb.org/t/p/original/wjgYuffa6PwImsbtoTZjUL1H8kV.jpg",
-          "source_page": "https://animefire.one/episode/-DIwNJWnWaQ"
         }
       ],
       "state": "resolved",
@@ -4103,17 +2558,12 @@
       "title": "Casca Vazia",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/tPnI7lYdngZq3X80qrTLpWlMB7L.jpg",
-      "url": "https://animefire.one/episode/5jndkczvEVu",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/0B5tVVJKlAfvgyk_GE6A0UNWwujHZ51U75ZPtQXJD_JFf90CqFRjnzSL6TcdNvhlsOQIN9tntTmyEEdPCvqhDl45nKCgY5LrvXtZhWEtRW3yVZtlvAYMmorbL1Vx74FxXrusuhGQc9qGFeWybhs4dVGKnD_EedjedYgK9HlJOft8R6aT-zR8BXOX4mBU2adyBLcvF8EKDgpCzjsSWCHWqEWm/h.jpg",
-          "headers": {
-            "Referer": "https://animefire.one/",
-            "Origin": "https://animefire.one"
-          },
           "quality": "720p",
           "qualities": [
             "480p",
@@ -4121,20 +2571,7 @@
           ],
           "audio": "legendado",
           "audio_type": "legendado",
-          "source": "animefire",
           "verified_at": "2026-11-29T20:34:09.481Z"
-        }
-      ],
-      "sources": [
-        {
-          "provider": "animefire",
-          "source_id": "5jndkczvEVu",
-          "source_item": "2zNM8MElbeP",
-          "url": "https://animefire.one/episode/5jndkczvEVu",
-          "audio": "Legendado",
-          "title": "Casca Vazia",
-          "thumbnail": "https://image.tmdb.org/t/p/original/tPnI7lYdngZq3X80qrTLpWlMB7L.jpg",
-          "source_page": "https://animefire.one/episode/5jndkczvEVu"
         }
       ],
       "state": "resolved",
@@ -4148,17 +2585,12 @@
       "title": "Matar Vira Hábito",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/uuQJii6hMzY7rNhfjdFltc7bJ5.jpg",
-      "url": "https://animefire.one/episode/G5rkQv89hky",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/534ReqNkmScbBoCNZOTFOuh7A02vab-Gx1S2OrktSj0McbC4uwlf9jWQDFtSUCxe6fNYyriR92drDiYee3l2EFZ2p8R969HJA8Ji5xf7N1bnU2odMIplSWIYHWSm_zew3scl12zH9MV8idVnLFcf74-WWLyUgdSNicQB8_jN6IGseYNHXZxQqCD18FKO9smbwIsUGwihHMzhlHR82hNe1hpWnQo/h.jpg",
-          "headers": {
-            "Referer": "https://animefire.one/",
-            "Origin": "https://animefire.one"
-          },
           "quality": "720p",
           "qualities": [
             "480p",
@@ -4166,20 +2598,7 @@
           ],
           "audio": "legendado",
           "audio_type": "legendado",
-          "source": "animefire",
           "verified_at": "2026-11-29T20:34:13.123Z"
-        }
-      ],
-      "sources": [
-        {
-          "provider": "animefire",
-          "source_id": "G5rkQv89hky",
-          "source_item": "2zNM8MElbeP",
-          "url": "https://animefire.one/episode/G5rkQv89hky",
-          "audio": "Legendado",
-          "title": "Matar Vira Hábito",
-          "thumbnail": "https://image.tmdb.org/t/p/original/uuQJii6hMzY7rNhfjdFltc7bJ5.jpg",
-          "source_page": "https://animefire.one/episode/G5rkQv89hky"
         }
       ],
       "state": "resolved",
@@ -4193,17 +2612,12 @@
       "title": "Re:ZERO -Começando a Vida em Outro Mundo-",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/zBAT54PytXKkSkkgeLyHAb1110R.jpg",
-      "url": "https://animefire.one/episode/XMvqwm2UEgZ",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/X193buXbRPVNaXIONYUSDYFrTrEwHW4yWrgklI0i77AglWVtoVE1u2nCOjJOke98FGawIz0a5TD8KVXB9FZ0HfoRfj3HQEV-rvRtiBt-eoMFKOlpnzhPPbEig3UhECI4XkK5RKBZ4uzZMe7uidr5KhKHV-zpy-lAIwhXPmWNwnRnrRZbcUXWz-RVu6gqQ7wdmKIsA4xQtuotvKcf6bcf1s4EOhg/h.jpg",
-          "headers": {
-            "Referer": "https://animefire.one/",
-            "Origin": "https://animefire.one"
-          },
           "quality": "720p",
           "qualities": [
             "480p",
@@ -4211,20 +2625,7 @@
           ],
           "audio": "legendado",
           "audio_type": "legendado",
-          "source": "animefire",
           "verified_at": "2026-11-29T20:34:17.469Z"
-        }
-      ],
-      "sources": [
-        {
-          "provider": "animefire",
-          "source_id": "XMvqwm2UEgZ",
-          "source_item": "2zNM8MElbeP",
-          "url": "https://animefire.one/episode/XMvqwm2UEgZ",
-          "audio": "Legendado",
-          "title": "Re:ZERO -Começando a Vida em Outro Mundo-",
-          "thumbnail": "https://image.tmdb.org/t/p/original/zBAT54PytXKkSkkgeLyHAb1110R.jpg",
-          "source_page": "https://animefire.one/episode/XMvqwm2UEgZ"
         }
       ],
       "state": "resolved",
@@ -4238,17 +2639,12 @@
       "title": "Daqui em Diante",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/nmP9hCl3F9YnrziLaH4wUVYrKdK.jpg",
-      "url": "https://animefire.one/episode/jgkRMGpM6oS",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/J-dph5LekokgECtP0mc6JQBUpcuu-_xRqGm9WrepLR7v5xh1QC0yfnInPhfjmiMdEmtvWDlkftZQsdB1CSUxo0NxEuUhHSZwwVPZKL9JDf0Pg2QmyGbBdQJOU0lUGexZXNmBhqJ8Asgq-Lz1678fvwylH2mpN06EUXR2IqapguMn3d-f0a9xMAbBuhi7RA-l9km4TPGiLG9llZ_ib9MMnfasbME/h.jpg",
-          "headers": {
-            "Referer": "https://animefire.one/",
-            "Origin": "https://animefire.one"
-          },
           "quality": "720p",
           "qualities": [
             "480p",
@@ -4256,20 +2652,7 @@
           ],
           "audio": "legendado",
           "audio_type": "legendado",
-          "source": "animefire",
           "verified_at": "2026-11-29T20:34:19.236Z"
-        }
-      ],
-      "sources": [
-        {
-          "provider": "animefire",
-          "source_id": "jgkRMGpM6oS",
-          "source_item": "2zNM8MElbeP",
-          "url": "https://animefire.one/episode/jgkRMGpM6oS",
-          "audio": "Legendado",
-          "title": "Daqui em Diante",
-          "thumbnail": "https://image.tmdb.org/t/p/original/nmP9hCl3F9YnrziLaH4wUVYrKdK.jpg",
-          "source_page": "https://animefire.one/episode/jgkRMGpM6oS"
         }
       ],
       "state": "resolved",
@@ -4283,17 +2666,12 @@
       "title": "Levante-se",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/e0gGHesN3Rkt7MVyLZqgGKVfECr.jpg",
-      "url": "https://animefire.one/episode/f9hpl7Knbju",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/gB4MbMVqhR8juhdSnNtQpRVGjZMENFyrWxqUd1EgYfkdGYcb9xDHIyDvB7x3KRUUu0ybs_dS2QXIPR3E34tK0Ob6j_GkrCGQqubA8JhZwAY9chsRCZUumAM5UEBWErYRL_jM_GJI6s6dJoSV_6wDkXTXOvXLGvH6PgJcZaZZ0nGnNo7vZMABurAuBqUh7TCR2QlzfMsZb-2wmg2bXTl5ZxGYGPo/h.jpg",
-          "headers": {
-            "Referer": "https://animefire.one/",
-            "Origin": "https://animefire.one"
-          },
           "quality": "720p",
           "qualities": [
             "480p",
@@ -4301,20 +2679,7 @@
           ],
           "audio": "legendado",
           "audio_type": "legendado",
-          "source": "animefire",
           "verified_at": "2026-11-29T20:34:21.218Z"
-        }
-      ],
-      "sources": [
-        {
-          "provider": "animefire",
-          "source_id": "f9hpl7Knbju",
-          "source_item": "2zNM8MElbeP",
-          "url": "https://animefire.one/episode/f9hpl7Knbju",
-          "audio": "Legendado",
-          "title": "Levante-se",
-          "thumbnail": "https://image.tmdb.org/t/p/original/e0gGHesN3Rkt7MVyLZqgGKVfECr.jpg",
-          "source_page": "https://animefire.one/episode/f9hpl7Knbju"
         }
       ],
       "state": "resolved",
@@ -4328,17 +2693,12 @@
       "title": "Cinco Obstáculos",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/uSLotoGuE8enKH8qm59HSg8RP9F.jpg",
-      "url": "https://animefire.one/episode/RMBaD-_4ytt",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/3KxOWBKRBwUTt3VJxALaeGPjqCZFslwfX2a1krs_-FrBrONppK_iEOjZhEwjF3Md-69I29dTPDhCFfyU53vCFiWNATzSZCmF/h.jpg",
-          "headers": {
-            "Referer": "https://animefire.one/",
-            "Origin": "https://animefire.one"
-          },
           "quality": "1080p",
           "qualities": [
             "480p",
@@ -4347,20 +2707,7 @@
           ],
           "audio": "legendado",
           "audio_type": "legendado",
-          "source": "animefire",
           "verified_at": "2026-11-29T20:34:25.867Z"
-        }
-      ],
-      "sources": [
-        {
-          "provider": "animefire",
-          "source_id": "RMBaD-_4ytt",
-          "source_item": "2zNM8MElbeP",
-          "url": "https://animefire.one/episode/RMBaD-_4ytt",
-          "audio": "Legendado",
-          "title": "Cinco Obstáculos",
-          "thumbnail": "https://image.tmdb.org/t/p/original/uSLotoGuE8enKH8qm59HSg8RP9F.jpg",
-          "source_page": "https://animefire.one/episode/RMBaD-_4ytt"
         }
       ],
       "state": "resolved",
@@ -4374,17 +2721,12 @@
       "title": "Uma Estrela Dedicada a um Só",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/g1ikWjFveIsnNP4noawOW0px9o3.jpg",
-      "url": "https://animefire.one/episode/Ct9Bf-k5Sgf",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/XARy8mPnQOUNXJL5xcTjtS8Wu8Q7FcF1VddSVBx4Qsdsc8l8eVgiGRiQVi4ff0VL-ZfujidZuFCuEK26yP3o6kQHZsoY5nBR/h.jpg",
-          "headers": {
-            "Referer": "https://animefire.one/",
-            "Origin": "https://animefire.one"
-          },
           "quality": "1080p",
           "qualities": [
             "480p",
@@ -4393,20 +2735,7 @@
           ],
           "audio": "legendado",
           "audio_type": "legendado",
-          "source": "animefire",
           "verified_at": "2026-11-29T20:34:29.348Z"
-        }
-      ],
-      "sources": [
-        {
-          "provider": "animefire",
-          "source_id": "Ct9Bf-k5Sgf",
-          "source_item": "2zNM8MElbeP",
-          "url": "https://animefire.one/episode/Ct9Bf-k5Sgf",
-          "audio": "Legendado",
-          "title": "Uma Estrela Dedicada a um Só",
-          "thumbnail": "https://image.tmdb.org/t/p/original/g1ikWjFveIsnNP4noawOW0px9o3.jpg",
-          "source_page": "https://animefire.one/episode/Ct9Bf-k5Sgf"
         }
       ],
       "state": "resolved",
@@ -4420,17 +2749,12 @@
       "title": "Natsuki Subaru",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/6eoYqU4odrL2yfyFHY2AaH53bBP.jpg",
-      "url": "https://animefire.one/episode/FCjxV3zBtlQ",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/WQ4zzoijYJpne-WQoFAXWqaHgop9UltmWaFReIy7ILA3IpsVCZcazu06FreMqNMkfTXyWUkSwNQDdCAehChLHbHO0Mnr8hJB/h.jpg",
-          "headers": {
-            "Referer": "https://animefire.one/",
-            "Origin": "https://animefire.one"
-          },
           "quality": "1080p",
           "qualities": [
             "480p",
@@ -4439,20 +2763,7 @@
           ],
           "audio": "legendado",
           "audio_type": "legendado",
-          "source": "animefire",
           "verified_at": "2026-11-29T20:34:31.282Z"
-        }
-      ],
-      "sources": [
-        {
-          "provider": "animefire",
-          "source_id": "FCjxV3zBtlQ",
-          "source_item": "2zNM8MElbeP",
-          "url": "https://animefire.one/episode/FCjxV3zBtlQ",
-          "audio": "Legendado",
-          "title": "Natsuki Subaru",
-          "thumbnail": "https://image.tmdb.org/t/p/original/6eoYqU4odrL2yfyFHY2AaH53bBP.jpg",
-          "source_page": "https://animefire.one/episode/FCjxV3zBtlQ"
         }
       ],
       "state": "resolved",
@@ -4466,17 +2777,12 @@
       "title": "Bom Perdedor",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/A6yg5bLoeFKiIfk4HU5FnGVc9QS.jpg",
-      "url": "https://animefire.one/episode/IY3UqtQFLPh",
       "audio": "Dublado & Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/9ojfbjESvYZ59k3h8Hqyh17_xT3k3dNV-DKEnjefN60fx9PsNA6VhM4Zuca5-FM8Ck_r6s8xJkpKxw2pDFRJdfgh85nl7NeeYo4igHJ4zh3K1gU/h.jpg",
-          "headers": {
-            "Referer": "https://animefire.one/",
-            "Origin": "https://animefire.one"
-          },
           "quality": "1080p",
           "qualities": [
             "480p",
@@ -4485,17 +2791,12 @@
           ],
           "audio": "dublado",
           "audio_type": "dublado",
-          "source": "animefire",
           "verified_at": "2026-11-29T20:34:33.294Z"
         },
         {
           "label": "Player 2",
           "type": "hls",
           "url": "https://akumast.net/i/0QKdNBRllZkB45gjoCp4xLuD_9o0OY2yzX3Q0Ov2Pa_QC3VMG5_A4Yl0DN3_fPAVeRvau-v4Zq2bJOxjnjwrlpaDZNtyMVXqEiBoCjW4a3QBjPE/h.jpg",
-          "headers": {
-            "Referer": "https://animefire.one/",
-            "Origin": "https://animefire.one"
-          },
           "quality": "1080p",
           "qualities": [
             "480p",
@@ -4504,20 +2805,7 @@
           ],
           "audio": "legendado",
           "audio_type": "legendado",
-          "source": "animefire",
           "verified_at": "2026-11-29T20:34:39.986Z"
-        }
-      ],
-      "sources": [
-        {
-          "provider": "animefire",
-          "source_id": "IY3UqtQFLPh",
-          "source_item": "2zNM8MElbeP",
-          "url": "https://animefire.one/episode/IY3UqtQFLPh",
-          "audio": "Dublado & Legendado",
-          "title": "Bom Perdedor",
-          "thumbnail": "https://image.tmdb.org/t/p/original/A6yg5bLoeFKiIfk4HU5FnGVc9QS.jpg",
-          "source_page": "https://animefire.one/episode/IY3UqtQFLPh"
         }
       ],
       "state": "resolved",
@@ -4531,17 +2819,12 @@
       "title": "Ram",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/nle1w1R7hIvEh7j6IVipng03Oa7.jpg",
-      "url": "https://animefire.one/episode/5F7u77j-5Qi",
       "audio": "Dublado & Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/o3YlXHZs12WRG9DXOOiTAwd4mIsS5wYU1uXBp9-XV8gJOLP6vH19d827aW-9PUv2CmQ7H24J4dRydSvLQlzYoBuWA87zuWxUzqrVe9OIuANS7U8/h.jpg",
-          "headers": {
-            "Referer": "https://animefire.one/",
-            "Origin": "https://animefire.one"
-          },
           "quality": "1080p",
           "qualities": [
             "480p",
@@ -4550,17 +2833,12 @@
           ],
           "audio": "dublado",
           "audio_type": "dublado",
-          "source": "animefire",
           "verified_at": "2026-11-29T20:34:38.562Z"
         },
         {
           "label": "Player 2",
           "type": "hls",
           "url": "https://akumast.net/i/gutgf9ytUOqqmiYS26T2PKTQwxUeWDEjLxrj8LIuCZ_KjTejr2VSpBOJlp7o4Sb7rDqooR4wE5Ht3Nzed-q0_ikebTR0qax6V8d0LKW2AEP__78/h.jpg",
-          "headers": {
-            "Referer": "https://animefire.one/",
-            "Origin": "https://animefire.one"
-          },
           "quality": "1080p",
           "qualities": [
             "480p",
@@ -4569,20 +2847,7 @@
           ],
           "audio": "legendado",
           "audio_type": "legendado",
-          "source": "animefire",
           "verified_at": "2026-11-29T20:34:42.891Z"
-        }
-      ],
-      "sources": [
-        {
-          "provider": "animefire",
-          "source_id": "5F7u77j-5Qi",
-          "source_item": "2zNM8MElbeP",
-          "url": "https://animefire.one/episode/5F7u77j-5Qi",
-          "audio": "Dublado & Legendado",
-          "title": "Ram",
-          "thumbnail": "https://image.tmdb.org/t/p/original/nle1w1R7hIvEh7j6IVipng03Oa7.jpg",
-          "source_page": "https://animefire.one/episode/5F7u77j-5Qi"
         }
       ],
       "state": "resolved",
@@ -4596,17 +2861,12 @@
       "title": "Shaula / Herói",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/1ToV5QJuFyrG8MSrZv3Z62X0nlv.jpg",
-      "url": "https://animefire.one/episode/5U8h5rg4rqE",
       "audio": "Dublado & Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/4kEPyk36fXixe7Qi8O3RdGU7bZerrmmuYqXH7B2vseqD_PdlpSs6--A6t8KVmkugs9iO98K1bGIfh5l5m-2Du2dsc5iaWDRF6YTcUglZeK4cJ9o/h.jpg",
-          "headers": {
-            "Referer": "https://animefire.one/",
-            "Origin": "https://animefire.one"
-          },
           "quality": "1080p",
           "qualities": [
             "480p",
@@ -4615,17 +2875,12 @@
           ],
           "audio": "dublado",
           "audio_type": "dublado",
-          "source": "animefire",
           "verified_at": "2026-11-29T20:34:47.936Z"
         },
         {
           "label": "Player 2",
           "type": "hls",
           "url": "https://akumast.net/i/3Sm2PaaiQFK8L6vdYQg_5yumXXWAbWufbo7kQEG1TWSLxi-H0y7ZCweMJT8EHIKYa1tJ1ZizoqsMSTg-EU5pu2RYZgJ2WJ31kJRnPz0iFbPOUhU/h.jpg",
-          "headers": {
-            "Referer": "https://animefire.one/",
-            "Origin": "https://animefire.one"
-          },
           "quality": "1080p",
           "qualities": [
             "480p",
@@ -4634,20 +2889,7 @@
           ],
           "audio": "legendado",
           "audio_type": "legendado",
-          "source": "animefire",
           "verified_at": "2026-11-29T20:34:49.266Z"
-        }
-      ],
-      "sources": [
-        {
-          "provider": "animefire",
-          "source_id": "5U8h5rg4rqE",
-          "source_item": "2zNM8MElbeP",
-          "url": "https://animefire.one/episode/5U8h5rg4rqE",
-          "audio": "Dublado & Legendado",
-          "title": "Shaula / Herói",
-          "thumbnail": "https://image.tmdb.org/t/p/original/1ToV5QJuFyrG8MSrZv3Z62X0nlv.jpg",
-          "source_page": "https://animefire.one/episode/5U8h5rg4rqE"
         }
       ],
       "state": "resolved",

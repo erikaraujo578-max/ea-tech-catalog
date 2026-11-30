@@ -19,9 +19,6 @@
     "https://image.tmdb.org/t/p/original/sC2u3QLzFO0sruIQGNXw4Mo4Eqq.jpg"
   ],
   "cover_fallback": false,
-  "sources": [
-    "animefire"
-  ],
   "updated_at": "2026-11-30T11:00:35.394Z",
   "episodes": [
     {
@@ -31,17 +28,12 @@
       "title": "Humanzé",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/hDvl8VxMjwseshMwO8ZgDH7dI1g.jpg",
-      "url": "https://animefire.one/episode/CFDuPu5kXxB",
       "audio": "Dublado & Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/q4yvjW5MPST0yHDVaSiOYx33oXwTW7gzlTuk3h8osO2_EfayPj0S5j-T_-owubQfq5GT1Ccpz4s7ZlvH9baKSfrocQ/h.jpg",
-          "headers": {
-            "Referer": "https://animefire.one/",
-            "Origin": "https://animefire.one"
-          },
           "quality": "720p",
           "qualities": [
             "360p",
@@ -49,17 +41,12 @@
           ],
           "audio": "dublado",
           "audio_type": "dublado",
-          "source": "animefire",
           "verified_at": "2026-11-30T11:00:01.318Z"
         },
         {
           "label": "Player 2",
           "type": "hls",
           "url": "https://akumast.net/i/9wbkNFd5Iqeulzpj7tvWtSqmXVAOhhbnEBC72TN0CoAyihuOVXKJPOCay8zpnK4uwZGY96OAvxj2yzMQA5gOBl2fk2jJbnm6TMMeliULQ2M-AwtMB_S0wXRg/h.jpg",
-          "headers": {
-            "Referer": "https://animefire.one/",
-            "Origin": "https://animefire.one"
-          },
           "quality": "720p",
           "qualities": [
             "480p",
@@ -67,20 +54,7 @@
           ],
           "audio": "legendado",
           "audio_type": "legendado",
-          "source": "animefire",
           "verified_at": "2026-11-30T11:00:02.962Z"
-        }
-      ],
-      "sources": [
-        {
-          "provider": "animefire",
-          "source_id": "CFDuPu5kXxB",
-          "url": "https://animefire.one/episode/CFDuPu5kXxB",
-          "audio": "Dublado & Legendado",
-          "title": "Temporada 1 - Episódio 1: Humanzé",
-          "thumbnail": "https://image.tmdb.org/t/p/original/hDvl8VxMjwseshMwO8ZgDH7dI1g.jpg",
-          "source_page": "https://animefire.one/episode/CFDuPu5kXxB",
-          "source_item": "tv-direct:4-L6DM5__xJ"
         }
       ],
       "state": "resolved",
@@ -94,17 +68,12 @@
       "title": "ALA (Aliança de Libertação Animal)",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/466xNSHqMXHVYUBVrXL07C2HC9Z.jpg",
-      "url": "https://animefire.one/episode/qfw7wysAQcv",
       "audio": "Dublado & Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/PfTiQc-G0cYhIEPtMD6o8AAm1t03bzNj1xxJXq9-ayGPhr6kbXX1diAIgOxCAqzB4xBOd6ZGovM3gs_3igMZhBikDA/h.jpg",
-          "headers": {
-            "Referer": "https://animefire.one/",
-            "Origin": "https://animefire.one"
-          },
           "quality": "720p",
           "qualities": [
             "360p",
@@ -112,17 +81,12 @@
           ],
           "audio": "dublado",
           "audio_type": "dublado",
-          "source": "animefire",
           "verified_at": "2026-11-30T11:00:05.285Z"
         },
         {
           "label": "Player 2",
           "type": "hls",
           "url": "https://akumast.net/i/Vb-Ez6iYCZRymAo9PuAiqvOV_IechKmqzpizPKTF3k10iJI3wA8YQo9AZGFOZ4j0jLQyqP6mhktWWYhl0d3tGGJbHtf9ECN7sgfJHQ4Bf0zqBA2MJX7TgY87/h.jpg",
-          "headers": {
-            "Referer": "https://animefire.one/",
-            "Origin": "https://animefire.one"
-          },
           "quality": "720p",
           "qualities": [
             "480p",
@@ -130,20 +94,7 @@
           ],
           "audio": "legendado",
           "audio_type": "legendado",
-          "source": "animefire",
           "verified_at": "2026-11-30T11:00:06.922Z"
-        }
-      ],
-      "sources": [
-        {
-          "provider": "animefire",
-          "source_id": "qfw7wysAQcv",
-          "url": "https://animefire.one/episode/qfw7wysAQcv",
-          "audio": "Dublado & Legendado",
-          "title": "Temporada 1 - Episódio 2: ALA (Aliança de Libertação Animal)",
-          "thumbnail": "https://image.tmdb.org/t/p/original/466xNSHqMXHVYUBVrXL07C2HC9Z.jpg",
-          "source_page": "https://animefire.one/episode/qfw7wysAQcv",
-          "source_item": "tv-direct:4-L6DM5__xJ"
         }
       ],
       "state": "resolved",
@@ -157,17 +108,12 @@
       "title": "Heterose",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/rAgU3pVt9aDeNLrJPeRmnUBXq5y.jpg",
-      "url": "https://animefire.one/episode/Z-4blHJkkZo",
       "audio": "Dublado & Legendado",
       "players": [
         {
           "label": "Player 2",
           "type": "hls",
           "url": "https://akumast.net/i/iW8tA0Irpuv8vBNqEYBExRRFkFFHE_lETTaPuWODzrUUNXox3LfWTL0fFFcwrl8sWbUOQS6x7wlNEesQPFRi18v5ANWk9kAnpOH0ZXAS6JjSaBWlOGbYmXil/h.jpg",
-          "headers": {
-            "Referer": "https://animefire.one/",
-            "Origin": "https://animefire.one"
-          },
           "quality": "720p",
           "qualities": [
             "480p",
@@ -175,17 +121,12 @@
           ],
           "audio": "legendado",
           "audio_type": "legendado",
-          "source": "animefire",
           "verified_at": "2026-11-30T11:00:11.028Z"
         },
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/_8Zl2002T2vrd0YnsD2fKJEAvEvRw4zbQ2vfBrUEIMivByr8zwajFxOGoaKvoqlG71ZLCyaq1eVnQX5PFSSfvUYdHQ/h.jpg",
-          "headers": {
-            "Referer": "https://animefire.one/",
-            "Origin": "https://animefire.one"
-          },
           "quality": "720p",
           "qualities": [
             "360p",
@@ -193,20 +134,7 @@
           ],
           "audio": "dublado",
           "audio_type": "dublado",
-          "source": "animefire",
           "verified_at": "2026-11-30T11:00:09.376Z"
-        }
-      ],
-      "sources": [
-        {
-          "provider": "animefire",
-          "source_id": "Z-4blHJkkZo",
-          "url": "https://animefire.one/episode/Z-4blHJkkZo",
-          "audio": "Dublado & Legendado",
-          "title": "Temporada 1 - Episódio 3: Heterose",
-          "thumbnail": "https://image.tmdb.org/t/p/original/rAgU3pVt9aDeNLrJPeRmnUBXq5y.jpg",
-          "source_page": "https://animefire.one/episode/Z-4blHJkkZo",
-          "source_item": "tv-direct:4-L6DM5__xJ"
         }
       ],
       "state": "resolved",
@@ -220,17 +148,12 @@
       "title": "Um",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/jj1JmxJOZv4ztuREy54KVw9v5aZ.jpg",
-      "url": "https://animefire.one/episode/55HWNIO86kG",
       "audio": "Dublado & Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/0iDoTpZRGHAyZUligv-dUFiMVdn-gzw10sAlqrKFrichWN839_932AO8bel18YWYN94Bi3F9cr8Ythfc_H4l_gUksA/h.jpg",
-          "headers": {
-            "Referer": "https://animefire.one/",
-            "Origin": "https://animefire.one"
-          },
           "quality": "720p",
           "qualities": [
             "360p",
@@ -238,17 +161,12 @@
           ],
           "audio": "dublado",
           "audio_type": "dublado",
-          "source": "animefire",
           "verified_at": "2026-11-30T11:00:12.319Z"
         },
         {
           "label": "Player 2",
           "type": "hls",
           "url": "https://akumast.net/i/RVNuyBRTFd6kttJBG6uTzBQqd2FoDEivDZOyVderT2ga-2KyOb2XzNnyOn2rN5BnxTCtybButTU74AsonU878IlBOw/h.jpg",
-          "headers": {
-            "Referer": "https://animefire.one/",
-            "Origin": "https://animefire.one"
-          },
           "quality": "720p",
           "qualities": [
             "360p",
@@ -256,20 +174,7 @@
           ],
           "audio": "legendado",
           "audio_type": "legendado",
-          "source": "animefire",
           "verified_at": "2026-11-30T11:00:14.135Z"
-        }
-      ],
-      "sources": [
-        {
-          "provider": "animefire",
-          "source_id": "55HWNIO86kG",
-          "url": "https://animefire.one/episode/55HWNIO86kG",
-          "audio": "Dublado & Legendado",
-          "title": "Temporada 1 - Episódio 4: Um",
-          "thumbnail": "https://image.tmdb.org/t/p/original/jj1JmxJOZv4ztuREy54KVw9v5aZ.jpg",
-          "source_page": "https://animefire.one/episode/55HWNIO86kG",
-          "source_item": "tv-direct:4-L6DM5__xJ"
         }
       ],
       "state": "resolved",
@@ -283,17 +188,12 @@
       "title": "Conflito por Direitos?",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/pyNvVMPy6NYkFRdNly8e7YzldR1.jpg",
-      "url": "https://animefire.one/episode/nGDlzezD4i-",
       "audio": "Dublado & Legendado",
       "players": [
         {
           "label": "Player 2",
           "type": "hls",
           "url": "https://akumast.net/i/Qq1du0CKmeIf8nsjzcq4emvT_0bZqfh1Y_SpLH_Nw_J625O_rzgKO3Tg2-LJOYxy4zFkZbHKWg3clvt8Ct1zfwqNLw/h.jpg",
-          "headers": {
-            "Referer": "https://animefire.one/",
-            "Origin": "https://animefire.one"
-          },
           "quality": "720p",
           "qualities": [
             "360p",
@@ -301,17 +201,12 @@
           ],
           "audio": "legendado",
           "audio_type": "legendado",
-          "source": "animefire",
           "verified_at": "2026-11-30T11:00:17.026Z"
         },
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/rp6IzAapTIAAaa5jkcZXckDo2Nb7OjBKZOoyK4Qma2ViRmrY_VbjESRAHOnA6YkSm-KyTJkvWYYhi8TnT2THXlFA5Q/h.jpg",
-          "headers": {
-            "Referer": "https://animefire.one/",
-            "Origin": "https://animefire.one"
-          },
           "quality": "720p",
           "qualities": [
             "360p",
@@ -319,20 +214,7 @@
           ],
           "audio": "dublado",
           "audio_type": "dublado",
-          "source": "animefire",
           "verified_at": "2026-11-30T11:00:15.342Z"
-        }
-      ],
-      "sources": [
-        {
-          "provider": "animefire",
-          "source_id": "nGDlzezD4i-",
-          "url": "https://animefire.one/episode/nGDlzezD4i-",
-          "audio": "Dublado & Legendado",
-          "title": "Temporada 1 - Episódio 5: Conflito por Direitos?",
-          "thumbnail": "https://image.tmdb.org/t/p/original/pyNvVMPy6NYkFRdNly8e7YzldR1.jpg",
-          "source_page": "https://animefire.one/episode/nGDlzezD4i-",
-          "source_item": "tv-direct:4-L6DM5__xJ"
         }
       ],
       "state": "resolved",
@@ -346,17 +228,12 @@
       "title": "Ação Direta",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/w79qEKHFlA63vQ0Lqbxh2l2AJZK.jpg",
-      "url": "https://animefire.one/episode/rv-ph6nOdOd",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/xg5fqvkI0lyts3Xj9brTPKn1WPsD2BSAzYUiD93Zj0p5iw7vT6U9tCocHc3WvCeMXAb_PT9a_kIWNmu1Q5ZbwVcAoA/h.jpg",
-          "headers": {
-            "Referer": "https://animefire.one/",
-            "Origin": "https://animefire.one"
-          },
           "quality": "720p",
           "qualities": [
             "360p",
@@ -364,20 +241,7 @@
           ],
           "audio": "legendado",
           "audio_type": "legendado",
-          "source": "animefire",
           "verified_at": "2026-11-30T11:00:18.386Z"
-        }
-      ],
-      "sources": [
-        {
-          "provider": "animefire",
-          "source_id": "rv-ph6nOdOd",
-          "url": "https://animefire.one/episode/rv-ph6nOdOd",
-          "audio": "Legendado",
-          "title": "Temporada 1 - Episódio 6: Ação Direta",
-          "thumbnail": "https://image.tmdb.org/t/p/original/w79qEKHFlA63vQ0Lqbxh2l2AJZK.jpg",
-          "source_page": "https://animefire.one/episode/rv-ph6nOdOd",
-          "source_item": "tv-direct:4-L6DM5__xJ"
         }
       ],
       "state": "resolved",
@@ -391,17 +255,12 @@
       "title": "Red Pill",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/8oPtaUS1aa9PQ113X26o8ypJxSL.jpg",
-      "url": "https://animefire.one/episode/sgMx91iisRj",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/Hquxw90BPdn6Dmnm89OZvKuydTNvyh5XdFwlW8_e7HuCvDo000LCqUlsm29CFV4An62YAOGI6c6bJ36SpG84TScR5jSb07hUqZ881ntTzc703yp4Guzkm1Rf/h.jpg",
-          "headers": {
-            "Referer": "https://animefire.one/",
-            "Origin": "https://animefire.one"
-          },
           "quality": "720p",
           "qualities": [
             "480p",
@@ -409,20 +268,7 @@
           ],
           "audio": "legendado",
           "audio_type": "legendado",
-          "source": "animefire",
           "verified_at": "2026-11-30T11:00:21.027Z"
-        }
-      ],
-      "sources": [
-        {
-          "provider": "animefire",
-          "source_id": "sgMx91iisRj",
-          "url": "https://animefire.one/episode/sgMx91iisRj",
-          "audio": "Legendado",
-          "title": "Temporada 1 - Episódio 7: Red Pill",
-          "thumbnail": "https://image.tmdb.org/t/p/original/8oPtaUS1aa9PQ113X26o8ypJxSL.jpg",
-          "source_page": "https://animefire.one/episode/sgMx91iisRj",
-          "source_item": "tv-direct:4-L6DM5__xJ"
         }
       ],
       "state": "resolved",
@@ -436,17 +282,12 @@
       "title": "Visitantes",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/o4CHGNEkRPXFPbVenyDW1i1T2my.jpg",
-      "url": "https://animefire.one/episode/SZ4J3GuZyYO",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/xlDxC423vbRtipSYPnLQWWsjbfaQM_Uq3g3Qj2JpeJbhDJ-EATzEInuK2a6AalfJTIqT_wFjoDO59AkMrGr-demwDxs5guoJTVw4RFQmIvPjon4rPx00SUpk/h.jpg",
-          "headers": {
-            "Referer": "https://animefire.one/",
-            "Origin": "https://animefire.one"
-          },
           "quality": "720p",
           "qualities": [
             "480p",
@@ -454,20 +295,7 @@
           ],
           "audio": "legendado",
           "audio_type": "legendado",
-          "source": "animefire",
           "verified_at": "2026-11-30T11:00:23.374Z"
-        }
-      ],
-      "sources": [
-        {
-          "provider": "animefire",
-          "source_id": "SZ4J3GuZyYO",
-          "url": "https://animefire.one/episode/SZ4J3GuZyYO",
-          "audio": "Legendado",
-          "title": "Temporada 1 - Episódio 8: Visitantes",
-          "thumbnail": "https://image.tmdb.org/t/p/original/o4CHGNEkRPXFPbVenyDW1i1T2my.jpg",
-          "source_page": "https://animefire.one/episode/SZ4J3GuZyYO",
-          "source_item": "tv-direct:4-L6DM5__xJ"
         }
       ],
       "state": "resolved",
@@ -481,17 +309,12 @@
       "title": "No Castelo do Barba Azul",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/eJmulrtAXHjJV95bch8cOWNeVkx.jpg",
-      "url": "https://animefire.one/episode/dMATBOKgoH6",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/Zkqb-PN7_3n3Rkt-n5vl_45hb6Wd30rpSQCCgc1cgqvOT5y6GxL9drjI9gNlwoHjoDGXyCThNSciXSDAoVgvEeTFRqI9yU7p44dT52Wxw9vkMHg9bTNTYplr/h.jpg",
-          "headers": {
-            "Referer": "https://animefire.one/",
-            "Origin": "https://animefire.one"
-          },
           "quality": "720p",
           "qualities": [
             "480p",
@@ -499,20 +322,7 @@
           ],
           "audio": "legendado",
           "audio_type": "legendado",
-          "source": "animefire",
           "verified_at": "2026-11-30T11:00:25.290Z"
-        }
-      ],
-      "sources": [
-        {
-          "provider": "animefire",
-          "source_id": "dMATBOKgoH6",
-          "url": "https://animefire.one/episode/dMATBOKgoH6",
-          "audio": "Legendado",
-          "title": "Temporada 1 - Episódio 9: No Castelo do Barba Azul",
-          "thumbnail": "https://image.tmdb.org/t/p/original/eJmulrtAXHjJV95bch8cOWNeVkx.jpg",
-          "source_page": "https://animefire.one/episode/dMATBOKgoH6",
-          "source_item": "tv-direct:4-L6DM5__xJ"
         }
       ],
       "state": "resolved",
@@ -526,17 +336,12 @@
       "title": "A Porta para o Avanço Acelerado",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/zcLVbKh96ywV5S4GXAqCj5xHjvH.jpg",
-      "url": "https://animefire.one/episode/30TJtLGC7OS",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/5hGmoa0hmoGEpQcF5VUcKeoOKePu20W-WnpRioxCDtCMPNUd5pVxMXYU8su-naVeypm35Xk2TTsEOKLxa8Gs0NxxwEDMycUqw49uc2JkuYpY_0Zdw_BChotoT0A/h.jpg",
-          "headers": {
-            "Referer": "https://animefire.one/",
-            "Origin": "https://animefire.one"
-          },
           "quality": "720p",
           "qualities": [
             "480p",
@@ -544,20 +349,7 @@
           ],
           "audio": "legendado",
           "audio_type": "legendado",
-          "source": "animefire",
           "verified_at": "2026-11-30T11:00:27.416Z"
-        }
-      ],
-      "sources": [
-        {
-          "provider": "animefire",
-          "source_id": "30TJtLGC7OS",
-          "url": "https://animefire.one/episode/30TJtLGC7OS",
-          "audio": "Legendado",
-          "title": "Temporada 1 - Episódio 10: A Porta para o Avanço Acelerado",
-          "thumbnail": "https://image.tmdb.org/t/p/original/zcLVbKh96ywV5S4GXAqCj5xHjvH.jpg",
-          "source_page": "https://animefire.one/episode/30TJtLGC7OS",
-          "source_item": "tv-direct:4-L6DM5__xJ"
         }
       ],
       "state": "resolved",
@@ -571,17 +363,12 @@
       "title": "Transferência de Posse",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/sjrak77gaHhvlMuB2RClDgDt3CR.jpg",
-      "url": "https://animefire.one/episode/L5wbsKun5gQ",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/dEU-0VZ82PsFZzY3n3p7SR6XfQtkxp863suGqD26gEinRi0qHuo145snqANJI6qLr_61z27xtt3BKNekPQbnovR78sGmCGzOhF4ga_FgaFak_oWQXtbbSm5xyEM/h.jpg",
-          "headers": {
-            "Referer": "https://animefire.one/",
-            "Origin": "https://animefire.one"
-          },
           "quality": "720p",
           "qualities": [
             "480p",
@@ -589,20 +376,7 @@
           ],
           "audio": "legendado",
           "audio_type": "legendado",
-          "source": "animefire",
           "verified_at": "2026-11-30T11:00:30.337Z"
-        }
-      ],
-      "sources": [
-        {
-          "provider": "animefire",
-          "source_id": "L5wbsKun5gQ",
-          "url": "https://animefire.one/episode/L5wbsKun5gQ",
-          "audio": "Legendado",
-          "title": "Temporada 1 - Episódio 11: Transferência de Posse",
-          "thumbnail": "https://image.tmdb.org/t/p/original/sjrak77gaHhvlMuB2RClDgDt3CR.jpg",
-          "source_page": "https://animefire.one/episode/L5wbsKun5gQ",
-          "source_item": "tv-direct:4-L6DM5__xJ"
         }
       ],
       "state": "resolved",
@@ -616,17 +390,12 @@
       "title": "Dimorfismo Sexual",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/jDFsfUwz9t41mrE9fGgoWiWpWh1.jpg",
-      "url": "https://animefire.one/episode/a-zt-9XtBI2",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/1jJdTjshvwcy1xCjY0rd-uibLquPv6NysWzJF-g3w2HIGXr3o-6G738feKYK-czwxLfpmiQH_LpouDMIS9qTfIrgBQ/h.jpg",
-          "headers": {
-            "Referer": "https://animefire.one/",
-            "Origin": "https://animefire.one"
-          },
           "quality": "720p",
           "qualities": [
             "360p",
@@ -634,20 +403,7 @@
           ],
           "audio": "legendado",
           "audio_type": "legendado",
-          "source": "animefire",
           "verified_at": "2026-11-30T11:00:33.006Z"
-        }
-      ],
-      "sources": [
-        {
-          "provider": "animefire",
-          "source_id": "a-zt-9XtBI2",
-          "url": "https://animefire.one/episode/a-zt-9XtBI2",
-          "audio": "Legendado",
-          "title": "Temporada 1 - Episódio 12: Dimorfismo Sexual",
-          "thumbnail": "https://image.tmdb.org/t/p/original/jDFsfUwz9t41mrE9fGgoWiWpWh1.jpg",
-          "source_page": "https://animefire.one/episode/a-zt-9XtBI2",
-          "source_item": "tv-direct:4-L6DM5__xJ"
         }
       ],
       "state": "resolved",
@@ -661,17 +417,12 @@
       "title": "Últimas Palavras",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/4NqidQK9VzRUElo5rIacSG1m78J.jpg",
-      "url": "https://animefire.one/episode/w1UPo8bpbLL",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/n3yeuUUpT2Bnm8MQgpSUAgUXg2TWo4iwj3SvMNxmckzPlSAwgDIWOVM8G2wWHuZSSrjOJLtQpbdm9YUCiHKfY1Iv2w/h.jpg",
-          "headers": {
-            "Referer": "https://animefire.one/",
-            "Origin": "https://animefire.one"
-          },
           "quality": "720p",
           "qualities": [
             "360p",
@@ -679,20 +430,7 @@
           ],
           "audio": "legendado",
           "audio_type": "legendado",
-          "source": "animefire",
           "verified_at": "2026-11-30T11:00:35.393Z"
-        }
-      ],
-      "sources": [
-        {
-          "provider": "animefire",
-          "source_id": "w1UPo8bpbLL",
-          "url": "https://animefire.one/episode/w1UPo8bpbLL",
-          "audio": "Legendado",
-          "title": "Temporada 1 - Episódio 13: Últimas Palavras",
-          "thumbnail": "https://image.tmdb.org/t/p/original/4NqidQK9VzRUElo5rIacSG1m78J.jpg",
-          "source_page": "https://animefire.one/episode/w1UPo8bpbLL",
-          "source_item": "tv-direct:4-L6DM5__xJ"
         }
       ],
       "state": "resolved",
