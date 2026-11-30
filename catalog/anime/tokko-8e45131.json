@@ -24,7 +24,7 @@
   "sources": [
     "animefire"
   ],
-  "updated_at": "2026-11-30T10:36:45Z",
+  "updated_at": "2026-11-30T11:04:08.731Z",
   "episodes": [
     {
       "id": "ep-54f97bd179b6bd7d57a147be",
@@ -42,12 +42,16 @@
           "url": "https://akumast.net/i/BLlniJraxmpeTuo-ffbEOowkwKTxFesMugne3UA2_iVDrLfEXEpZXzIhj0rpiWYUuoGuIM2QO-1Vu1Ts0g/h.jpg",
           "headers": {
             "Referer": "https://animefire.one/",
-            "Origin": "https://animefire.one/"
+            "Origin": "https://animefire.one"
           },
           "quality": "360p",
+          "qualities": [
+            "360p"
+          ],
           "audio": "legendado",
+          "audio_type": "legendado",
           "source": "animefire",
-          "verified_at": "2026-11-30T10:21:25Z"
+          "verified_at": "2026-11-30T11:03:37.635Z"
         }
       ],
       "sources": [
@@ -75,7 +79,25 @@
       "thumbnail": "https://image.tmdb.org/t/p/original/bJpyNu7zyeTHsGudJU51OLpY4w5.jpg",
       "url": "https://animefire.one/episode/cZDhuYAszHH",
       "audio": "Legendado",
-      "players": [],
+      "players": [
+        {
+          "label": "Player 1",
+          "type": "hls",
+          "url": "https://akumast.net/i/sIKa2gVwkR5fKECE02dHn3sKRqkThtPf4D3EHwQTK0jAUHmpx2pqMYy9OCQe_Iox1-KN8lgNCNIeZ-ipkA/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one"
+          },
+          "quality": "360p",
+          "qualities": [
+            "360p"
+          ],
+          "audio": "legendado",
+          "audio_type": "legendado",
+          "source": "animefire",
+          "verified_at": "2026-11-30T11:03:40.389Z"
+        }
+      ],
       "sources": [
         {
           "provider": "animefire",
@@ -88,9 +110,9 @@
           "source_item": "tv-direct:1FNPYik5PBq"
         }
       ],
-      "state": "pending",
-      "player_state": "pending",
-      "players_valid": 0
+      "state": "resolved",
+      "player_state": "resolved",
+      "players_valid": 1
     },
     {
       "id": "ep-2a7f17d198a81dc4f79517c4",
@@ -108,12 +130,16 @@
           "url": "https://akumast.net/i/9t70SGge9WS091BCNh135qRyPfH_qcCA31H15oLQuU4NurKxxpxVemFdWG8X8DVQxACmcLSpbFWfvPgxWQ/h.jpg",
           "headers": {
             "Referer": "https://animefire.one/",
-            "Origin": "https://animefire.one/"
+            "Origin": "https://animefire.one"
           },
           "quality": "360p",
+          "qualities": [
+            "360p"
+          ],
           "audio": "legendado",
+          "audio_type": "legendado",
           "source": "animefire",
-          "verified_at": "2026-11-30T10:21:25Z"
+          "verified_at": "2026-11-30T11:03:42.774Z"
         }
       ],
       "sources": [
@@ -148,12 +174,16 @@
           "url": "https://akumast.net/i/fTxw4HgkqHpVgtrkdIXGLtwCcOidX0v54fExYv0FnWdfpiNvGOS_ny4VLjMnUoYY/h.jpg",
           "headers": {
             "Referer": "https://animefire.one/",
-            "Origin": "https://animefire.one/"
+            "Origin": "https://animefire.one"
           },
           "quality": "480p",
+          "qualities": [
+            "480p"
+          ],
           "audio": "legendado",
+          "audio_type": "legendado",
           "source": "animefire",
-          "verified_at": "2026-11-30T10:21:25Z"
+          "verified_at": "2026-11-30T11:03:45.786Z"
         }
       ],
       "sources": [
@@ -181,7 +211,25 @@
       "thumbnail": "https://image.tmdb.org/t/p/original/bJpyNu7zyeTHsGudJU51OLpY4w5.jpg",
       "url": "https://animefire.one/episode/1VHrEDrGiEi",
       "audio": "Legendado",
-      "players": [],
+      "players": [
+        {
+          "label": "Player 1",
+          "type": "hls",
+          "url": "https://akumast.net/i/h0n9JZHMsxucjFgE2MGOaik5Z9WaP2LyiasUCy7yCOdWNbjgOIY8dTzDzd2v78hadipFcezf6UXmXnFx5g/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one"
+          },
+          "quality": "360p",
+          "qualities": [
+            "360p"
+          ],
+          "audio": "legendado",
+          "audio_type": "legendado",
+          "source": "animefire",
+          "verified_at": "2026-11-30T11:03:47.633Z"
+        }
+      ],
       "sources": [
         {
           "provider": "animefire",
@@ -194,9 +242,9 @@
           "source_item": "tv-direct:1FNPYik5PBq"
         }
       ],
-      "state": "pending",
-      "player_state": "pending",
-      "players_valid": 0
+      "state": "resolved",
+      "player_state": "resolved",
+      "players_valid": 1
     },
     {
       "id": "ep-c4f1044ea1e49b28d8931e56",
@@ -214,12 +262,16 @@
           "url": "https://akumast.net/i/ZeP9klKEG9_Xb9xmIPMrqsP6N1DMcQpS0njd0hGKuQFlzwt2nUKU5iMvaHJ2sS3LEX7rsLzqWYnhsMeIyg/h.jpg",
           "headers": {
             "Referer": "https://animefire.one/",
-            "Origin": "https://animefire.one/"
+            "Origin": "https://animefire.one"
           },
           "quality": "360p",
+          "qualities": [
+            "360p"
+          ],
           "audio": "legendado",
+          "audio_type": "legendado",
           "source": "animefire",
-          "verified_at": "2026-11-30T10:21:25Z"
+          "verified_at": "2026-11-30T11:03:50.643Z"
         }
       ],
       "sources": [
@@ -247,7 +299,25 @@
       "thumbnail": "https://image.tmdb.org/t/p/original/bJpyNu7zyeTHsGudJU51OLpY4w5.jpg",
       "url": "https://animefire.one/episode/-JFLue3YsdW",
       "audio": "Legendado",
-      "players": [],
+      "players": [
+        {
+          "label": "Player 1",
+          "type": "hls",
+          "url": "https://akumast.net/i/j1sTohnMO5FGNxcImRkPLClfd2HdvJPaTkUkceqMYfX34DuL97J4co-uPJftAHLiB_UAGI57kStRzZmfHg/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one"
+          },
+          "quality": "360p",
+          "qualities": [
+            "360p"
+          ],
+          "audio": "legendado",
+          "audio_type": "legendado",
+          "source": "animefire",
+          "verified_at": "2026-11-30T11:03:52.706Z"
+        }
+      ],
       "sources": [
         {
           "provider": "animefire",
@@ -260,9 +330,9 @@
           "source_item": "tv-direct:1FNPYik5PBq"
         }
       ],
-      "state": "pending",
-      "player_state": "pending",
-      "players_valid": 0
+      "state": "resolved",
+      "player_state": "resolved",
+      "players_valid": 1
     },
     {
       "id": "ep-3e693c63fe0388cb133bc5d4",
@@ -280,12 +350,16 @@
           "url": "https://akumast.net/i/UMNPnOR0DKY6O7FEx6rDsoDnTasxiICF94r2iyftVyvj_Sx0DnK_h1wYpBmY5teOCSCY_mxTrnJUXrKq0w/h.jpg",
           "headers": {
             "Referer": "https://animefire.one/",
-            "Origin": "https://animefire.one/"
+            "Origin": "https://animefire.one"
           },
           "quality": "360p",
+          "qualities": [
+            "360p"
+          ],
           "audio": "legendado",
+          "audio_type": "legendado",
           "source": "animefire",
-          "verified_at": "2026-11-30T10:21:25Z"
+          "verified_at": "2026-11-30T11:03:55.815Z"
         }
       ],
       "sources": [
@@ -313,7 +387,25 @@
       "thumbnail": "https://image.tmdb.org/t/p/original/bJpyNu7zyeTHsGudJU51OLpY4w5.jpg",
       "url": "https://animefire.one/episode/rxyT4-EDcU3",
       "audio": "Legendado",
-      "players": [],
+      "players": [
+        {
+          "label": "Player 1",
+          "type": "hls",
+          "url": "https://akumast.net/i/fiBN4xDRWyLZ2Na42iV5U3f2een9CpxorjIK55dq944mPZh7Z8BjBmYmRbBSnJX9XbwtG0FV4PGi1KSknw/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one"
+          },
+          "quality": "360p",
+          "qualities": [
+            "360p"
+          ],
+          "audio": "legendado",
+          "audio_type": "legendado",
+          "source": "animefire",
+          "verified_at": "2026-11-30T11:03:58.406Z"
+        }
+      ],
       "sources": [
         {
           "provider": "animefire",
@@ -326,9 +418,9 @@
           "source_item": "tv-direct:1FNPYik5PBq"
         }
       ],
-      "state": "pending",
-      "player_state": "pending",
-      "players_valid": 0
+      "state": "resolved",
+      "player_state": "resolved",
+      "players_valid": 1
     },
     {
       "id": "ep-8eee3db122828671f7872229",
@@ -346,12 +438,16 @@
           "url": "https://akumast.net/i/b8JP7AfVgZLO1H0ByOGpXF5mksNRZHMC0bXLitKvCh5_UEfhS8ZyBA8OXPXRxDMwHor7pWfw2UnW8DJqqQ/h.jpg",
           "headers": {
             "Referer": "https://animefire.one/",
-            "Origin": "https://animefire.one/"
+            "Origin": "https://animefire.one"
           },
           "quality": "360p",
+          "qualities": [
+            "360p"
+          ],
           "audio": "legendado",
+          "audio_type": "legendado",
           "source": "animefire",
-          "verified_at": "2026-11-30T10:21:25Z"
+          "verified_at": "2026-11-30T11:04:00.676Z"
         }
       ],
       "sources": [
@@ -386,12 +482,16 @@
           "url": "https://akumast.net/i/QSfAh1gUDoMS_ddXIiWWgcgr3tcu7ZwcGzCNzubonQLEoqj0JPind0bmz7X69GKyQBCRDFaLGIl384k2Hw/h.jpg",
           "headers": {
             "Referer": "https://animefire.one/",
-            "Origin": "https://animefire.one/"
+            "Origin": "https://animefire.one"
           },
           "quality": "360p",
+          "qualities": [
+            "360p"
+          ],
           "audio": "legendado",
+          "audio_type": "legendado",
           "source": "animefire",
-          "verified_at": "2026-11-30T10:21:25Z"
+          "verified_at": "2026-11-30T11:04:03.379Z"
         }
       ],
       "sources": [
@@ -426,12 +526,16 @@
           "url": "https://akumast.net/i/P90t1ikeiUskew7HhSUryhuKiNtCkLFj05Ws1sUh8gu4t3ghSWT_kzBClIKJpLJReSq9_0pePWqDCIERiA/h.jpg",
           "headers": {
             "Referer": "https://animefire.one/",
-            "Origin": "https://animefire.one/"
+            "Origin": "https://animefire.one"
           },
           "quality": "360p",
+          "qualities": [
+            "360p"
+          ],
           "audio": "legendado",
+          "audio_type": "legendado",
           "source": "animefire",
-          "verified_at": "2026-11-30T10:21:25Z"
+          "verified_at": "2026-11-30T11:04:05.766Z"
         }
       ],
       "sources": [
@@ -459,7 +563,25 @@
       "thumbnail": "https://image.tmdb.org/t/p/original/bJpyNu7zyeTHsGudJU51OLpY4w5.jpg",
       "url": "https://animefire.one/episode/VzUfnl9L2kF",
       "audio": "Legendado",
-      "players": [],
+      "players": [
+        {
+          "label": "Player 1",
+          "type": "hls",
+          "url": "https://akumast.net/i/cY8N-ejAKdRWHnNXwT0c6sKm5btJKVBAET7FVMa_w-h-6UGsHHqukyCi9vEzqgNdXg/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one"
+          },
+          "quality": "480p",
+          "qualities": [
+            "480p"
+          ],
+          "audio": "legendado",
+          "audio_type": "legendado",
+          "source": "animefire",
+          "verified_at": "2026-11-30T11:04:08.730Z"
+        }
+      ],
       "sources": [
         {
           "provider": "animefire",
@@ -472,9 +594,9 @@
           "source_item": "tv-direct:1FNPYik5PBq"
         }
       ],
-      "state": "pending",
-      "player_state": "pending",
-      "players_valid": 0
+      "state": "resolved",
+      "player_state": "resolved",
+      "players_valid": 1
     }
   ],
   "chapters": []
