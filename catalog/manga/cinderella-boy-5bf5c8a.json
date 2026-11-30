@@ -23,14 +23,19 @@
     "https://raw.githubusercontent.com/erikaraujo578-max/ea-tech-catalog/main/catalog/fallback/ea-tech-cover.svg"
   ],
   "cover_fallback": true,
+  "sources": [
+    "mangadex"
+  ],
   "updated_at": "2026-11-29T22:23:33.461Z",
   "episodes": [],
   "chapters": [
     {
       "number": "4",
       "title": "Vamos ser românticos!",
+      "url": "https://mangadex.org/chapter/5c57585e-35d5-4ae0-88d8-88d3a47bf051",
       "lang": "pt-br",
-      "reader_mode": "waiting",
+      "provider": "mangadex",
+      "reader_mode": "open_source_url",
       "images": []
     }
   ]

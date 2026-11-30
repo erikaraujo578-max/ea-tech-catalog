@@ -24,21 +24,28 @@
     "https://raw.githubusercontent.com/erikaraujo578-max/ea-tech-catalog/main/catalog/fallback/ea-tech-cover.svg"
   ],
   "cover_fallback": true,
+  "sources": [
+    "mangadex"
+  ],
   "updated_at": "2026-11-29T21:21:06.291Z",
   "episodes": [],
   "chapters": [
     {
       "number": "1",
       "title": "",
+      "url": "https://mangadex.org/chapter/343c7f63-d6a7-4616-bf8c-d61be98dacb2",
       "lang": "pt-br",
-      "reader_mode": "waiting",
+      "provider": "mangadex",
+      "reader_mode": "open_source_url",
       "images": []
     },
     {
       "number": "2",
       "title": "Suki de Tamaruka",
+      "url": "https://mangadex.org/chapter/bf53ec37-0784-48f9-b28d-b16042d33fd5",
       "lang": "pt-br",
-      "reader_mode": "waiting",
+      "provider": "mangadex",
+      "reader_mode": "open_source_url",
       "images": []
     }
   ]

@@ -22,6 +22,9 @@
     "https://image.tmdb.org/t/p/original/4akYiKYgG5pDtlRO3AdtDUMrISb.jpg"
   ],
   "cover_fallback": false,
+  "sources": [
+    "animefire"
+  ],
   "updated_at": "2026-11-29T21:38:42.434Z",
   "episodes": [
     {
@@ -31,8 +34,21 @@
       "title": "Episódio 01",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/4akYiKYgG5pDtlRO3AdtDUMrISb.jpg",
+      "url": "https://animefire.one/episode/GyXh62pP_NB",
       "audio": "Dublado & Legendado",
       "players": [],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "GyXh62pP_NB",
+          "source_item": "ALVp_ggapuu",
+          "url": "https://animefire.one/episode/GyXh62pP_NB",
+          "audio": "Dublado & Legendado",
+          "title": "",
+          "thumbnail": "",
+          "source_page": "https://animefire.one/episode/GyXh62pP_NB"
+        }
+      ],
       "state": "pending",
       "player_state": "pending",
       "players_valid": 0

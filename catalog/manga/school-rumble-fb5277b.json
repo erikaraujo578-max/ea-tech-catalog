@@ -26,21 +26,28 @@
     "https://raw.githubusercontent.com/erikaraujo578-max/ea-tech-catalog/main/catalog/fallback/ea-tech-cover.svg"
   ],
   "cover_fallback": true,
+  "sources": [
+    "mangadex"
+  ],
   "updated_at": "2026-11-29T20:20:54.559Z",
   "episodes": [],
   "chapters": [
     {
       "number": "222",
       "title": "Conta Comigo",
+      "url": "https://mangadex.org/chapter/08630e23-041f-4e2d-9150-f667f0467837",
       "lang": "pt-br",
-      "reader_mode": "waiting",
+      "provider": "mangadex",
+      "reader_mode": "open_source_url",
       "images": []
     },
     {
       "number": "223",
       "title": "Prêt-à-Porter",
+      "url": "https://mangadex.org/chapter/d657a37d-e386-4b38-95e9-c5450d15240d",
       "lang": "pt-br",
-      "reader_mode": "waiting",
+      "provider": "mangadex",
+      "reader_mode": "open_source_url",
       "images": []
     }
   ]

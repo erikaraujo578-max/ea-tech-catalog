@@ -18,6 +18,9 @@
     "https://image.tmdb.org/t/p/original/eJs0RaKw1r89ZJ4PN8d53gVEqav.jpg"
   ],
   "cover_fallback": false,
+  "sources": [
+    "animefire"
+  ],
   "updated_at": "2026-11-30T10:36:45Z",
   "episodes": [
     {
@@ -27,15 +30,33 @@
       "title": "Dominó",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/bklVyaoIPozzeEQAngUyQn0Kmfc.jpg",
+      "url": "https://animefire.one/episode/_RowvxUkLw8",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/kqrEckH1-Qkkc7BChSONu6VgHkVi6Gn2bd82T5ehlxdb5XZEjVCw01rTNCmJg_S-hBY-Qe_bDzZsSlER/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one/"
+          },
           "quality": "480p",
           "audio": "legendado",
+          "source": "animefire",
           "verified_at": "2026-11-30T10:21:25Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "_RowvxUkLw8",
+          "url": "https://animefire.one/episode/_RowvxUkLw8",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 1: Dominó",
+          "thumbnail": "https://image.tmdb.org/t/p/original/bklVyaoIPozzeEQAngUyQn0Kmfc.jpg",
+          "source_page": "https://animefire.one/episode/_RowvxUkLw8",
+          "source_item": "tv-direct:1zAUIzneA7A"
         }
       ],
       "state": "resolved",
@@ -49,8 +70,21 @@
       "title": "Shogui (1)",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/qMcg8Rp5cnJLkTCLB3RDqhYdWQe.jpg",
+      "url": "https://animefire.one/episode/BwhofuD7EA_",
       "audio": "Legendado",
       "players": [],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "BwhofuD7EA_",
+          "url": "https://animefire.one/episode/BwhofuD7EA_",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 2: Shogui (1)",
+          "thumbnail": "https://image.tmdb.org/t/p/original/qMcg8Rp5cnJLkTCLB3RDqhYdWQe.jpg",
+          "source_page": "https://animefire.one/episode/BwhofuD7EA_",
+          "source_item": "tv-direct:1zAUIzneA7A"
+        }
+      ],
       "state": "pending",
       "player_state": "pending",
       "players_valid": 0
@@ -62,15 +96,33 @@
       "title": "Polimento de mesa",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/w3t7PqfeYjFUAQcb8EfqYCPG4GG.jpg",
+      "url": "https://animefire.one/episode/wQJzc9mAIHv",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/ldssRw-CUU73248slflJEkvjjTyORSz1HBZRfjvAjE0g-P30AITzXxB7xM6cdkOrYwm-mjyvKeqYArFp/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one/"
+          },
           "quality": "480p",
           "audio": "legendado",
+          "source": "animefire",
           "verified_at": "2026-11-30T10:21:25Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "wQJzc9mAIHv",
+          "url": "https://animefire.one/episode/wQJzc9mAIHv",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 3: Polimento de mesa",
+          "thumbnail": "https://image.tmdb.org/t/p/original/w3t7PqfeYjFUAQcb8EfqYCPG4GG.jpg",
+          "source_page": "https://animefire.one/episode/wQJzc9mAIHv",
+          "source_item": "tv-direct:1zAUIzneA7A"
         }
       ],
       "state": "resolved",
@@ -84,15 +136,33 @@
       "title": "Ir",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/7RL9r4vpU33XUfP7D8NX5exqywt.jpg",
+      "url": "https://animefire.one/episode/pwC2tpo2LNa",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/1J9KYjWXib4ZdKs04RC2gMb52yNNCMeD5qRiuV2ipctRBqdn4cqif771tU97rP9MrWWsmPZGu0yC8v7A/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one/"
+          },
           "quality": "480p",
           "audio": "legendado",
+          "source": "animefire",
           "verified_at": "2026-11-30T10:21:25Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "pwC2tpo2LNa",
+          "url": "https://animefire.one/episode/pwC2tpo2LNa",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 4: Ir",
+          "thumbnail": "https://image.tmdb.org/t/p/original/7RL9r4vpU33XUfP7D8NX5exqywt.jpg",
+          "source_page": "https://animefire.one/episode/pwC2tpo2LNa",
+          "source_item": "tv-direct:1zAUIzneA7A"
         }
       ],
       "state": "resolved",
@@ -106,15 +176,33 @@
       "title": "Carimbo de borracha",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/6dgkugyQ9nv0K9k7kxrETP6uGTl.jpg",
+      "url": "https://animefire.one/episode/jYcuOiwBqDM",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/1FQsP36rCNBr-4wFLtlunFZdfCRojt0cbXgX4qepGNI8EdQfXM20Ejgh0RIa0UGF-ofvmiykM2xNuBfs/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one/"
+          },
           "quality": "480p",
           "audio": "legendado",
+          "source": "animefire",
           "verified_at": "2026-11-30T10:21:25Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "jYcuOiwBqDM",
+          "url": "https://animefire.one/episode/jYcuOiwBqDM",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 5: Carimbo de borracha",
+          "thumbnail": "https://image.tmdb.org/t/p/original/6dgkugyQ9nv0K9k7kxrETP6uGTl.jpg",
+          "source_page": "https://animefire.one/episode/jYcuOiwBqDM",
+          "source_item": "tv-direct:1zAUIzneA7A"
         }
       ],
       "state": "resolved",
@@ -128,8 +216,21 @@
       "title": "Exercício de desastre",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/11S3Uw2whd52w6dT0zilrIaTAm4.jpg",
+      "url": "https://animefire.one/episode/1GCoJuUYalm",
       "audio": "Legendado",
       "players": [],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "1GCoJuUYalm",
+          "url": "https://animefire.one/episode/1GCoJuUYalm",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 6: Exercício de desastre",
+          "thumbnail": "https://image.tmdb.org/t/p/original/11S3Uw2whd52w6dT0zilrIaTAm4.jpg",
+          "source_page": "https://animefire.one/episode/1GCoJuUYalm",
+          "source_item": "tv-direct:1zAUIzneA7A"
+        }
+      ],
       "state": "pending",
       "player_state": "pending",
       "players_valid": 0
@@ -141,15 +242,33 @@
       "title": "Passagem de notas",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/uKLz4uIxAw3EJB7C6Rcb6zCMgDw.jpg",
+      "url": "https://animefire.one/episode/chr2m82qZtu",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/tkVb4vaXfr5bJbo4t1vJm7LukBaw-0OgVsn2RIBk1PHiDnONWTPPtv7AbGgf8HIBCAi4TZTUuBkvq1ca/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one/"
+          },
           "quality": "480p",
           "audio": "legendado",
+          "source": "animefire",
           "verified_at": "2026-11-30T10:21:25Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "chr2m82qZtu",
+          "url": "https://animefire.one/episode/chr2m82qZtu",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 7: Passagem de notas",
+          "thumbnail": "https://image.tmdb.org/t/p/original/uKLz4uIxAw3EJB7C6Rcb6zCMgDw.jpg",
+          "source_page": "https://animefire.one/episode/chr2m82qZtu",
+          "source_item": "tv-direct:1zAUIzneA7A"
         }
       ],
       "state": "resolved",
@@ -163,8 +282,21 @@
       "title": "Shogi (2)",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/nZGdNmz3ayDAUR4CgPIFwexgdwr.jpg",
+      "url": "https://animefire.one/episode/ej-c2nuhsUV",
       "audio": "Legendado",
       "players": [],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "ej-c2nuhsUV",
+          "url": "https://animefire.one/episode/ej-c2nuhsUV",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 8: Shogi (2)",
+          "thumbnail": "https://image.tmdb.org/t/p/original/nZGdNmz3ayDAUR4CgPIFwexgdwr.jpg",
+          "source_page": "https://animefire.one/episode/ej-c2nuhsUV",
+          "source_item": "tv-direct:1zAUIzneA7A"
+        }
+      ],
       "state": "pending",
       "player_state": "pending",
       "players_valid": 0
@@ -176,15 +308,33 @@
       "title": "Tricô",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/ccezw8Z6Qmog0U28hEGW4IJw9DW.jpg",
+      "url": "https://animefire.one/episode/cBaTQC0VUAG",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/4LUDGIh5BcS__3AQbimmuXOY720nvCPSqVz3JJ2_I-hHwS5rsvxf9anG93sTmeCADziErSzKBG0OxG8x/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one/"
+          },
           "quality": "480p",
           "audio": "legendado",
+          "source": "animefire",
           "verified_at": "2026-11-30T10:21:25Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "cBaTQC0VUAG",
+          "url": "https://animefire.one/episode/cBaTQC0VUAG",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 9: Tricô",
+          "thumbnail": "https://image.tmdb.org/t/p/original/ccezw8Z6Qmog0U28hEGW4IJw9DW.jpg",
+          "source_page": "https://animefire.one/episode/cBaTQC0VUAG",
+          "source_item": "tv-direct:1zAUIzneA7A"
         }
       ],
       "state": "resolved",
@@ -198,15 +348,33 @@
       "title": "Golfe",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/pMP9meuPrQZo1x3h4ncvOQIRGK8.jpg",
+      "url": "https://animefire.one/episode/mQDrxq_t_5y",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/lvMbwgO8iTmO2zvMcre3pjno-kVvCv13kZXt9qDAiGw01lWEgf8W8r6cWf4DFS1ZeQGng1c4X5SKdiIo5w/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one/"
+          },
           "quality": "480p",
           "audio": "legendado",
+          "source": "animefire",
           "verified_at": "2026-11-30T10:21:25Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "mQDrxq_t_5y",
+          "url": "https://animefire.one/episode/mQDrxq_t_5y",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 10: Golfe",
+          "thumbnail": "https://image.tmdb.org/t/p/original/pMP9meuPrQZo1x3h4ncvOQIRGK8.jpg",
+          "source_page": "https://animefire.one/episode/mQDrxq_t_5y",
+          "source_item": "tv-direct:1zAUIzneA7A"
         }
       ],
       "state": "resolved",
@@ -220,15 +388,33 @@
       "title": "Escalada",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/lyJQO3fkoNZEztcD9yfEoJzpUPT.jpg",
+      "url": "https://animefire.one/episode/apYKHteTcfV",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/aB3aEr7JPJIMoKOOO34l7rxCXyvsubGR1kGbr1SLFqncElBBajLhVt6fMJfVL9550Aw0CJrK0AGAWltlvA/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one/"
+          },
           "quality": "480p",
           "audio": "legendado",
+          "source": "animefire",
           "verified_at": "2026-11-30T10:21:25Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "apYKHteTcfV",
+          "url": "https://animefire.one/episode/apYKHteTcfV",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 11: Escalada",
+          "thumbnail": "https://image.tmdb.org/t/p/original/lyJQO3fkoNZEztcD9yfEoJzpUPT.jpg",
+          "source_page": "https://animefire.one/episode/apYKHteTcfV",
+          "source_item": "tv-direct:1zAUIzneA7A"
         }
       ],
       "state": "resolved",
@@ -242,15 +428,33 @@
       "title": "Carro RC",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/sKch674v2slCdmQY3NhR7r0WApY.jpg",
+      "url": "https://animefire.one/episode/JWed-mYi0HH",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/8T2Zmi_hNyXAcm0rbxgOKm_WnQdmZRBfoXcra11VFGXAu4wB7dqlnKsAoW3OpB7bnxxSbq1thOqarB5bmg/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one/"
+          },
           "quality": "480p",
           "audio": "legendado",
+          "source": "animefire",
           "verified_at": "2026-11-30T10:21:25Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "JWed-mYi0HH",
+          "url": "https://animefire.one/episode/JWed-mYi0HH",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 12: Carro RC",
+          "thumbnail": "https://image.tmdb.org/t/p/original/sKch674v2slCdmQY3NhR7r0WApY.jpg",
+          "source_page": "https://animefire.one/episode/JWed-mYi0HH",
+          "source_item": "tv-direct:1zAUIzneA7A"
         }
       ],
       "state": "resolved",
@@ -264,8 +468,21 @@
       "title": "Piscina",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/5E1Td3dusFt71Fs5mqm3SkyRJ2N.jpg",
+      "url": "https://animefire.one/episode/xp6I8u9bmhU",
       "audio": "Legendado",
       "players": [],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "xp6I8u9bmhU",
+          "url": "https://animefire.one/episode/xp6I8u9bmhU",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 13: Piscina",
+          "thumbnail": "https://image.tmdb.org/t/p/original/5E1Td3dusFt71Fs5mqm3SkyRJ2N.jpg",
+          "source_page": "https://animefire.one/episode/xp6I8u9bmhU",
+          "source_item": "tv-direct:1zAUIzneA7A"
+        }
+      ],
       "state": "pending",
       "player_state": "pending",
       "players_valid": 0
@@ -277,15 +494,33 @@
       "title": "Almoço",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/nHvXosAGf67SyEFDBZBINAoP2QY.jpg",
+      "url": "https://animefire.one/episode/jLDmj6iIEjT",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/YycUy0pq5AMJPXFEBKMSbHrochGUFo7BbZbJvRqXej62rZtNV5oHRu0vPiwiDOUB_nOYtgeU5fN2109LQQ/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one/"
+          },
           "quality": "480p",
           "audio": "legendado",
+          "source": "animefire",
           "verified_at": "2026-11-30T10:21:25Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "jLDmj6iIEjT",
+          "url": "https://animefire.one/episode/jLDmj6iIEjT",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 14: Almoço",
+          "thumbnail": "https://image.tmdb.org/t/p/original/nHvXosAGf67SyEFDBZBINAoP2QY.jpg",
+          "source_page": "https://animefire.one/episode/jLDmj6iIEjT",
+          "source_item": "tv-direct:1zAUIzneA7A"
         }
       ],
       "state": "resolved",
@@ -299,8 +534,21 @@
       "title": "Sumô de papel",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/qwv4H9Vty7fkLEgEwsGbBDPs85C.jpg",
+      "url": "https://animefire.one/episode/57axYJamJ5l",
       "audio": "Legendado",
       "players": [],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "57axYJamJ5l",
+          "url": "https://animefire.one/episode/57axYJamJ5l",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 15: Sumô de papel",
+          "thumbnail": "https://image.tmdb.org/t/p/original/qwv4H9Vty7fkLEgEwsGbBDPs85C.jpg",
+          "source_page": "https://animefire.one/episode/57axYJamJ5l",
+          "source_item": "tv-direct:1zAUIzneA7A"
+        }
+      ],
       "state": "pending",
       "player_state": "pending",
       "players_valid": 0
@@ -312,15 +560,33 @@
       "title": "Shogi x Xadrez",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/hHb7gJZi9aE3VeVoMuktsZPWkAm.jpg",
+      "url": "https://animefire.one/episode/uPgl4p8J5SI",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/jfS9kbp6vejldKnUeyr7tWLEV2DdPGWuFYD2YXj22I-baxgBfZPk1BXuHTk2c2H2ulgIfPp-46i1J2BPgA/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one/"
+          },
           "quality": "480p",
           "audio": "legendado",
+          "source": "animefire",
           "verified_at": "2026-11-30T10:21:25Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "uPgl4p8J5SI",
+          "url": "https://animefire.one/episode/uPgl4p8J5SI",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 16: Shogi x Xadrez",
+          "thumbnail": "https://image.tmdb.org/t/p/original/hHb7gJZi9aE3VeVoMuktsZPWkAm.jpg",
+          "source_page": "https://animefire.one/episode/uPgl4p8J5SI",
+          "source_item": "tv-direct:1zAUIzneA7A"
         }
       ],
       "state": "resolved",
@@ -334,15 +600,33 @@
       "title": "Fukuwarai",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/hXGsPEwD0NWXP6Im3xh97zCqqXE.jpg",
+      "url": "https://animefire.one/episode/G3cFS-ebgji",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/F9ahcO8UxEZx-hEhnFuRaX9mdmuK5GiRYrDXiCc2JQLLVat90TqeB8rpezN4mAYx7riC0VV7aXn0bKLxDA/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one/"
+          },
           "quality": "480p",
           "audio": "legendado",
+          "source": "animefire",
           "verified_at": "2026-11-30T10:21:25Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "G3cFS-ebgji",
+          "url": "https://animefire.one/episode/G3cFS-ebgji",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 17: Fukuwarai",
+          "thumbnail": "https://image.tmdb.org/t/p/original/hXGsPEwD0NWXP6Im3xh97zCqqXE.jpg",
+          "source_page": "https://animefire.one/episode/G3cFS-ebgji",
+          "source_item": "tv-direct:1zAUIzneA7A"
         }
       ],
       "state": "resolved",
@@ -356,15 +640,33 @@
       "title": "Magia",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/p4qFgakSVol5cAPazDgh0Tdo5WM.jpg",
+      "url": "https://animefire.one/episode/GsYdcClVIPF",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/sTBF5g5xzXlSY5VewWq3QF3mwivLLgaZVedWMZh44TO5zr6YlPxvAUBzLoBw1zPvsTYmgwn8vmhsMfnmfw/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one/"
+          },
           "quality": "480p",
           "audio": "legendado",
+          "source": "animefire",
           "verified_at": "2026-11-30T10:21:25Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "GsYdcClVIPF",
+          "url": "https://animefire.one/episode/GsYdcClVIPF",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 18: Magia",
+          "thumbnail": "https://image.tmdb.org/t/p/original/p4qFgakSVol5cAPazDgh0Tdo5WM.jpg",
+          "source_page": "https://animefire.one/episode/GsYdcClVIPF",
+          "source_item": "tv-direct:1zAUIzneA7A"
         }
       ],
       "state": "resolved",
@@ -378,8 +680,21 @@
       "title": "Copos",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/qHcTJHMnc2uNn8RUnldlCBBYAHv.jpg",
+      "url": "https://animefire.one/episode/Lle5ubzUhzI",
       "audio": "Legendado",
       "players": [],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "Lle5ubzUhzI",
+          "url": "https://animefire.one/episode/Lle5ubzUhzI",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 19: Copos",
+          "thumbnail": "https://image.tmdb.org/t/p/original/qHcTJHMnc2uNn8RUnldlCBBYAHv.jpg",
+          "source_page": "https://animefire.one/episode/Lle5ubzUhzI",
+          "source_item": "tv-direct:1zAUIzneA7A"
+        }
+      ],
       "state": "pending",
       "player_state": "pending",
       "players_valid": 0
@@ -391,15 +706,33 @@
       "title": "Flipbook",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/fH6LGDCTMwKKDOqOFE5qIpLGUCx.jpg",
+      "url": "https://animefire.one/episode/GCA76KxSU0i",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/jOLbszku_Vg-3AQ9VoxNBy_sA2Z6YxpBNhaTeLCL_WczQnYUy6KSXCm5eWOSbaojMXe7b_qSbiWLox599g/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one/"
+          },
           "quality": "480p",
           "audio": "legendado",
+          "source": "animefire",
           "verified_at": "2026-11-30T10:21:25Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "GCA76KxSU0i",
+          "url": "https://animefire.one/episode/GCA76KxSU0i",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 20: Flipbook",
+          "thumbnail": "https://image.tmdb.org/t/p/original/fH6LGDCTMwKKDOqOFE5qIpLGUCx.jpg",
+          "source_page": "https://animefire.one/episode/GCA76KxSU0i",
+          "source_item": "tv-direct:1zAUIzneA7A"
         }
       ],
       "state": "resolved",
@@ -413,15 +746,33 @@
       "title": "Inspeção de Bolsas",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/eUSRqn4tPro28DeBS5yIAeki2VL.jpg",
+      "url": "https://animefire.one/episode/ay0SPzu5lnI",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/0xIm_WyW98yl4JYSp2f1Djj5-vJDgizjs_M8gNIeG6NeFT1197BmxjIxfF2M9H0yCSux22Stnqk4-vKKlQ/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one/"
+          },
           "quality": "480p",
           "audio": "legendado",
+          "source": "animefire",
           "verified_at": "2026-11-30T10:21:25Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "ay0SPzu5lnI",
+          "url": "https://animefire.one/episode/ay0SPzu5lnI",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 21: Inspeção de Bolsas",
+          "thumbnail": "https://image.tmdb.org/t/p/original/eUSRqn4tPro28DeBS5yIAeki2VL.jpg",
+          "source_page": "https://animefire.one/episode/ay0SPzu5lnI",
+          "source_item": "tv-direct:1zAUIzneA7A"
         }
       ],
       "state": "resolved",

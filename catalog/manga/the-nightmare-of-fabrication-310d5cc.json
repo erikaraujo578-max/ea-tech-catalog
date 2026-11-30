@@ -26,14 +26,19 @@
     "https://raw.githubusercontent.com/erikaraujo578-max/ea-tech-catalog/main/catalog/fallback/ea-tech-cover.svg"
   ],
   "cover_fallback": true,
+  "sources": [
+    "mangadex"
+  ],
   "updated_at": "2026-11-29T20:20:45.125Z",
   "episodes": [],
   "chapters": [
     {
       "number": "0",
       "title": "Oneshot",
+      "url": "https://mangadex.org/chapter/e05744a3-bdf7-4054-b3f8-8bc7434e675c",
       "lang": "pt-br",
-      "reader_mode": "waiting",
+      "provider": "mangadex",
+      "reader_mode": "open_source_url",
       "images": []
     }
   ]

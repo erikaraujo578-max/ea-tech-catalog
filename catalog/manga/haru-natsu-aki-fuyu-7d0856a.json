@@ -25,14 +25,19 @@
     "https://raw.githubusercontent.com/erikaraujo578-max/ea-tech-catalog/main/catalog/fallback/ea-tech-cover.svg"
   ],
   "cover_fallback": true,
+  "sources": [
+    "mangadex"
+  ],
   "updated_at": "2026-11-29T22:18:27.519Z",
   "episodes": [],
   "chapters": [
     {
       "number": "11",
       "title": "Kanojo",
+      "url": "https://mangadex.org/chapter/b84ed81f-fd45-43b0-9535-73d27e55d08d",
       "lang": "pt-br",
-      "reader_mode": "waiting",
+      "provider": "mangadex",
+      "reader_mode": "open_source_url",
       "images": []
     }
   ]

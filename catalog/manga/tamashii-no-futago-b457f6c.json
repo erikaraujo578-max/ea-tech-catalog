@@ -26,21 +26,28 @@
     "https://raw.githubusercontent.com/erikaraujo578-max/ea-tech-catalog/main/catalog/fallback/ea-tech-cover.svg"
   ],
   "cover_fallback": true,
+  "sources": [
+    "mangadex"
+  ],
   "updated_at": "2026-11-29T19:53:07.874Z",
   "episodes": [],
   "chapters": [
     {
       "number": "0",
       "title": "Prólogo",
+      "url": "https://mangadex.org/chapter/1e455936-7b28-4d31-8b38-3def85d7a578",
       "lang": "pt-br",
-      "reader_mode": "waiting",
+      "provider": "mangadex",
+      "reader_mode": "open_source_url",
       "images": []
     },
     {
       "number": "1",
       "title": "",
+      "url": "https://mangadex.org/chapter/a1feaa80-92df-4c61-a1f5-379ae12c1603",
       "lang": "pt-br",
-      "reader_mode": "waiting",
+      "provider": "mangadex",
+      "reader_mode": "open_source_url",
       "images": []
     }
   ]

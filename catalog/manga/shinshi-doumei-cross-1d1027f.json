@@ -41,14 +41,19 @@
     "https://raw.githubusercontent.com/erikaraujo578-max/ea-tech-catalog/main/catalog/fallback/ea-tech-cover.svg"
   ],
   "cover_fallback": true,
+  "sources": [
+    "mangadex"
+  ],
   "updated_at": "2026-11-29T22:03:44.574Z",
   "episodes": [],
   "chapters": [
     {
       "number": "35.5",
       "title": "Shoujo Eve Ringo Jikake no 24 Ji - OneShot",
+      "url": "https://mangadex.org/chapter/5c6db89c-0b65-4ae3-b99b-c27dea2eb886",
       "lang": "pt-br",
-      "reader_mode": "waiting",
+      "provider": "mangadex",
+      "reader_mode": "open_source_url",
       "images": []
     }
   ]

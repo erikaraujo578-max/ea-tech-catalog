@@ -22,6 +22,9 @@
     "https://animesdigital.org/wp-content/uploads/2024/01/Fullmetal-Alchemist-filme-1-categoria.jpg"
   ],
   "cover_fallback": false,
+  "sources": [
+    "animesdigital"
+  ],
   "updated_at": "2026-11-29T21:52:56.272Z",
   "episodes": [
     {
@@ -31,8 +34,21 @@
       "title": "Episódio 01",
       "kind": "episode",
       "thumbnail": "https://animesdigital.org/wp-content/uploads/2024/01/Fullmetal-Alchemist-filme-1-categoria.jpg",
+      "url": "https://animesdigital.org/video/a/110516b001",
       "audio": "",
       "players": [],
+      "sources": [
+        {
+          "provider": "animesdigital",
+          "source_id": "110516b001",
+          "source_item": "fullmetal-alchemist-the-conqueror-of-shamballa",
+          "url": "https://animesdigital.org/video/a/110516b001",
+          "audio": "",
+          "title": "Fullmetal Alchemist: The Conqueror of Shamballa Episódio 01",
+          "thumbnail": "https://animesdigital.org/wp-content/uploads/2024/01/Fullmetal-Alchemist-filme-1-categoria.jpg",
+          "source_page": "https://animesdigital.org/video/a/110516b001"
+        }
+      ],
       "state": "pending",
       "player_state": "pending",
       "players_valid": 0

@@ -23,6 +23,9 @@
     "https://animesdigital.org/wp-content/uploads/2021/10/assistir-bungou-stray-dogs-todos-os-episodios-online-animesdigital.jpg"
   ],
   "cover_fallback": false,
+  "sources": [
+    "animesdigital"
+  ],
   "updated_at": "2026-11-30T09:19:29.946Z",
   "episodes": [
     {
@@ -32,8 +35,77 @@
       "title": "Episódio 01",
       "kind": "episode",
       "thumbnail": "https://animesdigital.org/wp-content/uploads/2021/10/assistir-bungou-stray-dogs-dublado-todos-os-episodios-online-animesdigital-213x300.jpg",
+      "url": "https://animesdigital.org/video/a/4819b0",
       "audio": "Dublado",
-      "players": [],
+      "players": [
+        {
+          "url": "https://api.anivideo.net/cdn/v1.EQCg43wxp3A1vm3_ITe3SX6Omq07WALwNoFeLGhdmcwgBjwElos3OIl5bDWWq7XwIUxLTyLY4gQ64v5GmEPGy2iE21Dd6ns_Dnq19uZlEeaZgsikhhajTOgnYM3KoWXs2AJRgvcGmhexj35-LKfdkRSdF0YCsalA474QZEtKohj4C-_PqIyGXg23psy6SP4?i=https%3A%2F%2Fanimesdigital.org%2Fwp-content%2Fuploads%2F2021%2F10%2Fassistir-bungou-stray-dogs-dublado-todos-os-episodios-online-animesdigital.jpg",
+          "label": "Embed 1",
+          "headers": {
+            "Referer": "https://animesdigital.org/video/a/4819b0"
+          },
+          "audio": "Dublado",
+          "type": "embed"
+        },
+        {
+          "url": "https://animesdigital.org/aHR0cHM6Ly9idWxib3ZhLmJsb2dzcG90LmNvbS8yMDI1LzAxL2J1bmdvdS1zZC1kdS5odG1s/0/bg.mp4?p=2&q=QnVuZ291IFN0cmF5IERvZ3MgRHVibGFkbyBFcGlzw7NkaW8gMDE=&nocache1796030041",
+          "label": "Embed 2",
+          "headers": {
+            "Referer": "https://animesdigital.org/video/a/4819b0"
+          },
+          "audio": "Dublado",
+          "type": "embed"
+        },
+        {
+          "url": "https://animesdigital.org/aHR0cHM6Ly9idWxib3ZhLmJsb2dzcG90LmNvbS8yMDI1LzAxL2J1bmdvdS1zZC1kdS5odG1s/0/bg.mp4?p=2&q=QnVuZ291IFN0cmF5IERvZ3MgRHVibGFkbyBFcGlzw7NkaW8gMDE=&nocache1796030279",
+          "label": "Embed 2",
+          "headers": {
+            "Referer": "https://animesdigital.org/video/a/4819b0"
+          },
+          "audio": "Dublado",
+          "type": "embed"
+        },
+        {
+          "url": "https://api.anivideo.net/cdn/v1.7HlZ2a7RcFN67J6oLP50xv6lDwRUK-g-QOB71P0YC7X3m1AJS1EoYfayTTn5ehjTyvAdg3qFVAPInQQ86uUSvkGf1oPV4M6VQOJfiUfJ2q9XQLOStNK70wCFN-IMBE58KUX_o-xeoyz_9dDNkT2MEO_oQDSb5yV7hxd84IZX6hEr_FaMVexq?i=https%3A%2F%2Fanimesdigital.org%2Fwp-content%2Fuploads%2F2021%2F10%2Fassistir-bungou-stray-dogs-todos-os-episodios-online-animesdigital.jpg",
+          "label": "Embed 1",
+          "headers": {
+            "Referer": "https://animesdigital.org/video/a/4805b0"
+          },
+          "audio": "",
+          "type": "embed"
+        },
+        {
+          "url": "https://animesdigital.org/aHR0cHM6Ly9yZWJvcm5wa20uYmxvZ3Nwb3QuY29tLzIwMjIvMTIvYnVuZ291LXN0cmF5LWQuaHRtbA==/0/bg.mp4?p=2&q=QnVuZ291IFN0cmF5IERvZ3MgRXBpc8OzZGlvIDAx&nocache1796030283",
+          "label": "Embed 2",
+          "headers": {
+            "Referer": "https://animesdigital.org/video/a/4805b0"
+          },
+          "audio": "",
+          "type": "embed"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animesdigital",
+          "source_id": "4819b0",
+          "source_item": "bungou-stray-dogs-2",
+          "url": "https://animesdigital.org/video/a/4819b0",
+          "audio": "Dublado",
+          "title": "Bungou Stray Dogs Dublado Episódio 01",
+          "thumbnail": "https://animesdigital.org/wp-content/uploads/2021/10/assistir-bungou-stray-dogs-dublado-todos-os-episodios-online-animesdigital-213x300.jpg",
+          "source_page": "https://animesdigital.org/video/a/4819b0"
+        },
+        {
+          "provider": "animesdigital",
+          "source_id": "4805b0",
+          "source_item": "bungou-stray-dogs",
+          "url": "https://animesdigital.org/video/a/4805b0",
+          "audio": "",
+          "title": "Bungou Stray Dogs Episódio 01",
+          "thumbnail": "https://animesdigital.org/wp-content/uploads/2021/10/assistir-bungou-stray-dogs-todos-os-episodios-online-animesdigital.jpg",
+          "source_page": "https://animesdigital.org/video/a/4805b0"
+        }
+      ],
       "state": "resolved",
       "player_state": "resolved",
       "players_valid": 3
@@ -45,8 +117,77 @@
       "title": "Episódio 02",
       "kind": "episode",
       "thumbnail": "https://animesdigital.org/wp-content/uploads/2021/10/assistir-bungou-stray-dogs-dublado-todos-os-episodios-online-animesdigital-213x300.jpg",
+      "url": "https://animesdigital.org/video/a/4818b0",
       "audio": "Dublado",
-      "players": [],
+      "players": [
+        {
+          "url": "https://api.anivideo.net/cdn/v1.QCDRrCiEvk8mtsQvPH-1uiSq7AuqoZrmQ9avceoFDCfPPZmPjow2WZV9_HWObsMOkMvmIUEr5uHuQt9wHMK-HcSQFYjM2E8ECGKE_4VEwJSS_3SGQ6SH3N_uEYN7LSREMlJY9LxbqpJX04F6xdl3hKJQPRuPwN7Mzc8ERZnCARDVnvrkBXeoDP9JtHCYqv8?i=https%3A%2F%2Fanimesdigital.org%2Fwp-content%2Fuploads%2F2021%2F10%2Fassistir-bungou-stray-dogs-dublado-todos-os-episodios-online-animesdigital.jpg",
+          "label": "Embed 1",
+          "headers": {
+            "Referer": "https://animesdigital.org/video/a/4818b0"
+          },
+          "audio": "Dublado",
+          "type": "embed"
+        },
+        {
+          "url": "https://animesdigital.org/aHR0cHM6Ly9idWxib3ZhLmJsb2dzcG90LmNvbS8yMDI1LzAxL2J1bmdvdS1zZC1kdS5odG1s/1/bg.mp4?p=2&q=QnVuZ291IFN0cmF5IERvZ3MgRHVibGFkbyBFcGlzw7NkaW8gMDI=&nocache1796030045",
+          "label": "Embed 2",
+          "headers": {
+            "Referer": "https://animesdigital.org/video/a/4818b0"
+          },
+          "audio": "Dublado",
+          "type": "embed"
+        },
+        {
+          "url": "https://animesdigital.org/aHR0cHM6Ly9idWxib3ZhLmJsb2dzcG90LmNvbS8yMDI1LzAxL2J1bmdvdS1zZC1kdS5odG1s/1/bg.mp4?p=2&q=QnVuZ291IFN0cmF5IERvZ3MgRHVibGFkbyBFcGlzw7NkaW8gMDI=&nocache1796030287",
+          "label": "Embed 2",
+          "headers": {
+            "Referer": "https://animesdigital.org/video/a/4818b0"
+          },
+          "audio": "Dublado",
+          "type": "embed"
+        },
+        {
+          "url": "https://api.anivideo.net/cdn/v1.k1Wf2-TgChHxOjQYgTFtfLlsdocXxu1GrzcuFu0n0OGdejnd7BvqFx4AGRIhQuv8_0r-5DoMIxcA9bijQ4li-xan__EOh2iQ9y9BKok7bRoUFqZ_iYIDkBjQZF2BgB6GkeJjJ3Nq_pkV6F6VIwwZLgFol1C3k-jWyAuiRNFc5fXbL8TlufZc?i=https%3A%2F%2Fanimesdigital.org%2Fwp-content%2Fuploads%2F2021%2F10%2Fassistir-bungou-stray-dogs-todos-os-episodios-online-animesdigital.jpg",
+          "label": "Embed 1",
+          "headers": {
+            "Referer": "https://animesdigital.org/video/a/4804n0z"
+          },
+          "audio": "",
+          "type": "embed"
+        },
+        {
+          "url": "https://animesdigital.org/aHR0cHM6Ly9yZWJvcm5wa20uYmxvZ3Nwb3QuY29tLzIwMjIvMTIvYnVuZ291LXN0cmF5LWQuaHRtbA==/1/bg.mp4?p=2&q=QnVuZ291IFN0cmF5IERvZ3MgRXBpc8OzZGlvIDAy&nocache1796030291",
+          "label": "Embed 2",
+          "headers": {
+            "Referer": "https://animesdigital.org/video/a/4804n0z"
+          },
+          "audio": "",
+          "type": "embed"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animesdigital",
+          "source_id": "4818b0",
+          "source_item": "bungou-stray-dogs-2",
+          "url": "https://animesdigital.org/video/a/4818b0",
+          "audio": "Dublado",
+          "title": "Bungou Stray Dogs Dublado Episódio 02",
+          "thumbnail": "https://animesdigital.org/wp-content/uploads/2021/10/assistir-bungou-stray-dogs-dublado-todos-os-episodios-online-animesdigital-213x300.jpg",
+          "source_page": "https://animesdigital.org/video/a/4818b0"
+        },
+        {
+          "provider": "animesdigital",
+          "source_id": "4804n0z",
+          "source_item": "bungou-stray-dogs",
+          "url": "https://animesdigital.org/video/a/4804n0z",
+          "audio": "",
+          "title": "Bungou Stray Dogs Episódio 02",
+          "thumbnail": "https://animesdigital.org/wp-content/uploads/2021/10/assistir-bungou-stray-dogs-todos-os-episodios-online-animesdigital.jpg",
+          "source_page": "https://animesdigital.org/video/a/4804n0z"
+        }
+      ],
       "state": "resolved",
       "player_state": "resolved",
       "players_valid": 3
@@ -58,8 +199,77 @@
       "title": "Episódio 03",
       "kind": "episode",
       "thumbnail": "https://animesdigital.org/wp-content/uploads/2021/10/assistir-bungou-stray-dogs-dublado-todos-os-episodios-online-animesdigital-213x300.jpg",
+      "url": "https://animesdigital.org/video/a/4817b0",
       "audio": "Dublado",
-      "players": [],
+      "players": [
+        {
+          "url": "https://api.anivideo.net/cdn/v1.1CVKZRBOmpWkOQVhkmPYRy2AZfcPmF6a0lj6Usa5k12UrxB4FuhcJvT4lYPEP0gPJL9Nl9wDrSdZ9fsyR2jfDlFGW-N3U5VODL15oAjKl77LU-ZOO_h08Fk-4xadIfxz2A0P_deL7ozW0Z1Q-ynJxwxA-b5-xjAaosO0nouEq5pqN540YTEU5JDSbdGfllo?i=https%3A%2F%2Fanimesdigital.org%2Fwp-content%2Fuploads%2F2021%2F10%2Fassistir-bungou-stray-dogs-dublado-todos-os-episodios-online-animesdigital.jpg",
+          "label": "Embed 1",
+          "headers": {
+            "Referer": "https://animesdigital.org/video/a/4817b0"
+          },
+          "audio": "Dublado",
+          "type": "embed"
+        },
+        {
+          "url": "https://animesdigital.org/aHR0cHM6Ly9idWxib3ZhLmJsb2dzcG90LmNvbS8yMDI1LzAxL2J1bmdvdS1zZC1kdS5odG1s/2/bg.mp4?p=2&q=QnVuZ291IFN0cmF5IERvZ3MgRHVibGFkbyBFcGlzw7NkaW8gMDM=&nocache1796030049",
+          "label": "Embed 2",
+          "headers": {
+            "Referer": "https://animesdigital.org/video/a/4817b0"
+          },
+          "audio": "Dublado",
+          "type": "embed"
+        },
+        {
+          "url": "https://animesdigital.org/aHR0cHM6Ly9idWxib3ZhLmJsb2dzcG90LmNvbS8yMDI1LzAxL2J1bmdvdS1zZC1kdS5odG1s/2/bg.mp4?p=2&q=QnVuZ291IFN0cmF5IERvZ3MgRHVibGFkbyBFcGlzw7NkaW8gMDM=&nocache1796030295",
+          "label": "Embed 2",
+          "headers": {
+            "Referer": "https://animesdigital.org/video/a/4817b0"
+          },
+          "audio": "Dublado",
+          "type": "embed"
+        },
+        {
+          "url": "https://api.anivideo.net/cdn/v1.2btVUXS6F-WMieSeIqslrC0N3XlFrMbfRIPZlu2_13MCj0DVjCWYGTjTavMVcqt0PoI2nvWFppejkvyFZhCPjxE2q9x2SLsoR94HHfGCDhq9KMtZDKgpOiuWspT8j9iIVe3isjx3FapYjlXSYFZC8-BNoHPdua8-orjpXikKl9odk0PkJIqn?i=https%3A%2F%2Fanimesdigital.org%2Fwp-content%2Fuploads%2F2021%2F10%2Fassistir-bungou-stray-dogs-todos-os-episodios-online-animesdigital.jpg",
+          "label": "Embed 1",
+          "headers": {
+            "Referer": "https://animesdigital.org/video/a/4803b0"
+          },
+          "audio": "",
+          "type": "embed"
+        },
+        {
+          "url": "https://animesdigital.org/aHR0cHM6Ly9yZWJvcm5wa20uYmxvZ3Nwb3QuY29tLzIwMjIvMTIvYnVuZ291LXN0cmF5LWQuaHRtbA==/2/bg.mp4?p=2&q=QnVuZ291IFN0cmF5IERvZ3MgRXBpc8OzZGlvIDAz&nocache1796030299",
+          "label": "Embed 2",
+          "headers": {
+            "Referer": "https://animesdigital.org/video/a/4803b0"
+          },
+          "audio": "",
+          "type": "embed"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animesdigital",
+          "source_id": "4817b0",
+          "source_item": "bungou-stray-dogs-2",
+          "url": "https://animesdigital.org/video/a/4817b0",
+          "audio": "Dublado",
+          "title": "Bungou Stray Dogs Dublado Episódio 03",
+          "thumbnail": "https://animesdigital.org/wp-content/uploads/2021/10/assistir-bungou-stray-dogs-dublado-todos-os-episodios-online-animesdigital-213x300.jpg",
+          "source_page": "https://animesdigital.org/video/a/4817b0"
+        },
+        {
+          "provider": "animesdigital",
+          "source_id": "4803b0",
+          "source_item": "bungou-stray-dogs",
+          "url": "https://animesdigital.org/video/a/4803b0",
+          "audio": "",
+          "title": "Bungou Stray Dogs Episódio 03",
+          "thumbnail": "https://animesdigital.org/wp-content/uploads/2021/10/assistir-bungou-stray-dogs-todos-os-episodios-online-animesdigital.jpg",
+          "source_page": "https://animesdigital.org/video/a/4803b0"
+        }
+      ],
       "state": "resolved",
       "player_state": "resolved",
       "players_valid": 3
@@ -71,8 +281,77 @@
       "title": "Episódio 04",
       "kind": "episode",
       "thumbnail": "https://animesdigital.org/wp-content/uploads/2021/10/assistir-bungou-stray-dogs-dublado-todos-os-episodios-online-animesdigital-213x300.jpg",
+      "url": "https://animesdigital.org/video/a/4816b0",
       "audio": "Dublado",
-      "players": [],
+      "players": [
+        {
+          "url": "https://api.anivideo.net/cdn/v1.0reFtDUq7NQzVekOKl0sQE3c0zjA6LHTviSWbKztXSKft-xLt7hhWz4WbwCyIxTY-tQzrdRQMZXZkrJhCp98fVAvhZy94LuZxNSAv6BIEvhz4Ify2Vyk5PcatFJmpz5OKkfK10kkcEgQlJxUUEDyro7-yrgf4S8tOEgXEXC9p-rylHbhXx_9h7hKRGoDjxE?i=https%3A%2F%2Fanimesdigital.org%2Fwp-content%2Fuploads%2F2021%2F10%2Fassistir-bungou-stray-dogs-dublado-todos-os-episodios-online-animesdigital.jpg",
+          "label": "Embed 1",
+          "headers": {
+            "Referer": "https://animesdigital.org/video/a/4816b0"
+          },
+          "audio": "Dublado",
+          "type": "embed"
+        },
+        {
+          "url": "https://animesdigital.org/aHR0cHM6Ly9idWxib3ZhLmJsb2dzcG90LmNvbS8yMDI1LzAxL2J1bmdvdS1zZC1kdS5odG1s/3/bg.mp4?p=2&q=QnVuZ291IFN0cmF5IERvZ3MgRHVibGFkbyBFcGlzw7NkaW8gMDQ=&nocache1796030053",
+          "label": "Embed 2",
+          "headers": {
+            "Referer": "https://animesdigital.org/video/a/4816b0"
+          },
+          "audio": "Dublado",
+          "type": "embed"
+        },
+        {
+          "url": "https://animesdigital.org/aHR0cHM6Ly9idWxib3ZhLmJsb2dzcG90LmNvbS8yMDI1LzAxL2J1bmdvdS1zZC1kdS5odG1s/3/bg.mp4?p=2&q=QnVuZ291IFN0cmF5IERvZ3MgRHVibGFkbyBFcGlzw7NkaW8gMDQ=&nocache1796030303",
+          "label": "Embed 2",
+          "headers": {
+            "Referer": "https://animesdigital.org/video/a/4816b0"
+          },
+          "audio": "Dublado",
+          "type": "embed"
+        },
+        {
+          "url": "https://api.anivideo.net/cdn/v1.yIy46CRIQ2F8TEJS9BE9MtfjtIP_byGnRQbjZQcb29IWZhshnldg_jDB7R2-1ukonM0AcAFlt9Lu2lVTKl_EFGKouHe769gvwqsRhforyfJJ-s393d_bZp2DKP_gRZA6Fxb1mis-K34Cer4kRiNq6VWNm-P2DZPMDdCHOAaeAoTcgQyLnJ1Z?i=https%3A%2F%2Fanimesdigital.org%2Fwp-content%2Fuploads%2F2021%2F10%2Fassistir-bungou-stray-dogs-todos-os-episodios-online-animesdigital.jpg",
+          "label": "Embed 1",
+          "headers": {
+            "Referer": "https://animesdigital.org/video/a/4802z0z"
+          },
+          "audio": "",
+          "type": "embed"
+        },
+        {
+          "url": "https://animesdigital.org/aHR0cHM6Ly9yZWJvcm5wa20uYmxvZ3Nwb3QuY29tLzIwMjIvMTIvYnVuZ291LXN0cmF5LWQuaHRtbA==/3/bg.mp4?p=2&q=QnVuZ291IFN0cmF5IERvZ3MgRXBpc8OzZGlvIDA0&nocache1796030307",
+          "label": "Embed 2",
+          "headers": {
+            "Referer": "https://animesdigital.org/video/a/4802z0z"
+          },
+          "audio": "",
+          "type": "embed"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animesdigital",
+          "source_id": "4816b0",
+          "source_item": "bungou-stray-dogs-2",
+          "url": "https://animesdigital.org/video/a/4816b0",
+          "audio": "Dublado",
+          "title": "Bungou Stray Dogs Dublado Episódio 04",
+          "thumbnail": "https://animesdigital.org/wp-content/uploads/2021/10/assistir-bungou-stray-dogs-dublado-todos-os-episodios-online-animesdigital-213x300.jpg",
+          "source_page": "https://animesdigital.org/video/a/4816b0"
+        },
+        {
+          "provider": "animesdigital",
+          "source_id": "4802z0z",
+          "source_item": "bungou-stray-dogs",
+          "url": "https://animesdigital.org/video/a/4802z0z",
+          "audio": "",
+          "title": "Bungou Stray Dogs Episódio 04",
+          "thumbnail": "https://animesdigital.org/wp-content/uploads/2021/10/assistir-bungou-stray-dogs-todos-os-episodios-online-animesdigital.jpg",
+          "source_page": "https://animesdigital.org/video/a/4802z0z"
+        }
+      ],
       "state": "resolved",
       "player_state": "resolved",
       "players_valid": 3
@@ -84,8 +363,77 @@
       "title": "Episódio 05",
       "kind": "episode",
       "thumbnail": "https://animesdigital.org/wp-content/uploads/2021/10/assistir-bungou-stray-dogs-dublado-todos-os-episodios-online-animesdigital-213x300.jpg",
+      "url": "https://animesdigital.org/video/a/4815b0",
       "audio": "Dublado",
-      "players": [],
+      "players": [
+        {
+          "url": "https://api.anivideo.net/cdn/v1.BWGjgL98DLZSQFiHEfCJsVyBc8e82GGDZjfVzt-CnrtHZSQEhcyu3dQPpsYbZZPg_jRe988y9TPqum2Qk3B1miBmTtw_aHfJ_7rUCPKXLYZj93pKpzscQuMvaC6VF1YApu-6Yox9SWwbEkqITVmsSXsOFx30xjUPDEDKAfAEogx08ln3c-xIzZ5HoRe0ChY?i=https%3A%2F%2Fanimesdigital.org%2Fwp-content%2Fuploads%2F2021%2F10%2Fassistir-bungou-stray-dogs-dublado-todos-os-episodios-online-animesdigital.jpg",
+          "label": "Embed 1",
+          "headers": {
+            "Referer": "https://animesdigital.org/video/a/4815b0"
+          },
+          "audio": "Dublado",
+          "type": "embed"
+        },
+        {
+          "url": "https://animesdigital.org/aHR0cHM6Ly9idWxib3ZhLmJsb2dzcG90LmNvbS8yMDI1LzAxL2J1bmdvdS1zZC1kdS5odG1s/4/bg.mp4?p=2&q=QnVuZ291IFN0cmF5IERvZ3MgRHVibGFkbyBFcGlzw7NkaW8gMDU=&nocache1796030058",
+          "label": "Embed 2",
+          "headers": {
+            "Referer": "https://animesdigital.org/video/a/4815b0"
+          },
+          "audio": "Dublado",
+          "type": "embed"
+        },
+        {
+          "url": "https://animesdigital.org/aHR0cHM6Ly9idWxib3ZhLmJsb2dzcG90LmNvbS8yMDI1LzAxL2J1bmdvdS1zZC1kdS5odG1s/4/bg.mp4?p=2&q=QnVuZ291IFN0cmF5IERvZ3MgRHVibGFkbyBFcGlzw7NkaW8gMDU=&nocache1796030311",
+          "label": "Embed 2",
+          "headers": {
+            "Referer": "https://animesdigital.org/video/a/4815b0"
+          },
+          "audio": "Dublado",
+          "type": "embed"
+        },
+        {
+          "url": "https://api.anivideo.net/cdn/v1.M3oQ4CUZ1h_VcpMeoM3iBFtTc3883UVQEcpoIiB2B5v-M33zOb8AgO1A-aFtcgZnaXgREeYvHDQwm9fnQbYVI7rDVD1nRJh-CPzrGJiO9PL-P_X8K_xzgfxG5wLSo4lKDR39MmCG77lWdcK_PMHBm84DkPs0NlkKIVDrsOKSYqfUHZIG71uC?i=https%3A%2F%2Fanimesdigital.org%2Fwp-content%2Fuploads%2F2021%2F10%2Fassistir-bungou-stray-dogs-todos-os-episodios-online-animesdigital.jpg",
+          "label": "Embed 1",
+          "headers": {
+            "Referer": "https://animesdigital.org/video/a/4801y0z"
+          },
+          "audio": "",
+          "type": "embed"
+        },
+        {
+          "url": "https://animesdigital.org/aHR0cHM6Ly9yZWJvcm5wa20uYmxvZ3Nwb3QuY29tLzIwMjIvMTIvYnVuZ291LXN0cmF5LWQuaHRtbA==/4/bg.mp4?p=2&q=QnVuZ291IFN0cmF5IERvZ3MgRXBpc8OzZGlvIDA1&nocache1796030315",
+          "label": "Embed 2",
+          "headers": {
+            "Referer": "https://animesdigital.org/video/a/4801y0z"
+          },
+          "audio": "",
+          "type": "embed"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animesdigital",
+          "source_id": "4815b0",
+          "source_item": "bungou-stray-dogs-2",
+          "url": "https://animesdigital.org/video/a/4815b0",
+          "audio": "Dublado",
+          "title": "Bungou Stray Dogs Dublado Episódio 05",
+          "thumbnail": "https://animesdigital.org/wp-content/uploads/2021/10/assistir-bungou-stray-dogs-dublado-todos-os-episodios-online-animesdigital-213x300.jpg",
+          "source_page": "https://animesdigital.org/video/a/4815b0"
+        },
+        {
+          "provider": "animesdigital",
+          "source_id": "4801y0z",
+          "source_item": "bungou-stray-dogs",
+          "url": "https://animesdigital.org/video/a/4801y0z",
+          "audio": "",
+          "title": "Bungou Stray Dogs Episódio 05",
+          "thumbnail": "https://animesdigital.org/wp-content/uploads/2021/10/assistir-bungou-stray-dogs-todos-os-episodios-online-animesdigital.jpg",
+          "source_page": "https://animesdigital.org/video/a/4801y0z"
+        }
+      ],
       "state": "resolved",
       "player_state": "resolved",
       "players_valid": 3
@@ -97,8 +445,77 @@
       "title": "Episódio 06",
       "kind": "episode",
       "thumbnail": "https://animesdigital.org/wp-content/uploads/2021/10/assistir-bungou-stray-dogs-dublado-todos-os-episodios-online-animesdigital-213x300.jpg",
+      "url": "https://animesdigital.org/video/a/4814b0",
       "audio": "Dublado",
-      "players": [],
+      "players": [
+        {
+          "url": "https://api.anivideo.net/cdn/v1.p4DXk9uNmlYkYn3xUDF1DPsTTaWXMLXR7bYsf840WgxJ2d7mMnN1QvQZ-Wx8n8Hg9DGVIJps-swLBBO-jpLI8cGTPc6KKkCM745q-xawYV6V_Fy14rNNMG85201Gqmzn6awrCzAT4d92Tb81_k_Xj-N2YF_SphIod5_XQaUyGvv7TPJxGGf66gp4Kqh0Yjk?i=https%3A%2F%2Fanimesdigital.org%2Fwp-content%2Fuploads%2F2021%2F10%2Fassistir-bungou-stray-dogs-dublado-todos-os-episodios-online-animesdigital.jpg",
+          "label": "Embed 1",
+          "headers": {
+            "Referer": "https://animesdigital.org/video/a/4814b0"
+          },
+          "audio": "Dublado",
+          "type": "embed"
+        },
+        {
+          "url": "https://animesdigital.org/aHR0cHM6Ly9idWxib3ZhLmJsb2dzcG90LmNvbS8yMDI1LzAxL2J1bmdvdS1zZC1kdS5odG1s/5/bg.mp4?p=2&q=QnVuZ291IFN0cmF5IERvZ3MgRHVibGFkbyBFcGlzw7NkaW8gMDY=&nocache1796030062",
+          "label": "Embed 2",
+          "headers": {
+            "Referer": "https://animesdigital.org/video/a/4814b0"
+          },
+          "audio": "Dublado",
+          "type": "embed"
+        },
+        {
+          "url": "https://animesdigital.org/aHR0cHM6Ly9idWxib3ZhLmJsb2dzcG90LmNvbS8yMDI1LzAxL2J1bmdvdS1zZC1kdS5odG1s/5/bg.mp4?p=2&q=QnVuZ291IFN0cmF5IERvZ3MgRHVibGFkbyBFcGlzw7NkaW8gMDY=&nocache1796030319",
+          "label": "Embed 2",
+          "headers": {
+            "Referer": "https://animesdigital.org/video/a/4814b0"
+          },
+          "audio": "Dublado",
+          "type": "embed"
+        },
+        {
+          "url": "https://api.anivideo.net/cdn/v1.cUCha3o_p-5j7qpkUEisSc_MSAhWacvx1VpOGOC8ODSuYMt5E0mKVXDMb_qw36A6JFtQ_etvVhjWBOsvSrFohBoRMK5QHLMkuQjsX-zWAabn6BcF27xWqVGPUKBe_bG6eydBpFX7aVuEGZ9ZsCENKHEDLcuPzm9pKoIu3Kn7jQnnG1AsvmD3?i=https%3A%2F%2Fanimesdigital.org%2Fwp-content%2Fuploads%2F2021%2F10%2Fassistir-bungou-stray-dogs-todos-os-episodios-online-animesdigital.jpg",
+          "label": "Embed 1",
+          "headers": {
+            "Referer": "https://animesdigital.org/video/a/4800p0z"
+          },
+          "audio": "",
+          "type": "embed"
+        },
+        {
+          "url": "https://animesdigital.org/aHR0cHM6Ly9yZWJvcm5wa20uYmxvZ3Nwb3QuY29tLzIwMjIvMTIvYnVuZ291LXN0cmF5LWQuaHRtbA==/5/bg.mp4?p=2&q=QnVuZ291IFN0cmF5IERvZ3MgRXBpc8OzZGlvIDA2&nocache1796030323",
+          "label": "Embed 2",
+          "headers": {
+            "Referer": "https://animesdigital.org/video/a/4800p0z"
+          },
+          "audio": "",
+          "type": "embed"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animesdigital",
+          "source_id": "4814b0",
+          "source_item": "bungou-stray-dogs-2",
+          "url": "https://animesdigital.org/video/a/4814b0",
+          "audio": "Dublado",
+          "title": "Bungou Stray Dogs Dublado Episódio 06",
+          "thumbnail": "https://animesdigital.org/wp-content/uploads/2021/10/assistir-bungou-stray-dogs-dublado-todos-os-episodios-online-animesdigital-213x300.jpg",
+          "source_page": "https://animesdigital.org/video/a/4814b0"
+        },
+        {
+          "provider": "animesdigital",
+          "source_id": "4800p0z",
+          "source_item": "bungou-stray-dogs",
+          "url": "https://animesdigital.org/video/a/4800p0z",
+          "audio": "",
+          "title": "Bungou Stray Dogs Episódio 06",
+          "thumbnail": "https://animesdigital.org/wp-content/uploads/2021/10/assistir-bungou-stray-dogs-todos-os-episodios-online-animesdigital.jpg",
+          "source_page": "https://animesdigital.org/video/a/4800p0z"
+        }
+      ],
       "state": "resolved",
       "player_state": "resolved",
       "players_valid": 3
@@ -110,8 +527,77 @@
       "title": "Episódio 07",
       "kind": "episode",
       "thumbnail": "https://animesdigital.org/wp-content/uploads/2021/10/assistir-bungou-stray-dogs-dublado-todos-os-episodios-online-animesdigital-213x300.jpg",
+      "url": "https://animesdigital.org/video/a/4813b0",
       "audio": "Dublado",
-      "players": [],
+      "players": [
+        {
+          "url": "https://api.anivideo.net/cdn/v1.m6eYjK_jwZN7pio4pl2Aiql2_F7xhn5c2JdK6EFzWd0vb9iTS_keKwCoqpXST2I6kYIiWtuNeuhl48nO4408P4ZCJOCGTsMQ3krZfjqw1CTsN5qTKHOnPhZEDpmwNnq48NXpZXpXXzPSsdTEVM9sDYFiD4Jw71L4bM9vb0ZIsZPJ5arFKEppkClFsSeXjAg?i=https%3A%2F%2Fanimesdigital.org%2Fwp-content%2Fuploads%2F2021%2F10%2Fassistir-bungou-stray-dogs-dublado-todos-os-episodios-online-animesdigital.jpg",
+          "label": "Embed 1",
+          "headers": {
+            "Referer": "https://animesdigital.org/video/a/4813b0"
+          },
+          "audio": "Dublado",
+          "type": "embed"
+        },
+        {
+          "url": "https://animesdigital.org/aHR0cHM6Ly9idWxib3ZhLmJsb2dzcG90LmNvbS8yMDI1LzAxL2J1bmdvdS1zZC1kdS5odG1s/6/bg.mp4?p=2&q=QnVuZ291IFN0cmF5IERvZ3MgRHVibGFkbyBFcGlzw7NkaW8gMDc=&nocache1796030066",
+          "label": "Embed 2",
+          "headers": {
+            "Referer": "https://animesdigital.org/video/a/4813b0"
+          },
+          "audio": "Dublado",
+          "type": "embed"
+        },
+        {
+          "url": "https://animesdigital.org/aHR0cHM6Ly9idWxib3ZhLmJsb2dzcG90LmNvbS8yMDI1LzAxL2J1bmdvdS1zZC1kdS5odG1s/6/bg.mp4?p=2&q=QnVuZ291IFN0cmF5IERvZ3MgRHVibGFkbyBFcGlzw7NkaW8gMDc=&nocache1796030327",
+          "label": "Embed 2",
+          "headers": {
+            "Referer": "https://animesdigital.org/video/a/4813b0"
+          },
+          "audio": "Dublado",
+          "type": "embed"
+        },
+        {
+          "url": "https://api.anivideo.net/cdn/v1.LvclUoaVSO2JEmmwI_K2yC4f90tV5npfuMosUtHIxi47FTLQcmfhNto5GyqO00JehW2wZrOdVDREimRwnmGd1BdFPyDvheKFf7c29BvakaXoxd3y54e2F7dhYIBrfrNzZTOfjFNp1KLDos2Pi4wn7olXxupFbBieBBzrgqnzZqAmibhuiKge?i=https%3A%2F%2Fanimesdigital.org%2Fwp-content%2Fuploads%2F2021%2F10%2Fassistir-bungou-stray-dogs-todos-os-episodios-online-animesdigital.jpg",
+          "label": "Embed 1",
+          "headers": {
+            "Referer": "https://animesdigital.org/video/a/4799m0z"
+          },
+          "audio": "",
+          "type": "embed"
+        },
+        {
+          "url": "https://animesdigital.org/aHR0cHM6Ly9yZWJvcm5wa20uYmxvZ3Nwb3QuY29tLzIwMjIvMTIvYnVuZ291LXN0cmF5LWQuaHRtbA==/6/bg.mp4?p=2&q=QnVuZ291IFN0cmF5IERvZ3MgRXBpc8OzZGlvIDA3&nocache1796030331",
+          "label": "Embed 2",
+          "headers": {
+            "Referer": "https://animesdigital.org/video/a/4799m0z"
+          },
+          "audio": "",
+          "type": "embed"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animesdigital",
+          "source_id": "4813b0",
+          "source_item": "bungou-stray-dogs-2",
+          "url": "https://animesdigital.org/video/a/4813b0",
+          "audio": "Dublado",
+          "title": "Bungou Stray Dogs Dublado Episódio 07",
+          "thumbnail": "https://animesdigital.org/wp-content/uploads/2021/10/assistir-bungou-stray-dogs-dublado-todos-os-episodios-online-animesdigital-213x300.jpg",
+          "source_page": "https://animesdigital.org/video/a/4813b0"
+        },
+        {
+          "provider": "animesdigital",
+          "source_id": "4799m0z",
+          "source_item": "bungou-stray-dogs",
+          "url": "https://animesdigital.org/video/a/4799m0z",
+          "audio": "",
+          "title": "Bungou Stray Dogs Episódio 07",
+          "thumbnail": "https://animesdigital.org/wp-content/uploads/2021/10/assistir-bungou-stray-dogs-todos-os-episodios-online-animesdigital.jpg",
+          "source_page": "https://animesdigital.org/video/a/4799m0z"
+        }
+      ],
       "state": "resolved",
       "player_state": "resolved",
       "players_valid": 3
@@ -123,8 +609,77 @@
       "title": "Episódio 08",
       "kind": "episode",
       "thumbnail": "https://animesdigital.org/wp-content/uploads/2021/10/assistir-bungou-stray-dogs-dublado-todos-os-episodios-online-animesdigital-213x300.jpg",
+      "url": "https://animesdigital.org/video/a/4812b0",
       "audio": "Dublado",
-      "players": [],
+      "players": [
+        {
+          "url": "https://api.anivideo.net/cdn/v1.TqLXjyEuLLyH_DfC2eQFxZTInTYcvoY4nv-nG57lywtQZ9DjXcbAf3UT1OsOGvQHbN9ikyRl4-d_gPfnje0T_Q-UrZ_ocJFDvrUMabf-_kYIfplP5JD7GDIS3nO79tgrfg0gQRn-cguTOp_U0Ty4fLC9eYdvKqx_QezwEWNSAU61mNlr1gCrib9UU6mJarI?i=https%3A%2F%2Fanimesdigital.org%2Fwp-content%2Fuploads%2F2021%2F10%2Fassistir-bungou-stray-dogs-dublado-todos-os-episodios-online-animesdigital.jpg",
+          "label": "Embed 1",
+          "headers": {
+            "Referer": "https://animesdigital.org/video/a/4812b0"
+          },
+          "audio": "Dublado",
+          "type": "embed"
+        },
+        {
+          "url": "https://animesdigital.org/aHR0cHM6Ly9idWxib3ZhLmJsb2dzcG90LmNvbS8yMDI1LzAxL2J1bmdvdS1zZC1kdS5odG1s/7/bg.mp4?p=2&q=QnVuZ291IFN0cmF5IERvZ3MgRHVibGFkbyBFcGlzw7NkaW8gMDg=&nocache1796030070",
+          "label": "Embed 2",
+          "headers": {
+            "Referer": "https://animesdigital.org/video/a/4812b0"
+          },
+          "audio": "Dublado",
+          "type": "embed"
+        },
+        {
+          "url": "https://animesdigital.org/aHR0cHM6Ly9idWxib3ZhLmJsb2dzcG90LmNvbS8yMDI1LzAxL2J1bmdvdS1zZC1kdS5odG1s/7/bg.mp4?p=2&q=QnVuZ291IFN0cmF5IERvZ3MgRHVibGFkbyBFcGlzw7NkaW8gMDg=&nocache1796030335",
+          "label": "Embed 2",
+          "headers": {
+            "Referer": "https://animesdigital.org/video/a/4812b0"
+          },
+          "audio": "Dublado",
+          "type": "embed"
+        },
+        {
+          "url": "https://api.anivideo.net/cdn/v1.v_81w2DaC8Tiy5o-jdIK6iP7iS8cz3PmPBJCH28had0G-D-Sjgtulw6Ty3rvd1U2MjTk-beS6lR7914_P2HJCVJcps1jewA5O1YPvdKttvniQnGDrNfbxyo11AjOE6bSb3NwATQi-84rNvrnPJuLGldAk5tE2srqCvm4gPenVRfhGf93BZnl?i=https%3A%2F%2Fanimesdigital.org%2Fwp-content%2Fuploads%2F2021%2F10%2Fassistir-bungou-stray-dogs-todos-os-episodios-online-animesdigital.jpg",
+          "label": "Embed 1",
+          "headers": {
+            "Referer": "https://animesdigital.org/video/a/4798q0z"
+          },
+          "audio": "",
+          "type": "embed"
+        },
+        {
+          "url": "https://animesdigital.org/aHR0cHM6Ly9yZWJvcm5wa20uYmxvZ3Nwb3QuY29tLzIwMjIvMTIvYnVuZ291LXN0cmF5LWQuaHRtbA==/7/bg.mp4?p=2&q=QnVuZ291IFN0cmF5IERvZ3MgRXBpc8OzZGlvIDA4&nocache1796030339",
+          "label": "Embed 2",
+          "headers": {
+            "Referer": "https://animesdigital.org/video/a/4798q0z"
+          },
+          "audio": "",
+          "type": "embed"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animesdigital",
+          "source_id": "4812b0",
+          "source_item": "bungou-stray-dogs-2",
+          "url": "https://animesdigital.org/video/a/4812b0",
+          "audio": "Dublado",
+          "title": "Bungou Stray Dogs Dublado Episódio 08",
+          "thumbnail": "https://animesdigital.org/wp-content/uploads/2021/10/assistir-bungou-stray-dogs-dublado-todos-os-episodios-online-animesdigital-213x300.jpg",
+          "source_page": "https://animesdigital.org/video/a/4812b0"
+        },
+        {
+          "provider": "animesdigital",
+          "source_id": "4798q0z",
+          "source_item": "bungou-stray-dogs",
+          "url": "https://animesdigital.org/video/a/4798q0z",
+          "audio": "",
+          "title": "Bungou Stray Dogs Episódio 08",
+          "thumbnail": "https://animesdigital.org/wp-content/uploads/2021/10/assistir-bungou-stray-dogs-todos-os-episodios-online-animesdigital.jpg",
+          "source_page": "https://animesdigital.org/video/a/4798q0z"
+        }
+      ],
       "state": "resolved",
       "player_state": "resolved",
       "players_valid": 3
@@ -136,8 +691,77 @@
       "title": "Episódio 09",
       "kind": "episode",
       "thumbnail": "https://animesdigital.org/wp-content/uploads/2021/10/assistir-bungou-stray-dogs-dublado-todos-os-episodios-online-animesdigital-213x300.jpg",
+      "url": "https://animesdigital.org/video/a/4811b0",
       "audio": "Dublado",
-      "players": [],
+      "players": [
+        {
+          "url": "https://api.anivideo.net/cdn/v1.lz72EZ6z_m67H44MrL6o12ePIIiFqE73rSUvRo-2-1xLc4vPhC7kZwa_SfSg3TvSa-XFQS0oBbslb7kKsdwHHO5Djulx1ki7D6QO4Z6agKUuN4XRxRCL5kW69TVxs3t3XBUFoYkJ5xHv-W5qTWv2O-kkTby6QbA75LjoVJvZDm-8xfJFokGsnUjWl4PtgPg?i=https%3A%2F%2Fanimesdigital.org%2Fwp-content%2Fuploads%2F2021%2F10%2Fassistir-bungou-stray-dogs-dublado-todos-os-episodios-online-animesdigital.jpg",
+          "label": "Embed 1",
+          "headers": {
+            "Referer": "https://animesdigital.org/video/a/4811b0"
+          },
+          "audio": "Dublado",
+          "type": "embed"
+        },
+        {
+          "url": "https://animesdigital.org/aHR0cHM6Ly9idWxib3ZhLmJsb2dzcG90LmNvbS8yMDI1LzAxL2J1bmdvdS1zZC1kdS5odG1s/8/bg.mp4?p=2&q=QnVuZ291IFN0cmF5IERvZ3MgRHVibGFkbyBFcGlzw7NkaW8gMDk=&nocache1796030074",
+          "label": "Embed 2",
+          "headers": {
+            "Referer": "https://animesdigital.org/video/a/4811b0"
+          },
+          "audio": "Dublado",
+          "type": "embed"
+        },
+        {
+          "url": "https://animesdigital.org/aHR0cHM6Ly9idWxib3ZhLmJsb2dzcG90LmNvbS8yMDI1LzAxL2J1bmdvdS1zZC1kdS5odG1s/8/bg.mp4?p=2&q=QnVuZ291IFN0cmF5IERvZ3MgRHVibGFkbyBFcGlzw7NkaW8gMDk=&nocache1796030342",
+          "label": "Embed 2",
+          "headers": {
+            "Referer": "https://animesdigital.org/video/a/4811b0"
+          },
+          "audio": "Dublado",
+          "type": "embed"
+        },
+        {
+          "url": "https://api.anivideo.net/cdn/v1.juFxNKLZ20zhVOm-wW7_-p4Mbpc-RQHZkPhuxxRSGEOuxF9BFcK06SoFT8MudyNGOOhlYrMVkbGN3TuJ5Px9GymWsVgHuWKCeEQal_LYrJNfDik0gOGhjtiW_rMNSoMvaFlpiRb7QAc-Go16IBiRRQ5q60vmZasx7ndOfLHx5z58Uwe6HH-v?i=https%3A%2F%2Fanimesdigital.org%2Fwp-content%2Fuploads%2F2021%2F10%2Fassistir-bungou-stray-dogs-todos-os-episodios-online-animesdigital.jpg",
+          "label": "Embed 1",
+          "headers": {
+            "Referer": "https://animesdigital.org/video/a/4797z0z"
+          },
+          "audio": "",
+          "type": "embed"
+        },
+        {
+          "url": "https://animesdigital.org/aHR0cHM6Ly9yZWJvcm5wa20uYmxvZ3Nwb3QuY29tLzIwMjIvMTIvYnVuZ291LXN0cmF5LWQuaHRtbA==/8/bg.mp4?p=2&q=QnVuZ291IFN0cmF5IERvZ3MgRXBpc8OzZGlvIDA5&nocache1796030346",
+          "label": "Embed 2",
+          "headers": {
+            "Referer": "https://animesdigital.org/video/a/4797z0z"
+          },
+          "audio": "",
+          "type": "embed"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animesdigital",
+          "source_id": "4811b0",
+          "source_item": "bungou-stray-dogs-2",
+          "url": "https://animesdigital.org/video/a/4811b0",
+          "audio": "Dublado",
+          "title": "Bungou Stray Dogs Dublado Episódio 09",
+          "thumbnail": "https://animesdigital.org/wp-content/uploads/2021/10/assistir-bungou-stray-dogs-dublado-todos-os-episodios-online-animesdigital-213x300.jpg",
+          "source_page": "https://animesdigital.org/video/a/4811b0"
+        },
+        {
+          "provider": "animesdigital",
+          "source_id": "4797z0z",
+          "source_item": "bungou-stray-dogs",
+          "url": "https://animesdigital.org/video/a/4797z0z",
+          "audio": "",
+          "title": "Bungou Stray Dogs Episódio 09",
+          "thumbnail": "https://animesdigital.org/wp-content/uploads/2021/10/assistir-bungou-stray-dogs-todos-os-episodios-online-animesdigital.jpg",
+          "source_page": "https://animesdigital.org/video/a/4797z0z"
+        }
+      ],
       "state": "resolved",
       "player_state": "resolved",
       "players_valid": 3
@@ -149,8 +773,77 @@
       "title": "Episódio 10",
       "kind": "episode",
       "thumbnail": "https://animesdigital.org/wp-content/uploads/2021/10/assistir-bungou-stray-dogs-dublado-todos-os-episodios-online-animesdigital-213x300.jpg",
+      "url": "https://animesdigital.org/video/a/4810b0",
       "audio": "Dublado",
-      "players": [],
+      "players": [
+        {
+          "url": "https://api.anivideo.net/cdn/v1.tzvfUz4UqXRapATHM7VgWU_vTZbQEG7BF81SlFm4OkCuJ1ODiRRk3xkHxTCYqisyjhj_zLnfWRo-r_zgUJ0fClLTxLPWAMsZ5Bc5XPOEPsfnYbsBGONY3KKLG5IuyYcXZJ3Mg7R5BtstgK-BucjUI7SB7jE9UNsl1im8FKRi2u63CV_E41aP5B4D4SbbIYI?i=https%3A%2F%2Fanimesdigital.org%2Fwp-content%2Fuploads%2F2021%2F10%2Fassistir-bungou-stray-dogs-dublado-todos-os-episodios-online-animesdigital.jpg",
+          "label": "Embed 1",
+          "headers": {
+            "Referer": "https://animesdigital.org/video/a/4810b0"
+          },
+          "audio": "Dublado",
+          "type": "embed"
+        },
+        {
+          "url": "https://animesdigital.org/aHR0cHM6Ly9idWxib3ZhLmJsb2dzcG90LmNvbS8yMDI1LzAxL2J1bmdvdS1zZC1kdS5odG1s/9/bg.mp4?p=2&q=QnVuZ291IFN0cmF5IERvZ3MgRHVibGFkbyBFcGlzw7NkaW8gMTA=&nocache1796030077",
+          "label": "Embed 2",
+          "headers": {
+            "Referer": "https://animesdigital.org/video/a/4810b0"
+          },
+          "audio": "Dublado",
+          "type": "embed"
+        },
+        {
+          "url": "https://animesdigital.org/aHR0cHM6Ly9idWxib3ZhLmJsb2dzcG90LmNvbS8yMDI1LzAxL2J1bmdvdS1zZC1kdS5odG1s/9/bg.mp4?p=2&q=QnVuZ291IFN0cmF5IERvZ3MgRHVibGFkbyBFcGlzw7NkaW8gMTA=&nocache1796030349",
+          "label": "Embed 2",
+          "headers": {
+            "Referer": "https://animesdigital.org/video/a/4810b0"
+          },
+          "audio": "Dublado",
+          "type": "embed"
+        },
+        {
+          "url": "https://api.anivideo.net/cdn/v1.cqT5VErqh6zmRj5FzqnC3sT2TNnjSfkMQEGS_NQfDWuZUg2MryD9zI_VA4OYLKkRQvRTHGTC4uL7F5Z_aZM-wzqMUeGBXP2m6jSCyL0e0txnpQv5SVMIuGox-IJ_W8kxNSXmcQ05qjl6sEYQNkm3SV5hEWSIKwweAvAcD6pyjYbz_8cBX64B?i=https%3A%2F%2Fanimesdigital.org%2Fwp-content%2Fuploads%2F2021%2F10%2Fassistir-bungou-stray-dogs-todos-os-episodios-online-animesdigital.jpg",
+          "label": "Embed 1",
+          "headers": {
+            "Referer": "https://animesdigital.org/video/a/4796c0z"
+          },
+          "audio": "",
+          "type": "embed"
+        },
+        {
+          "url": "https://animesdigital.org/aHR0cHM6Ly9yZWJvcm5wa20uYmxvZ3Nwb3QuY29tLzIwMjIvMTIvYnVuZ291LXN0cmF5LWQuaHRtbA==/9/bg.mp4?p=2&q=QnVuZ291IFN0cmF5IERvZ3MgRXBpc8OzZGlvIDEw&nocache1796030353",
+          "label": "Embed 2",
+          "headers": {
+            "Referer": "https://animesdigital.org/video/a/4796c0z"
+          },
+          "audio": "",
+          "type": "embed"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animesdigital",
+          "source_id": "4810b0",
+          "source_item": "bungou-stray-dogs-2",
+          "url": "https://animesdigital.org/video/a/4810b0",
+          "audio": "Dublado",
+          "title": "Bungou Stray Dogs Dublado Episódio 10",
+          "thumbnail": "https://animesdigital.org/wp-content/uploads/2021/10/assistir-bungou-stray-dogs-dublado-todos-os-episodios-online-animesdigital-213x300.jpg",
+          "source_page": "https://animesdigital.org/video/a/4810b0"
+        },
+        {
+          "provider": "animesdigital",
+          "source_id": "4796c0z",
+          "source_item": "bungou-stray-dogs",
+          "url": "https://animesdigital.org/video/a/4796c0z",
+          "audio": "",
+          "title": "Bungou Stray Dogs Episódio 10",
+          "thumbnail": "https://animesdigital.org/wp-content/uploads/2021/10/assistir-bungou-stray-dogs-todos-os-episodios-online-animesdigital.jpg",
+          "source_page": "https://animesdigital.org/video/a/4796c0z"
+        }
+      ],
       "state": "resolved",
       "player_state": "resolved",
       "players_valid": 3
@@ -162,8 +855,77 @@
       "title": "Episódio 11",
       "kind": "episode",
       "thumbnail": "https://animesdigital.org/wp-content/uploads/2021/10/assistir-bungou-stray-dogs-dublado-todos-os-episodios-online-animesdigital-213x300.jpg",
+      "url": "https://animesdigital.org/video/a/4809b0",
       "audio": "Dublado",
-      "players": [],
+      "players": [
+        {
+          "url": "https://api.anivideo.net/cdn/v1.8fJmkMALcsXSEGYWSBLjG4kagJltXDqDHQI1Z7GxY8IOeRArbsJnLbgv5wL5Lm2qBXnw8tyvjR6rVMke_NZsmc31J7SQd42989KOvTADLpl2L1njkLvPH91X2grYKC6O6FMLiiO71k-rWwNc9iZM4ulKJEEJeATckXhIOBtvelD0F-xk4_EoJ1D84CH46QQ?i=https%3A%2F%2Fanimesdigital.org%2Fwp-content%2Fuploads%2F2021%2F10%2Fassistir-bungou-stray-dogs-dublado-todos-os-episodios-online-animesdigital.jpg",
+          "label": "Embed 1",
+          "headers": {
+            "Referer": "https://animesdigital.org/video/a/4809b0"
+          },
+          "audio": "Dublado",
+          "type": "embed"
+        },
+        {
+          "url": "https://animesdigital.org/aHR0cHM6Ly9idWxib3ZhLmJsb2dzcG90LmNvbS8yMDI1LzAxL2J1bmdvdS1zZC1kdS5odG1s/10/bg.mp4?p=2&q=QnVuZ291IFN0cmF5IERvZ3MgRHVibGFkbyBFcGlzw7NkaW8gMTE=&nocache1796030081",
+          "label": "Embed 2",
+          "headers": {
+            "Referer": "https://animesdigital.org/video/a/4809b0"
+          },
+          "audio": "Dublado",
+          "type": "embed"
+        },
+        {
+          "url": "https://animesdigital.org/aHR0cHM6Ly9idWxib3ZhLmJsb2dzcG90LmNvbS8yMDI1LzAxL2J1bmdvdS1zZC1kdS5odG1s/10/bg.mp4?p=2&q=QnVuZ291IFN0cmF5IERvZ3MgRHVibGFkbyBFcGlzw7NkaW8gMTE=&nocache1796030357",
+          "label": "Embed 2",
+          "headers": {
+            "Referer": "https://animesdigital.org/video/a/4809b0"
+          },
+          "audio": "Dublado",
+          "type": "embed"
+        },
+        {
+          "url": "https://api.anivideo.net/cdn/v1.ZRlz_5YFFJQ7XAPojCS3rgF7RdTP-RhX-yNs28sC3lwIiaSrlqvX_xEXexxF3rchdkZT2WFD7PBnZx4d2fXgsKznabg7QfLSeP5or6uzM-JcizEBFZjVooruY1YRF4m6Kz2sppO8yUSaiUq_HVW2wpJG8Xr9aDchlGbgyeXLXLxMdER_iPZx?i=https%3A%2F%2Fanimesdigital.org%2Fwp-content%2Fuploads%2F2021%2F10%2Fassistir-bungou-stray-dogs-todos-os-episodios-online-animesdigital.jpg",
+          "label": "Embed 1",
+          "headers": {
+            "Referer": "https://animesdigital.org/video/a/4795a0z"
+          },
+          "audio": "",
+          "type": "embed"
+        },
+        {
+          "url": "https://animesdigital.org/aHR0cHM6Ly9yZWJvcm5wa20uYmxvZ3Nwb3QuY29tLzIwMjIvMTIvYnVuZ291LXN0cmF5LWQuaHRtbA==/10/bg.mp4?p=2&q=QnVuZ291IFN0cmF5IERvZ3MgRXBpc8OzZGlvIDEx&nocache1796030361",
+          "label": "Embed 2",
+          "headers": {
+            "Referer": "https://animesdigital.org/video/a/4795a0z"
+          },
+          "audio": "",
+          "type": "embed"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animesdigital",
+          "source_id": "4809b0",
+          "source_item": "bungou-stray-dogs-2",
+          "url": "https://animesdigital.org/video/a/4809b0",
+          "audio": "Dublado",
+          "title": "Bungou Stray Dogs Dublado Episódio 11",
+          "thumbnail": "https://animesdigital.org/wp-content/uploads/2021/10/assistir-bungou-stray-dogs-dublado-todos-os-episodios-online-animesdigital-213x300.jpg",
+          "source_page": "https://animesdigital.org/video/a/4809b0"
+        },
+        {
+          "provider": "animesdigital",
+          "source_id": "4795a0z",
+          "source_item": "bungou-stray-dogs",
+          "url": "https://animesdigital.org/video/a/4795a0z",
+          "audio": "",
+          "title": "Bungou Stray Dogs Episódio 11",
+          "thumbnail": "https://animesdigital.org/wp-content/uploads/2021/10/assistir-bungou-stray-dogs-todos-os-episodios-online-animesdigital.jpg",
+          "source_page": "https://animesdigital.org/video/a/4795a0z"
+        }
+      ],
       "state": "resolved",
       "player_state": "resolved",
       "players_valid": 3
@@ -175,8 +937,77 @@
       "title": "Episódio 12",
       "kind": "episode",
       "thumbnail": "https://animesdigital.org/wp-content/uploads/2021/10/assistir-bungou-stray-dogs-dublado-todos-os-episodios-online-animesdigital-213x300.jpg",
+      "url": "https://animesdigital.org/video/a/4808b0",
       "audio": "Dublado",
-      "players": [],
+      "players": [
+        {
+          "url": "https://api.anivideo.net/cdn/v1.8OSg5FypMiC86foDhsmrE6MDfCfzMZw4pDX0LcM9ahGKxvWyzp8fKrrRQpCz5PzxvrI5lia6tsQ3edKxg9RmA4IcbDXo_W6pOl4Q19r1Mk9lwJJ4YKMkS5iSuYJVOTtQSdL3mqYkODiSKTknC8AypnEr9ftnJEu3-KQ7NXsisJQlOI-ItBwWhzu61VCHKnA?i=https%3A%2F%2Fanimesdigital.org%2Fwp-content%2Fuploads%2F2021%2F10%2Fassistir-bungou-stray-dogs-dublado-todos-os-episodios-online-animesdigital.jpg",
+          "label": "Embed 1",
+          "headers": {
+            "Referer": "https://animesdigital.org/video/a/4808b0"
+          },
+          "audio": "Dublado",
+          "type": "embed"
+        },
+        {
+          "url": "https://animesdigital.org/aHR0cHM6Ly9idWxib3ZhLmJsb2dzcG90LmNvbS8yMDI1LzAxL2J1bmdvdS1zZC1kdS5odG1s/11/bg.mp4?p=2&q=QnVuZ291IFN0cmF5IERvZ3MgRHVibGFkbyBFcGlzw7NkaW8gMTI=&nocache1796030085",
+          "label": "Embed 2",
+          "headers": {
+            "Referer": "https://animesdigital.org/video/a/4808b0"
+          },
+          "audio": "Dublado",
+          "type": "embed"
+        },
+        {
+          "url": "https://animesdigital.org/aHR0cHM6Ly9idWxib3ZhLmJsb2dzcG90LmNvbS8yMDI1LzAxL2J1bmdvdS1zZC1kdS5odG1s/11/bg.mp4?p=2&q=QnVuZ291IFN0cmF5IERvZ3MgRHVibGFkbyBFcGlzw7NkaW8gMTI=&nocache1796030365",
+          "label": "Embed 2",
+          "headers": {
+            "Referer": "https://animesdigital.org/video/a/4808b0"
+          },
+          "audio": "Dublado",
+          "type": "embed"
+        },
+        {
+          "url": "https://api.anivideo.net/cdn/v1.rx6XU6obsAlmvQJ36FeFTZZBI4N0NzBK_JITpqeXD3Fy7ow5OWvKLmGoI_hk9mWTAsptUy6aqmimzWOx14gaK6p9pdqHKrqD8-AjVYSkuxKmF0pMWsl62OJUWY5wK2u8AhAqQCmlHVjsXMRCoF64jakxeYVrsz2_6ZKUOoUxrTJ9q5LnXTmS?i=https%3A%2F%2Fanimesdigital.org%2Fwp-content%2Fuploads%2F2021%2F10%2Fassistir-bungou-stray-dogs-todos-os-episodios-online-animesdigital.jpg",
+          "label": "Embed 1",
+          "headers": {
+            "Referer": "https://animesdigital.org/video/a/4794b0"
+          },
+          "audio": "",
+          "type": "embed"
+        },
+        {
+          "url": "https://animesdigital.org/aHR0cHM6Ly9yZWJvcm5wa20uYmxvZ3Nwb3QuY29tLzIwMjIvMTIvYnVuZ291LXN0cmF5LWQuaHRtbA==/11/bg.mp4?p=2&q=QnVuZ291IFN0cmF5IERvZ3MgRXBpc8OzZGlvIDEy&nocache1796030369",
+          "label": "Embed 2",
+          "headers": {
+            "Referer": "https://animesdigital.org/video/a/4794b0"
+          },
+          "audio": "",
+          "type": "embed"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animesdigital",
+          "source_id": "4808b0",
+          "source_item": "bungou-stray-dogs-2",
+          "url": "https://animesdigital.org/video/a/4808b0",
+          "audio": "Dublado",
+          "title": "Bungou Stray Dogs Dublado Episódio 12",
+          "thumbnail": "https://animesdigital.org/wp-content/uploads/2021/10/assistir-bungou-stray-dogs-dublado-todos-os-episodios-online-animesdigital-213x300.jpg",
+          "source_page": "https://animesdigital.org/video/a/4808b0"
+        },
+        {
+          "provider": "animesdigital",
+          "source_id": "4794b0",
+          "source_item": "bungou-stray-dogs",
+          "url": "https://animesdigital.org/video/a/4794b0",
+          "audio": "",
+          "title": "Bungou Stray Dogs Episódio 12",
+          "thumbnail": "https://animesdigital.org/wp-content/uploads/2021/10/assistir-bungou-stray-dogs-todos-os-episodios-online-animesdigital.jpg",
+          "source_page": "https://animesdigital.org/video/a/4794b0"
+        }
+      ],
       "state": "resolved",
       "player_state": "resolved",
       "players_valid": 3

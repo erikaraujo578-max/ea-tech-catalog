@@ -28,21 +28,28 @@
     "https://raw.githubusercontent.com/erikaraujo578-max/ea-tech-catalog/main/catalog/fallback/ea-tech-cover.svg"
   ],
   "cover_fallback": true,
+  "sources": [
+    "mangadex"
+  ],
   "updated_at": "2026-11-29T18:43:53.191Z",
   "episodes": [],
   "chapters": [
     {
       "number": "0",
       "title": "Special Oneshot: Live Alive",
+      "url": "https://mangadex.org/chapter/d265b007-c7a1-4802-8a89-fdf8b278cd49",
       "lang": "pt-br",
-      "reader_mode": "waiting",
+      "provider": "mangadex",
+      "reader_mode": "open_source_url",
       "images": []
     },
     {
       "number": "5.6",
       "title": "Oneshot: Usagi to Kame to Strike",
+      "url": "https://mangadex.org/chapter/290ec849-fab0-4c8f-a6d2-f9ff616f0de2",
       "lang": "pt-br",
-      "reader_mode": "waiting",
+      "provider": "mangadex",
+      "reader_mode": "open_source_url",
       "images": []
     }
   ]

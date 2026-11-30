@@ -26,14 +26,19 @@
     "https://raw.githubusercontent.com/erikaraujo578-max/ea-tech-catalog/main/catalog/fallback/ea-tech-cover.svg"
   ],
   "cover_fallback": true,
+  "sources": [
+    "mangadex"
+  ],
   "updated_at": "2026-11-29T20:22:17.507Z",
   "episodes": [],
   "chapters": [
     {
       "number": "5",
       "title": "",
+      "url": "https://mangadex.org/chapter/22dd4e45-5a0e-43fe-824e-3f5704257b6d",
       "lang": "pt-br",
-      "reader_mode": "waiting",
+      "provider": "mangadex",
+      "reader_mode": "open_source_url",
       "images": []
     }
   ]

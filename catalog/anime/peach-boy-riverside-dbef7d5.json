@@ -20,6 +20,9 @@
     "https://image.tmdb.org/t/p/original/1v5V4p96y4ev0Y0XpuXAcFuIPCo.jpg"
   ],
   "cover_fallback": false,
+  "sources": [
+    "animefire"
+  ],
   "updated_at": "2026-11-30T10:36:45Z",
   "episodes": [
     {
@@ -29,8 +32,21 @@
       "title": "A Princesa e a Coelhana",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/bIMRisbJKNWvv9kVl4nhAFSBWkL.jpg",
+      "url": "https://animefire.one/episode/8l6tMQc4hBi",
       "audio": "Legendado",
       "players": [],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "8l6tMQc4hBi",
+          "url": "https://animefire.one/episode/8l6tMQc4hBi",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 1: A Princesa e a Coelhana",
+          "thumbnail": "https://image.tmdb.org/t/p/original/bIMRisbJKNWvv9kVl4nhAFSBWkL.jpg",
+          "source_page": "https://animefire.one/episode/8l6tMQc4hBi",
+          "source_item": "tv-direct:22ald41afWQ"
+        }
+      ],
       "state": "pending",
       "player_state": "pending",
       "players_valid": 0
@@ -42,15 +58,33 @@
       "title": "Ogros e Humanos",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/jgZvh0eDWV6qKasAjVw3qDTFoPz.jpg",
+      "url": "https://animefire.one/episode/eaCm3TXz7pl",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/VLhYNds71X-NSNXvo8j-vAGzxj9cDUxrMJvut-mebXQk1M7EgrcwaGKZLN3uIwPzm2bcHHFEB2K_eZJ0WZ_xE_qavP0fa6x7I_SJG62FgkhQhaPaLJ3Eil6FLv_nH226Tmv0DYK5WYmxN9lraREGmmDT3goVLQOGD1PRy6EDl8lIGF-qlsABn4MWu8-9kVNuocjYqg/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one/"
+          },
           "quality": "480p",
           "audio": "legendado",
+          "source": "animefire",
           "verified_at": "2026-11-30T10:21:25Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "eaCm3TXz7pl",
+          "url": "https://animefire.one/episode/eaCm3TXz7pl",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 2: Ogros e Humanos",
+          "thumbnail": "https://image.tmdb.org/t/p/original/jgZvh0eDWV6qKasAjVw3qDTFoPz.jpg",
+          "source_page": "https://animefire.one/episode/eaCm3TXz7pl",
+          "source_item": "tv-direct:22ald41afWQ"
         }
       ],
       "state": "resolved",
@@ -64,15 +98,33 @@
       "title": "Sally e a Encruzilhada",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/o1ci4mC0lZuIleh8aFz44gKhwtC.jpg",
+      "url": "https://animefire.one/episode/F1AOoqCAeP6",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/NpxoYR-MZ3SlHcQGitscFNgZ2OG_l_vnJaD0lpLmaNLnyQ3at2JelkOA3V-LRb6c5rJ1nakCoi7_oqPZ5mfHOKqoozAji1kyiyL1NZLHrlRc6l6DeJQ6pATS21ktP23cAiiuG9EWklj2w6SjLnD8reKh_aoeM9v0W-kNjrHtaiCRDSEgcOZE5__vTtforagowdcj5Q/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one/"
+          },
           "quality": "480p",
           "audio": "legendado",
+          "source": "animefire",
           "verified_at": "2026-11-30T10:21:25Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "F1AOoqCAeP6",
+          "url": "https://animefire.one/episode/F1AOoqCAeP6",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 3: Sally e a Encruzilhada",
+          "thumbnail": "https://image.tmdb.org/t/p/original/o1ci4mC0lZuIleh8aFz44gKhwtC.jpg",
+          "source_page": "https://animefire.one/episode/F1AOoqCAeP6",
+          "source_item": "tv-direct:22ald41afWQ"
         }
       ],
       "state": "resolved",
@@ -86,15 +138,33 @@
       "title": "A Princesa e o Pêssego",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/xmjDH3kNlxw4bnvMq3xEs0csJca.jpg",
+      "url": "https://animefire.one/episode/FcNu4SGmxMH",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/fn7qi5caCsx53Khn8TBbYx0_aJYmaVwpjGMfVuzqPpSYAWpxIysEzTfvToHglQgx52n7xDWUwrHgD67-zC5l7MwUHVLW4VTKmVFq22iTEBfOVNBCsgKAkXR5ypg65_A0rohJ5V0oLqvzSUBX3YaLcp4gOF9-sIQn-lOCcXxuQ_QircSSwMosa6MB0BRcbF6EiDRztw/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one/"
+          },
           "quality": "480p",
           "audio": "legendado",
+          "source": "animefire",
           "verified_at": "2026-11-30T10:21:25Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "FcNu4SGmxMH",
+          "url": "https://animefire.one/episode/FcNu4SGmxMH",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 4: A Princesa e o Pêssego",
+          "thumbnail": "https://image.tmdb.org/t/p/original/xmjDH3kNlxw4bnvMq3xEs0csJca.jpg",
+          "source_page": "https://animefire.one/episode/FcNu4SGmxMH",
+          "source_item": "tv-direct:22ald41afWQ"
         }
       ],
       "state": "resolved",
@@ -108,8 +178,21 @@
       "title": "Frau e o Vampiro",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/3QXJpSNhynqWkrdmIDa2dR6F7R4.jpg",
+      "url": "https://animefire.one/episode/ZNbULHRoieZ",
       "audio": "Legendado",
       "players": [],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "ZNbULHRoieZ",
+          "url": "https://animefire.one/episode/ZNbULHRoieZ",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 5: Frau e o Vampiro",
+          "thumbnail": "https://image.tmdb.org/t/p/original/3QXJpSNhynqWkrdmIDa2dR6F7R4.jpg",
+          "source_page": "https://animefire.one/episode/ZNbULHRoieZ",
+          "source_item": "tv-direct:22ald41afWQ"
+        }
+      ],
       "state": "pending",
       "player_state": "pending",
       "players_valid": 0
@@ -121,15 +204,33 @@
       "title": "Cenoura e Millia",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/bOYU5dAwU6r7h1SNycTOuRlpSY3.jpg",
+      "url": "https://animefire.one/episode/UmpA5QBvVjd",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/NHoGDPCgPZx5wFMOObHnV_jRjcyBM71ul4dfqhNtq0HMcoDY9h-L85D8oMW6HNN30fgo5rdjvSFztheBlAeSWTOO/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one/"
+          },
           "quality": "360p",
           "audio": "legendado",
+          "source": "animefire",
           "verified_at": "2026-11-30T10:21:25Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "UmpA5QBvVjd",
+          "url": "https://animefire.one/episode/UmpA5QBvVjd",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 6: Cenoura e Millia",
+          "thumbnail": "https://image.tmdb.org/t/p/original/bOYU5dAwU6r7h1SNycTOuRlpSY3.jpg",
+          "source_page": "https://animefire.one/episode/UmpA5QBvVjd",
+          "source_item": "tv-direct:22ald41afWQ"
         }
       ],
       "state": "resolved",
@@ -143,15 +244,33 @@
       "title": "Espécies e Pertencimento",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/uSw3q3fycg6XREnnYOXsDfrStxG.jpg",
+      "url": "https://animefire.one/episode/VAqdS9309hv",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/YSndhAL31GPkXiSqPzLUcRVY7nC0GhO_JTxOoCDKztPglKrLvEsJWGte9H65fDx0EUa840f4k-qNAUC2-vM4glVbaLemYAuRLsUZRisooLWiWf8pxYAWLwL0B8KTlnDm60ZbXcSBq6s/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one/"
+          },
           "quality": "480p",
           "audio": "legendado",
+          "source": "animefire",
           "verified_at": "2026-11-30T10:21:25Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "VAqdS9309hv",
+          "url": "https://animefire.one/episode/VAqdS9309hv",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 7: Espécies e Pertencimento",
+          "thumbnail": "https://image.tmdb.org/t/p/original/uSw3q3fycg6XREnnYOXsDfrStxG.jpg",
+          "source_page": "https://animefire.one/episode/VAqdS9309hv",
+          "source_item": "tv-direct:22ald41afWQ"
         }
       ],
       "state": "resolved",
@@ -165,8 +284,21 @@
       "title": "Companheiro e companheiro",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/27Hr7DlZbboBhrXissXOSVjT2jf.jpg",
+      "url": "https://animefire.one/episode/DLvBaN-n831",
       "audio": "Legendado",
       "players": [],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "DLvBaN-n831",
+          "url": "https://animefire.one/episode/DLvBaN-n831",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 8: Companheiro e companheiro",
+          "thumbnail": "https://image.tmdb.org/t/p/original/27Hr7DlZbboBhrXissXOSVjT2jf.jpg",
+          "source_page": "https://animefire.one/episode/DLvBaN-n831",
+          "source_item": "tv-direct:22ald41afWQ"
+        }
+      ],
       "state": "pending",
       "player_state": "pending",
       "players_valid": 0
@@ -178,8 +310,21 @@
       "title": "Mikoto e Mikoto",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/8pcgfySV3hO2UH9tnxXsk1yLKNf.jpg",
+      "url": "https://animefire.one/episode/OEdPAukLM0k",
       "audio": "Legendado",
       "players": [],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "OEdPAukLM0k",
+          "url": "https://animefire.one/episode/OEdPAukLM0k",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 9: Mikoto e Mikoto",
+          "thumbnail": "https://image.tmdb.org/t/p/original/8pcgfySV3hO2UH9tnxXsk1yLKNf.jpg",
+          "source_page": "https://animefire.one/episode/OEdPAukLM0k",
+          "source_item": "tv-direct:22ald41afWQ"
+        }
+      ],
       "state": "pending",
       "player_state": "pending",
       "players_valid": 0
@@ -191,8 +336,21 @@
       "title": "Horror e Ressentimento",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/hW3KJXueYQV9IdTnCfvOeoheCMK.jpg",
+      "url": "https://animefire.one/episode/MGve0DQLKdo",
       "audio": "Legendado",
       "players": [],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "MGve0DQLKdo",
+          "url": "https://animefire.one/episode/MGve0DQLKdo",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 10: Horror e Ressentimento",
+          "thumbnail": "https://image.tmdb.org/t/p/original/hW3KJXueYQV9IdTnCfvOeoheCMK.jpg",
+          "source_page": "https://animefire.one/episode/MGve0DQLKdo",
+          "source_item": "tv-direct:22ald41afWQ"
+        }
+      ],
       "state": "pending",
       "player_state": "pending",
       "players_valid": 0
@@ -204,15 +362,33 @@
       "title": "Ideais e Realidade",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/sSaGkMHNPfpybZF8HyI6xxBwhuY.jpg",
+      "url": "https://animefire.one/episode/9fcGrFWAMj9",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/n4ZC9eAVQin_Z_Aa372gzTABzfB_iMws6jfbzO3EQ0Bvq8NIeRawpl1jJmu8JKNDx3CugGgppk7w2J8a5UfKhKQJ-3UoklqhnFp7lGaA41of_BbwacPJ2EdSpuhU8POZNSiOaGivQgiSWQ/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one/"
+          },
           "quality": "480p",
           "audio": "legendado",
+          "source": "animefire",
           "verified_at": "2026-11-30T10:21:25Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "9fcGrFWAMj9",
+          "url": "https://animefire.one/episode/9fcGrFWAMj9",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 11: Ideais e Realidade",
+          "thumbnail": "https://image.tmdb.org/t/p/original/sSaGkMHNPfpybZF8HyI6xxBwhuY.jpg",
+          "source_page": "https://animefire.one/episode/9fcGrFWAMj9",
+          "source_item": "tv-direct:22ald41afWQ"
         }
       ],
       "state": "resolved",
@@ -226,8 +402,21 @@
       "title": "Resoluções e Adeus",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/gz10ASgs7bzT5IRM0JPC5h61vB.jpg",
+      "url": "https://animefire.one/episode/VJS2JPRedWp",
       "audio": "Legendado",
       "players": [],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "VJS2JPRedWp",
+          "url": "https://animefire.one/episode/VJS2JPRedWp",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 12: Resoluções e Adeus",
+          "thumbnail": "https://image.tmdb.org/t/p/original/gz10ASgs7bzT5IRM0JPC5h61vB.jpg",
+          "source_page": "https://animefire.one/episode/VJS2JPRedWp",
+          "source_item": "tv-direct:22ald41afWQ"
+        }
+      ],
       "state": "pending",
       "player_state": "pending",
       "players_valid": 0

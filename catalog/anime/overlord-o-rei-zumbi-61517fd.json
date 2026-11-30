@@ -24,6 +24,9 @@
     "https://image.tmdb.org/t/p/original/bZ8BUFxoD1FdthWap01Vl1uxBWb.jpg"
   ],
   "cover_fallback": false,
+  "sources": [
+    "animefire"
+  ],
   "updated_at": "2026-11-29T21:19:29.856Z",
   "episodes": [
     {
@@ -33,8 +36,21 @@
       "title": "Episódio 01",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/bZ8BUFxoD1FdthWap01Vl1uxBWb.jpg",
+      "url": "https://animefire.one/episode/lmsFt2bt24p",
       "audio": "Legendado",
       "players": [],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "lmsFt2bt24p",
+          "source_item": "7mvpb1FLswj",
+          "url": "https://animefire.one/episode/lmsFt2bt24p",
+          "audio": "Legendado",
+          "title": "",
+          "thumbnail": "",
+          "source_page": "https://animefire.one/episode/lmsFt2bt24p"
+        }
+      ],
       "state": "pending",
       "player_state": "pending",
       "players_valid": 0

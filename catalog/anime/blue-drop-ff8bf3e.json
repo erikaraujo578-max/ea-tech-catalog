@@ -19,6 +19,9 @@
     "https://image.tmdb.org/t/p/original/75hh3XicN2zsD085RLynbHniD2N.jpg"
   ],
   "cover_fallback": false,
+  "sources": [
+    "animefire"
+  ],
   "updated_at": "2026-11-30T10:36:45Z",
   "episodes": [
     {
@@ -28,15 +31,33 @@
       "title": "Hortênsia",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/grLbhKCU9ANtvjCeGWSZtd6HqAl.jpg",
+      "url": "https://animefire.one/episode/gt1ygoVh5ZO",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/lc0peB3Rp8Xrpb0Rh9WcFwnZPU4fN6P8M78WakxeOf6_L9rWxo1GCR9TwMKxg5i9wZPTpCoVEN34p6kAkLDMN3WV-ABEY9GO4Q7b/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one/"
+          },
           "quality": "480p",
           "audio": "legendado",
+          "source": "animefire",
           "verified_at": "2026-11-30T10:21:25Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "gt1ygoVh5ZO",
+          "url": "https://animefire.one/episode/gt1ygoVh5ZO",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 1: Hortênsia",
+          "thumbnail": "https://image.tmdb.org/t/p/original/grLbhKCU9ANtvjCeGWSZtd6HqAl.jpg",
+          "source_page": "https://animefire.one/episode/gt1ygoVh5ZO",
+          "source_item": "tv-direct:4V2cn44p6AZ"
         }
       ],
       "state": "resolved",
@@ -50,15 +71,33 @@
       "title": "Lavando ela",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/xTNR0HsHCJfmvqKaFelxsS0Wx75.jpg",
+      "url": "https://animefire.one/episode/DuRW_pn8WwV",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/Y05CW4AOGOl-kQzkT6oa4LfP93QjR5xEGxRvk2Y6JxLAct_NHQNziYN2XkiM933o3QfIY0P05SHDwoABqVYzkZrZTDUZ2onzzm-Q/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one/"
+          },
           "quality": "480p",
           "audio": "legendado",
+          "source": "animefire",
           "verified_at": "2026-11-30T10:21:25Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "DuRW_pn8WwV",
+          "url": "https://animefire.one/episode/DuRW_pn8WwV",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 2: Lavando ela",
+          "thumbnail": "https://image.tmdb.org/t/p/original/xTNR0HsHCJfmvqKaFelxsS0Wx75.jpg",
+          "source_page": "https://animefire.one/episode/DuRW_pn8WwV",
+          "source_item": "tv-direct:4V2cn44p6AZ"
         }
       ],
       "state": "resolved",
@@ -72,15 +111,33 @@
       "title": "Datura",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/A8XzZ66ublrEtBeQchyYg2mzv0w.jpg",
+      "url": "https://animefire.one/episode/8GL3V-kJ7hr",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/xFxzsEQqEKw3KfsoxbArDODIghrRiILJ8eh37jdjzN4ug8xoouCXsL70UDxvb5FyvnoZ8Rdm542tjvsipRSrn2wEeKJa-sdXgy9-/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one/"
+          },
           "quality": "480p",
           "audio": "legendado",
+          "source": "animefire",
           "verified_at": "2026-11-30T10:21:25Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "8GL3V-kJ7hr",
+          "url": "https://animefire.one/episode/8GL3V-kJ7hr",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 3: Datura",
+          "thumbnail": "https://image.tmdb.org/t/p/original/A8XzZ66ublrEtBeQchyYg2mzv0w.jpg",
+          "source_page": "https://animefire.one/episode/8GL3V-kJ7hr",
+          "source_item": "tv-direct:4V2cn44p6AZ"
         }
       ],
       "state": "resolved",
@@ -94,15 +151,33 @@
       "title": "Dália Pinnata",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/uy4CKVQVrIT7iYwjtTJomm5cqaE.jpg",
+      "url": "https://animefire.one/episode/xJd0i3Yz1of",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/mvZCgb10Bb9CuK39N377hQ_plQxAzLEJz8jpKW8GxOqzq1Fs7C_nh6E3gQg3wHJHmCj2lJF23fCyX6wsXQoiKn4R12sB4aiI9Mir/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one/"
+          },
           "quality": "480p",
           "audio": "legendado",
+          "source": "animefire",
           "verified_at": "2026-11-30T10:21:25Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "xJd0i3Yz1of",
+          "url": "https://animefire.one/episode/xJd0i3Yz1of",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 4: Dália Pinnata",
+          "thumbnail": "https://image.tmdb.org/t/p/original/uy4CKVQVrIT7iYwjtTJomm5cqaE.jpg",
+          "source_page": "https://animefire.one/episode/xJd0i3Yz1of",
+          "source_item": "tv-direct:4V2cn44p6AZ"
         }
       ],
       "state": "resolved",
@@ -116,15 +191,33 @@
       "title": "Verbena de jardim",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/piX2foxZK1g0C2m2BGLRZFhtEal.jpg",
+      "url": "https://animefire.one/episode/bQlNN2buPK4",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/P50yWIB3u2EuoeJd4Thzr-KhOb-h0eyg014VMOV10j2NqOG9LylRa4IAeMPlthwiIk01GMbx0sIRye3UV-eHIy3nrLpsrZUVBv1X/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one/"
+          },
           "quality": "480p",
           "audio": "legendado",
+          "source": "animefire",
           "verified_at": "2026-11-30T10:21:25Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "bQlNN2buPK4",
+          "url": "https://animefire.one/episode/bQlNN2buPK4",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 5: Verbena de jardim",
+          "thumbnail": "https://image.tmdb.org/t/p/original/piX2foxZK1g0C2m2BGLRZFhtEal.jpg",
+          "source_page": "https://animefire.one/episode/bQlNN2buPK4",
+          "source_item": "tv-direct:4V2cn44p6AZ"
         }
       ],
       "state": "resolved",
@@ -138,15 +231,33 @@
       "title": "Campânula",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/5bsXT7RCFulQqDM5dkqj5OMZF9B.jpg",
+      "url": "https://animefire.one/episode/sZgCSgOqX3v",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/XPRwdIIBekIJVrKkfBLDYqsrAvc0znsIzrvRCpTIj6mNujWvSNhwn49h0CZwKkNzR2PLtSg2JyaanDoq-NqUKtwbDhJLfdClL2Us/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one/"
+          },
           "quality": "480p",
           "audio": "legendado",
+          "source": "animefire",
           "verified_at": "2026-11-30T10:21:25Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "sZgCSgOqX3v",
+          "url": "https://animefire.one/episode/sZgCSgOqX3v",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 6: Campânula",
+          "thumbnail": "https://image.tmdb.org/t/p/original/5bsXT7RCFulQqDM5dkqj5OMZF9B.jpg",
+          "source_page": "https://animefire.one/episode/sZgCSgOqX3v",
+          "source_item": "tv-direct:4V2cn44p6AZ"
         }
       ],
       "state": "resolved",
@@ -160,15 +271,33 @@
       "title": "Crinum",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/bcLLFX4I6OKmKss5IYXD65neHLU.jpg",
+      "url": "https://animefire.one/episode/YwJOe2BGrnZ",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/QPKs0hpp3QjsFHcTAGPvGlkOpHr0oyumqjBNeHwWQX4uqWww05NBTswnelJdjS2Jp_DEg4yW89tKuh8EtDwRRNTZS2V1Eg8HISix/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one/"
+          },
           "quality": "480p",
           "audio": "legendado",
+          "source": "animefire",
           "verified_at": "2026-11-30T10:21:25Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "YwJOe2BGrnZ",
+          "url": "https://animefire.one/episode/YwJOe2BGrnZ",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 7: Crinum",
+          "thumbnail": "https://image.tmdb.org/t/p/original/bcLLFX4I6OKmKss5IYXD65neHLU.jpg",
+          "source_page": "https://animefire.one/episode/YwJOe2BGrnZ",
+          "source_item": "tv-direct:4V2cn44p6AZ"
         }
       ],
       "state": "resolved",
@@ -182,15 +311,33 @@
       "title": "Hyoscyamus niger",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/xkPM846OQiHAMEL9ZazUHa94KHz.jpg",
+      "url": "https://animefire.one/episode/BQ-f5RNFMIP",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/Whe8-VleTqArw2MvZELjN6zt2kJguVei-Q71F-Fqf6Ej18YKz8dFN0A5uXPmspX9Rw-n7rmBXgccDtKo5MGi69pJGSawbtkjnVsu/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one/"
+          },
           "quality": "480p",
           "audio": "legendado",
+          "source": "animefire",
           "verified_at": "2026-11-30T10:21:25Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "BQ-f5RNFMIP",
+          "url": "https://animefire.one/episode/BQ-f5RNFMIP",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 8: Hyoscyamus niger",
+          "thumbnail": "https://image.tmdb.org/t/p/original/xkPM846OQiHAMEL9ZazUHa94KHz.jpg",
+          "source_page": "https://animefire.one/episode/BQ-f5RNFMIP",
+          "source_item": "tv-direct:4V2cn44p6AZ"
         }
       ],
       "state": "resolved",
@@ -204,15 +351,33 @@
       "title": "Garrafas de cerveja",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/wCIchEogwbSiSnlA9dqycbLQnA8.jpg",
+      "url": "https://animefire.one/episode/l97p-DJrgRU",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/BlVc8h3eqMQbXxzqqKmmTDo_FP2OkQPaov0u-Psfe7B_qkMkElKZChpZ8ucjNhlpexdwgs-iGeJq42iObk1SlZn_gE_LDKrjFl--/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one/"
+          },
           "quality": "480p",
           "audio": "legendado",
+          "source": "animefire",
           "verified_at": "2026-11-30T10:21:25Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "l97p-DJrgRU",
+          "url": "https://animefire.one/episode/l97p-DJrgRU",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 9: Garrafas de cerveja",
+          "thumbnail": "https://image.tmdb.org/t/p/original/wCIchEogwbSiSnlA9dqycbLQnA8.jpg",
+          "source_page": "https://animefire.one/episode/l97p-DJrgRU",
+          "source_item": "tv-direct:4V2cn44p6AZ"
         }
       ],
       "state": "resolved",
@@ -226,15 +391,33 @@
       "title": "Cercis",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/mlrXf0DGfeiC0uwM5wegPZO3ZL5.jpg",
+      "url": "https://animefire.one/episode/YV0cmf7FysW",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/xGqj40S4xUtKDEVZNg2yZDCQJlA8sXt1DI75yCU2Dxbg7fgYD4HRBja75qDoAOdKj-KxJb8p2qKC1BfgiOeTjpeOTLH-xPyfUrvSIw/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one/"
+          },
           "quality": "480p",
           "audio": "legendado",
+          "source": "animefire",
           "verified_at": "2026-11-30T10:21:25Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "YV0cmf7FysW",
+          "url": "https://animefire.one/episode/YV0cmf7FysW",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 10: Cercis",
+          "thumbnail": "https://image.tmdb.org/t/p/original/mlrXf0DGfeiC0uwM5wegPZO3ZL5.jpg",
+          "source_page": "https://animefire.one/episode/YV0cmf7FysW",
+          "source_item": "tv-direct:4V2cn44p6AZ"
         }
       ],
       "state": "resolved",
@@ -248,15 +431,33 @@
       "title": "Trabalho completo",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/lZGsW9DCSVhw1VEueRyTMWmVllT.jpg",
+      "url": "https://animefire.one/episode/r2girSibpcB",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/zZl1Vld6UtV0AbkcKF47stuND2-91WpqwXXY4ZQf3pj9uhYLubWeHd0BaOQ4JaZEuWT4CElORIwvI7J_tUYJGaJMDe4wUwEHLUcSWQ/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one/"
+          },
           "quality": "480p",
           "audio": "legendado",
+          "source": "animefire",
           "verified_at": "2026-11-30T10:21:25Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "r2girSibpcB",
+          "url": "https://animefire.one/episode/r2girSibpcB",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 11: Trabalho completo",
+          "thumbnail": "https://image.tmdb.org/t/p/original/lZGsW9DCSVhw1VEueRyTMWmVllT.jpg",
+          "source_page": "https://animefire.one/episode/r2girSibpcB",
+          "source_item": "tv-direct:4V2cn44p6AZ"
         }
       ],
       "state": "resolved",
@@ -270,15 +471,33 @@
       "title": "Cosmos",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/e6YCrC42DNkRtRI0oPOKIED7Hmq.jpg",
+      "url": "https://animefire.one/episode/AEkdVN0Xci1",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/z72rPJ9SKpoiFevfRYIiddw3GENnwQejXb4cf-lZ5GjWXZ34SNTtHLZcoR204K083ktpINqyTPvr-x8P_b9kK7AOYR6_ISgvowQZ4w/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one/"
+          },
           "quality": "480p",
           "audio": "legendado",
+          "source": "animefire",
           "verified_at": "2026-11-30T10:21:25Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "AEkdVN0Xci1",
+          "url": "https://animefire.one/episode/AEkdVN0Xci1",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 12: Cosmos",
+          "thumbnail": "https://image.tmdb.org/t/p/original/e6YCrC42DNkRtRI0oPOKIED7Hmq.jpg",
+          "source_page": "https://animefire.one/episode/AEkdVN0Xci1",
+          "source_item": "tv-direct:4V2cn44p6AZ"
         }
       ],
       "state": "resolved",
@@ -292,15 +511,33 @@
       "title": "alecrim",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/x9hR1NyyKm3X5Q68DCxh7k2qb4g.jpg",
+      "url": "https://animefire.one/episode/DdolycTLk7T",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/bEoIcIDEU7WrHO4TsEj2BQi2lsJo_PXr_yBrHw_uCkR4Gntr1s0GOFtomC1pJPqRdI35ZoH-zzUnXw_E2hROqdjYOhyXkv_lYvE8hQ/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one/"
+          },
           "quality": "480p",
           "audio": "legendado",
+          "source": "animefire",
           "verified_at": "2026-11-30T10:21:25Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "DdolycTLk7T",
+          "url": "https://animefire.one/episode/DdolycTLk7T",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 13: alecrim",
+          "thumbnail": "https://image.tmdb.org/t/p/original/x9hR1NyyKm3X5Q68DCxh7k2qb4g.jpg",
+          "source_page": "https://animefire.one/episode/DdolycTLk7T",
+          "source_item": "tv-direct:4V2cn44p6AZ"
         }
       ],
       "state": "resolved",

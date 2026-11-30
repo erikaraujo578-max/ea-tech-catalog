@@ -28,14 +28,19 @@
     "https://raw.githubusercontent.com/erikaraujo578-max/ea-tech-catalog/main/catalog/fallback/ea-tech-cover.svg"
   ],
   "cover_fallback": true,
+  "sources": [
+    "mangadex"
+  ],
   "updated_at": "2026-11-29T21:40:39.787Z",
   "episodes": [],
   "chapters": [
     {
       "number": "1.1",
       "title": "Eu Vou",
+      "url": "https://mangadex.org/chapter/5d307ce1-e392-4fba-8589-abbe4df759e7",
       "lang": "pt-br",
-      "reader_mode": "waiting",
+      "provider": "mangadex",
+      "reader_mode": "open_source_url",
       "images": []
     }
   ]

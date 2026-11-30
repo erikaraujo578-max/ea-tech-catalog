@@ -20,6 +20,9 @@
     "https://image.tmdb.org/t/p/original/b7KyeJZ78H2DmMwzZ7n2GAjeCBH.jpg"
   ],
   "cover_fallback": false,
+  "sources": [
+    "animefire"
+  ],
   "updated_at": "2026-11-30T10:36:45Z",
   "episodes": [
     {
@@ -29,8 +32,21 @@
       "title": "Princesa do Castelo sem dormir",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/fT4Vc8npj1eYCsnnyxS3iGVTyth.jpg",
+      "url": "https://animefire.one/episode/1pbIXqt6v2J",
       "audio": "Legendado",
       "players": [],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "1pbIXqt6v2J",
+          "url": "https://animefire.one/episode/1pbIXqt6v2J",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 1: Princesa do Castelo sem dormir",
+          "thumbnail": "https://image.tmdb.org/t/p/original/fT4Vc8npj1eYCsnnyxS3iGVTyth.jpg",
+          "source_page": "https://animefire.one/episode/1pbIXqt6v2J",
+          "source_item": "tv-direct:0yhPNhPad6l"
+        }
+      ],
       "state": "pending",
       "player_state": "pending",
       "players_valid": 0
@@ -42,15 +58,33 @@
       "title": "A Princesa e o Furioso Fluff",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/yRUGT8h3iURMQJcC11UmyqmOQYk.jpg",
+      "url": "https://animefire.one/episode/PIwha4Ay8pI",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/M2qSyFBqTQa52kklGP42FgYg49NTZ1ja0LenEbRJ2GWWSpCt_vtN62RS1WFxCqQm4wTUtC0PrJaX3A8cUvpEhspLRQ/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one/"
+          },
           "quality": "360p",
           "audio": "legendado",
+          "source": "animefire",
           "verified_at": "2026-11-30T10:21:25Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "PIwha4Ay8pI",
+          "url": "https://animefire.one/episode/PIwha4Ay8pI",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 2: A Princesa e o Furioso Fluff",
+          "thumbnail": "https://image.tmdb.org/t/p/original/yRUGT8h3iURMQJcC11UmyqmOQYk.jpg",
+          "source_page": "https://animefire.one/episode/PIwha4Ay8pI",
+          "source_item": "tv-direct:0yhPNhPad6l"
         }
       ],
       "state": "resolved",
@@ -64,15 +98,33 @@
       "title": "A Princesa e o Conhecimento Proibido",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/4EAHOW6S6TqswCDBbfpiwhg1MTr.jpg",
+      "url": "https://animefire.one/episode/URorPVLaT2p",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/CKuPzXASNQwe5sK5kYDeVpy1Ai1OYMA-qHdKKcnwcvFophaytt50c5tHKMwc6B17NTFfurtU0FEKI44gSxVaUxCZdA/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one/"
+          },
           "quality": "360p",
           "audio": "legendado",
+          "source": "animefire",
           "verified_at": "2026-11-30T10:21:25Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "URorPVLaT2p",
+          "url": "https://animefire.one/episode/URorPVLaT2p",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 3: A Princesa e o Conhecimento Proibido",
+          "thumbnail": "https://image.tmdb.org/t/p/original/4EAHOW6S6TqswCDBbfpiwhg1MTr.jpg",
+          "source_page": "https://animefire.one/episode/URorPVLaT2p",
+          "source_item": "tv-direct:0yhPNhPad6l"
         }
       ],
       "state": "resolved",
@@ -86,15 +138,33 @@
       "title": "A princesa, a destruição e uma curta jornada",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/i0WpIuqlmvQ6h2MSpufQivv3E24.jpg",
+      "url": "https://animefire.one/episode/F7iEJ8QgVFj",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/DQK7WgFVXLJxCB148WcxFDSfZey2RdPrFYU9Ca44_5mFiBXUFcwkGgQxyOd4JlB_EoIwm94Oezx_9wn7BZcEWsyiJQ/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one/"
+          },
           "quality": "360p",
           "audio": "legendado",
+          "source": "animefire",
           "verified_at": "2026-11-30T10:21:25Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "F7iEJ8QgVFj",
+          "url": "https://animefire.one/episode/F7iEJ8QgVFj",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 4: A princesa, a destruição e uma curta jornada",
+          "thumbnail": "https://image.tmdb.org/t/p/original/i0WpIuqlmvQ6h2MSpufQivv3E24.jpg",
+          "source_page": "https://animefire.one/episode/F7iEJ8QgVFj",
+          "source_item": "tv-direct:0yhPNhPad6l"
         }
       ],
       "state": "resolved",
@@ -108,15 +178,33 @@
       "title": "A Princesa e as Guerreiras",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/fdDzquzKYWt2tXMYAXGlxPU2Xdz.jpg",
+      "url": "https://animefire.one/episode/7VHRk1wPwPR",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/plNKHtLem5P29cCnbDiXkbohqUX7JNj7rzPDOKpz3eeokPVB_DzC_HWtN3ob-VAASVTXZGTlaR2kKBPkGGxscvTq/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one/"
+          },
           "quality": "360p",
           "audio": "legendado",
+          "source": "animefire",
           "verified_at": "2026-11-30T10:21:25Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "7VHRk1wPwPR",
+          "url": "https://animefire.one/episode/7VHRk1wPwPR",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 5: A Princesa e as Guerreiras",
+          "thumbnail": "https://image.tmdb.org/t/p/original/fdDzquzKYWt2tXMYAXGlxPU2Xdz.jpg",
+          "source_page": "https://animefire.one/episode/7VHRk1wPwPR",
+          "source_item": "tv-direct:0yhPNhPad6l"
         }
       ],
       "state": "resolved",
@@ -130,8 +218,21 @@
       "title": "A escolha inabalável da princesa",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/zU0DF87a84TZfp4ZPl8jkvNEMPa.jpg",
+      "url": "https://animefire.one/episode/9wc4QODYyY-",
       "audio": "Legendado",
       "players": [],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "9wc4QODYyY-",
+          "url": "https://animefire.one/episode/9wc4QODYyY-",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 6: A escolha inabalável da princesa",
+          "thumbnail": "https://image.tmdb.org/t/p/original/zU0DF87a84TZfp4ZPl8jkvNEMPa.jpg",
+          "source_page": "https://animefire.one/episode/9wc4QODYyY-",
+          "source_item": "tv-direct:0yhPNhPad6l"
+        }
+      ],
       "state": "pending",
       "player_state": "pending",
       "players_valid": 0
@@ -143,15 +244,33 @@
       "title": "Princesa do Castelo Ainda Mais Insone",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/iaaT5VQ4fRsVwTToHWmpZHba7XU.jpg",
+      "url": "https://animefire.one/episode/vcFPsm03LUF",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/1mOGap3ysKm2hpv-z9FPbiRvk3L0eyLAIB8vub18IdCc6RKy4nDJDBMkBXwDHvZi-ww-_gGc4KPlagE6tWepnhR3tPFdp76igF9HulEJr6a7pj3QrrOlkkuZlxXY8kemSPfIfYfe/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one/"
+          },
           "quality": "480p",
           "audio": "legendado",
+          "source": "animefire",
           "verified_at": "2026-11-30T10:21:25Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "vcFPsm03LUF",
+          "url": "https://animefire.one/episode/vcFPsm03LUF",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 7: Princesa do Castelo Ainda Mais Insone",
+          "thumbnail": "https://image.tmdb.org/t/p/original/iaaT5VQ4fRsVwTToHWmpZHba7XU.jpg",
+          "source_page": "https://animefire.one/episode/vcFPsm03LUF",
+          "source_item": "tv-direct:0yhPNhPad6l"
         }
       ],
       "state": "resolved",
@@ -165,15 +284,33 @@
       "title": "A Princesa e o Terrível Pesadelo do Demônio",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/qgn1EHIP9XcHZngEAzJMxnPoL07.jpg",
+      "url": "https://animefire.one/episode/qaozRVkMreo",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/mhoCDnYfJWHRB8vX6M5TjWY5sIJdoIfz4lcMDlHSYApWnomTTYHVCKMkWVMPYMiuw_eWjkCvyR4Y7BS8WVZ3RIzcc918uFnCnnC2DU5l-NucfmtuRzu0Xpf_kU2rUsGaGF9IH4Mh/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one/"
+          },
           "quality": "480p",
           "audio": "legendado",
+          "source": "animefire",
           "verified_at": "2026-11-30T10:21:25Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "qaozRVkMreo",
+          "url": "https://animefire.one/episode/qaozRVkMreo",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 8: A Princesa e o Terrível Pesadelo do Demônio",
+          "thumbnail": "https://image.tmdb.org/t/p/original/qgn1EHIP9XcHZngEAzJMxnPoL07.jpg",
+          "source_page": "https://animefire.one/episode/qaozRVkMreo",
+          "source_item": "tv-direct:0yhPNhPad6l"
         }
       ],
       "state": "resolved",
@@ -187,15 +324,33 @@
       "title": "A Semana de Treinamento de Princesas e Reféns",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/gR0D3rw0SPpHwmqyp5ZK4EoRfl4.jpg",
+      "url": "https://animefire.one/episode/gnHY-_lFgpf",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/hBfACqU23gWP0XpMuOfZmDOtw-X7iDyooSl3JMwnEi5AmGwu4uAR6aHS8ej8vCidTVbtkSSWsN5l-qVMgbRsBbgHFzAL-rkSWkjQVOh2KUUm7ITdViCz0qo5yj15dJ552ui0R3gb/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one/"
+          },
           "quality": "480p",
           "audio": "legendado",
+          "source": "animefire",
           "verified_at": "2026-11-30T10:21:25Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "gnHY-_lFgpf",
+          "url": "https://animefire.one/episode/gnHY-_lFgpf",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 9: A Semana de Treinamento de Princesas e Reféns",
+          "thumbnail": "https://image.tmdb.org/t/p/original/gR0D3rw0SPpHwmqyp5ZK4EoRfl4.jpg",
+          "source_page": "https://animefire.one/episode/gnHY-_lFgpf",
+          "source_item": "tv-direct:0yhPNhPad6l"
         }
       ],
       "state": "resolved",
@@ -209,15 +364,33 @@
       "title": "A Princesa em Endópolis",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/rgenKwJsHhrYKWfqzVSuUaq3sRy.jpg",
+      "url": "https://animefire.one/episode/yKvpyA4ljFR",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/X7GI2a0fzsUbmf7Xk9OU4srCRziG1mtX6HSnagBmUNYSFM-pi4RLzVto0Z3hEyPb2IfWn1SSQhQ8GfOM8quz0t4o4H4MfjMQPO75M-ke1bJZmUBGfXumna0OkARm4FgMzurDiNeyFuY/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one/"
+          },
           "quality": "480p",
           "audio": "legendado",
+          "source": "animefire",
           "verified_at": "2026-11-30T10:21:25Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "yKvpyA4ljFR",
+          "url": "https://animefire.one/episode/yKvpyA4ljFR",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 10: A Princesa em Endópolis",
+          "thumbnail": "https://image.tmdb.org/t/p/original/rgenKwJsHhrYKWfqzVSuUaq3sRy.jpg",
+          "source_page": "https://animefire.one/episode/yKvpyA4ljFR",
+          "source_item": "tv-direct:0yhPNhPad6l"
         }
       ],
       "state": "resolved",
@@ -231,8 +404,21 @@
       "title": "A princesa e os sonhos perturbadores",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/autWX33oagsO7DVREspSq3RZ5RG.jpg",
+      "url": "https://animefire.one/episode/BKNYwi69cAC",
       "audio": "Legendado",
       "players": [],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "BKNYwi69cAC",
+          "url": "https://animefire.one/episode/BKNYwi69cAC",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 11: A princesa e os sonhos perturbadores",
+          "thumbnail": "https://image.tmdb.org/t/p/original/autWX33oagsO7DVREspSq3RZ5RG.jpg",
+          "source_page": "https://animefire.one/episode/BKNYwi69cAC",
+          "source_item": "tv-direct:0yhPNhPad6l"
+        }
+      ],
       "state": "pending",
       "player_state": "pending",
       "players_valid": 0
@@ -244,15 +430,33 @@
       "title": "Princesa Adormecida do Castelo Demoníaco",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/8yU48O8Q8hWpZ9fVRwFNNGKvG77.jpg",
+      "url": "https://animefire.one/episode/cse0KO5Y7nd",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/U1FB7sD88YXsm6EZj-jaKHBCKb6udtdCHs4rNQc0paWd5lRFQ8TJlkUFktACANDLWXEUJ234EfTqIfX9RWrYZmjucjN_kCyEGESl97KgokRDk6mptx33nxbR4jSzhQIEwNzv1IuQViw/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one/"
+          },
           "quality": "480p",
           "audio": "legendado",
+          "source": "animefire",
           "verified_at": "2026-11-30T10:21:25Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "cse0KO5Y7nd",
+          "url": "https://animefire.one/episode/cse0KO5Y7nd",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 12: Princesa Adormecida do Castelo Demoníaco",
+          "thumbnail": "https://image.tmdb.org/t/p/original/8yU48O8Q8hWpZ9fVRwFNNGKvG77.jpg",
+          "source_page": "https://animefire.one/episode/cse0KO5Y7nd",
+          "source_item": "tv-direct:0yhPNhPad6l"
         }
       ],
       "state": "resolved",

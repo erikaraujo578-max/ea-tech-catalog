@@ -28,14 +28,19 @@
     "https://raw.githubusercontent.com/erikaraujo578-max/ea-tech-catalog/main/catalog/fallback/ea-tech-cover.svg"
   ],
   "cover_fallback": true,
+  "sources": [
+    "mangadex"
+  ],
   "updated_at": "2026-11-29T22:24:00.323Z",
   "episodes": [],
   "chapters": [
     {
       "number": "2",
       "title": "Shiba Inu - Masanori Morita Sketchbook",
+      "url": "https://mangadex.org/chapter/638bfd20-82be-4010-a33a-0c779b4b2f2f",
       "lang": "pt-br",
-      "reader_mode": "waiting",
+      "provider": "mangadex",
+      "reader_mode": "open_source_url",
       "images": []
     }
   ]

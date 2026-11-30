@@ -19,28 +19,37 @@
     "https://cdn.leituramanga.net/silly-little-abella/cover-md.webp"
   ],
   "cover_fallback": false,
+  "sources": [
+    "leituramanga"
+  ],
   "updated_at": "2026-11-29T19:20:50.583Z",
   "episodes": [],
   "chapters": [
     {
       "number": "0",
       "title": "Capítulo 0",
+      "url": "https://leituramanga.net/manga/silly-little-abella/chapter/0",
       "lang": "pt-br",
-      "reader_mode": "waiting",
+      "provider": "leituramanga",
+      "reader_mode": "open_source_url",
       "images": []
     },
     {
       "number": "1",
       "title": "Capítulo 1",
+      "url": "https://leituramanga.net/manga/silly-little-abella/chapter/1",
       "lang": "pt-br",
-      "reader_mode": "waiting",
+      "provider": "leituramanga",
+      "reader_mode": "open_source_url",
       "images": []
     },
     {
       "number": "2",
       "title": "Capítulo 2",
+      "url": "https://leituramanga.net/manga/silly-little-abella/chapter/2",
       "lang": "pt-br",
-      "reader_mode": "waiting",
+      "provider": "leituramanga",
+      "reader_mode": "open_source_url",
       "images": []
     }
   ]

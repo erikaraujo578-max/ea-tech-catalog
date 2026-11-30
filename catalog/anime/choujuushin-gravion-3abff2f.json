@@ -21,6 +21,9 @@
     "https://image.tmdb.org/t/p/original/dCQaRuxfZtpJvVNz3C9Y3gcGQ8R.jpg"
   ],
   "cover_fallback": false,
+  "sources": [
+    "animefire"
+  ],
   "updated_at": "2026-11-30T10:36:45Z",
   "episodes": [
     {
@@ -30,12 +33,17 @@
       "title": "Fortaleza da Dieta",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/vmWIlYfIFE8CIW4rTzP2xkiA2hH.jpg",
+      "url": "https://animefire.one/episode/q2qqM3MAvPo",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/wAJfQSHP_9C7DpiPhcrhF9licZsDO_Cyq5A8qg_I72SKLD_vNPjJlBVRvl1So4enwHski-AiiKDLbc18H1JQokD9/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one"
+          },
           "quality": "480p",
           "qualities": [
             "360p",
@@ -43,7 +51,20 @@
           ],
           "audio": "legendado",
           "audio_type": "legendado",
+          "source": "animefire",
           "verified_at": "2026-11-30T10:28:57.465Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "q2qqM3MAvPo",
+          "url": "https://animefire.one/episode/q2qqM3MAvPo",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 1: Fortaleza da Dieta",
+          "thumbnail": "https://image.tmdb.org/t/p/original/vmWIlYfIFE8CIW4rTzP2xkiA2hH.jpg",
+          "source_page": "https://animefire.one/episode/q2qqM3MAvPo",
+          "source_item": "tv-direct:163vAGadWEP"
         }
       ],
       "state": "resolved",
@@ -57,12 +78,17 @@
       "title": "Missão da Gravidade",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/g3lyKHhBsjta70qlYqn2VkpAfYN.jpg",
+      "url": "https://animefire.one/episode/SPZzN4JQBeW",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/3e6LeKgoN_J9kCmBBNId0E0TmKum5TJ7tJOIBqli-6k4B3SHKXKxHrNbIzBfUZZell6vrXQfIGBUEC2ohQUMHjwm/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one"
+          },
           "quality": "480p",
           "qualities": [
             "360p",
@@ -70,7 +96,20 @@
           ],
           "audio": "legendado",
           "audio_type": "legendado",
+          "source": "animefire",
           "verified_at": "2026-11-30T10:29:03.778Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "SPZzN4JQBeW",
+          "url": "https://animefire.one/episode/SPZzN4JQBeW",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 2: Missão da Gravidade",
+          "thumbnail": "https://image.tmdb.org/t/p/original/g3lyKHhBsjta70qlYqn2VkpAfYN.jpg",
+          "source_page": "https://animefire.one/episode/SPZzN4JQBeW",
+          "source_item": "tv-direct:163vAGadWEP"
         }
       ],
       "state": "resolved",
@@ -84,12 +123,17 @@
       "title": "Labirinto",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/gBvcGZXEizcV4ugEmBycrKoUqlZ.jpg",
+      "url": "https://animefire.one/episode/OgbDboY7uOW",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/V3o3jQnmVjHSEFzNLAs_o_tycAIXhFYBooMmkRZoMl_Gx-7qmW77Lgf-WxPQQcuJsyC50MRrJJycSPWvqbyu75Jm/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one"
+          },
           "quality": "480p",
           "qualities": [
             "360p",
@@ -97,7 +141,20 @@
           ],
           "audio": "legendado",
           "audio_type": "legendado",
+          "source": "animefire",
           "verified_at": "2026-11-30T10:29:08.839Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "OgbDboY7uOW",
+          "url": "https://animefire.one/episode/OgbDboY7uOW",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 3: Labirinto",
+          "thumbnail": "https://image.tmdb.org/t/p/original/gBvcGZXEizcV4ugEmBycrKoUqlZ.jpg",
+          "source_page": "https://animefire.one/episode/OgbDboY7uOW",
+          "source_item": "tv-direct:163vAGadWEP"
         }
       ],
       "state": "resolved",
@@ -111,19 +168,37 @@
       "title": "A Princesa na Torre",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/5xtfEC8RDD82feLvKUvJVKMl7Dw.jpg",
+      "url": "https://animefire.one/episode/VTiWphmRHKx",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/0WC54MH7E0nMhWSYgEzu5WJee9t0Pdz_EQQ5B925_R5u4e-oGw7qnV9OJEHx5RasY2b6CwTHjPIR1FIEtA/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one"
+          },
           "quality": "360p",
           "qualities": [
             "360p"
           ],
           "audio": "legendado",
           "audio_type": "legendado",
+          "source": "animefire",
           "verified_at": "2026-11-30T10:29:13.782Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "VTiWphmRHKx",
+          "url": "https://animefire.one/episode/VTiWphmRHKx",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 4: A Princesa na Torre",
+          "thumbnail": "https://image.tmdb.org/t/p/original/5xtfEC8RDD82feLvKUvJVKMl7Dw.jpg",
+          "source_page": "https://animefire.one/episode/VTiWphmRHKx",
+          "source_item": "tv-direct:163vAGadWEP"
         }
       ],
       "state": "resolved",
@@ -137,12 +212,17 @@
       "title": "A garota que não ria",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/xJIP7a0RkUhBqShZaYtCwE3sCpG.jpg",
+      "url": "https://animefire.one/episode/8BylFlhrb0C",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/Cc6BlbRLrTT59jWjrTcozBGcl0XNf2xDrlHVBDDMKVnxCmXCVvBmSTb-sL3MLuYjzSLPhx3h3kuZNoNpRLCJByu2/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one"
+          },
           "quality": "480p",
           "qualities": [
             "360p",
@@ -150,7 +230,20 @@
           ],
           "audio": "legendado",
           "audio_type": "legendado",
+          "source": "animefire",
           "verified_at": "2026-11-30T10:29:18.795Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "8BylFlhrb0C",
+          "url": "https://animefire.one/episode/8BylFlhrb0C",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 5: A garota que não ria",
+          "thumbnail": "https://image.tmdb.org/t/p/original/xJIP7a0RkUhBqShZaYtCwE3sCpG.jpg",
+          "source_page": "https://animefire.one/episode/8BylFlhrb0C",
+          "source_item": "tv-direct:163vAGadWEP"
         }
       ],
       "state": "resolved",
@@ -164,12 +257,17 @@
       "title": "Dia de folga de Toga",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/x4EXYoNaSOIolJMkbOCFDUI8fXN.jpg",
+      "url": "https://animefire.one/episode/ag9Mms3YCT3",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/AAC93jcr_Coh1sXW3RDnKPiADx_GhAcfAdOyFhq88sboKcaEbSzy0ycVwmdskg2OLO31hYSXkk4hpgq6nlpohwFp/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one"
+          },
           "quality": "480p",
           "qualities": [
             "360p",
@@ -177,7 +275,20 @@
           ],
           "audio": "legendado",
           "audio_type": "legendado",
+          "source": "animefire",
           "verified_at": "2026-11-30T10:29:23.845Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "ag9Mms3YCT3",
+          "url": "https://animefire.one/episode/ag9Mms3YCT3",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 6: Dia de folga de Toga",
+          "thumbnail": "https://image.tmdb.org/t/p/original/x4EXYoNaSOIolJMkbOCFDUI8fXN.jpg",
+          "source_page": "https://animefire.one/episode/ag9Mms3YCT3",
+          "source_item": "tv-direct:163vAGadWEP"
         }
       ],
       "state": "resolved",
@@ -191,12 +302,17 @@
       "title": "Garota de treino na praia",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/7edRA8OLS3ed8A1Ps9Og5DBJoS2.jpg",
+      "url": "https://animefire.one/episode/Sd1ZansMUNN",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/rY0CVKnHFqhYvbjyhok8rDWDKmDSZSkee1KjCFnryvGBnQDsBfM6iJZ-vIUX5Wq7SWil2sLDX_MvxVOq8jcbvM0E/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one"
+          },
           "quality": "480p",
           "qualities": [
             "360p",
@@ -204,7 +320,20 @@
           ],
           "audio": "legendado",
           "audio_type": "legendado",
+          "source": "animefire",
           "verified_at": "2026-11-30T10:29:28.805Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "Sd1ZansMUNN",
+          "url": "https://animefire.one/episode/Sd1ZansMUNN",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 7: Garota de treino na praia",
+          "thumbnail": "https://image.tmdb.org/t/p/original/7edRA8OLS3ed8A1Ps9Og5DBJoS2.jpg",
+          "source_page": "https://animefire.one/episode/Sd1ZansMUNN",
+          "source_item": "tv-direct:163vAGadWEP"
         }
       ],
       "state": "resolved",
@@ -218,12 +347,17 @@
       "title": "Invadindo o Castelo",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/vpigalhDQWrl9W3EBNaNdg8KKn5.jpg",
+      "url": "https://animefire.one/episode/6b0ej6ghzbf",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/7M98wunXdEWpl-ZlFpc1uQFGm4O25fjxzeJWZK60mqtHXSn1h8cVJu5Kopw_Q0FstUr2_Uk0Irv2NkFWV4LRgbR0/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one"
+          },
           "quality": "480p",
           "qualities": [
             "360p",
@@ -231,7 +365,20 @@
           ],
           "audio": "legendado",
           "audio_type": "legendado",
+          "source": "animefire",
           "verified_at": "2026-11-30T10:29:32.840Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "6b0ej6ghzbf",
+          "url": "https://animefire.one/episode/6b0ej6ghzbf",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 8: Invadindo o Castelo",
+          "thumbnail": "https://image.tmdb.org/t/p/original/vpigalhDQWrl9W3EBNaNdg8KKn5.jpg",
+          "source_page": "https://animefire.one/episode/6b0ej6ghzbf",
+          "source_item": "tv-direct:163vAGadWEP"
         }
       ],
       "state": "resolved",
@@ -245,19 +392,37 @@
       "title": "Um abraço distante",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/bUi7TSnNiTaXGh4OOPBYi4cqu93.jpg",
+      "url": "https://animefire.one/episode/5C6UBKMngtC",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/q4UKUE5V1qW7-v2asBCFri0PhgLfF0xlSvYhXplu77OG9-7IBZiSc3WoiLPhV_coX4iXe48KZzkHgAQvYA/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one"
+          },
           "quality": "360p",
           "qualities": [
             "360p"
           ],
           "audio": "legendado",
           "audio_type": "legendado",
+          "source": "animefire",
           "verified_at": "2026-11-30T10:29:38.561Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "5C6UBKMngtC",
+          "url": "https://animefire.one/episode/5C6UBKMngtC",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 9: Um abraço distante",
+          "thumbnail": "https://image.tmdb.org/t/p/original/bUi7TSnNiTaXGh4OOPBYi4cqu93.jpg",
+          "source_page": "https://animefire.one/episode/5C6UBKMngtC",
+          "source_item": "tv-direct:163vAGadWEP"
         }
       ],
       "state": "resolved",
@@ -271,12 +436,17 @@
       "title": "Rachadura",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/sewrrwaxylKtJoOrYbzF3banQL0.jpg",
+      "url": "https://animefire.one/episode/ZQpUttPezTm",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/9wia30ywyTcz07jOKh3p8vHVlKqypTYusXWHNlYYUZqRdcnC3YQUNQfFreoQSo8zqSkALoyeqsR5scguvOf2dn2T/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one"
+          },
           "quality": "480p",
           "qualities": [
             "360p",
@@ -284,7 +454,20 @@
           ],
           "audio": "legendado",
           "audio_type": "legendado",
+          "source": "animefire",
           "verified_at": "2026-11-30T10:29:43.832Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "ZQpUttPezTm",
+          "url": "https://animefire.one/episode/ZQpUttPezTm",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 10: Rachadura",
+          "thumbnail": "https://image.tmdb.org/t/p/original/sewrrwaxylKtJoOrYbzF3banQL0.jpg",
+          "source_page": "https://animefire.one/episode/ZQpUttPezTm",
+          "source_item": "tv-direct:163vAGadWEP"
         }
       ],
       "state": "resolved",
@@ -298,12 +481,17 @@
       "title": "A coisa que foi perdida",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/8xQTXAQQsRp99qowVqqV2jrC0CX.jpg",
+      "url": "https://animefire.one/episode/cMlrrMsH5-Y",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/lrtDB7nJ3AEdCrdtS_TaWQj5Xx9dozzdonZ1b95hjAbAiHhUEocAmmYV7RXhWfuFGA7EIH-395JLjXx_DD9lCakD/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one"
+          },
           "quality": "480p",
           "qualities": [
             "360p",
@@ -311,7 +499,20 @@
           ],
           "audio": "legendado",
           "audio_type": "legendado",
+          "source": "animefire",
           "verified_at": "2026-11-30T10:29:48.821Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "cMlrrMsH5-Y",
+          "url": "https://animefire.one/episode/cMlrrMsH5-Y",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 11: A coisa que foi perdida",
+          "thumbnail": "https://image.tmdb.org/t/p/original/8xQTXAQQsRp99qowVqqV2jrC0CX.jpg",
+          "source_page": "https://animefire.one/episode/cMlrrMsH5-Y",
+          "source_item": "tv-direct:163vAGadWEP"
         }
       ],
       "state": "resolved",
@@ -325,12 +526,17 @@
       "title": "Porque você está comigo",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/5GQcRTlNqUP6zITkG6T0LqPjd6E.jpg",
+      "url": "https://animefire.one/episode/9476flMU6Ah",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/a4W8mYX7X9OjicKJv6VCNi2dh9DZ18oaHqePqy2SSwSZIchw7JZnTElVM69de0LUqqS2DEgRTaRNYeBqk96ERHt4/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one"
+          },
           "quality": "480p",
           "qualities": [
             "360p",
@@ -338,7 +544,20 @@
           ],
           "audio": "legendado",
           "audio_type": "legendado",
+          "source": "animefire",
           "verified_at": "2026-11-30T10:29:53.877Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "9476flMU6Ah",
+          "url": "https://animefire.one/episode/9476flMU6Ah",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 12: Porque você está comigo",
+          "thumbnail": "https://image.tmdb.org/t/p/original/5GQcRTlNqUP6zITkG6T0LqPjd6E.jpg",
+          "source_page": "https://animefire.one/episode/9476flMU6Ah",
+          "source_item": "tv-direct:163vAGadWEP"
         }
       ],
       "state": "resolved",
@@ -352,12 +571,17 @@
       "title": "Presa de Aço Branco",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/A7fd8T3TKMfizdIPp3E3egqVizD.jpg",
+      "url": "https://animefire.one/episode/icPoMDtPcrH",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/p4MQQ_FHZXwDKYcym4WvBBc8QQ1JQ4X3xJRPOq77Yc3aXqXFcl8Dp9JFyTZltZ_lJsEu2QkFklzdg96dbXnrmrrU/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one"
+          },
           "quality": "480p",
           "qualities": [
             "360p",
@@ -365,7 +589,20 @@
           ],
           "audio": "legendado",
           "audio_type": "legendado",
+          "source": "animefire",
           "verified_at": "2026-11-30T10:29:57.898Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "icPoMDtPcrH",
+          "url": "https://animefire.one/episode/icPoMDtPcrH",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 13: Presa de Aço Branco",
+          "thumbnail": "https://image.tmdb.org/t/p/original/A7fd8T3TKMfizdIPp3E3egqVizD.jpg",
+          "source_page": "https://animefire.one/episode/icPoMDtPcrH",
+          "source_item": "tv-direct:163vAGadWEP"
         }
       ],
       "state": "resolved",
@@ -379,8 +616,21 @@
       "title": "Deus Super Pesado, Segunda Vinda",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/2rMy0WpFd2ozfNkVrmf16FpgrsP.jpg",
+      "url": "https://animefire.one/episode/dLDqnwlibK_",
       "audio": "Legendado",
       "players": [],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "dLDqnwlibK_",
+          "url": "https://animefire.one/episode/dLDqnwlibK_",
+          "audio": "Legendado",
+          "title": "Temporada 2 - Episódio 1: Deus Super Pesado, Segunda Vinda",
+          "thumbnail": "https://image.tmdb.org/t/p/original/2rMy0WpFd2ozfNkVrmf16FpgrsP.jpg",
+          "source_page": "https://animefire.one/episode/dLDqnwlibK_",
+          "source_item": "tv-direct:163vAGadWEP"
+        }
+      ],
       "state": "unavailable",
       "player_state": "unavailable",
       "players_valid": 0
@@ -392,8 +642,21 @@
       "title": "Reunião Elegante",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/uS48byF5h6eZRBLcdsrcVQoezqZ.jpg",
+      "url": "https://animefire.one/episode/icsYsPmDcPK",
       "audio": "Legendado",
       "players": [],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "icsYsPmDcPK",
+          "url": "https://animefire.one/episode/icsYsPmDcPK",
+          "audio": "Legendado",
+          "title": "Temporada 2 - Episódio 2: Reunião Elegante",
+          "thumbnail": "https://image.tmdb.org/t/p/original/uS48byF5h6eZRBLcdsrcVQoezqZ.jpg",
+          "source_page": "https://animefire.one/episode/icsYsPmDcPK",
+          "source_item": "tv-direct:163vAGadWEP"
+        }
+      ],
       "state": "unavailable",
       "player_state": "unavailable",
       "players_valid": 0
@@ -405,8 +668,21 @@
       "title": "Luta Apaixonada! Sério Onsen!!",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/58s9Pj7QwotiPgH42VllaVrxoFe.jpg",
+      "url": "https://animefire.one/episode/JsKhSoHRZhf",
       "audio": "Legendado",
       "players": [],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "JsKhSoHRZhf",
+          "url": "https://animefire.one/episode/JsKhSoHRZhf",
+          "audio": "Legendado",
+          "title": "Temporada 2 - Episódio 3: Luta Apaixonada! Sério Onsen!!",
+          "thumbnail": "https://image.tmdb.org/t/p/original/58s9Pj7QwotiPgH42VllaVrxoFe.jpg",
+          "source_page": "https://animefire.one/episode/JsKhSoHRZhf",
+          "source_item": "tv-direct:163vAGadWEP"
+        }
+      ],
       "state": "unavailable",
       "player_state": "unavailable",
       "players_valid": 0
@@ -418,8 +694,21 @@
       "title": "Do fundo da onda",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/zVcF9pGsPYGk2o9ca56z0flUOJp.jpg",
+      "url": "https://animefire.one/episode/znzh6BCbsTj",
       "audio": "Legendado",
       "players": [],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "znzh6BCbsTj",
+          "url": "https://animefire.one/episode/znzh6BCbsTj",
+          "audio": "Legendado",
+          "title": "Temporada 2 - Episódio 4: Do fundo da onda",
+          "thumbnail": "https://image.tmdb.org/t/p/original/zVcF9pGsPYGk2o9ca56z0flUOJp.jpg",
+          "source_page": "https://animefire.one/episode/znzh6BCbsTj",
+          "source_item": "tv-direct:163vAGadWEP"
+        }
+      ],
       "state": "unavailable",
       "player_state": "unavailable",
       "players_valid": 0
@@ -431,8 +720,21 @@
       "title": "A Ilha Solitária dos Sonhos",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/lqLfU6yLoTp7NmCbQ0Jp76vPM6O.jpg",
+      "url": "https://animefire.one/episode/rrO82Cpjt1e",
       "audio": "Legendado",
       "players": [],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "rrO82Cpjt1e",
+          "url": "https://animefire.one/episode/rrO82Cpjt1e",
+          "audio": "Legendado",
+          "title": "Temporada 2 - Episódio 5: A Ilha Solitária dos Sonhos",
+          "thumbnail": "https://image.tmdb.org/t/p/original/lqLfU6yLoTp7NmCbQ0Jp76vPM6O.jpg",
+          "source_page": "https://animefire.one/episode/rrO82Cpjt1e",
+          "source_item": "tv-direct:163vAGadWEP"
+        }
+      ],
       "state": "unavailable",
       "player_state": "unavailable",
       "players_valid": 0
@@ -444,8 +746,21 @@
       "title": "Lamentando Rosário",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/9sv0cROff1CeWLIbKgDTXzQkyBo.jpg",
+      "url": "https://animefire.one/episode/DQNzuQDed29",
       "audio": "Legendado",
       "players": [],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "DQNzuQDed29",
+          "url": "https://animefire.one/episode/DQNzuQDed29",
+          "audio": "Legendado",
+          "title": "Temporada 2 - Episódio 6: Lamentando Rosário",
+          "thumbnail": "https://image.tmdb.org/t/p/original/9sv0cROff1CeWLIbKgDTXzQkyBo.jpg",
+          "source_page": "https://animefire.one/episode/DQNzuQDed29",
+          "source_item": "tv-direct:163vAGadWEP"
+        }
+      ],
       "state": "unavailable",
       "player_state": "unavailable",
       "players_valid": 0
@@ -457,8 +772,21 @@
       "title": "A Deusa Despedaçada",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/z3zuliwF5UrhBGCtirJzTJARetu.jpg",
+      "url": "https://animefire.one/episode/E6OUSR60j7L",
       "audio": "Legendado",
       "players": [],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "E6OUSR60j7L",
+          "url": "https://animefire.one/episode/E6OUSR60j7L",
+          "audio": "Legendado",
+          "title": "Temporada 2 - Episódio 7: A Deusa Despedaçada",
+          "thumbnail": "https://image.tmdb.org/t/p/original/z3zuliwF5UrhBGCtirJzTJARetu.jpg",
+          "source_page": "https://animefire.one/episode/E6OUSR60j7L",
+          "source_item": "tv-direct:163vAGadWEP"
+        }
+      ],
       "state": "unavailable",
       "player_state": "unavailable",
       "players_valid": 0
@@ -470,8 +798,21 @@
       "title": "Quando a gravidade se torna fraca",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/ysoXnUDjxcn9ta2iaz8emniQBHt.jpg",
+      "url": "https://animefire.one/episode/DRED48XZh2C",
       "audio": "Legendado",
       "players": [],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "DRED48XZh2C",
+          "url": "https://animefire.one/episode/DRED48XZh2C",
+          "audio": "Legendado",
+          "title": "Temporada 2 - Episódio 8: Quando a gravidade se torna fraca",
+          "thumbnail": "https://image.tmdb.org/t/p/original/ysoXnUDjxcn9ta2iaz8emniQBHt.jpg",
+          "source_page": "https://animefire.one/episode/DRED48XZh2C",
+          "source_item": "tv-direct:163vAGadWEP"
+        }
+      ],
       "state": "unavailable",
       "player_state": "unavailable",
       "players_valid": 0
@@ -483,8 +824,21 @@
       "title": "A Presa Carmesim",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/ptBRTM8p97bxgkCRKuBpRgmZr3j.jpg",
+      "url": "https://animefire.one/episode/F-KuKoSnw6s",
       "audio": "Legendado",
       "players": [],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "F-KuKoSnw6s",
+          "url": "https://animefire.one/episode/F-KuKoSnw6s",
+          "audio": "Legendado",
+          "title": "Temporada 2 - Episódio 9: A Presa Carmesim",
+          "thumbnail": "https://image.tmdb.org/t/p/original/ptBRTM8p97bxgkCRKuBpRgmZr3j.jpg",
+          "source_page": "https://animefire.one/episode/F-KuKoSnw6s",
+          "source_item": "tv-direct:163vAGadWEP"
+        }
+      ],
       "state": "unavailable",
       "player_state": "unavailable",
       "players_valid": 0
@@ -496,8 +850,21 @@
       "title": "As Chamas do Sol",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/nw6sMJUfOczj2utVYmzkQABeIvf.jpg",
+      "url": "https://animefire.one/episode/wENNzkXZRmh",
       "audio": "Legendado",
       "players": [],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "wENNzkXZRmh",
+          "url": "https://animefire.one/episode/wENNzkXZRmh",
+          "audio": "Legendado",
+          "title": "Temporada 2 - Episódio 10: As Chamas do Sol",
+          "thumbnail": "https://image.tmdb.org/t/p/original/nw6sMJUfOczj2utVYmzkQABeIvf.jpg",
+          "source_page": "https://animefire.one/episode/wENNzkXZRmh",
+          "source_item": "tv-direct:163vAGadWEP"
+        }
+      ],
       "state": "unavailable",
       "player_state": "unavailable",
       "players_valid": 0
@@ -509,8 +876,21 @@
       "title": "Máquina Estelar de Criação",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/vwt4bAUqTA51t76evz0iSm0OcFj.jpg",
+      "url": "https://animefire.one/episode/NRObHmkmgeO",
       "audio": "Legendado",
       "players": [],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "NRObHmkmgeO",
+          "url": "https://animefire.one/episode/NRObHmkmgeO",
+          "audio": "Legendado",
+          "title": "Temporada 2 - Episódio 11: Máquina Estelar de Criação",
+          "thumbnail": "https://image.tmdb.org/t/p/original/vwt4bAUqTA51t76evz0iSm0OcFj.jpg",
+          "source_page": "https://animefire.one/episode/NRObHmkmgeO",
+          "source_item": "tv-direct:163vAGadWEP"
+        }
+      ],
       "state": "unavailable",
       "player_state": "unavailable",
       "players_valid": 0
@@ -522,8 +902,21 @@
       "title": "A Canção Espiritual da Vitória",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/c4zlBAz0KU7IrADDGwuqd8Az4PL.jpg",
+      "url": "https://animefire.one/episode/-IAcGGYHhNc",
       "audio": "Legendado",
       "players": [],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "-IAcGGYHhNc",
+          "url": "https://animefire.one/episode/-IAcGGYHhNc",
+          "audio": "Legendado",
+          "title": "Temporada 2 - Episódio 12: A Canção Espiritual da Vitória",
+          "thumbnail": "https://image.tmdb.org/t/p/original/c4zlBAz0KU7IrADDGwuqd8Az4PL.jpg",
+          "source_page": "https://animefire.one/episode/-IAcGGYHhNc",
+          "source_item": "tv-direct:163vAGadWEP"
+        }
+      ],
       "state": "unavailable",
       "player_state": "unavailable",
       "players_valid": 0

@@ -24,14 +24,19 @@
     "https://cdn.leituramanga.net/os-protagonistas-masculinos-querem-me-comer-viva/cover-md.webp"
   ],
   "cover_fallback": false,
+  "sources": [
+    "leituramanga"
+  ],
   "updated_at": "2026-11-29T19:51:24.068Z",
   "episodes": [],
   "chapters": [
     {
       "number": "0",
       "title": "Capítulo 0",
+      "url": "https://leituramanga.net/manga/os-protagonistas-masculinos-querem-me-comer-viva/chapter/0",
       "lang": "pt-br",
-      "reader_mode": "waiting",
+      "provider": "leituramanga",
+      "reader_mode": "open_source_url",
       "images": []
     }
   ]

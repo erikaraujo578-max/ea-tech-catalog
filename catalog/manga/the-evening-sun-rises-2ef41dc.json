@@ -28,28 +28,37 @@
     "https://raw.githubusercontent.com/erikaraujo578-max/ea-tech-catalog/main/catalog/fallback/ea-tech-cover.svg"
   ],
   "cover_fallback": true,
+  "sources": [
+    "mangadex"
+  ],
   "updated_at": "2026-11-29T22:15:51.187Z",
   "episodes": [],
   "chapters": [
     {
       "number": "1",
       "title": "Sob o sol da tarde!!",
+      "url": "https://mangadex.org/chapter/6bdb1297-07f0-46a0-b53a-0a8f6f3f6e66",
       "lang": "pt-br",
-      "reader_mode": "waiting",
+      "provider": "mangadex",
+      "reader_mode": "open_source_url",
       "images": []
     },
     {
       "number": "1.1",
       "title": "Mais que um parasita",
+      "url": "https://mangadex.org/chapter/e977f078-8d0d-4d0e-a538-c0348b575ca8",
       "lang": "pt-br",
-      "reader_mode": "waiting",
+      "provider": "mangadex",
+      "reader_mode": "open_source_url",
       "images": []
     },
     {
       "number": "2",
       "title": "",
+      "url": "https://mangadex.org/chapter/ea61a7f7-a7ff-4928-8d89-b3d009bed0f2",
       "lang": "pt-br",
-      "reader_mode": "waiting",
+      "provider": "mangadex",
+      "reader_mode": "open_source_url",
       "images": []
     }
   ]

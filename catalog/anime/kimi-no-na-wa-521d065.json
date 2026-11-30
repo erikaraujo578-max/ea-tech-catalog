@@ -20,6 +20,9 @@
     "https://animesdigital.org/wp-content/uploads/2023/07/Kimi-no-Na-wa-categoria.jpg"
   ],
   "cover_fallback": false,
+  "sources": [
+    "animesdigital"
+  ],
   "updated_at": "2026-11-29T21:53:13.868Z",
   "episodes": [
     {
@@ -29,8 +32,21 @@
       "title": "Episódio 01",
       "kind": "episode",
       "thumbnail": "https://animesdigital.org/wp-content/uploads/2023/07/Kimi-no-Na-wa-categoria.jpg",
+      "url": "https://animesdigital.org/video/a/84767/",
       "audio": "",
       "players": [],
+      "sources": [
+        {
+          "provider": "animesdigital",
+          "source_id": "84767",
+          "source_item": "kimi-no-na-wa",
+          "url": "https://animesdigital.org/video/a/84767/",
+          "audio": "",
+          "title": "Kimi no Na wa. Episódio 01",
+          "thumbnail": "https://animesdigital.org/wp-content/uploads/2023/07/Kimi-no-Na-wa-categoria.jpg",
+          "source_page": "https://animesdigital.org/video/a/84767/"
+        }
+      ],
       "state": "pending",
       "player_state": "pending",
       "players_valid": 0

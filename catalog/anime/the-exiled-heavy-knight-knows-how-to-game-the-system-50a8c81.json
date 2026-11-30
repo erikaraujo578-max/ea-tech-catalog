@@ -24,6 +24,9 @@
     "https://image.tmdb.org/t/p/original/bADzMfofNWYdxLnlqNuMkO6du34.jpg"
   ],
   "cover_fallback": false,
+  "sources": [
+    "animefire"
+  ],
   "updated_at": "2026-11-30T07:52:10.853Z",
   "episodes": [
     {
@@ -33,12 +36,17 @@
       "title": "Elma, o Cavaleiro Pesado",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/t3UzqD6baWwEkcDw7rz8HML4k1W.jpg",
+      "url": "https://animefire.one/episode/PcKxM_Amsp-",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/Jmm9wnilHCthsiN2c16B4s6yuoOBxeUVjqcHupoH21zKn-R22PgHGbqWRRqNyh1RfxJSixKnCFHyy5s1HgI-MOkOxKN-O-6L_Uyw2Y96Kz2MQu8xr7KRjoS29Xw6hbaXrDqlinxehosFTRFnFaCjP25rpLJce_fB2fDqiz5zoaMjoDuR0LZpT9Dr2FE5XNxiYX4_QF-AsKQx4ISEAzOGx96k9DBZQ8qPXNpl68h_-UtWbqWmUm72E42g5PI/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one"
+          },
           "quality": "720p",
           "qualities": [
             "480p",
@@ -46,7 +54,20 @@
           ],
           "audio": "legendado",
           "audio_type": "legendado",
+          "source": "animefire",
           "verified_at": "2026-11-30T07:50:10.213Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "PcKxM_Amsp-",
+          "source_item": "fEytwDr8YFm",
+          "url": "https://animefire.one/episode/PcKxM_Amsp-",
+          "audio": "Legendado",
+          "title": "Elma, o Cavaleiro Pesado",
+          "thumbnail": "https://image.tmdb.org/t/p/original/t3UzqD6baWwEkcDw7rz8HML4k1W.jpg",
+          "source_page": "https://animefire.one/episode/PcKxM_Amsp-"
         }
       ],
       "state": "resolved",
@@ -60,12 +81,17 @@
       "title": "A Aranha-Macaco Ameaçadora",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/mibYdWH4QAmdGn17hOChtOE7GsI.jpg",
+      "url": "https://animefire.one/episode/hozpkg4ZIbq",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/Pgc4Uupym1rw8UjeTjd_FcdZI6c5zrpzTGPZqOG-G-rTcWwF9LQqgpZ-xj0v59i2Q4UkFkLh__Dkg_y9X2P_YFKNa8FTyaIgnnVYtdWZDFF3rA5OisDQLWixuzlbUIcuMwukCENnPOpqItgmBXR5Awxr7TMZhi3qKbKph8z3MXMWZC6M6Jruizrn50QF8iAe-vqY0sdqjeNGwTqUkOQAhGqnX5cS8qyjr7MhJULY35xAEPfUgEFqe-zFzNfeEt-_tG8vDWYJaO_oyg/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one"
+          },
           "quality": "720p",
           "qualities": [
             "480p",
@@ -73,7 +99,20 @@
           ],
           "audio": "legendado",
           "audio_type": "legendado",
+          "source": "animefire",
           "verified_at": "2026-11-30T07:50:16.537Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "hozpkg4ZIbq",
+          "source_item": "fEytwDr8YFm",
+          "url": "https://animefire.one/episode/hozpkg4ZIbq",
+          "audio": "Legendado",
+          "title": "A Aranha-Macaco Ameaçadora",
+          "thumbnail": "https://image.tmdb.org/t/p/original/mibYdWH4QAmdGn17hOChtOE7GsI.jpg",
+          "source_page": "https://animefire.one/episode/hozpkg4ZIbq"
         }
       ],
       "state": "resolved",
@@ -87,12 +126,17 @@
       "title": "A Missão de Raid",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/2y0dlWJPTGXWAb3lazoiRqeflku.jpg",
+      "url": "https://animefire.one/episode/Y8ZGi54kQlN",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/iJ3huPXnwYmpt3JGRnHCh2OiFWCMyoOGOFOfUUv_KRcjnoH70i4YlblDlOhhOlAIUwHqBRMmEcohGbdaHoH2vTENjR0uOuSxkrS1EdwQ79Nx5wXyFREAtduqTdhS_3Y8So6aRCHgHVkceTl05eVC58Rl-LTVxjLnLN9dTHL1G2nb171I020CrENIXt6VB5T5eVnf60aYSLNzYboUio-8LnA7JVaPEgemJYsQuovbiikc7ujieYT3aN9ZndiDvD4M58ygooY4mdmmXA/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one"
+          },
           "quality": "720p",
           "qualities": [
             "480p",
@@ -100,7 +144,20 @@
           ],
           "audio": "legendado",
           "audio_type": "legendado",
+          "source": "animefire",
           "verified_at": "2026-11-30T07:50:22.219Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "Y8ZGi54kQlN",
+          "source_item": "fEytwDr8YFm",
+          "url": "https://animefire.one/episode/Y8ZGi54kQlN",
+          "audio": "Legendado",
+          "title": "A Missão de Raid",
+          "thumbnail": "https://image.tmdb.org/t/p/original/2y0dlWJPTGXWAb3lazoiRqeflku.jpg",
+          "source_page": "https://animefire.one/episode/Y8ZGi54kQlN"
         }
       ],
       "state": "resolved",
@@ -114,12 +171,17 @@
       "title": "Evolução da Existência",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/2BupnkZATb4FeEIDpSK5AFWUaMR.jpg",
+      "url": "https://animefire.one/episode/lgiddeHoFs-",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/ZWiwCdXSzfna60TxEb3oWP4pCM9EQI4ng0gNZIPP6TkqX2i3xvPiF7svsyZW2MO_jUtvGeW22rqGaHCPyRKRWNxKZ3snjwCkO462eF0zUamE7nGtVpSBNRnt8hp-p5ao8FdHj5Qb0Xt-nK7DdJEouPQBoyczub1zfsxZ8p1wHERPZfCX59GnFsUnQPPMDcHzrjhRwquKuB_E-Y-eE5d1aSkdlgrgV9RsJ3wvqxWr9hdq3R3uDfcQwRR_XOd_r9qGqitr0Vqk16RaBA/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one"
+          },
           "quality": "720p",
           "qualities": [
             "480p",
@@ -127,7 +189,20 @@
           ],
           "audio": "legendado",
           "audio_type": "legendado",
+          "source": "animefire",
           "verified_at": "2026-11-30T07:50:28.553Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "lgiddeHoFs-",
+          "source_item": "fEytwDr8YFm",
+          "url": "https://animefire.one/episode/lgiddeHoFs-",
+          "audio": "Legendado",
+          "title": "Evolução da Existência",
+          "thumbnail": "https://image.tmdb.org/t/p/original/2BupnkZATb4FeEIDpSK5AFWUaMR.jpg",
+          "source_page": "https://animefire.one/episode/lgiddeHoFs-"
         }
       ],
       "state": "resolved",
@@ -141,12 +216,17 @@
       "title": "Presa da Loucura Ardente",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/zwqiGXuZZEMpEtJNYJKQIyw0tAw.jpg",
+      "url": "https://animefire.one/episode/gZNmSa3s2K0",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/SC7QO2LAEunBVEM16EMwjMBFqFFxv7nKo9mULf_f3ROCpEWVG1_O8iRkGxTjXD9kP6GxFCieMFF0p0pCt0504anJVMo893q4LNJD4VzDualqW0yTu3JvBinqHSQM0teLtBs0jMFkdCRiAU6abv1R6q1I5FIsdUQZ8zlIHU64kjbJAnxhQSMxX9ysNR1a_s0LLU4JRL_0XD1hTCDBT7DwIaWk3RLoPxcvmT34oPsWjkfAlpJgX1hU-eUfkVs/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one"
+          },
           "quality": "720p",
           "qualities": [
             "480p",
@@ -154,7 +234,20 @@
           ],
           "audio": "legendado",
           "audio_type": "legendado",
+          "source": "animefire",
           "verified_at": "2026-11-30T07:50:34.538Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "gZNmSa3s2K0",
+          "source_item": "fEytwDr8YFm",
+          "url": "https://animefire.one/episode/gZNmSa3s2K0",
+          "audio": "Legendado",
+          "title": "Presa da Loucura Ardente",
+          "thumbnail": "https://image.tmdb.org/t/p/original/zwqiGXuZZEMpEtJNYJKQIyw0tAw.jpg",
+          "source_page": "https://animefire.one/episode/gZNmSa3s2K0"
         }
       ],
       "state": "resolved",
@@ -168,12 +261,17 @@
       "title": "Luche, a Pierrot",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/95NZXAYb2pDKrZmWMTsyVBeOXXK.jpg",
+      "url": "https://animefire.one/episode/ZCoy-bCXZnP",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/Ns6fft1Crx3rFk3qMBE9V4qW8XXFsG0EhxctvxH0yui19jPO_KDQRW9BZ7aJQxWkWAF8Jy35F8tVyfuwWn4zNdFiKLUkT7d8MUjkqMEtNmSHx-mKx8j5YBMIUBHCt5judRLTGR7uFQvgTaLLV2tuqBBXxMnieYH6L4127Ot3TOM_i_ipVWsSPlwGzR93w-1RvkuiKlzkBMj3-VSBPW2mlpq52i-6TqVuHtl9Dx_FUD0o90x0KTn2bnVpOnI/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one"
+          },
           "quality": "720p",
           "qualities": [
             "480p",
@@ -181,7 +279,20 @@
           ],
           "audio": "legendado",
           "audio_type": "legendado",
+          "source": "animefire",
           "verified_at": "2026-11-30T07:50:41.239Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "ZCoy-bCXZnP",
+          "source_item": "fEytwDr8YFm",
+          "url": "https://animefire.one/episode/ZCoy-bCXZnP",
+          "audio": "Legendado",
+          "title": "Luche, a Pierrot",
+          "thumbnail": "https://image.tmdb.org/t/p/original/95NZXAYb2pDKrZmWMTsyVBeOXXK.jpg",
+          "source_page": "https://animefire.one/episode/ZCoy-bCXZnP"
         }
       ],
       "state": "resolved",
@@ -195,12 +306,17 @@
       "title": "Caçando Raanas Douradas",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/9kviyiXte0KkL7WNFaGqRY7GjLX.jpg",
+      "url": "https://animefire.one/episode/ZXO3R9h0gLv",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/j3Mdzgbfyyd0lOlC1-rQAuB3xRQQjf0qeWhlTt3YhtdGljZUdCUcMcLc6Ac_9-H_-2QpXivloDogJp8zeJsPmKPLOQRrCdQ3YOokVKEHN4NuqobNWIcBUqj9pVX68E7iu5XMCehb2hMQ91q4RqTjIbulMODSHUrxPP-tpYoz0Z71GeuHdWrnw5Gau4Bqx6ZuKjBKjbyVyEfIrS4YslmfHffo6CmwJMHGSWWpFLVoDCDnzORkyBEj5rax_K0/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one"
+          },
           "quality": "720p",
           "qualities": [
             "480p",
@@ -208,7 +324,20 @@
           ],
           "audio": "legendado",
           "audio_type": "legendado",
+          "source": "animefire",
           "verified_at": "2026-11-30T07:50:47.645Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "ZXO3R9h0gLv",
+          "source_item": "fEytwDr8YFm",
+          "url": "https://animefire.one/episode/ZXO3R9h0gLv",
+          "audio": "Legendado",
+          "title": "Caçando Raanas Douradas",
+          "thumbnail": "https://image.tmdb.org/t/p/original/9kviyiXte0KkL7WNFaGqRY7GjLX.jpg",
+          "source_page": "https://animefire.one/episode/ZXO3R9h0gLv"
         }
       ],
       "state": "resolved",
@@ -222,12 +351,17 @@
       "title": "Errante",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/gKqQE0ww8K1Y9lmSefjKRgCpGDX.jpg",
+      "url": "https://animefire.one/episode/1LrHeWj7Lus",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/md3Ynm5EkNwgkxdAacWOdTse24bdeTVzroCdJnuH0FMrRPNOa6SwJMkyMHb8bzpFzVbB2tz5HJRLPW5jQi-w5f6bHJ5ZW4SK1gov7q9FJsUUH8NvUMiAeSJIedWFx9UD8fStXQS1VuivCcGxKGZOroVi7yKCfUh7b0McZKP-0JFbBmwzWOB0jmXrgyCjm1shS8MXTiQ2xoMb7rSbyu0drrac6QudiXZlFYB75D_vqisNteiMNzo0EB6lOlq_7_Pn_1rT7CtpzTGH9A/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one"
+          },
           "quality": "720p",
           "qualities": [
             "480p",
@@ -235,7 +369,20 @@
           ],
           "audio": "legendado",
           "audio_type": "legendado",
+          "source": "animefire",
           "verified_at": "2026-11-30T07:50:53.305Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "1LrHeWj7Lus",
+          "source_item": "fEytwDr8YFm",
+          "url": "https://animefire.one/episode/1LrHeWj7Lus",
+          "audio": "Legendado",
+          "title": "Errante",
+          "thumbnail": "https://image.tmdb.org/t/p/original/gKqQE0ww8K1Y9lmSefjKRgCpGDX.jpg",
+          "source_page": "https://animefire.one/episode/1LrHeWj7Lus"
         }
       ],
       "state": "resolved",
@@ -249,12 +396,17 @@
       "title": "Senhor dos Sonhos",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/qq2cc5cOhWBMGdUcbJgE8D2BX0o.jpg",
+      "url": "https://animefire.one/episode/PU15wRlJ9fc",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/0NHmHp9WpMu8ZPnPWkWbjtOJLH5e3YsRnfYUU5JEkg6jMtwEvnlFk9H9zcvSrEiKUuci8GlHfmi6HEihKcHmxhOoXVmY0Vf6kDBNHjQPRNy5DaCVVOFmhyQbseX_qi3_P4cLf_XYkhK-M7ub3Qoj2od1dwKDW6_Pp9hBkJwnBXBDZzraWL3_ciM1pFNKWqA6TqSOiA05IVDJqxMj2yYvXRDoHLa6wFxydgqcrP-AZxwp5_OQHDg7S-6YHIA/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one"
+          },
           "quality": "720p",
           "qualities": [
             "480p",
@@ -262,7 +414,20 @@
           ],
           "audio": "legendado",
           "audio_type": "legendado",
+          "source": "animefire",
           "verified_at": "2026-11-30T07:50:58.650Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "PU15wRlJ9fc",
+          "source_item": "fEytwDr8YFm",
+          "url": "https://animefire.one/episode/PU15wRlJ9fc",
+          "audio": "Legendado",
+          "title": "Senhor dos Sonhos",
+          "thumbnail": "https://image.tmdb.org/t/p/original/qq2cc5cOhWBMGdUcbJgE8D2BX0o.jpg",
+          "source_page": "https://animefire.one/episode/PU15wRlJ9fc"
         }
       ],
       "state": "resolved",
@@ -276,12 +441,17 @@
       "title": "Negociação",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/eMDDVMpIb5MhNG2bbfqoxOZkMgG.jpg",
+      "url": "https://animefire.one/episode/5dkln9DA1hq",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/9AVN4cmnXrykEKAmdFR36qJi3RXwCFjGhjgW33HuNQ2hE79zsqA_g-k2PegfShTic6Y0IUo9-KuKeSFhmowcioCdsg0beemvB_zw1OtMGYWpujcvpvDofDFaOMWrZ9yy5orq591jZrBi5xEpEivN1dT5sIQhbJM0XfvotXjGGNHlNlAw4QGTA7R1geNKQZCgo338FmqPwuMAy_w5HVcvE-yZCVsl8Vr-lY4qrp4r6sNQeo4cU5ZRJgEoEzvOwg/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one"
+          },
           "quality": "720p",
           "qualities": [
             "480p",
@@ -289,7 +459,20 @@
           ],
           "audio": "legendado",
           "audio_type": "legendado",
+          "source": "animefire",
           "verified_at": "2026-11-30T07:51:03.645Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "5dkln9DA1hq",
+          "source_item": "fEytwDr8YFm",
+          "url": "https://animefire.one/episode/5dkln9DA1hq",
+          "audio": "Legendado",
+          "title": "Negociação",
+          "thumbnail": "https://image.tmdb.org/t/p/original/eMDDVMpIb5MhNG2bbfqoxOZkMgG.jpg",
+          "source_page": "https://animefire.one/episode/5dkln9DA1hq"
         }
       ],
       "state": "resolved",
@@ -303,12 +486,17 @@
       "title": "Passado inescapável",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/8SApfPGTBto5Isiaxv2bEbHqLOZ.jpg",
+      "url": "https://animefire.one/episode/KrrKLbzyo93",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/kK02nv0lgm-Klbbeu9b7fOjTqDUURhExtKDhEwrAwvFLkVWELo0_8hXn_UO1_8bac1GNCchrTLeIMj8IgBOoPfUsKbvOXs39/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one"
+          },
           "quality": "1080p",
           "qualities": [
             "480p",
@@ -317,7 +505,20 @@
           ],
           "audio": "legendado",
           "audio_type": "legendado",
+          "source": "animefire",
           "verified_at": "2026-11-30T07:51:08.721Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "KrrKLbzyo93",
+          "source_item": "fEytwDr8YFm",
+          "url": "https://animefire.one/episode/KrrKLbzyo93",
+          "audio": "Legendado",
+          "title": "Passado inescapável",
+          "thumbnail": "https://image.tmdb.org/t/p/original/8SApfPGTBto5Isiaxv2bEbHqLOZ.jpg",
+          "source_page": "https://animefire.one/episode/KrrKLbzyo93"
         }
       ],
       "state": "resolved",
@@ -331,12 +532,17 @@
       "title": "Malice, a Mestre Espadachim",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/r7wrLFD3GMtc3UYYGbaPyrNGNLG.jpg",
+      "url": "https://animefire.one/episode/Nh_ZPIeyBoi",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/7kOj8EoyB-hOFS_iCCzfFU6Bdx0io0gfysve9TzL5wsN3gelXsC6j0kI2DuJvrq5FW4KTf2U_Eznmou49S2qgdJpAgpnHXtofFe6C0u4L9_2CA/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one"
+          },
           "quality": "1080p",
           "qualities": [
             "480p",
@@ -345,7 +551,20 @@
           ],
           "audio": "legendado",
           "audio_type": "legendado",
+          "source": "animefire",
           "verified_at": "2026-11-30T07:51:12.711Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "Nh_ZPIeyBoi",
+          "source_item": "fEytwDr8YFm",
+          "url": "https://animefire.one/episode/Nh_ZPIeyBoi",
+          "audio": "Legendado",
+          "title": "Malice, a Mestre Espadachim",
+          "thumbnail": "https://image.tmdb.org/t/p/original/r7wrLFD3GMtc3UYYGbaPyrNGNLG.jpg",
+          "source_page": "https://animefire.one/episode/Nh_ZPIeyBoi"
         }
       ],
       "state": "resolved",
@@ -359,12 +578,17 @@
       "title": "Lacoryna, a Cidade dos Aventureiros",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/hDN7u2LO7g0mhDnPHNXFPYVk0ZC.jpg",
+      "url": "https://animefire.one/episode/rXw1qPwaBgH",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/P8FaxYn2fMZ_cqq9GSHIUMiMhIt2bimyLSbHV0JXcN2YNUcCA3fst_MrSgZQxgxcYZExcAMmxu8iRZMBLqRUS8bKG4B3TI5W9uBlFDC8qN-7eO8/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one"
+          },
           "quality": "1080p",
           "qualities": [
             "480p",
@@ -373,7 +597,20 @@
           ],
           "audio": "legendado",
           "audio_type": "legendado",
+          "source": "animefire",
           "verified_at": "2026-11-30T07:51:17.681Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "rXw1qPwaBgH",
+          "source_item": "fEytwDr8YFm",
+          "url": "https://animefire.one/episode/rXw1qPwaBgH",
+          "audio": "Legendado",
+          "title": "Lacoryna, a Cidade dos Aventureiros",
+          "thumbnail": "https://image.tmdb.org/t/p/original/hDN7u2LO7g0mhDnPHNXFPYVk0ZC.jpg",
+          "source_page": "https://animefire.one/episode/rXw1qPwaBgH"
         }
       ],
       "state": "resolved",
@@ -387,12 +624,17 @@
       "title": "Gigante de Mithril",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/9Whma3O8sJePeIU9ZU81wIbQX3P.jpg",
+      "url": "https://animefire.one/episode/EI_VExALI37",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/mWumZUZoqLCPCWDXS-jKEWYlHnjEGKECjhN6_3RxudrErmgjtle5A8N-B5aUo2ITFsGk_rI7nT2V99g5ui7KMKOwctVWnLE9QQFzD5jnXr26-_4/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one"
+          },
           "quality": "1080p",
           "qualities": [
             "480p",
@@ -401,7 +643,20 @@
           ],
           "audio": "legendado",
           "audio_type": "legendado",
+          "source": "animefire",
           "verified_at": "2026-11-30T07:51:23.434Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "EI_VExALI37",
+          "source_item": "fEytwDr8YFm",
+          "url": "https://animefire.one/episode/EI_VExALI37",
+          "audio": "Legendado",
+          "title": "Gigante de Mithril",
+          "thumbnail": "https://image.tmdb.org/t/p/original/9Whma3O8sJePeIU9ZU81wIbQX3P.jpg",
+          "source_page": "https://animefire.one/episode/EI_VExALI37"
         }
       ],
       "state": "resolved",
@@ -415,12 +670,17 @@
       "title": "Senhor dos Sonhos do Abismo dos Sonhos",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/qUn01Nh4lhi3Ew7dvGXq7B3qwVj.jpg",
+      "url": "https://animefire.one/episode/FbYNzPmayPG",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/P3McCDQ-j_9uVCKhn5KSKQzLXqWpogWoJvj_WjmAKzCcmNbYZL-0LSAkyRG9CexNibG8CX_3pkR5Cd0CuzKi44qKviM0DznIE0HUSQKSarw08WA/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one"
+          },
           "quality": "1080p",
           "qualities": [
             "480p",
@@ -429,7 +689,20 @@
           ],
           "audio": "legendado",
           "audio_type": "legendado",
+          "source": "animefire",
           "verified_at": "2026-11-30T07:51:29.450Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "FbYNzPmayPG",
+          "source_item": "fEytwDr8YFm",
+          "url": "https://animefire.one/episode/FbYNzPmayPG",
+          "audio": "Legendado",
+          "title": "Senhor dos Sonhos do Abismo dos Sonhos",
+          "thumbnail": "https://image.tmdb.org/t/p/original/qUn01Nh4lhi3Ew7dvGXq7B3qwVj.jpg",
+          "source_page": "https://animefire.one/episode/FbYNzPmayPG"
         }
       ],
       "state": "resolved",
@@ -443,12 +716,17 @@
       "title": "Nenhuma Defesa Será Poupada",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/lvgZ0gOjXItvE4I0UUIw77PWiBi.jpg",
+      "url": "https://animefire.one/episode/tp67orle-s9",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/KrL_3EsNfOeS4fEAEspIHrfrUkcJBhe0a6f00NmEUL1hzq3andodURvDTU6N89KKr4V834vCr-V-jIUgAiUoAzQ1VRZrPST_7vNVW5Fr1GCePTU/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one"
+          },
           "quality": "1080p",
           "qualities": [
             "480p",
@@ -457,7 +735,20 @@
           ],
           "audio": "legendado",
           "audio_type": "legendado",
+          "source": "animefire",
           "verified_at": "2026-11-30T07:51:35.459Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "tp67orle-s9",
+          "source_item": "fEytwDr8YFm",
+          "url": "https://animefire.one/episode/tp67orle-s9",
+          "audio": "Legendado",
+          "title": "Nenhuma Defesa Será Poupada",
+          "thumbnail": "https://image.tmdb.org/t/p/original/lvgZ0gOjXItvE4I0UUIw77PWiBi.jpg",
+          "source_page": "https://animefire.one/episode/tp67orle-s9"
         }
       ],
       "state": "resolved",
@@ -471,12 +762,17 @@
       "title": "Mestre da Guilda Haleinn",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/4ZRJ4vzEM84QF4BY6p0tHFeQLmp.jpg",
+      "url": "https://animefire.one/episode/drFeVHH85TZ",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/i2BZCt2GakqzeuMsxZ0GIonIEYWh4Tzmmb2Vv7hsEIjbThTrQ03BmTzVEEsRbraYps2yCh31g4h0icYLdB4o1GV01E9d5pLqvfDqYECDJaqI3z4/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one"
+          },
           "quality": "1080p",
           "qualities": [
             "480p",
@@ -485,7 +781,20 @@
           ],
           "audio": "legendado",
           "audio_type": "legendado",
+          "source": "animefire",
           "verified_at": "2026-11-30T07:51:41.541Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "drFeVHH85TZ",
+          "source_item": "fEytwDr8YFm",
+          "url": "https://animefire.one/episode/drFeVHH85TZ",
+          "audio": "Legendado",
+          "title": "Mestre da Guilda Haleinn",
+          "thumbnail": "https://image.tmdb.org/t/p/original/4ZRJ4vzEM84QF4BY6p0tHFeQLmp.jpg",
+          "source_page": "https://animefire.one/episode/drFeVHH85TZ"
         }
       ],
       "state": "resolved",
@@ -499,12 +808,17 @@
       "title": "O Ferreiro Veruga",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/g0glAa0X6dbkhcRt99w1MNmnwZh.jpg",
+      "url": "https://animefire.one/episode/10LEv60jzX1",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/gCN9tPyJ-o6GPvMftHQtRlcymV0HMbUx7zaLOnOWGmH9f3-GAbURKKPzN0CtxygpSUZucNCaSTiJdPJljbQHJoi8Oh3pzej9Xn36e4duDuFnWzo/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one"
+          },
           "quality": "1080p",
           "qualities": [
             "480p",
@@ -513,7 +827,20 @@
           ],
           "audio": "legendado",
           "audio_type": "legendado",
+          "source": "animefire",
           "verified_at": "2026-11-30T07:51:47.518Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "10LEv60jzX1",
+          "source_item": "fEytwDr8YFm",
+          "url": "https://animefire.one/episode/10LEv60jzX1",
+          "audio": "Legendado",
+          "title": "O Ferreiro Veruga",
+          "thumbnail": "https://image.tmdb.org/t/p/original/g0glAa0X6dbkhcRt99w1MNmnwZh.jpg",
+          "source_page": "https://animefire.one/episode/10LEv60jzX1"
         }
       ],
       "state": "resolved",
@@ -527,12 +854,17 @@
       "title": "A Imperatriz do Clã dos Pescadores",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/laeTCgKUSR2UYC2S1eGjuStmYA0.jpg",
+      "url": "https://animefire.one/episode/crr5NFyYVBd",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/BWasfH0pf54jeMLuzTm_OYKfNum3NGy4aCZo4PPMrY45wFzGohE5utbcmodqVynwq2X_DJ8S36aIhUvRuMQyrAmwhfeBbMJGuDfLGO2CNngnRQ0/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one"
+          },
           "quality": "1080p",
           "qualities": [
             "480p",
@@ -541,7 +873,20 @@
           ],
           "audio": "legendado",
           "audio_type": "legendado",
+          "source": "animefire",
           "verified_at": "2026-11-30T07:51:53.540Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "crr5NFyYVBd",
+          "source_item": "fEytwDr8YFm",
+          "url": "https://animefire.one/episode/crr5NFyYVBd",
+          "audio": "Legendado",
+          "title": "A Imperatriz do Clã dos Pescadores",
+          "thumbnail": "https://image.tmdb.org/t/p/original/laeTCgKUSR2UYC2S1eGjuStmYA0.jpg",
+          "source_page": "https://animefire.one/episode/crr5NFyYVBd"
         }
       ],
       "state": "resolved",
@@ -555,12 +900,17 @@
       "title": "A Espadachim Mágica Hilde",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/cEHg0Nsw0168AN0QxVTUBG3Zzvw.jpg",
+      "url": "https://animefire.one/episode/wc__URpQf5Y",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/PlOhlIAdxuMTEDznZ1_t_WlgMR5mH9a9A_3y-s3h3-C2yQX1f52hSHIUb-Nl3BG5bSuTOirOhlcOicgZdCKd1GGT3dwj1QHoklGw752yzrMSFiA/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one"
+          },
           "quality": "1080p",
           "qualities": [
             "480p",
@@ -569,7 +919,20 @@
           ],
           "audio": "legendado",
           "audio_type": "legendado",
+          "source": "animefire",
           "verified_at": "2026-11-30T07:51:59.497Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "wc__URpQf5Y",
+          "source_item": "fEytwDr8YFm",
+          "url": "https://animefire.one/episode/wc__URpQf5Y",
+          "audio": "Legendado",
+          "title": "A Espadachim Mágica Hilde",
+          "thumbnail": "https://image.tmdb.org/t/p/original/cEHg0Nsw0168AN0QxVTUBG3Zzvw.jpg",
+          "source_page": "https://animefire.one/episode/wc__URpQf5Y"
         }
       ],
       "state": "resolved",
@@ -583,12 +946,17 @@
       "title": "Lâmina Flamejante Enegrecida",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/c1YweJZcvXqRLoBPVPiBCit2vf4.jpg",
+      "url": "https://animefire.one/episode/4tAqfN4GRDA",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/y8MKPOUnNlMkoMgFVsuXgGsId7HUs5bCFxGiij0xs9ZZ4B3RsT7Qf-TNfyBGLHoKgjgL__1V9Mu1BsggFmQCntVjWInA4UUvDiarAQC_WK-0Qy0/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one"
+          },
           "quality": "1080p",
           "qualities": [
             "480p",
@@ -597,7 +965,20 @@
           ],
           "audio": "legendado",
           "audio_type": "legendado",
+          "source": "animefire",
           "verified_at": "2026-11-30T07:52:05.562Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "4tAqfN4GRDA",
+          "source_item": "fEytwDr8YFm",
+          "url": "https://animefire.one/episode/4tAqfN4GRDA",
+          "audio": "Legendado",
+          "title": "Lâmina Flamejante Enegrecida",
+          "thumbnail": "https://image.tmdb.org/t/p/original/c1YweJZcvXqRLoBPVPiBCit2vf4.jpg",
+          "source_page": "https://animefire.one/episode/4tAqfN4GRDA"
         }
       ],
       "state": "resolved",
@@ -611,12 +992,17 @@
       "title": "Caçador Kelt e Sacerdote Maebel",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/hlCHzQ2HI42tm6wn4hxXS2QEUlw.jpg",
+      "url": "https://animefire.one/episode/_RZNYmc0wZN",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/kax5RKqz81LULHCzr3lRNqCk9eDYGNulMlCmx6h4qK8VBeKGp3FoF1JAGHgz_eGy3mDsJveBO7ThiK0m0vp2CnjhD2Yhvk2ZbGiYXvvCjJY_xg/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one"
+          },
           "quality": "1080p",
           "qualities": [
             "480p",
@@ -625,7 +1011,20 @@
           ],
           "audio": "legendado",
           "audio_type": "legendado",
+          "source": "animefire",
           "verified_at": "2026-11-30T07:52:10.852Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "_RZNYmc0wZN",
+          "source_item": "fEytwDr8YFm",
+          "url": "https://animefire.one/episode/_RZNYmc0wZN",
+          "audio": "Legendado",
+          "title": "Caçador Kelt e Sacerdote Maebel",
+          "thumbnail": "https://image.tmdb.org/t/p/original/hlCHzQ2HI42tm6wn4hxXS2QEUlw.jpg",
+          "source_page": "https://animefire.one/episode/_RZNYmc0wZN"
         }
       ],
       "state": "resolved",

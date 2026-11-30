@@ -22,6 +22,9 @@
     "https://image.tmdb.org/t/p/original/qoKRbr6jZGk7Fnn0J1IYCMryfHV.jpg"
   ],
   "cover_fallback": false,
+  "sources": [
+    "animefire"
+  ],
   "updated_at": "2026-11-29T21:19:47.793Z",
   "episodes": [
     {
@@ -31,8 +34,21 @@
       "title": "O Dia em que o Mundo Colapsou",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/84xkrmnEvNHsy1PM5pCpNgIiSeF.jpg",
+      "url": "https://animefire.one/episode/9DFGd_KxtWW",
       "audio": "Legendado",
       "players": [],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "9DFGd_KxtWW",
+          "source_item": "F3psBsmeZyj",
+          "url": "https://animefire.one/episode/9DFGd_KxtWW",
+          "audio": "Legendado",
+          "title": "O Dia em que o Mundo Colapsou",
+          "thumbnail": "https://image.tmdb.org/t/p/original/84xkrmnEvNHsy1PM5pCpNgIiSeF.jpg",
+          "source_page": "https://animefire.one/episode/9DFGd_KxtWW"
+        }
+      ],
       "state": "pending",
       "player_state": "pending",
       "players_valid": 0

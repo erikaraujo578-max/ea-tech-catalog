@@ -18,6 +18,9 @@
     "https://raw.githubusercontent.com/erikaraujo578-max/ea-tech-catalog/main/catalog/fallback/ea-tech-cover.svg"
   ],
   "cover_fallback": true,
+  "sources": [
+    "animefire"
+  ],
   "updated_at": "2026-11-30T10:36:45Z",
   "episodes": [
     {
@@ -27,15 +30,33 @@
       "title": "O homem misterioso",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/krY3lhbuvUrzo7VsrBoMIkz5hcd.jpg",
+      "url": "https://animefire.one/episode/aSp18MYFd2s",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/hRBEm8PmUrA3aR0VyKZEsW5DfQPHW7Ec43UoI99SljyXPdfTK8nN-IIMApGMCTCT6BI/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one/"
+          },
           "quality": "480p",
           "audio": "legendado",
+          "source": "animefire",
           "verified_at": "2026-11-30T10:21:25Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "aSp18MYFd2s",
+          "url": "https://animefire.one/episode/aSp18MYFd2s",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 1: O homem misterioso",
+          "thumbnail": "https://image.tmdb.org/t/p/original/krY3lhbuvUrzo7VsrBoMIkz5hcd.jpg",
+          "source_page": "https://animefire.one/episode/aSp18MYFd2s",
+          "source_item": "tv-direct:28hw5ZsV2_w"
         }
       ],
       "state": "resolved",
@@ -49,8 +70,21 @@
       "title": "Jogador",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/gW20CYhIX7DIL6cuXmalvSNW0S8.jpg",
+      "url": "https://animefire.one/episode/nGlsCxWo8BI",
       "audio": "Legendado",
       "players": [],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "nGlsCxWo8BI",
+          "url": "https://animefire.one/episode/nGlsCxWo8BI",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 2: Jogador",
+          "thumbnail": "https://image.tmdb.org/t/p/original/gW20CYhIX7DIL6cuXmalvSNW0S8.jpg",
+          "source_page": "https://animefire.one/episode/nGlsCxWo8BI",
+          "source_item": "tv-direct:28hw5ZsV2_w"
+        }
+      ],
       "state": "pending",
       "player_state": "pending",
       "players_valid": 0
@@ -62,8 +96,21 @@
       "title": "Contrato de saída única",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/3ACufJVLKIuOufVP6wj4ystXna4.jpg",
+      "url": "https://animefire.one/episode/UfGpfxX-kdw",
       "audio": "Legendado",
       "players": [],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "UfGpfxX-kdw",
+          "url": "https://animefire.one/episode/UfGpfxX-kdw",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 3: Contrato de saída única",
+          "thumbnail": "https://image.tmdb.org/t/p/original/3ACufJVLKIuOufVP6wj4ystXna4.jpg",
+          "source_page": "https://animefire.one/episode/UfGpfxX-kdw",
+          "source_item": "tv-direct:28hw5ZsV2_w"
+        }
+      ],
       "state": "pending",
       "player_state": "pending",
       "players_valid": 0
@@ -75,15 +122,33 @@
       "title": "A qualificação da equipe",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/vMyeq17KL9TtrHBXdL6DJXeQ4Xj.jpg",
+      "url": "https://animefire.one/episode/kT6fwrL7sum",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/2WMMi3i8NrwrPPFVWXLgVSQhVXFzEx06dgelo3Y3eUeUtsCECZKv1IiZKtIoNAalnb4/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one/"
+          },
           "quality": "480p",
           "audio": "legendado",
+          "source": "animefire",
           "verified_at": "2026-11-30T10:21:25Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "kT6fwrL7sum",
+          "url": "https://animefire.one/episode/kT6fwrL7sum",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 4: A qualificação da equipe",
+          "thumbnail": "https://image.tmdb.org/t/p/original/vMyeq17KL9TtrHBXdL6DJXeQ4Xj.jpg",
+          "source_page": "https://animefire.one/episode/kT6fwrL7sum",
+          "source_item": "tv-direct:28hw5ZsV2_w"
         }
       ],
       "state": "resolved",
@@ -97,15 +162,33 @@
       "title": "Ter esperança",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/az6LxR95iC3V4EAGEcWhc7EykdW.jpg",
+      "url": "https://animefire.one/episode/X7p3LfIaiQD",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/iOze9vwPnkBsq2girPRIWOTN_-_m3lKjN4SUOOrXPE7ZVhJjtNegghQ6Pq7DBr2gVQY/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one/"
+          },
           "quality": "480p",
           "audio": "legendado",
+          "source": "animefire",
           "verified_at": "2026-11-30T10:21:25Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "X7p3LfIaiQD",
+          "url": "https://animefire.one/episode/X7p3LfIaiQD",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 5: Ter esperança",
+          "thumbnail": "https://image.tmdb.org/t/p/original/az6LxR95iC3V4EAGEcWhc7EykdW.jpg",
+          "source_page": "https://animefire.one/episode/X7p3LfIaiQD",
+          "source_item": "tv-direct:28hw5ZsV2_w"
         }
       ],
       "state": "resolved",
@@ -119,15 +202,33 @@
       "title": "Bola rápida de baixa rotação",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/wvaxuhwOCyYN2ZO4cvqtFLZNPUU.jpg",
+      "url": "https://animefire.one/episode/RXmBn4PL_Ak",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/ECyewLO1vh1uAEfqEgB3TZWrkFujjhb_C-zgv_S-XHyR3H5yrpbFiFaZu1FjMRg5R84/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one/"
+          },
           "quality": "480p",
           "audio": "legendado",
+          "source": "animefire",
           "verified_at": "2026-11-30T10:21:25Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "RXmBn4PL_Ak",
+          "url": "https://animefire.one/episode/RXmBn4PL_Ak",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 6: Bola rápida de baixa rotação",
+          "thumbnail": "https://image.tmdb.org/t/p/original/wvaxuhwOCyYN2ZO4cvqtFLZNPUU.jpg",
+          "source_page": "https://animefire.one/episode/RXmBn4PL_Ak",
+          "source_item": "tv-direct:28hw5ZsV2_w"
         }
       ],
       "state": "resolved",
@@ -141,8 +242,21 @@
       "title": "Truque e armadilha",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/7cC5FxXqeEQEC33fVPoizWyLIOq.jpg",
+      "url": "https://animefire.one/episode/MIvuYL1XjGj",
       "audio": "Legendado",
       "players": [],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "MIvuYL1XjGj",
+          "url": "https://animefire.one/episode/MIvuYL1XjGj",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 7: Truque e armadilha",
+          "thumbnail": "https://image.tmdb.org/t/p/original/7cC5FxXqeEQEC33fVPoizWyLIOq.jpg",
+          "source_page": "https://animefire.one/episode/MIvuYL1XjGj",
+          "source_item": "tv-direct:28hw5ZsV2_w"
+        }
+      ],
       "state": "pending",
       "player_state": "pending",
       "players_valid": 0
@@ -154,8 +268,21 @@
       "title": "Jogo Sujo",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/yo65buVskxaJNc6EXpFm4pTpRp7.jpg",
+      "url": "https://animefire.one/episode/a89DUMyTHlU",
       "audio": "Legendado",
       "players": [],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "a89DUMyTHlU",
+          "url": "https://animefire.one/episode/a89DUMyTHlU",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 8: Jogo Sujo",
+          "thumbnail": "https://image.tmdb.org/t/p/original/yo65buVskxaJNc6EXpFm4pTpRp7.jpg",
+          "source_page": "https://animefire.one/episode/a89DUMyTHlU",
+          "source_item": "tv-direct:28hw5ZsV2_w"
+        }
+      ],
       "state": "pending",
       "player_state": "pending",
       "players_valid": 0
@@ -167,8 +294,21 @@
       "title": "Povoado",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/6Uscl4NYAFK6fQHXNf02yz9UtsL.jpg",
+      "url": "https://animefire.one/episode/P_OXmuJn0cQ",
       "audio": "Legendado",
       "players": [],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "P_OXmuJn0cQ",
+          "url": "https://animefire.one/episode/P_OXmuJn0cQ",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 9: Povoado",
+          "thumbnail": "https://image.tmdb.org/t/p/original/6Uscl4NYAFK6fQHXNf02yz9UtsL.jpg",
+          "source_page": "https://animefire.one/episode/P_OXmuJn0cQ",
+          "source_item": "tv-direct:28hw5ZsV2_w"
+        }
+      ],
       "state": "pending",
       "player_state": "pending",
       "players_valid": 0
@@ -180,8 +320,21 @@
       "title": "Estrategista vs Jogador",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/i95xra0LEfITlvH1MYIP7nGKPek.jpg",
+      "url": "https://animefire.one/episode/CfyWbe-aGdr",
       "audio": "Legendado",
       "players": [],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "CfyWbe-aGdr",
+          "url": "https://animefire.one/episode/CfyWbe-aGdr",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 10: Estrategista vs Jogador",
+          "thumbnail": "https://image.tmdb.org/t/p/original/i95xra0LEfITlvH1MYIP7nGKPek.jpg",
+          "source_page": "https://animefire.one/episode/CfyWbe-aGdr",
+          "source_item": "tv-direct:28hw5ZsV2_w"
+        }
+      ],
       "state": "pending",
       "player_state": "pending",
       "players_valid": 0
@@ -193,15 +346,33 @@
       "title": "O homem mais rápido do mundo",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/1XV8OLw0ozNcCHtSsTSWC5WuZ0W.jpg",
+      "url": "https://animefire.one/episode/vTfJK84H_1B",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/9O0_AWDarRajOk3GdFyderHaGc7JanzoFgaC6RxVkcaB2cNDWn23_itEf7fjLMxUHaeQ/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one/"
+          },
           "quality": "480p",
           "audio": "legendado",
+          "source": "animefire",
           "verified_at": "2026-11-30T10:21:25Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "vTfJK84H_1B",
+          "url": "https://animefire.one/episode/vTfJK84H_1B",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 11: O homem mais rápido do mundo",
+          "thumbnail": "https://image.tmdb.org/t/p/original/1XV8OLw0ozNcCHtSsTSWC5WuZ0W.jpg",
+          "source_page": "https://animefire.one/episode/vTfJK84H_1B",
+          "source_item": "tv-direct:28hw5ZsV2_w"
         }
       ],
       "state": "resolved",
@@ -215,8 +386,21 @@
       "title": "Estilo de arremesso invencível",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/wN3WSUREwV3GjEpbOfgQZbJkTpL.jpg",
+      "url": "https://animefire.one/episode/k_2c3hZXx12",
       "audio": "Legendado",
       "players": [],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "k_2c3hZXx12",
+          "url": "https://animefire.one/episode/k_2c3hZXx12",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 12: Estilo de arremesso invencível",
+          "thumbnail": "https://image.tmdb.org/t/p/original/wN3WSUREwV3GjEpbOfgQZbJkTpL.jpg",
+          "source_page": "https://animefire.one/episode/k_2c3hZXx12",
+          "source_item": "tv-direct:28hw5ZsV2_w"
+        }
+      ],
       "state": "pending",
       "player_state": "pending",
       "players_valid": 0
@@ -228,15 +412,33 @@
       "title": "Os pés selados",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/mDURSviFT3llAPZsh6JzOeXQ8z8.jpg",
+      "url": "https://animefire.one/episode/8_jO02OI1II",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/jJLPkX3b23gtesoyvbkuWt9o8RaZITOKgNQnkxW80Cja5Gs8YvNFAoP4rsJYdIYx6OLI/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one/"
+          },
           "quality": "480p",
           "audio": "legendado",
+          "source": "animefire",
           "verified_at": "2026-11-30T10:21:25Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "8_jO02OI1II",
+          "url": "https://animefire.one/episode/8_jO02OI1II",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 13: Os pés selados",
+          "thumbnail": "https://image.tmdb.org/t/p/original/mDURSviFT3llAPZsh6JzOeXQ8z8.jpg",
+          "source_page": "https://animefire.one/episode/8_jO02OI1II",
+          "source_item": "tv-direct:28hw5ZsV2_w"
         }
       ],
       "state": "resolved",
@@ -250,8 +452,21 @@
       "title": "Um campo interno de nove jogadores",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/ue4vHC4JjDHPNgcuJg4GsoGFxjf.jpg",
+      "url": "https://animefire.one/episode/DLjjq8lmDJj",
       "audio": "Legendado",
       "players": [],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "DLjjq8lmDJj",
+          "url": "https://animefire.one/episode/DLjjq8lmDJj",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 14: Um campo interno de nove jogadores",
+          "thumbnail": "https://image.tmdb.org/t/p/original/ue4vHC4JjDHPNgcuJg4GsoGFxjf.jpg",
+          "source_page": "https://animefire.one/episode/DLjjq8lmDJj",
+          "source_item": "tv-direct:28hw5ZsV2_w"
+        }
+      ],
       "state": "pending",
       "player_state": "pending",
       "players_valid": 0
@@ -263,15 +478,33 @@
       "title": "Um campo interno de um jogador",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/wMZap0e61E1e30UZvPM3OJGLYAx.jpg",
+      "url": "https://animefire.one/episode/I0a_WFwHSmb",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/5GGXz25P5Z0XnbCOusomo7SVfTMMDqR3_W039qIgxiQn0diKED3HSThnZaL9DegF4tLD/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one/"
+          },
           "quality": "480p",
           "audio": "legendado",
+          "source": "animefire",
           "verified_at": "2026-11-30T10:21:25Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "I0a_WFwHSmb",
+          "url": "https://animefire.one/episode/I0a_WFwHSmb",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 15: Um campo interno de um jogador",
+          "thumbnail": "https://image.tmdb.org/t/p/original/wMZap0e61E1e30UZvPM3OJGLYAx.jpg",
+          "source_page": "https://animefire.one/episode/I0a_WFwHSmb",
+          "source_item": "tv-direct:28hw5ZsV2_w"
         }
       ],
       "state": "resolved",
@@ -285,15 +518,33 @@
       "title": "Estádio Truque",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/zQUK7Ymffd8DhtpeJ3FazJiGYm.jpg",
+      "url": "https://animefire.one/episode/q5__IUoAmVG",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/2a3w6_SmVghpkssncpsmkuqXa8i0I8z-1Dk4SlNoK5ukC91LARvtN3kSo0B-WL7hXNYK/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one/"
+          },
           "quality": "480p",
           "audio": "legendado",
+          "source": "animefire",
           "verified_at": "2026-11-30T10:21:25Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "q5__IUoAmVG",
+          "url": "https://animefire.one/episode/q5__IUoAmVG",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 16: Estádio Truque",
+          "thumbnail": "https://image.tmdb.org/t/p/original/zQUK7Ymffd8DhtpeJ3FazJiGYm.jpg",
+          "source_page": "https://animefire.one/episode/q5__IUoAmVG",
+          "source_item": "tv-direct:28hw5ZsV2_w"
         }
       ],
       "state": "resolved",
@@ -307,15 +558,33 @@
       "title": "O Knuckleball Enganador",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/cKMxGVKdCdpN592YgOmxXLnGuXi.jpg",
+      "url": "https://animefire.one/episode/Yc57Mm2Yu3o",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/f01a6ni0sKAov6pEcKCg68XfowTffZ24FCAg_W8aEcAAjc0klj0LtI6L5WI2mQCkfLFp/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one/"
+          },
           "quality": "480p",
           "audio": "legendado",
+          "source": "animefire",
           "verified_at": "2026-11-30T10:21:25Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "Yc57Mm2Yu3o",
+          "url": "https://animefire.one/episode/Yc57Mm2Yu3o",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 17: O Knuckleball Enganador",
+          "thumbnail": "https://image.tmdb.org/t/p/original/cKMxGVKdCdpN592YgOmxXLnGuXi.jpg",
+          "source_page": "https://animefire.one/episode/Yc57Mm2Yu3o",
+          "source_item": "tv-direct:28hw5ZsV2_w"
         }
       ],
       "state": "resolved",
@@ -329,8 +598,21 @@
       "title": "O sinal da cadeira",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/coh4bwkmk97It2ASLqQy2hxL7zD.jpg",
+      "url": "https://animefire.one/episode/zVyhWqBxrpq",
       "audio": "Legendado",
       "players": [],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "zVyhWqBxrpq",
+          "url": "https://animefire.one/episode/zVyhWqBxrpq",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 18: O sinal da cadeira",
+          "thumbnail": "https://image.tmdb.org/t/p/original/coh4bwkmk97It2ASLqQy2hxL7zD.jpg",
+          "source_page": "https://animefire.one/episode/zVyhWqBxrpq",
+          "source_item": "tv-direct:28hw5ZsV2_w"
+        }
+      ],
       "state": "pending",
       "player_state": "pending",
       "players_valid": 0
@@ -342,15 +624,33 @@
       "title": "Sinal Sombrio",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/cp3fmMw8SoDrsRsqHF9VJL8ZOxb.jpg",
+      "url": "https://animefire.one/episode/5FdbQVOAfxq",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/n3k3DCTp3_ZeHP4xhU4u0QDYSaAivZ6uzterxjAVSxB17V4mfu4OCCj3-tRmwO5ZjuNM/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one/"
+          },
           "quality": "480p",
           "audio": "legendado",
+          "source": "animefire",
           "verified_at": "2026-11-30T10:21:25Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "5FdbQVOAfxq",
+          "url": "https://animefire.one/episode/5FdbQVOAfxq",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 19: Sinal Sombrio",
+          "thumbnail": "https://image.tmdb.org/t/p/original/cp3fmMw8SoDrsRsqHF9VJL8ZOxb.jpg",
+          "source_page": "https://animefire.one/episode/5FdbQVOAfxq",
+          "source_item": "tv-direct:28hw5ZsV2_w"
         }
       ],
       "state": "resolved",
@@ -364,8 +664,21 @@
       "title": "Misericórdia",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/rphGt34MdBB8K8tVgmmZUTK9P2j.jpg",
+      "url": "https://animefire.one/episode/ZHXxmZTRe7B",
       "audio": "Legendado",
       "players": [],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "ZHXxmZTRe7B",
+          "url": "https://animefire.one/episode/ZHXxmZTRe7B",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 20: Misericórdia",
+          "thumbnail": "https://image.tmdb.org/t/p/original/rphGt34MdBB8K8tVgmmZUTK9P2j.jpg",
+          "source_page": "https://animefire.one/episode/ZHXxmZTRe7B",
+          "source_item": "tv-direct:28hw5ZsV2_w"
+        }
+      ],
       "state": "pending",
       "player_state": "pending",
       "players_valid": 0
@@ -377,8 +690,21 @@
       "title": "Divulgação",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/48JmpGKz0YHbikyUMvCJeWvtUiC.jpg",
+      "url": "https://animefire.one/episode/8sqTM_Ph63x",
       "audio": "Legendado",
       "players": [],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "8sqTM_Ph63x",
+          "url": "https://animefire.one/episode/8sqTM_Ph63x",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 21: Divulgação",
+          "thumbnail": "https://image.tmdb.org/t/p/original/48JmpGKz0YHbikyUMvCJeWvtUiC.jpg",
+          "source_page": "https://animefire.one/episode/8sqTM_Ph63x",
+          "source_item": "tv-direct:28hw5ZsV2_w"
+        }
+      ],
       "state": "pending",
       "player_state": "pending",
       "players_valid": 0
@@ -390,15 +716,33 @@
       "title": "Escuta telefônica",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/by8rRA5uLEob4GH4KJVNdW5OkmL.jpg",
+      "url": "https://animefire.one/episode/JwppFoVM2vA",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/10guEJgNA0ODHkhK5AtcnwKO4hO1wOnhnaO6ft5aVbu8cm07WzzHwE_lky_vbKqHe_xP/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one/"
+          },
           "quality": "480p",
           "audio": "legendado",
+          "source": "animefire",
           "verified_at": "2026-11-30T10:21:25Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "JwppFoVM2vA",
+          "url": "https://animefire.one/episode/JwppFoVM2vA",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 22: Escuta telefônica",
+          "thumbnail": "https://image.tmdb.org/t/p/original/by8rRA5uLEob4GH4KJVNdW5OkmL.jpg",
+          "source_page": "https://animefire.one/episode/JwppFoVM2vA",
+          "source_item": "tv-direct:28hw5ZsV2_w"
         }
       ],
       "state": "resolved",
@@ -412,15 +756,33 @@
       "title": "Capturar",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/2fBaMACkftFSAfB2caDXjmWynGI.jpg",
+      "url": "https://animefire.one/episode/o31_tMJfhjE",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/WCTokmdkEKO_pMuRdi679mwoXtmrG7lSrVZHRSc0ly_DEgMCsaO5rFa5dNDYrkE9gmj5/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one/"
+          },
           "quality": "480p",
           "audio": "legendado",
+          "source": "animefire",
           "verified_at": "2026-11-30T10:21:25Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "o31_tMJfhjE",
+          "url": "https://animefire.one/episode/o31_tMJfhjE",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 23: Capturar",
+          "thumbnail": "https://image.tmdb.org/t/p/original/2fBaMACkftFSAfB2caDXjmWynGI.jpg",
+          "source_page": "https://animefire.one/episode/o31_tMJfhjE",
+          "source_item": "tv-direct:28hw5ZsV2_w"
         }
       ],
       "state": "resolved",
@@ -434,8 +796,21 @@
       "title": "Conspiração",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/yo15AnwYfDaK2mtpv4NX51wBCYl.jpg",
+      "url": "https://animefire.one/episode/Q1F9a7IlA0o",
       "audio": "Legendado",
       "players": [],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "Q1F9a7IlA0o",
+          "url": "https://animefire.one/episode/Q1F9a7IlA0o",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 24: Conspiração",
+          "thumbnail": "https://image.tmdb.org/t/p/original/yo15AnwYfDaK2mtpv4NX51wBCYl.jpg",
+          "source_page": "https://animefire.one/episode/Q1F9a7IlA0o",
+          "source_item": "tv-direct:28hw5ZsV2_w"
+        }
+      ],
       "state": "pending",
       "player_state": "pending",
       "players_valid": 0
@@ -447,15 +822,33 @@
       "title": "Além do triunfo...",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/yQm0MRoUjDrn1Cm0iA2DZLBsSXg.jpg",
+      "url": "https://animefire.one/episode/GqhIDe7bjlc",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/K0rQJrfKFgI0mV8INWA6A3nHecYxIGy8lX7mdf81Gtin-cRefGM58g7NBSTaxpjv4gM5/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one/"
+          },
           "quality": "480p",
           "audio": "legendado",
+          "source": "animefire",
           "verified_at": "2026-11-30T10:21:25Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "GqhIDe7bjlc",
+          "url": "https://animefire.one/episode/GqhIDe7bjlc",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 25: Além do triunfo...",
+          "thumbnail": "https://image.tmdb.org/t/p/original/yQm0MRoUjDrn1Cm0iA2DZLBsSXg.jpg",
+          "source_page": "https://animefire.one/episode/GqhIDe7bjlc",
+          "source_item": "tv-direct:28hw5ZsV2_w"
         }
       ],
       "state": "resolved",

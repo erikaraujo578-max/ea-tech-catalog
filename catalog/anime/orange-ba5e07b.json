@@ -15,6 +15,9 @@
     "https://image.tmdb.org/t/p/original/6GGkAhfjZy9rOvUD7K927vnltZA.jpg"
   ],
   "cover_fallback": false,
+  "sources": [
+    "animefire"
+  ],
   "updated_at": "2026-11-30T10:36:45Z",
   "episodes": [
     {
@@ -24,8 +27,21 @@
       "title": "Episódio 01 Orange Episódio 01",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/6GGkAhfjZy9rOvUD7K927vnltZA.jpg",
+      "url": "https://animefire.one/episode/gSke4bIwc77",
       "audio": "Dublado & Legendado",
       "players": [],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "gSke4bIwc77",
+          "url": "https://animefire.one/episode/gSke4bIwc77",
+          "audio": "Dublado & Legendado",
+          "title": "Temporada 1 - Episódio 1: Primeira Carta",
+          "thumbnail": "https://image.tmdb.org/t/p/original/6GGkAhfjZy9rOvUD7K927vnltZA.jpg",
+          "source_page": "https://animefire.one/episode/gSke4bIwc77",
+          "source_item": "tv-direct:orange"
+        }
+      ],
       "state": "pending",
       "player_state": "pending",
       "players_valid": 0
@@ -37,8 +53,21 @@
       "title": "Episódio 02 Orange Episódio 02",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/6GGkAhfjZy9rOvUD7K927vnltZA.jpg",
+      "url": "https://animefire.one/episode/O1_TzWXMfH_",
       "audio": "Dublado & Legendado",
       "players": [],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "O1_TzWXMfH_",
+          "url": "https://animefire.one/episode/O1_TzWXMfH_",
+          "audio": "Dublado & Legendado",
+          "title": "Temporada 1 - Episódio 2: Segunda Carta",
+          "thumbnail": "https://image.tmdb.org/t/p/original/6GGkAhfjZy9rOvUD7K927vnltZA.jpg",
+          "source_page": "https://animefire.one/episode/O1_TzWXMfH_",
+          "source_item": "tv-direct:orange"
+        }
+      ],
       "state": "pending",
       "player_state": "pending",
       "players_valid": 0
@@ -50,8 +79,21 @@
       "title": "Episódio 03 Orange Episódio 03",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/6GGkAhfjZy9rOvUD7K927vnltZA.jpg",
+      "url": "https://animefire.one/episode/-J3kurNqbp7",
       "audio": "Dublado & Legendado",
       "players": [],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "-J3kurNqbp7",
+          "url": "https://animefire.one/episode/-J3kurNqbp7",
+          "audio": "Dublado & Legendado",
+          "title": "Temporada 1 - Episódio 3: Terceira Carta",
+          "thumbnail": "https://image.tmdb.org/t/p/original/6GGkAhfjZy9rOvUD7K927vnltZA.jpg",
+          "source_page": "https://animefire.one/episode/-J3kurNqbp7",
+          "source_item": "tv-direct:orange"
+        }
+      ],
       "state": "pending",
       "player_state": "pending",
       "players_valid": 0
@@ -63,15 +105,33 @@
       "title": "Episódio 04 Orange Episódio 04",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/6GGkAhfjZy9rOvUD7K927vnltZA.jpg",
+      "url": "https://animefire.one/episode/-UacHeFaX-J",
       "audio": "Dublado & Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/5k5W446yeW5SKgIUXnOUmJWQVrpWk8XLt2NzR1wmnt8DW97mENW9aoM7vv2z3lI9UJlermY3vOFPIPMmWQ/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one/"
+          },
           "quality": "360p",
           "audio": "dublado",
+          "source": "animefire",
           "verified_at": "2026-11-30T10:21:25Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "-UacHeFaX-J",
+          "url": "https://animefire.one/episode/-UacHeFaX-J",
+          "audio": "Dublado & Legendado",
+          "title": "Temporada 1 - Episódio 4: Quarta Carta",
+          "thumbnail": "https://image.tmdb.org/t/p/original/6GGkAhfjZy9rOvUD7K927vnltZA.jpg",
+          "source_page": "https://animefire.one/episode/-UacHeFaX-J",
+          "source_item": "tv-direct:orange"
         }
       ],
       "state": "resolved",
@@ -85,15 +145,33 @@
       "title": "Episódio 05 Orange Episódio 05",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/6GGkAhfjZy9rOvUD7K927vnltZA.jpg",
+      "url": "https://animefire.one/episode/dYvH01iLk8c",
       "audio": "Dublado & Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/yb2k4DrR6OSjJwWOQSdQBblxpl0zCtxsrhaSkhwj7rLlpAsI2wNjDSwPFDberdiYxlxRsLTtqDvTw7VQiw/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one/"
+          },
           "quality": "360p",
           "audio": "dublado",
+          "source": "animefire",
           "verified_at": "2026-11-30T10:21:25Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "dYvH01iLk8c",
+          "url": "https://animefire.one/episode/dYvH01iLk8c",
+          "audio": "Dublado & Legendado",
+          "title": "Temporada 1 - Episódio 5: Quinta Carta",
+          "thumbnail": "https://image.tmdb.org/t/p/original/6GGkAhfjZy9rOvUD7K927vnltZA.jpg",
+          "source_page": "https://animefire.one/episode/dYvH01iLk8c",
+          "source_item": "tv-direct:orange"
         }
       ],
       "state": "resolved",
@@ -107,8 +185,21 @@
       "title": "Episódio 06 Orange Episódio 06",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/6GGkAhfjZy9rOvUD7K927vnltZA.jpg",
+      "url": "https://animefire.one/episode/1awnWwoSTIP",
       "audio": "Dublado & Legendado",
       "players": [],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "1awnWwoSTIP",
+          "url": "https://animefire.one/episode/1awnWwoSTIP",
+          "audio": "Dublado & Legendado",
+          "title": "Temporada 1 - Episódio 6: Sexta Carta",
+          "thumbnail": "https://image.tmdb.org/t/p/original/6GGkAhfjZy9rOvUD7K927vnltZA.jpg",
+          "source_page": "https://animefire.one/episode/1awnWwoSTIP",
+          "source_item": "tv-direct:orange"
+        }
+      ],
       "state": "pending",
       "player_state": "pending",
       "players_valid": 0
@@ -120,8 +211,21 @@
       "title": "Episódio 07 Orange Episódio 07",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/6GGkAhfjZy9rOvUD7K927vnltZA.jpg",
+      "url": "https://animefire.one/episode/2c6l69v2oXz",
       "audio": "Dublado & Legendado",
       "players": [],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "2c6l69v2oXz",
+          "url": "https://animefire.one/episode/2c6l69v2oXz",
+          "audio": "Dublado & Legendado",
+          "title": "Temporada 1 - Episódio 7: Sétima Carta",
+          "thumbnail": "https://image.tmdb.org/t/p/original/6GGkAhfjZy9rOvUD7K927vnltZA.jpg",
+          "source_page": "https://animefire.one/episode/2c6l69v2oXz",
+          "source_item": "tv-direct:orange"
+        }
+      ],
       "state": "pending",
       "player_state": "pending",
       "players_valid": 0
@@ -133,15 +237,33 @@
       "title": "Episódio 08 Orange Episódio 08",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/6GGkAhfjZy9rOvUD7K927vnltZA.jpg",
+      "url": "https://animefire.one/episode/RnaMnRWNsC6",
       "audio": "Dublado & Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/wECRsKUw5ss1Rlp9pLreX0lEYnGGqTyV7peIrQtt0kjq55D2zyM6pCEwvABht0q5_BIz0G9MYV6wPq88RA/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one/"
+          },
           "quality": "360p",
           "audio": "dublado",
+          "source": "animefire",
           "verified_at": "2026-11-30T10:21:25Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "RnaMnRWNsC6",
+          "url": "https://animefire.one/episode/RnaMnRWNsC6",
+          "audio": "Dublado & Legendado",
+          "title": "Temporada 1 - Episódio 8: Oitava Carta",
+          "thumbnail": "https://image.tmdb.org/t/p/original/6GGkAhfjZy9rOvUD7K927vnltZA.jpg",
+          "source_page": "https://animefire.one/episode/RnaMnRWNsC6",
+          "source_item": "tv-direct:orange"
         }
       ],
       "state": "resolved",
@@ -155,15 +277,33 @@
       "title": "Episódio 09 Orange Episódio 09",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/6GGkAhfjZy9rOvUD7K927vnltZA.jpg",
+      "url": "https://animefire.one/episode/efLJ0tVu7Rs",
       "audio": "Dublado & Legendado",
       "players": [
         {
           "label": "Player 2",
           "type": "hls",
           "url": "https://akumast.net/i/5wVxECAxHVehp0CLAAMOjhVbuokJa3jaVuG6CDnO5dM_WzwPuWQCR1oOjCWiBr3mxR4U4ko_aYYwIfQilmI2wX2k/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one/"
+          },
           "quality": "360p",
           "audio": "legendado",
+          "source": "animefire",
           "verified_at": "2026-11-30T10:21:25Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "efLJ0tVu7Rs",
+          "url": "https://animefire.one/episode/efLJ0tVu7Rs",
+          "audio": "Dublado & Legendado",
+          "title": "Temporada 1 - Episódio 9: Nona Carta",
+          "thumbnail": "https://image.tmdb.org/t/p/original/6GGkAhfjZy9rOvUD7K927vnltZA.jpg",
+          "source_page": "https://animefire.one/episode/efLJ0tVu7Rs",
+          "source_item": "tv-direct:orange"
         }
       ],
       "state": "resolved",
@@ -177,23 +317,46 @@
       "title": "Episódio 10 Orange Episódio 10",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/6GGkAhfjZy9rOvUD7K927vnltZA.jpg",
+      "url": "https://animefire.one/episode/jiSD9kj2T5R",
       "audio": "Dublado & Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/N1nCu_vMyr1KgYqhBXFXU7ZDL2xvIbqDEms5ixKkRAP5FnpXK473MMKgFcItQKKKQOuMl_t6y32AW4GgHw/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one/"
+          },
           "quality": "360p",
           "audio": "dublado",
+          "source": "animefire",
           "verified_at": "2026-11-30T10:21:25Z"
         },
         {
           "label": "Player 2",
           "type": "hls",
           "url": "https://akumast.net/i/_eg5EB0Ga3ZZ89k6qK8wBlQpwRQ2HozNhkoQ-SKQn2VNF74U73wAFxMFqZh0B4Oz7qlXfLh7-pOrh5ywvYwNGg-f/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one/"
+          },
           "quality": "360p",
           "audio": "legendado",
+          "source": "animefire",
           "verified_at": "2026-11-30T10:21:25Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "jiSD9kj2T5R",
+          "url": "https://animefire.one/episode/jiSD9kj2T5R",
+          "audio": "Dublado & Legendado",
+          "title": "Temporada 1 - Episódio 10: Décima Carta",
+          "thumbnail": "https://image.tmdb.org/t/p/original/6GGkAhfjZy9rOvUD7K927vnltZA.jpg",
+          "source_page": "https://animefire.one/episode/jiSD9kj2T5R",
+          "source_item": "tv-direct:orange"
         }
       ],
       "state": "resolved",
@@ -207,15 +370,33 @@
       "title": "Episódio 11 Orange Episódio 11",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/6GGkAhfjZy9rOvUD7K927vnltZA.jpg",
+      "url": "https://animefire.one/episode/LQSyg4YDbvU",
       "audio": "Dublado & Legendado",
       "players": [
         {
           "label": "Player 2",
           "type": "hls",
           "url": "https://akumast.net/i/AEP3aOBHBp4C7jOqnp8T0ycV2pfzlgQIQ0cwClsIteFF58ApjuzQHZDKPxidNmvM4hhm-rgt1au-zn4Agw/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one/"
+          },
           "quality": "360p",
           "audio": "legendado",
+          "source": "animefire",
           "verified_at": "2026-11-30T10:21:25Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "LQSyg4YDbvU",
+          "url": "https://animefire.one/episode/LQSyg4YDbvU",
+          "audio": "Dublado & Legendado",
+          "title": "Temporada 1 - Episódio 11: Décima Primeira Carta",
+          "thumbnail": "https://image.tmdb.org/t/p/original/6GGkAhfjZy9rOvUD7K927vnltZA.jpg",
+          "source_page": "https://animefire.one/episode/LQSyg4YDbvU",
+          "source_item": "tv-direct:orange"
         }
       ],
       "state": "resolved",
@@ -229,15 +410,33 @@
       "title": "Episódio 12 Orange Episódio 12",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/6GGkAhfjZy9rOvUD7K927vnltZA.jpg",
+      "url": "https://animefire.one/episode/r2ASzL5al7j",
       "audio": "Dublado & Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/u1iDJLR3RAz6dM6CXN1UNSuB4ysyLDluC2yW_Tj5aeHoKDK1kMpCzUlXBPYoTpaSRRei0aSVqd6N9gVE1w/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one/"
+          },
           "quality": "360p",
           "audio": "dublado",
+          "source": "animefire",
           "verified_at": "2026-11-30T10:21:25Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "r2ASzL5al7j",
+          "url": "https://animefire.one/episode/r2ASzL5al7j",
+          "audio": "Dublado & Legendado",
+          "title": "Temporada 1 - Episódio 12: Décima Segunda Carta",
+          "thumbnail": "https://image.tmdb.org/t/p/original/6GGkAhfjZy9rOvUD7K927vnltZA.jpg",
+          "source_page": "https://animefire.one/episode/r2ASzL5al7j",
+          "source_item": "tv-direct:orange"
         }
       ],
       "state": "resolved",
@@ -251,23 +450,46 @@
       "title": "Episódio 13 Orange Episódio 13",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/6GGkAhfjZy9rOvUD7K927vnltZA.jpg",
+      "url": "https://animefire.one/episode/FQp_JjbHR39",
       "audio": "Dublado & Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/26xgvbOQwLSla5xw8LHRoG0gZz9-taX3zEMSnuxlWg5rjMZhP0GgVM8DcZr0DB5TsHIPBmubc8NakUmXWA/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one/"
+          },
           "quality": "360p",
           "audio": "dublado",
+          "source": "animefire",
           "verified_at": "2026-11-30T10:21:25Z"
         },
         {
           "label": "Player 2",
           "type": "hls",
           "url": "https://akumast.net/i/K3_eqnPdgGEyxACwj3mqWOSVgDOl9s4N65YK7MaKLqSSnuFh6xKurORiDBNipv8bzjd-dn-psIo6edcC-1Zt65gs/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one/"
+          },
           "quality": "360p",
           "audio": "legendado",
+          "source": "animefire",
           "verified_at": "2026-11-30T10:21:25Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "FQp_JjbHR39",
+          "url": "https://animefire.one/episode/FQp_JjbHR39",
+          "audio": "Dublado & Legendado",
+          "title": "Temporada 1 - Episódio 13: Décima Terceira Carta",
+          "thumbnail": "https://image.tmdb.org/t/p/original/6GGkAhfjZy9rOvUD7K927vnltZA.jpg",
+          "source_page": "https://animefire.one/episode/FQp_JjbHR39",
+          "source_item": "tv-direct:orange"
         }
       ],
       "state": "resolved",

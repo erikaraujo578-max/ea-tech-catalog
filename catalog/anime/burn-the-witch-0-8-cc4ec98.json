@@ -19,6 +19,9 @@
     "https://animesdigital.org/wp-content/uploads/2023/12/Burn-the-Witch-0.8Epi.jpg"
   ],
   "cover_fallback": false,
+  "sources": [
+    "animesdigital"
+  ],
   "updated_at": "2026-11-29T22:41:17.291Z",
   "episodes": [
     {
@@ -28,8 +31,21 @@
       "title": "Episódio 01",
       "kind": "episode",
       "thumbnail": "https://animesdigital.org/wp-content/uploads/2023/12/Burn-the-Witch-0.8Epi.jpg",
+      "url": "https://animesdigital.org/video/a/109555/",
       "audio": "",
       "players": [],
+      "sources": [
+        {
+          "provider": "animesdigital",
+          "source_id": "109555",
+          "source_item": "burn-the-witch-0-8",
+          "url": "https://animesdigital.org/video/a/109555/",
+          "audio": "",
+          "title": "Burn the Witch 0.8 Episódio 01",
+          "thumbnail": "https://animesdigital.org/wp-content/uploads/2023/12/Burn-the-Witch-0.8Epi.jpg",
+          "source_page": "https://animesdigital.org/video/a/109555/"
+        }
+      ],
       "state": "pending",
       "player_state": "pending",
       "players_valid": 0

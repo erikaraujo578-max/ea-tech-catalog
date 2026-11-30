@@ -32,14 +32,19 @@
     "https://raw.githubusercontent.com/erikaraujo578-max/ea-tech-catalog/main/catalog/fallback/ea-tech-cover.svg"
   ],
   "cover_fallback": true,
+  "sources": [
+    "mangadex"
+  ],
   "updated_at": "2026-11-29T18:22:48.178Z",
   "episodes": [],
   "chapters": [
     {
       "number": "1",
       "title": "observando os céus",
+      "url": "https://mangadex.org/chapter/d8a38845-7154-44b3-bf05-ff4f23774b35",
       "lang": "pt-br",
-      "reader_mode": "waiting",
+      "provider": "mangadex",
+      "reader_mode": "open_source_url",
       "images": []
     }
   ]

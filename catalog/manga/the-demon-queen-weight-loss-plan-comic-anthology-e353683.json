@@ -26,14 +26,19 @@
     "https://raw.githubusercontent.com/erikaraujo578-max/ea-tech-catalog/main/catalog/fallback/ea-tech-cover.svg"
   ],
   "cover_fallback": true,
+  "sources": [
+    "mangadex"
+  ],
   "updated_at": "2026-11-29T21:27:47.857Z",
   "episodes": [],
   "chapters": [
     {
       "number": "16",
       "title": "Maou-sama Genryou Keikaku",
+      "url": "https://mangadex.org/chapter/55ac8d55-b735-4e0b-a44b-2e93936967cf",
       "lang": "pt-br",
-      "reader_mode": "waiting",
+      "provider": "mangadex",
+      "reader_mode": "open_source_url",
       "images": []
     }
   ]

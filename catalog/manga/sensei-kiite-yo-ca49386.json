@@ -30,14 +30,19 @@
     "https://raw.githubusercontent.com/erikaraujo578-max/ea-tech-catalog/main/catalog/fallback/ea-tech-cover.svg"
   ],
   "cover_fallback": true,
+  "sources": [
+    "mangadex"
+  ],
   "updated_at": "2026-11-29T21:19:47.579Z",
   "episodes": [],
   "chapters": [
     {
       "number": "4",
       "title": "Natsu wa Ginga no Ame ga Furu (oneshot)",
+      "url": "https://mangadex.org/chapter/7de20e34-fb60-4b4f-b366-8e9fcfcd68ea",
       "lang": "pt-br",
-      "reader_mode": "waiting",
+      "provider": "mangadex",
+      "reader_mode": "open_source_url",
       "images": []
     }
   ]

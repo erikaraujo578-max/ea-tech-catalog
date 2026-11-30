@@ -21,6 +21,9 @@
     "https://animesdigital.org/wp-content/uploads/2023/08/Naruto-Shippuden-filme-8.jpg"
   ],
   "cover_fallback": false,
+  "sources": [
+    "animesdigital"
+  ],
   "updated_at": "2026-11-29T22:34:33.468Z",
   "episodes": [
     {
@@ -30,8 +33,31 @@
       "title": "Boruto: Naruto the Movie Episódio 01",
       "kind": "movie",
       "thumbnail": "https://animesdigital.org/wp-content/uploads/2023/08/Naruto-Shippuden-filme-8.jpg",
+      "url": "https://animesdigital.org/video/a/101335/",
       "audio": "Dublado",
       "players": [],
+      "sources": [
+        {
+          "provider": "animesdigital",
+          "source_id": "101335",
+          "source_item": "boruto-naruto-the-movie-2",
+          "url": "https://animesdigital.org/video/a/101335/",
+          "audio": "Dublado",
+          "title": "Boruto: Naruto the Movie Dublado Episódio 01",
+          "thumbnail": "https://animesdigital.org/wp-content/uploads/2023/08/Naruto-Shippuden-filme-8.jpg",
+          "source_page": "https://animesdigital.org/video/a/101335/"
+        },
+        {
+          "provider": "animesdigital",
+          "source_id": "101286",
+          "source_item": "boruto-naruto-the-movie",
+          "url": "https://animesdigital.org/video/a/101286/",
+          "audio": "",
+          "title": "Boruto: Naruto the Movie Episódio 01",
+          "thumbnail": "https://animesdigital.org/wp-content/uploads/2023/08/Naruto-Shippuden-filme-8.jpg",
+          "source_page": "https://animesdigital.org/video/a/101286/"
+        }
+      ],
       "state": "pending",
       "player_state": "pending",
       "players_valid": 0

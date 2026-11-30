@@ -19,6 +19,9 @@
     "https://animesdigital.org/wp-content/uploads/2023/03/Skip-to-LoaferEp.jpg"
   ],
   "cover_fallback": false,
+  "sources": [
+    "animesdigital"
+  ],
   "updated_at": "2026-11-29T21:01:12.321Z",
   "episodes": [
     {
@@ -28,8 +31,21 @@
       "title": "Episódio 01",
       "kind": "episode",
       "thumbnail": "https://animesdigital.org/wp-content/uploads/2023/03/Skip-to-LoaferEp.jpg",
+      "url": "https://animesdigital.org/video/a/73372ut/",
       "audio": "Dublado",
       "players": [],
+      "sources": [
+        {
+          "provider": "animesdigital",
+          "source_id": "73372ut",
+          "source_item": "skip-to-loafer-2",
+          "url": "https://animesdigital.org/video/a/73372ut/",
+          "audio": "Dublado",
+          "title": "Skip to Loafer Dublado Episódio 01",
+          "thumbnail": "https://animesdigital.org/wp-content/uploads/2023/03/Skip-to-LoaferEp.jpg",
+          "source_page": "https://animesdigital.org/video/a/73372ut/"
+        }
+      ],
       "state": "pending",
       "player_state": "pending",
       "players_valid": 0

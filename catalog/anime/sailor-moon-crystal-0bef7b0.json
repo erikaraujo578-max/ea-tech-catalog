@@ -21,6 +21,9 @@
     "https://image.tmdb.org/t/p/original/mVXlsNJw4fxD2UWNzaUh2TFfI5c.jpg"
   ],
   "cover_fallback": false,
+  "sources": [
+    "animefire"
+  ],
   "updated_at": "2026-11-30T10:36:45Z",
   "episodes": [
     {
@@ -30,15 +33,33 @@
       "title": "Usagi -Sailor Moon-",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/ulCGw5bdszHriHK8j6vAUmKLH9k.jpg",
+      "url": "https://animefire.one/episode/rsp7dgh6MPD",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/TG8-co6p0IdYF_ptrqvYld2bL32DEW78oYRr-IUjwFNedq9dnQFJq2N32Qc3edPP8Pjgbh7qbZsNDBv4bVQ/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one/"
+          },
           "quality": "360p",
           "audio": "legendado",
+          "source": "animefire",
           "verified_at": "2026-11-30T10:21:25Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "rsp7dgh6MPD",
+          "url": "https://animefire.one/episode/rsp7dgh6MPD",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 1: Usagi -Sailor Moon-",
+          "thumbnail": "https://image.tmdb.org/t/p/original/ulCGw5bdszHriHK8j6vAUmKLH9k.jpg",
+          "source_page": "https://animefire.one/episode/rsp7dgh6MPD",
+          "source_item": "tv-direct:3nTTg3ONfZ7"
         }
       ],
       "state": "resolved",
@@ -52,8 +73,21 @@
       "title": "Ami -Sailor Mercury-",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/3RaLhZN3h2mDzChNOJ0oBw7x32Z.jpg",
+      "url": "https://animefire.one/episode/ydhGKv78QVV",
       "audio": "Legendado",
       "players": [],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "ydhGKv78QVV",
+          "url": "https://animefire.one/episode/ydhGKv78QVV",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 2: Ami -Sailor Mercury-",
+          "thumbnail": "https://image.tmdb.org/t/p/original/3RaLhZN3h2mDzChNOJ0oBw7x32Z.jpg",
+          "source_page": "https://animefire.one/episode/ydhGKv78QVV",
+          "source_item": "tv-direct:3nTTg3ONfZ7"
+        }
+      ],
       "state": "pending",
       "player_state": "pending",
       "players_valid": 0
@@ -65,8 +99,21 @@
       "title": "Rei -Sailor Mars-",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/nnpo4NQuxfpYH3zI09MNVHS4YXF.jpg",
+      "url": "https://animefire.one/episode/K0poqMPYNtK",
       "audio": "Legendado",
       "players": [],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "K0poqMPYNtK",
+          "url": "https://animefire.one/episode/K0poqMPYNtK",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 3: Rei -Sailor Mars-",
+          "thumbnail": "https://image.tmdb.org/t/p/original/nnpo4NQuxfpYH3zI09MNVHS4YXF.jpg",
+          "source_page": "https://animefire.one/episode/K0poqMPYNtK",
+          "source_item": "tv-direct:3nTTg3ONfZ7"
+        }
+      ],
       "state": "pending",
       "player_state": "pending",
       "players_valid": 0
@@ -78,8 +125,21 @@
       "title": "Masquerade -Baile de Máscaras-",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/nhaFS57vHigsGPa0qVKnkeQeHf0.jpg",
+      "url": "https://animefire.one/episode/qO2mdX5_DoS",
       "audio": "Legendado",
       "players": [],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "qO2mdX5_DoS",
+          "url": "https://animefire.one/episode/qO2mdX5_DoS",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 4: Masquerade -Baile de Máscaras-",
+          "thumbnail": "https://image.tmdb.org/t/p/original/nhaFS57vHigsGPa0qVKnkeQeHf0.jpg",
+          "source_page": "https://animefire.one/episode/qO2mdX5_DoS",
+          "source_item": "tv-direct:3nTTg3ONfZ7"
+        }
+      ],
       "state": "pending",
       "player_state": "pending",
       "players_valid": 0
@@ -91,15 +151,33 @@
       "title": "Makoto -Sailor Jupiter-",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/jrsZCdY4PPq9lCrI28NCocpN5zW.jpg",
+      "url": "https://animefire.one/episode/_ZXxfvxAwzQ",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/2sHygcWvmqoc3ZW2wXBJ2YPQ0b1WDD20N1LvdXwfKyWs2SpEPBpfJF4gi4qWp9tN6_-MpodFQwwhF1n4yYg/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one/"
+          },
           "quality": "360p",
           "audio": "legendado",
+          "source": "animefire",
           "verified_at": "2026-11-30T10:21:25Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "_ZXxfvxAwzQ",
+          "url": "https://animefire.one/episode/_ZXxfvxAwzQ",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 5: Makoto -Sailor Jupiter-",
+          "thumbnail": "https://image.tmdb.org/t/p/original/jrsZCdY4PPq9lCrI28NCocpN5zW.jpg",
+          "source_page": "https://animefire.one/episode/_ZXxfvxAwzQ",
+          "source_item": "tv-direct:3nTTg3ONfZ7"
         }
       ],
       "state": "resolved",
@@ -113,8 +191,21 @@
       "title": "Tuxedo Mask -Tuxedo Mask-",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/ztWq0ypDgriMNrnCvKA7QIiszt7.jpg",
+      "url": "https://animefire.one/episode/jnJdyD5csBJ",
       "audio": "Legendado",
       "players": [],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "jnJdyD5csBJ",
+          "url": "https://animefire.one/episode/jnJdyD5csBJ",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 6: Tuxedo Mask -Tuxedo Mask-",
+          "thumbnail": "https://image.tmdb.org/t/p/original/ztWq0ypDgriMNrnCvKA7QIiszt7.jpg",
+          "source_page": "https://animefire.one/episode/jnJdyD5csBJ",
+          "source_item": "tv-direct:3nTTg3ONfZ7"
+        }
+      ],
       "state": "pending",
       "player_state": "pending",
       "players_valid": 0
@@ -126,8 +217,21 @@
       "title": "Mamoru Chiba -Tuxedo Mask-",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/q2BGuUNLdoSWVkgpQjIu7schvNz.jpg",
+      "url": "https://animefire.one/episode/ONDByo2cD-r",
       "audio": "Legendado",
       "players": [],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "ONDByo2cD-r",
+          "url": "https://animefire.one/episode/ONDByo2cD-r",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 7: Mamoru Chiba -Tuxedo Mask-",
+          "thumbnail": "https://image.tmdb.org/t/p/original/q2BGuUNLdoSWVkgpQjIu7schvNz.jpg",
+          "source_page": "https://animefire.one/episode/ONDByo2cD-r",
+          "source_item": "tv-direct:3nTTg3ONfZ7"
+        }
+      ],
       "state": "pending",
       "player_state": "pending",
       "players_valid": 0
@@ -139,8 +243,21 @@
       "title": "Minako -Sailor V-",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/tCV8hJNoyik43V1fxXVWPa0PmVx.jpg",
+      "url": "https://animefire.one/episode/ZHiMzT9GIME",
       "audio": "Legendado",
       "players": [],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "ZHiMzT9GIME",
+          "url": "https://animefire.one/episode/ZHiMzT9GIME",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 8: Minako -Sailor V-",
+          "thumbnail": "https://image.tmdb.org/t/p/original/tCV8hJNoyik43V1fxXVWPa0PmVx.jpg",
+          "source_page": "https://animefire.one/episode/ZHiMzT9GIME",
+          "source_item": "tv-direct:3nTTg3ONfZ7"
+        }
+      ],
       "state": "pending",
       "player_state": "pending",
       "players_valid": 0
@@ -152,8 +269,21 @@
       "title": "Serenity -Princess-",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/ztJV7rGru1wzvUwa2NVNVRwYKbZ.jpg",
+      "url": "https://animefire.one/episode/LRaQwDtdI7C",
       "audio": "Legendado",
       "players": [],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "LRaQwDtdI7C",
+          "url": "https://animefire.one/episode/LRaQwDtdI7C",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 9: Serenity -Princess-",
+          "thumbnail": "https://image.tmdb.org/t/p/original/ztJV7rGru1wzvUwa2NVNVRwYKbZ.jpg",
+          "source_page": "https://animefire.one/episode/LRaQwDtdI7C",
+          "source_item": "tv-direct:3nTTg3ONfZ7"
+        }
+      ],
       "state": "pending",
       "player_state": "pending",
       "players_valid": 0
@@ -165,8 +295,21 @@
       "title": "Moon -Lua-",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/exhoQQEoC7diaRuWwiVohE0i7kB.jpg",
+      "url": "https://animefire.one/episode/ufbB3690BZm",
       "audio": "Legendado",
       "players": [],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "ufbB3690BZm",
+          "url": "https://animefire.one/episode/ufbB3690BZm",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 10: Moon -Lua-",
+          "thumbnail": "https://image.tmdb.org/t/p/original/exhoQQEoC7diaRuWwiVohE0i7kB.jpg",
+          "source_page": "https://animefire.one/episode/ufbB3690BZm",
+          "source_item": "tv-direct:3nTTg3ONfZ7"
+        }
+      ],
       "state": "pending",
       "player_state": "pending",
       "players_valid": 0
@@ -178,8 +321,21 @@
       "title": "Reencontro -Endymion-",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/rNUFAhHjqhvRMEU402GMeVBMQ9x.jpg",
+      "url": "https://animefire.one/episode/gbq9Lph6Hir",
       "audio": "Legendado",
       "players": [],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "gbq9Lph6Hir",
+          "url": "https://animefire.one/episode/gbq9Lph6Hir",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 11: Reencontro -Endymion-",
+          "thumbnail": "https://image.tmdb.org/t/p/original/rNUFAhHjqhvRMEU402GMeVBMQ9x.jpg",
+          "source_page": "https://animefire.one/episode/gbq9Lph6Hir",
+          "source_item": "tv-direct:3nTTg3ONfZ7"
+        }
+      ],
       "state": "pending",
       "player_state": "pending",
       "players_valid": 0
@@ -191,15 +347,33 @@
       "title": "A Inimiga -Queen Metaria-",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/5Z059qBUzKAU2ALLeS4nYcmjkUS.jpg",
+      "url": "https://animefire.one/episode/_LkRmNHfJvI",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/9DTwtZ9Ka_GHWsAVLNy6QobSVakPkrvEJfSCVZF_RQl028qUFy32XKY6X__ziYm6Vma1ceWYp9c_VVsuoUg/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one/"
+          },
           "quality": "360p",
           "audio": "legendado",
+          "source": "animefire",
           "verified_at": "2026-11-30T10:21:25Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "_LkRmNHfJvI",
+          "url": "https://animefire.one/episode/_LkRmNHfJvI",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 12: A Inimiga -Queen Metaria-",
+          "thumbnail": "https://image.tmdb.org/t/p/original/5Z059qBUzKAU2ALLeS4nYcmjkUS.jpg",
+          "source_page": "https://animefire.one/episode/_LkRmNHfJvI",
+          "source_item": "tv-direct:3nTTg3ONfZ7"
         }
       ],
       "state": "resolved",
@@ -213,15 +387,33 @@
       "title": "A Batalha Final -Reincarnation-",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/yLbHCovv6sic86YLakMkm3MlX8P.jpg",
+      "url": "https://animefire.one/episode/jCy3suJTHqe",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/RprK6kIJt4Ua57NJVBUbb-S3aEf6LyAGG6nolHN2lOYuetIuLvbBGsGPMmROA0xLXx-wYbs6XLMyVcWk7SQ/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one/"
+          },
           "quality": "360p",
           "audio": "legendado",
+          "source": "animefire",
           "verified_at": "2026-11-30T10:21:25Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "jCy3suJTHqe",
+          "url": "https://animefire.one/episode/jCy3suJTHqe",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 13: A Batalha Final -Reincarnation-",
+          "thumbnail": "https://image.tmdb.org/t/p/original/yLbHCovv6sic86YLakMkm3MlX8P.jpg",
+          "source_page": "https://animefire.one/episode/jCy3suJTHqe",
+          "source_item": "tv-direct:3nTTg3ONfZ7"
         }
       ],
       "state": "resolved",
@@ -235,8 +427,21 @@
       "title": "O Fim e o Começo -Petite Étrangère-",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/gkD7MlJGpMrHx9uDOCGWaYd3kNA.jpg",
+      "url": "https://animefire.one/episode/ygC0augmVJo",
       "audio": "Legendado",
       "players": [],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "ygC0augmVJo",
+          "url": "https://animefire.one/episode/ygC0augmVJo",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 14: O Fim e o Começo -Petite Étrangère-",
+          "thumbnail": "https://image.tmdb.org/t/p/original/gkD7MlJGpMrHx9uDOCGWaYd3kNA.jpg",
+          "source_page": "https://animefire.one/episode/ygC0augmVJo",
+          "source_item": "tv-direct:3nTTg3ONfZ7"
+        }
+      ],
       "state": "pending",
       "player_state": "pending",
       "players_valid": 0
@@ -248,15 +453,33 @@
       "title": "Premonição, Parte 1",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/RKWFad25kjDJS2GYxXODRJii0O.jpg",
+      "url": "https://animefire.one/episode/QQXwzem7IQ7",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/kWo6sHdWmp7Ykdku7BRIXSFsmbqUYNYwBLxelVFj93VuwzBxJOO9NKhRgKtBlWp1ZGzFMGUrM7uu663z-NE/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one/"
+          },
           "quality": "360p",
           "audio": "legendado",
+          "source": "animefire",
           "verified_at": "2026-11-30T10:21:25Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "QQXwzem7IQ7",
+          "url": "https://animefire.one/episode/QQXwzem7IQ7",
+          "audio": "Legendado",
+          "title": "Temporada 2 - Episódio 1: Premonição, Parte 1",
+          "thumbnail": "https://image.tmdb.org/t/p/original/RKWFad25kjDJS2GYxXODRJii0O.jpg",
+          "source_page": "https://animefire.one/episode/QQXwzem7IQ7",
+          "source_item": "tv-direct:3nTTg3ONfZ7"
         }
       ],
       "state": "resolved",
@@ -270,15 +493,33 @@
       "title": "Premonição, Parte 2",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/1PfLHJk30sgw375rTSZyFSuyqPU.jpg",
+      "url": "https://animefire.one/episode/hmCSFBCaN27",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/3O-FPELN_I4w73s67jtn6u3qu8kx-JDw36oRhcOZJ6yzssPV5Dga_hrd9GxDBQ4R3TezRzel6pIqY1vwkKE/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one/"
+          },
           "quality": "360p",
           "audio": "legendado",
+          "source": "animefire",
           "verified_at": "2026-11-30T10:21:25Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "hmCSFBCaN27",
+          "url": "https://animefire.one/episode/hmCSFBCaN27",
+          "audio": "Legendado",
+          "title": "Temporada 2 - Episódio 2: Premonição, Parte 2",
+          "thumbnail": "https://image.tmdb.org/t/p/original/1PfLHJk30sgw375rTSZyFSuyqPU.jpg",
+          "source_page": "https://animefire.one/episode/hmCSFBCaN27",
+          "source_item": "tv-direct:3nTTg3ONfZ7"
         }
       ],
       "state": "resolved",
@@ -292,8 +533,21 @@
       "title": "Reverberação",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/d1wC8e0IJV1IhdTiqP8YWUsuVsW.jpg",
+      "url": "https://animefire.one/episode/m7l_Ugp8l8H",
       "audio": "Legendado",
       "players": [],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "m7l_Ugp8l8H",
+          "url": "https://animefire.one/episode/m7l_Ugp8l8H",
+          "audio": "Legendado",
+          "title": "Temporada 2 - Episódio 3: Reverberação",
+          "thumbnail": "https://image.tmdb.org/t/p/original/d1wC8e0IJV1IhdTiqP8YWUsuVsW.jpg",
+          "source_page": "https://animefire.one/episode/m7l_Ugp8l8H",
+          "source_item": "tv-direct:3nTTg3ONfZ7"
+        }
+      ],
       "state": "pending",
       "player_state": "pending",
       "players_valid": 0
@@ -305,15 +559,33 @@
       "title": "Dois Novos Soldados",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/jtOVKuji8FFLr4f8zAgd4AEXQvD.jpg",
+      "url": "https://animefire.one/episode/qXZVNj7DzZe",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/KtHHSNNS5_cEKGl3ZPo8BBRm9FomfhA_aTXGRn1SpVtn3o03Z6j0teP9xEZS2PU-jlIc2cukl9U0FJEgxok/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one/"
+          },
           "quality": "360p",
           "audio": "legendado",
+          "source": "animefire",
           "verified_at": "2026-11-30T10:21:25Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "qXZVNj7DzZe",
+          "url": "https://animefire.one/episode/qXZVNj7DzZe",
+          "audio": "Legendado",
+          "title": "Temporada 2 - Episódio 4: Dois Novos Soldados",
+          "thumbnail": "https://image.tmdb.org/t/p/original/jtOVKuji8FFLr4f8zAgd4AEXQvD.jpg",
+          "source_page": "https://animefire.one/episode/qXZVNj7DzZe",
+          "source_item": "tv-direct:3nTTg3ONfZ7"
         }
       ],
       "state": "resolved",
@@ -327,8 +599,21 @@
       "title": "Sailor Uranus - Haruka Tenou, Sailor Neptune - Michiru Kaio",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/hzQCyAFLqTAoRIVFrbZfiVcBj36.jpg",
+      "url": "https://animefire.one/episode/Jxjelue1nxc",
       "audio": "Legendado",
       "players": [],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "Jxjelue1nxc",
+          "url": "https://animefire.one/episode/Jxjelue1nxc",
+          "audio": "Legendado",
+          "title": "Temporada 2 - Episódio 5: Sailor Uranus - Haruka Tenou, Sailor Neptune - Michiru Kaio",
+          "thumbnail": "https://image.tmdb.org/t/p/original/hzQCyAFLqTAoRIVFrbZfiVcBj36.jpg",
+          "source_page": "https://animefire.one/episode/Jxjelue1nxc",
+          "source_item": "tv-direct:3nTTg3ONfZ7"
+        }
+      ],
       "state": "pending",
       "player_state": "pending",
       "players_valid": 0
@@ -340,15 +625,33 @@
       "title": "Sailor Pluto - Setsuna Meio",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/pm6xjIAYlQsdgEE81tE3LJ8PWt2.jpg",
+      "url": "https://animefire.one/episode/EbdUvw-W-9Q",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/RkDLeMymj4dRlAxDR9Z5W94ehsC81ZZboJUI8og_qIaI8lTyZjalNfFwbtCJtzz_1tYED5pl5lPL2E8tyWE/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one/"
+          },
           "quality": "360p",
           "audio": "legendado",
+          "source": "animefire",
           "verified_at": "2026-11-30T10:21:25Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "EbdUvw-W-9Q",
+          "url": "https://animefire.one/episode/EbdUvw-W-9Q",
+          "audio": "Legendado",
+          "title": "Temporada 2 - Episódio 6: Sailor Pluto - Setsuna Meio",
+          "thumbnail": "https://image.tmdb.org/t/p/original/pm6xjIAYlQsdgEE81tE3LJ8PWt2.jpg",
+          "source_page": "https://animefire.one/episode/EbdUvw-W-9Q",
+          "source_item": "tv-direct:3nTTg3ONfZ7"
         }
       ],
       "state": "resolved",
@@ -362,15 +665,33 @@
       "title": "As Três Guardiãs",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/ufKZn9kkw16JvsBLSlrqYQcU5iY.jpg",
+      "url": "https://animefire.one/episode/6il6ZPyBwtQ",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/dwtBq3IYki858MWTgkXj8-kk9EaOmdZd-oi4mc8Z-btqSNKsuAHVdu6Joky2oaEmPfST0hH6GWtR6GnkMoY/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one/"
+          },
           "quality": "360p",
           "audio": "legendado",
+          "source": "animefire",
           "verified_at": "2026-11-30T10:21:25Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "6il6ZPyBwtQ",
+          "url": "https://animefire.one/episode/6il6ZPyBwtQ",
+          "audio": "Legendado",
+          "title": "Temporada 2 - Episódio 7: As Três Guardiãs",
+          "thumbnail": "https://image.tmdb.org/t/p/original/ufKZn9kkw16JvsBLSlrqYQcU5iY.jpg",
+          "source_page": "https://animefire.one/episode/6il6ZPyBwtQ",
+          "source_item": "tv-direct:3nTTg3ONfZ7"
         }
       ],
       "state": "resolved",
@@ -384,15 +705,33 @@
       "title": "Super Sailor Moon",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/m6XsKrFY4Sy4I75vxhYu9QEbuFs.jpg",
+      "url": "https://animefire.one/episode/_j4FdpoP0ID",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/Ak3a2Twlt3RhPIIqDJU6ZwL4D_AReTc-h6551YzpRm6YXNnMtIx9-DNrW075RFxfhlkK4VjEdmpOEumdLes/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one/"
+          },
           "quality": "360p",
           "audio": "legendado",
+          "source": "animefire",
           "verified_at": "2026-11-30T10:21:25Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "_j4FdpoP0ID",
+          "url": "https://animefire.one/episode/_j4FdpoP0ID",
+          "audio": "Legendado",
+          "title": "Temporada 2 - Episódio 8: Super Sailor Moon",
+          "thumbnail": "https://image.tmdb.org/t/p/original/m6XsKrFY4Sy4I75vxhYu9QEbuFs.jpg",
+          "source_page": "https://animefire.one/episode/_j4FdpoP0ID",
+          "source_item": "tv-direct:3nTTg3ONfZ7"
         }
       ],
       "state": "resolved",
@@ -406,15 +745,33 @@
       "title": "Labirinto Infinito, Parte 1",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/adMDbtFJU9G8UD06nBNMvhxXQXA.jpg",
+      "url": "https://animefire.one/episode/O_BKQaRDbW2",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/uuRiXxlQE8EY-SIn1ToydvzY3unEYglA19n3Bi9IKxN-YGacgxrnjQvnKXVhB4Z5h1nCiX8VAA6RXmhg6S4/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one/"
+          },
           "quality": "360p",
           "audio": "legendado",
+          "source": "animefire",
           "verified_at": "2026-11-30T10:21:25Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "O_BKQaRDbW2",
+          "url": "https://animefire.one/episode/O_BKQaRDbW2",
+          "audio": "Legendado",
+          "title": "Temporada 2 - Episódio 9: Labirinto Infinito, Parte 1",
+          "thumbnail": "https://image.tmdb.org/t/p/original/adMDbtFJU9G8UD06nBNMvhxXQXA.jpg",
+          "source_page": "https://animefire.one/episode/O_BKQaRDbW2",
+          "source_item": "tv-direct:3nTTg3ONfZ7"
         }
       ],
       "state": "resolved",
@@ -428,15 +785,33 @@
       "title": "Labirinto Infinito, Parte 2",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/pNHtbkI1Ao8fhnRy1I8bcK7CyW8.jpg",
+      "url": "https://animefire.one/episode/gcw3ml0KYdM",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/2bXjGR7vO6zakEceenZRsvDkU3ZVeMvCrwAy1JQh6pKsFwW9xZBz7K_sNjfH4tEkIwADzIEBcaacHtICXpE/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one/"
+          },
           "quality": "360p",
           "audio": "legendado",
+          "source": "animefire",
           "verified_at": "2026-11-30T10:21:25Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "gcw3ml0KYdM",
+          "url": "https://animefire.one/episode/gcw3ml0KYdM",
+          "audio": "Legendado",
+          "title": "Temporada 2 - Episódio 10: Labirinto Infinito, Parte 2",
+          "thumbnail": "https://image.tmdb.org/t/p/original/pNHtbkI1Ao8fhnRy1I8bcK7CyW8.jpg",
+          "source_page": "https://animefire.one/episode/gcw3ml0KYdM",
+          "source_item": "tv-direct:3nTTg3ONfZ7"
         }
       ],
       "state": "resolved",
@@ -450,15 +825,33 @@
       "title": "Atmosfera Superior",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/cyLzyCG0UB4ixanWBbQVoTiBIgf.jpg",
+      "url": "https://animefire.one/episode/dfgzg3aA1fY",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/2io2nLTQtS3WReTQbid-93eEQYWYjUZ1O3jJ_XAOeXWZj8vSZ6_hI3d-JtEs3-8genFg7XpEBzlGQ4qUhrY/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one/"
+          },
           "quality": "360p",
           "audio": "legendado",
+          "source": "animefire",
           "verified_at": "2026-11-30T10:21:25Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "dfgzg3aA1fY",
+          "url": "https://animefire.one/episode/dfgzg3aA1fY",
+          "audio": "Legendado",
+          "title": "Temporada 2 - Episódio 11: Atmosfera Superior",
+          "thumbnail": "https://image.tmdb.org/t/p/original/cyLzyCG0UB4ixanWBbQVoTiBIgf.jpg",
+          "source_page": "https://animefire.one/episode/dfgzg3aA1fY",
+          "source_item": "tv-direct:3nTTg3ONfZ7"
         }
       ],
       "state": "resolved",
@@ -472,8 +865,21 @@
       "title": "Julgamento Infinito",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/49mz7MbUd80Coq9qFHzgxlTPNzG.jpg",
+      "url": "https://animefire.one/episode/ukWJJ9wmVXW",
       "audio": "Legendado",
       "players": [],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "ukWJJ9wmVXW",
+          "url": "https://animefire.one/episode/ukWJJ9wmVXW",
+          "audio": "Legendado",
+          "title": "Temporada 2 - Episódio 12: Julgamento Infinito",
+          "thumbnail": "https://image.tmdb.org/t/p/original/49mz7MbUd80Coq9qFHzgxlTPNzG.jpg",
+          "source_page": "https://animefire.one/episode/ukWJJ9wmVXW",
+          "source_item": "tv-direct:3nTTg3ONfZ7"
+        }
+      ],
       "state": "pending",
       "player_state": "pending",
       "players_valid": 0

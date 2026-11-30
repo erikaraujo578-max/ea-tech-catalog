@@ -23,6 +23,9 @@
     "https://image.tmdb.org/t/p/original/kIfswEV2y1zqscebe9oBVKPKjw6.jpg"
   ],
   "cover_fallback": false,
+  "sources": [
+    "animefire"
+  ],
   "updated_at": "2026-11-30T10:36:45Z",
   "episodes": [
     {
@@ -32,15 +35,33 @@
       "title": "Caça Agitada",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/6lRG9obcDkmk9DqX2a5yn7cIN8f.jpg",
+      "url": "https://animefire.one/episode/NnYZ7vL0q15",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/0GuGkRoVVcGV2cMIEfhmcMZTHRlfmbi-2K6QQyc8_uP_68XInGQZNVU7EuS9lQqY-B9ThCHlf3sinLTd_wgXFtQe9gdC620Hwp92Z22AyFRd0Ovs7g3MmqFOu1BxQXzC/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one/"
+          },
           "quality": "480p",
           "audio": "legendado",
+          "source": "animefire",
           "verified_at": "2026-11-30T10:21:25Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "NnYZ7vL0q15",
+          "url": "https://animefire.one/episode/NnYZ7vL0q15",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 1: Caça Agitada",
+          "thumbnail": "https://image.tmdb.org/t/p/original/6lRG9obcDkmk9DqX2a5yn7cIN8f.jpg",
+          "source_page": "https://animefire.one/episode/NnYZ7vL0q15",
+          "source_item": "tv-direct:3skn-CwF4Rj"
         }
       ],
       "state": "resolved",
@@ -54,8 +75,21 @@
       "title": "Sobrevivendo à Senhora Hasshaku",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/tBUwfRhHItendCa7hZTG6JBbI37.jpg",
+      "url": "https://animefire.one/episode/aAUndc3dIAe",
       "audio": "Legendado",
       "players": [],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "aAUndc3dIAe",
+          "url": "https://animefire.one/episode/aAUndc3dIAe",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 2: Sobrevivendo à Senhora Hasshaku",
+          "thumbnail": "https://image.tmdb.org/t/p/original/tBUwfRhHItendCa7hZTG6JBbI37.jpg",
+          "source_page": "https://animefire.one/episode/aAUndc3dIAe",
+          "source_item": "tv-direct:3skn-CwF4Rj"
+        }
+      ],
       "state": "pending",
       "player_state": "pending",
       "players_valid": 0
@@ -67,15 +101,33 @@
       "title": "Vila Cabeçuda",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/kindNYg0ogjT8fcGWceIymi8QuL.jpg",
+      "url": "https://animefire.one/episode/Z8Ors1v8ZWf",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/cThOHy1SoFPynRsY4jlq6RtVPzhqrKilUM0vdCjMDSGEAy3lot6AkrK-LQeeuyxaPxDeMFPLeRWd-8obUnsXwrTsC7NkvdCUFgAUFKd_YYTxbxdxgch-1ueSJV4PdC2E/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one/"
+          },
           "quality": "480p",
           "audio": "legendado",
+          "source": "animefire",
           "verified_at": "2026-11-30T10:21:25Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "Z8Ors1v8ZWf",
+          "url": "https://animefire.one/episode/Z8Ors1v8ZWf",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 3: Vila Cabeçuda",
+          "thumbnail": "https://image.tmdb.org/t/p/original/kindNYg0ogjT8fcGWceIymi8QuL.jpg",
+          "source_page": "https://animefire.one/episode/Z8Ors1v8ZWf",
+          "source_item": "tv-direct:3skn-CwF4Rj"
         }
       ],
       "state": "resolved",
@@ -89,8 +141,21 @@
       "title": "Espaço, Tempo e um Homem de Meia-Idade",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/cmhtZruD71FThQ30CO0zEzVv5NN.jpg",
+      "url": "https://animefire.one/episode/iAvPuaYt3ar",
       "audio": "Legendado",
       "players": [],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "iAvPuaYt3ar",
+          "url": "https://animefire.one/episode/iAvPuaYt3ar",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 4: Espaço, Tempo e um Homem de Meia-Idade",
+          "thumbnail": "https://image.tmdb.org/t/p/original/cmhtZruD71FThQ30CO0zEzVv5NN.jpg",
+          "source_page": "https://animefire.one/episode/iAvPuaYt3ar",
+          "source_item": "tv-direct:3skn-CwF4Rj"
+        }
+      ],
       "state": "pending",
       "player_state": "pending",
       "players_valid": 0
@@ -102,15 +167,33 @@
       "title": "Estação Fevereiro",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/ri6Eb1W5IoP4pcr3nN2gzk5Zduv.jpg",
+      "url": "https://animefire.one/episode/rHw2Z5oxBfC",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/h4syweGj5zO-3nfiCp504ruckY7ReHL13san_tbfoj90S-vHkj8w20UKQBwWMq2WcRTGZIo1HF1MTbMOoAXPoLbwdE00yUEjlOlMEgNQwEUKIhn38Cr_WuWp-_m4GSv2/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one/"
+          },
           "quality": "480p",
           "audio": "legendado",
+          "source": "animefire",
           "verified_at": "2026-11-30T10:21:25Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "rHw2Z5oxBfC",
+          "url": "https://animefire.one/episode/rHw2Z5oxBfC",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 5: Estação Fevereiro",
+          "thumbnail": "https://image.tmdb.org/t/p/original/ri6Eb1W5IoP4pcr3nN2gzk5Zduv.jpg",
+          "source_page": "https://animefire.one/episode/rHw2Z5oxBfC",
+          "source_item": "tv-direct:3skn-CwF4Rj"
         }
       ],
       "state": "resolved",
@@ -124,8 +207,21 @@
       "title": "O Trem da Carne",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/se9yNbyeuRQ5mpQHlMXdYGRWjiY.jpg",
+      "url": "https://animefire.one/episode/etMTGHrzx4d",
       "audio": "Legendado",
       "players": [],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "etMTGHrzx4d",
+          "url": "https://animefire.one/episode/etMTGHrzx4d",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 6: O Trem da Carne",
+          "thumbnail": "https://image.tmdb.org/t/p/original/se9yNbyeuRQ5mpQHlMXdYGRWjiY.jpg",
+          "source_page": "https://animefire.one/episode/etMTGHrzx4d",
+          "source_item": "tv-direct:3skn-CwF4Rj"
+        }
+      ],
       "state": "pending",
       "player_state": "pending",
       "players_valid": 0
@@ -137,15 +233,33 @@
       "title": "Noite de Resort à Beira do Mundo",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/kLqP3VFRzgJrSEAxwuG9je7hjeM.jpg",
+      "url": "https://animefire.one/episode/mHe1qUeMcpc",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/oPXdeIgPuDwNlsKOxDZpHJzG2umnXYVAWsDvo14ekVHuV7T-clARkT5vuL-_WzN-rHlU4Mk1tl9lzCBy54ZscLqoVDcVU_5SOa9TOke96nT0KL8u3saJLv8YXsFHFRFc/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one/"
+          },
           "quality": "480p",
           "audio": "legendado",
+          "source": "animefire",
           "verified_at": "2026-11-30T10:21:25Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "mHe1qUeMcpc",
+          "url": "https://animefire.one/episode/mHe1qUeMcpc",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 7: Noite de Resort à Beira do Mundo",
+          "thumbnail": "https://image.tmdb.org/t/p/original/kLqP3VFRzgJrSEAxwuG9je7hjeM.jpg",
+          "source_page": "https://animefire.one/episode/mHe1qUeMcpc",
+          "source_item": "tv-direct:3skn-CwF4Rj"
         }
       ],
       "state": "resolved",
@@ -159,15 +273,33 @@
       "title": "Ataque dos Gatos Ninja",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/irZMN4kf1cFoH0VTWn9bT37jZHq.jpg",
+      "url": "https://animefire.one/episode/erws-0i5hrd",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/4EB0qlS90a9PbMt5MM19y3RT0njvl_ZjXCipted8WgjnjinArl6rtOuY2parp75zbJkvGePiyPHpm0LoGRO_gPh4HcFeP6N5pXJCUUlJA9PAkw273oB9dpSXG4HxcFvP/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one/"
+          },
           "quality": "480p",
           "audio": "legendado",
+          "source": "animefire",
           "verified_at": "2026-11-30T10:21:25Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "erws-0i5hrd",
+          "url": "https://animefire.one/episode/erws-0i5hrd",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 8: Ataque dos Gatos Ninja",
+          "thumbnail": "https://image.tmdb.org/t/p/original/irZMN4kf1cFoH0VTWn9bT37jZHq.jpg",
+          "source_page": "https://animefire.one/episode/erws-0i5hrd",
+          "source_item": "tv-direct:3skn-CwF4Rj"
         }
       ],
       "state": "resolved",
@@ -181,8 +313,21 @@
       "title": "Sra. Sannuki e Karateka",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/kX6ChhaX9QdoFQu9clXpQjkbzlD.jpg",
+      "url": "https://animefire.one/episode/XMc9Lg2FhKM",
       "audio": "Legendado",
       "players": [],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "XMc9Lg2FhKM",
+          "url": "https://animefire.one/episode/XMc9Lg2FhKM",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 9: Sra. Sannuki e Karateka",
+          "thumbnail": "https://image.tmdb.org/t/p/original/kX6ChhaX9QdoFQu9clXpQjkbzlD.jpg",
+          "source_page": "https://animefire.one/episode/XMc9Lg2FhKM",
+          "source_item": "tv-direct:3skn-CwF4Rj"
+        }
+      ],
       "state": "pending",
       "player_state": "pending",
       "players_valid": 0
@@ -194,15 +339,33 @@
       "title": "Como Chegar ao Restaurante de Churrasco de Elevador",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/eqWC4tnh3G3HqvmLI4Cs8x2CTID.jpg",
+      "url": "https://animefire.one/episode/ewWcy8DIVea",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/gtnH0Cmhp03rN8YPQ53mmite2WH6KwcA_6K9kuv10f7-wWV9CpriiJgQU-vcnu6UMyVOrVhtnD0tOjaFZ8jzJ7ppZTdqa0wkRCS3ZhPrlyLHIbzmdbDe17M2ljbtkA5yEO8/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one/"
+          },
           "quality": "480p",
           "audio": "legendado",
+          "source": "animefire",
           "verified_at": "2026-11-30T10:21:25Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "ewWcy8DIVea",
+          "url": "https://animefire.one/episode/ewWcy8DIVea",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 10: Como Chegar ao Restaurante de Churrasco de Elevador",
+          "thumbnail": "https://image.tmdb.org/t/p/original/eqWC4tnh3G3HqvmLI4Cs8x2CTID.jpg",
+          "source_page": "https://animefire.one/episode/ewWcy8DIVea",
+          "source_item": "tv-direct:3skn-CwF4Rj"
         }
       ],
       "state": "resolved",
@@ -216,8 +379,21 @@
       "title": "Operação Resgate das Forças Americanas",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/kXVEC0rchmi1g9RGXtxa0aW0jr5.jpg",
+      "url": "https://animefire.one/episode/wpsXyB3cunb",
       "audio": "Legendado",
       "players": [],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "wpsXyB3cunb",
+          "url": "https://animefire.one/episode/wpsXyB3cunb",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 11: Operação Resgate das Forças Americanas",
+          "thumbnail": "https://image.tmdb.org/t/p/original/kXVEC0rchmi1g9RGXtxa0aW0jr5.jpg",
+          "source_page": "https://animefire.one/episode/wpsXyB3cunb",
+          "source_item": "tv-direct:3skn-CwF4Rj"
+        }
+      ],
       "state": "pending",
       "player_state": "pending",
       "players_valid": 0
@@ -229,15 +405,33 @@
       "title": "Sorawo e Toriko",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/bEjxvBs2CSc0CgdR2D71XeXZxZG.jpg",
+      "url": "https://animefire.one/episode/Mn2dLEaRLPO",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/DrKE8Da8daBTd83fKfjUwNVM5v89myqMyUtCvjdO6WURC4EoLI6Lu4vvie4Vk5Cfmclk-UeRjzz-vrqPZEtmRb_jtwNLUiVj8t1Z_6dhikEm6768nRRMSsHTm4NVhSl6IYg/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one/"
+          },
           "quality": "480p",
           "audio": "legendado",
+          "source": "animefire",
           "verified_at": "2026-11-30T10:21:25Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "Mn2dLEaRLPO",
+          "url": "https://animefire.one/episode/Mn2dLEaRLPO",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 12: Sorawo e Toriko",
+          "thumbnail": "https://image.tmdb.org/t/p/original/bEjxvBs2CSc0CgdR2D71XeXZxZG.jpg",
+          "source_page": "https://animefire.one/episode/Mn2dLEaRLPO",
+          "source_item": "tv-direct:3skn-CwF4Rj"
         }
       ],
       "state": "resolved",

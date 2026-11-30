@@ -40,14 +40,19 @@
     "https://raw.githubusercontent.com/erikaraujo578-max/ea-tech-catalog/main/catalog/fallback/ea-tech-cover.svg"
   ],
   "cover_fallback": true,
+  "sources": [
+    "mangadex"
+  ],
   "updated_at": "2026-11-29T22:25:43.623Z",
   "episodes": [],
   "chapters": [
     {
       "number": "1",
       "title": "Os Julgamentos do Inferno",
+      "url": "https://mangadex.org/chapter/4fb4985b-097c-42b6-8327-48b06f7e1f6c",
       "lang": "pt-br",
-      "reader_mode": "waiting",
+      "provider": "mangadex",
+      "reader_mode": "open_source_url",
       "images": []
     }
   ]

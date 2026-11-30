@@ -23,6 +23,9 @@
     "https://image.tmdb.org/t/p/original/2dWDMBLt0rWpHElJl78YPEoS0Xn.jpg"
   ],
   "cover_fallback": false,
+  "sources": [
+    "animefire"
+  ],
   "updated_at": "2026-11-30T10:36:45Z",
   "episodes": [
     {
@@ -32,8 +35,21 @@
       "title": "Episódio 01",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/9NhJrwBko2YIov8oANuKWDELYjQ.jpg",
+      "url": "https://animefire.one/episode/oBjbfBXGMnN",
       "audio": "Legendado",
       "players": [],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "oBjbfBXGMnN",
+          "url": "https://animefire.one/episode/oBjbfBXGMnN",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 1: Episódio 1",
+          "thumbnail": "https://image.tmdb.org/t/p/original/9NhJrwBko2YIov8oANuKWDELYjQ.jpg",
+          "source_page": "https://animefire.one/episode/oBjbfBXGMnN",
+          "source_item": "tv-direct:1Pubqz8J2Iu"
+        }
+      ],
       "state": "pending",
       "player_state": "pending",
       "players_valid": 0
@@ -45,8 +61,21 @@
       "title": "Episódio 02",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/uWLZr4oXXsH6g6gPQe6AqUPU8Ry.jpg",
+      "url": "https://animefire.one/episode/e3vwZfSC8bR",
       "audio": "Legendado",
       "players": [],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "e3vwZfSC8bR",
+          "url": "https://animefire.one/episode/e3vwZfSC8bR",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 2: Episódio 2",
+          "thumbnail": "https://image.tmdb.org/t/p/original/uWLZr4oXXsH6g6gPQe6AqUPU8Ry.jpg",
+          "source_page": "https://animefire.one/episode/e3vwZfSC8bR",
+          "source_item": "tv-direct:1Pubqz8J2Iu"
+        }
+      ],
       "state": "pending",
       "player_state": "pending",
       "players_valid": 0
@@ -58,8 +87,21 @@
       "title": "Episódio 03",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/ntfT9ab1RQPRmDImNIwn5bgLHrc.jpg",
+      "url": "https://animefire.one/episode/ssH-hFN478I",
       "audio": "Legendado",
       "players": [],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "ssH-hFN478I",
+          "url": "https://animefire.one/episode/ssH-hFN478I",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 3: Episódio 3",
+          "thumbnail": "https://image.tmdb.org/t/p/original/ntfT9ab1RQPRmDImNIwn5bgLHrc.jpg",
+          "source_page": "https://animefire.one/episode/ssH-hFN478I",
+          "source_item": "tv-direct:1Pubqz8J2Iu"
+        }
+      ],
       "state": "pending",
       "player_state": "pending",
       "players_valid": 0
@@ -71,15 +113,33 @@
       "title": "Episódio 04",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/3yZG13N8ydxZXltiYOi4ZnK9azB.jpg",
+      "url": "https://animefire.one/episode/sCWhCOb7pI7",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/KpoW7H32UdafAmodbzBSdhjyNoLO6wpEXfaTApgl-GHVpxSO3Nw4zerwFivuv-JXkYFPl8PI7m3DGPw9_Q/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one/"
+          },
           "quality": "360p",
           "audio": "legendado",
+          "source": "animefire",
           "verified_at": "2026-11-30T10:21:25Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "sCWhCOb7pI7",
+          "url": "https://animefire.one/episode/sCWhCOb7pI7",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 4: Episódio 4",
+          "thumbnail": "https://image.tmdb.org/t/p/original/3yZG13N8ydxZXltiYOi4ZnK9azB.jpg",
+          "source_page": "https://animefire.one/episode/sCWhCOb7pI7",
+          "source_item": "tv-direct:1Pubqz8J2Iu"
         }
       ],
       "state": "resolved",
@@ -93,8 +153,21 @@
       "title": "Episódio 05",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/uNvDxJIHkZKfEw95hIlUDcN6LO6.jpg",
+      "url": "https://animefire.one/episode/Vi7J6Ot8rk_",
       "audio": "Legendado",
       "players": [],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "Vi7J6Ot8rk_",
+          "url": "https://animefire.one/episode/Vi7J6Ot8rk_",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 5: Episódio 5",
+          "thumbnail": "https://image.tmdb.org/t/p/original/uNvDxJIHkZKfEw95hIlUDcN6LO6.jpg",
+          "source_page": "https://animefire.one/episode/Vi7J6Ot8rk_",
+          "source_item": "tv-direct:1Pubqz8J2Iu"
+        }
+      ],
       "state": "pending",
       "player_state": "pending",
       "players_valid": 0
@@ -106,8 +179,21 @@
       "title": "Episódio 06",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/8W6DPtWpMXxWcC5GplY2vcbLwbH.jpg",
+      "url": "https://animefire.one/episode/sq81qAIfqBq",
       "audio": "Legendado",
       "players": [],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "sq81qAIfqBq",
+          "url": "https://animefire.one/episode/sq81qAIfqBq",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 6: Episódio 6",
+          "thumbnail": "https://image.tmdb.org/t/p/original/8W6DPtWpMXxWcC5GplY2vcbLwbH.jpg",
+          "source_page": "https://animefire.one/episode/sq81qAIfqBq",
+          "source_item": "tv-direct:1Pubqz8J2Iu"
+        }
+      ],
       "state": "pending",
       "player_state": "pending",
       "players_valid": 0
@@ -119,15 +205,33 @@
       "title": "Episódio 07",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/9TP6J1rzsflLcqswRolskK48AlZ.jpg",
+      "url": "https://animefire.one/episode/k1mdxJEkWnW",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/sCIaz14aKS1_CHrYK6_GBPLBTf11kft1OoRwg_Mm1BwJzVw3cpSgYLHBBUbewBEFf-1Feo4SvwJlW1NFhQ/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one/"
+          },
           "quality": "360p",
           "audio": "legendado",
+          "source": "animefire",
           "verified_at": "2026-11-30T10:21:25Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "k1mdxJEkWnW",
+          "url": "https://animefire.one/episode/k1mdxJEkWnW",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 7: Episódio 7",
+          "thumbnail": "https://image.tmdb.org/t/p/original/9TP6J1rzsflLcqswRolskK48AlZ.jpg",
+          "source_page": "https://animefire.one/episode/k1mdxJEkWnW",
+          "source_item": "tv-direct:1Pubqz8J2Iu"
         }
       ],
       "state": "resolved",
@@ -141,15 +245,33 @@
       "title": "Episódio 08",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/yD56kx4jEiOp9wBD7Fd9MbLkRxT.jpg",
+      "url": "https://animefire.one/episode/PpeMeQYJ0vf",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/C9mFhS3Nlz_WJL2NtGJJImaDJi5y39IN3-dRqcsJnwFyBldL0ybrgccRNtyzK4DQfxKLH53KCz6XM4CfMg/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one/"
+          },
           "quality": "360p",
           "audio": "legendado",
+          "source": "animefire",
           "verified_at": "2026-11-30T10:21:25Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "PpeMeQYJ0vf",
+          "url": "https://animefire.one/episode/PpeMeQYJ0vf",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 8: Episódio 8",
+          "thumbnail": "https://image.tmdb.org/t/p/original/yD56kx4jEiOp9wBD7Fd9MbLkRxT.jpg",
+          "source_page": "https://animefire.one/episode/PpeMeQYJ0vf",
+          "source_item": "tv-direct:1Pubqz8J2Iu"
         }
       ],
       "state": "resolved",
@@ -163,15 +285,33 @@
       "title": "Episódio 09",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/eOdYGLAfYL622AvYjIVlIvwUItk.jpg",
+      "url": "https://animefire.one/episode/BUTYYjVuasx",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/3xGhyVr1R19D6MYvUmqO7cpnGzNXdBEeAD4d5pVwlJhsOG123n0rui0mKWZ234er3U8k3v03tB7DN4wPkg/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one/"
+          },
           "quality": "360p",
           "audio": "legendado",
+          "source": "animefire",
           "verified_at": "2026-11-30T10:21:25Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "BUTYYjVuasx",
+          "url": "https://animefire.one/episode/BUTYYjVuasx",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 9: Episódio 9",
+          "thumbnail": "https://image.tmdb.org/t/p/original/eOdYGLAfYL622AvYjIVlIvwUItk.jpg",
+          "source_page": "https://animefire.one/episode/BUTYYjVuasx",
+          "source_item": "tv-direct:1Pubqz8J2Iu"
         }
       ],
       "state": "resolved",
@@ -185,15 +325,33 @@
       "title": "Episódio 10",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/wasbqlBNOX5MRsIqoAblOZTnrUX.jpg",
+      "url": "https://animefire.one/episode/uHjPxFXkRUr",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/GzG5xtfW9wrYXBhde6V1keINr5FM7mDxFRBAoxt4qdnuU5E_xFgsfMd94T8u-flCIwe6A29xDD6xB5szEQ/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one/"
+          },
           "quality": "360p",
           "audio": "legendado",
+          "source": "animefire",
           "verified_at": "2026-11-30T10:21:25Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "uHjPxFXkRUr",
+          "url": "https://animefire.one/episode/uHjPxFXkRUr",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 10: Episódio 10",
+          "thumbnail": "https://image.tmdb.org/t/p/original/wasbqlBNOX5MRsIqoAblOZTnrUX.jpg",
+          "source_page": "https://animefire.one/episode/uHjPxFXkRUr",
+          "source_item": "tv-direct:1Pubqz8J2Iu"
         }
       ],
       "state": "resolved",
@@ -207,15 +365,33 @@
       "title": "Episódio 11",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/miCDSrVm4IrVZegkRQwbdB7UTq4.jpg",
+      "url": "https://animefire.one/episode/j_AMfJVoPLm",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/3nnB4FuDQk6x29MvgGTKkSGLNCbndhPLib7qMRI0gDCRiz09o-JQG9Ti7Ictp1EXVMm6V8twmzEsY5SgzQ/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one/"
+          },
           "quality": "360p",
           "audio": "legendado",
+          "source": "animefire",
           "verified_at": "2026-11-30T10:21:25Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "j_AMfJVoPLm",
+          "url": "https://animefire.one/episode/j_AMfJVoPLm",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 11: Episódio 11",
+          "thumbnail": "https://image.tmdb.org/t/p/original/miCDSrVm4IrVZegkRQwbdB7UTq4.jpg",
+          "source_page": "https://animefire.one/episode/j_AMfJVoPLm",
+          "source_item": "tv-direct:1Pubqz8J2Iu"
         }
       ],
       "state": "resolved",
@@ -229,8 +405,21 @@
       "title": "Episódio 12",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/6TSVQi1SCiTWHqXoKjHphg5HG50.jpg",
+      "url": "https://animefire.one/episode/NhqEm3HK2gD",
       "audio": "Legendado",
       "players": [],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "NhqEm3HK2gD",
+          "url": "https://animefire.one/episode/NhqEm3HK2gD",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 12: Episódio 12",
+          "thumbnail": "https://image.tmdb.org/t/p/original/6TSVQi1SCiTWHqXoKjHphg5HG50.jpg",
+          "source_page": "https://animefire.one/episode/NhqEm3HK2gD",
+          "source_item": "tv-direct:1Pubqz8J2Iu"
+        }
+      ],
       "state": "pending",
       "player_state": "pending",
       "players_valid": 0
@@ -242,15 +431,33 @@
       "title": "Episódio 13",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/eknSnu19fBwH8kTeR956nOqt8LP.jpg",
+      "url": "https://animefire.one/episode/xY1JENkTkVD",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/bS69ZITWkBe2oI5GNGUfYkE9sMu3m1kcQyxNBGSz_t3M_Y1b-vq9PtBLtiV5K_NXwbmumUXtCL2tr-VgJA/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one/"
+          },
           "quality": "360p",
           "audio": "legendado",
+          "source": "animefire",
           "verified_at": "2026-11-30T10:21:25Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "xY1JENkTkVD",
+          "url": "https://animefire.one/episode/xY1JENkTkVD",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 13: Episódio 13",
+          "thumbnail": "https://image.tmdb.org/t/p/original/eknSnu19fBwH8kTeR956nOqt8LP.jpg",
+          "source_page": "https://animefire.one/episode/xY1JENkTkVD",
+          "source_item": "tv-direct:1Pubqz8J2Iu"
         }
       ],
       "state": "resolved",
@@ -264,8 +471,21 @@
       "title": "Episódio 14",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/3KZNkBfxxhg2xCJ1ov4yPhfjCGB.jpg",
+      "url": "https://animefire.one/episode/y7iZOSjwXZD",
       "audio": "Legendado",
       "players": [],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "y7iZOSjwXZD",
+          "url": "https://animefire.one/episode/y7iZOSjwXZD",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 14: Episódio 14",
+          "thumbnail": "https://image.tmdb.org/t/p/original/3KZNkBfxxhg2xCJ1ov4yPhfjCGB.jpg",
+          "source_page": "https://animefire.one/episode/y7iZOSjwXZD",
+          "source_item": "tv-direct:1Pubqz8J2Iu"
+        }
+      ],
       "state": "pending",
       "player_state": "pending",
       "players_valid": 0
@@ -277,8 +497,21 @@
       "title": "Episódio 15",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/xVBWS2q0fBZjE3C24HY0BUg36jG.jpg",
+      "url": "https://animefire.one/episode/_TcxPjmBBVD",
       "audio": "Legendado",
       "players": [],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "_TcxPjmBBVD",
+          "url": "https://animefire.one/episode/_TcxPjmBBVD",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 15: Episódio 15",
+          "thumbnail": "https://image.tmdb.org/t/p/original/xVBWS2q0fBZjE3C24HY0BUg36jG.jpg",
+          "source_page": "https://animefire.one/episode/_TcxPjmBBVD",
+          "source_item": "tv-direct:1Pubqz8J2Iu"
+        }
+      ],
       "state": "pending",
       "player_state": "pending",
       "players_valid": 0
@@ -290,15 +523,33 @@
       "title": "Episódio 16",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/n6uKeSBXneuDrEpJ2cG7tzexMRn.jpg",
+      "url": "https://animefire.one/episode/eGjCDMtQjkG",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/G4uyryke_6Pm4rQ-qI_h8sPzMCIvToslVma8FP4cFWSQA7uccb7fJMqpWvB7tt4MjZfKxpkZcazCKBtJ9A/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one/"
+          },
           "quality": "360p",
           "audio": "legendado",
+          "source": "animefire",
           "verified_at": "2026-11-30T10:21:25Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "eGjCDMtQjkG",
+          "url": "https://animefire.one/episode/eGjCDMtQjkG",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 16: Episódio 16",
+          "thumbnail": "https://image.tmdb.org/t/p/original/n6uKeSBXneuDrEpJ2cG7tzexMRn.jpg",
+          "source_page": "https://animefire.one/episode/eGjCDMtQjkG",
+          "source_item": "tv-direct:1Pubqz8J2Iu"
         }
       ],
       "state": "resolved",

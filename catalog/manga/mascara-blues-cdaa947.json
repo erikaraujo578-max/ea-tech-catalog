@@ -24,28 +24,37 @@
     "https://raw.githubusercontent.com/erikaraujo578-max/ea-tech-catalog/main/catalog/fallback/ea-tech-cover.svg"
   ],
   "cover_fallback": true,
+  "sources": [
+    "mangadex"
+  ],
   "updated_at": "2026-11-29T20:03:22.487Z",
   "episodes": [],
   "chapters": [
     {
       "number": "1",
       "title": "Rímel azul",
+      "url": "https://mangadex.org/chapter/85bccbee-d37b-4f4c-ae56-33257a6547ec",
       "lang": "pt-br",
-      "reader_mode": "waiting",
+      "provider": "mangadex",
+      "reader_mode": "open_source_url",
       "images": []
     },
     {
       "number": "2",
       "title": "Rascunho de romance",
+      "url": "https://mangadex.org/chapter/ee1cc3ed-8883-4fb3-8159-b6197fb0bd2e",
       "lang": "pt-br",
-      "reader_mode": "waiting",
+      "provider": "mangadex",
+      "reader_mode": "open_source_url",
       "images": []
     },
     {
       "number": "3",
       "title": "Então eu posso ser eu mesma - Um longo sonho",
+      "url": "https://mangadex.org/chapter/b37ca937-3182-4fe5-8543-a4b0b7fd65a7",
       "lang": "pt-br",
-      "reader_mode": "waiting",
+      "provider": "mangadex",
+      "reader_mode": "open_source_url",
       "images": []
     }
   ]

@@ -27,14 +27,19 @@
     "https://raw.githubusercontent.com/erikaraujo578-max/ea-tech-catalog/main/catalog/fallback/ea-tech-cover.svg"
   ],
   "cover_fallback": true,
+  "sources": [
+    "mangadex"
+  ],
   "updated_at": "2026-11-29T21:13:08.835Z",
   "episodes": [],
   "chapters": [
     {
       "number": "2",
       "title": "Amai Akumu No Memai",
+      "url": "https://mangadex.org/chapter/bfde4890-5a35-4e76-ab91-6acfcb316720",
       "lang": "pt-br",
-      "reader_mode": "waiting",
+      "provider": "mangadex",
+      "reader_mode": "open_source_url",
       "images": []
     }
   ]

@@ -33,14 +33,19 @@
     "https://raw.githubusercontent.com/erikaraujo578-max/ea-tech-catalog/main/catalog/fallback/ea-tech-cover.svg"
   ],
   "cover_fallback": true,
+  "sources": [
+    "mangadex"
+  ],
   "updated_at": "2026-11-29T19:07:24.200Z",
   "episodes": [],
   "chapters": [
     {
       "number": "4",
       "title": "Rasen no Kioku",
+      "url": "https://mangadex.org/chapter/699c9636-f2e5-4267-820a-efca5286b202",
       "lang": "pt-br",
-      "reader_mode": "waiting",
+      "provider": "mangadex",
+      "reader_mode": "open_source_url",
       "images": []
     }
   ]

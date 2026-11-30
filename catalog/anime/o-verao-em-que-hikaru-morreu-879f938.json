@@ -24,6 +24,9 @@
     "https://image.tmdb.org/t/p/original/m7ooOkVTqFkaZ6UENuxv8wJEnqs.jpg"
   ],
   "cover_fallback": false,
+  "sources": [
+    "animefire"
+  ],
   "updated_at": "2026-11-30T10:36:45Z",
   "episodes": [
     {
@@ -33,15 +36,33 @@
       "title": "Substituto",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/sUD9R3BIuD2BoZPF5l6RaCCq6lH.jpg",
+      "url": "https://animefire.one/episode/4yN7gwsBE8L",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/v2B6F66BTiKuWAlGv2lqz1z5KFHRuiAwhsm3imDzg-yjwwU3ifAWnMyTqecf0Dnz6pwu1pjoSRHrSrvg1aOhDsKE0oJMaPTyc4WdZY_Dsw3HcDcEAqHE4KtfhQBenDlsN_Afj5p2W1wB-f6_DyI/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one/"
+          },
           "quality": "480p",
           "audio": "legendado",
+          "source": "animefire",
           "verified_at": "2026-11-30T10:21:25Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "4yN7gwsBE8L",
+          "url": "https://animefire.one/episode/4yN7gwsBE8L",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 1: Substituto",
+          "thumbnail": "https://image.tmdb.org/t/p/original/sUD9R3BIuD2BoZPF5l6RaCCq6lH.jpg",
+          "source_page": "https://animefire.one/episode/4yN7gwsBE8L",
+          "source_item": "tv-direct:2zwVyv__V9X"
         }
       ],
       "state": "resolved",
@@ -55,8 +76,21 @@
       "title": "Suspeita",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/hP3SbXKsEmKcK3tg2sCr8ostEr5.jpg",
+      "url": "https://animefire.one/episode/vhbiuolIfC3",
       "audio": "Legendado",
       "players": [],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "vhbiuolIfC3",
+          "url": "https://animefire.one/episode/vhbiuolIfC3",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 2: Suspeita",
+          "thumbnail": "https://image.tmdb.org/t/p/original/hP3SbXKsEmKcK3tg2sCr8ostEr5.jpg",
+          "source_page": "https://animefire.one/episode/vhbiuolIfC3",
+          "source_item": "tv-direct:2zwVyv__V9X"
+        }
+      ],
       "state": "pending",
       "player_state": "pending",
       "players_valid": 0
@@ -68,15 +102,33 @@
       "title": "Negação",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/hzEgiHa53VvavI5Ye2xCjH0YAp8.jpg",
+      "url": "https://animefire.one/episode/OXNfHJBK30r",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/E0P55oFAU-_IuXfKDDzamj7i_0avTyk3oC8lv5SqhVu4jvp-UBxLZdqX-buxmbLkcKMspO3Ig29KfMQyEHQLmz6AiGuPshORMMMhv5hDD_AL9T1Em7wlQUxwTUIXk2uB7ADnWukW8W0kS4QRDBs/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one/"
+          },
           "quality": "480p",
           "audio": "legendado",
+          "source": "animefire",
           "verified_at": "2026-11-30T10:21:25Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "OXNfHJBK30r",
+          "url": "https://animefire.one/episode/OXNfHJBK30r",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 3: Negação",
+          "thumbnail": "https://image.tmdb.org/t/p/original/hzEgiHa53VvavI5Ye2xCjH0YAp8.jpg",
+          "source_page": "https://animefire.one/episode/OXNfHJBK30r",
+          "source_item": "tv-direct:2zwVyv__V9X"
         }
       ],
       "state": "resolved",
@@ -90,8 +142,21 @@
       "title": "Festival de verão",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/5K1WfUHgH4oI0PxBV3LZuHr355A.jpg",
+      "url": "https://animefire.one/episode/HTQK7yOJk5C",
       "audio": "Legendado",
       "players": [],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "HTQK7yOJk5C",
+          "url": "https://animefire.one/episode/HTQK7yOJk5C",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 4: Festival de verão",
+          "thumbnail": "https://image.tmdb.org/t/p/original/5K1WfUHgH4oI0PxBV3LZuHr355A.jpg",
+          "source_page": "https://animefire.one/episode/HTQK7yOJk5C",
+          "source_item": "tv-direct:2zwVyv__V9X"
+        }
+      ],
       "state": "pending",
       "player_state": "pending",
       "players_valid": 0
@@ -103,15 +168,33 @@
       "title": "O fantasma da peruca",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/zhD2Lolzu8QV23JSj9td5RKpGYM.jpg",
+      "url": "https://animefire.one/episode/PQnwDHgucMO",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/x27qcQDTCzLPwgC6uDttxioGy_z2YN_3yXHdnmwnG5jPVz_N1G9hyakcaHIdPzYwA-uw-1vcX3ef-iSqheQYfy0kimlt4rgz1TigUMKSZjjGAWhBZvJmkJ_mr2nQcr05X6dUJQinnh7ielNClZY/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one/"
+          },
           "quality": "480p",
           "audio": "legendado",
+          "source": "animefire",
           "verified_at": "2026-11-30T10:21:25Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "PQnwDHgucMO",
+          "url": "https://animefire.one/episode/PQnwDHgucMO",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 5: O fantasma da peruca",
+          "thumbnail": "https://image.tmdb.org/t/p/original/zhD2Lolzu8QV23JSj9td5RKpGYM.jpg",
+          "source_page": "https://animefire.one/episode/PQnwDHgucMO",
+          "source_item": "tv-direct:2zwVyv__V9X"
         }
       ],
       "state": "resolved",
@@ -125,8 +208,21 @@
       "title": "Asako",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/bgEajeKWJlcAo9pJ4BD7K9MUrzk.jpg",
+      "url": "https://animefire.one/episode/nQ_u2-3e6Ja",
       "audio": "Legendado",
       "players": [],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "nQ_u2-3e6Ja",
+          "url": "https://animefire.one/episode/nQ_u2-3e6Ja",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 6: Asako",
+          "thumbnail": "https://image.tmdb.org/t/p/original/bgEajeKWJlcAo9pJ4BD7K9MUrzk.jpg",
+          "source_page": "https://animefire.one/episode/nQ_u2-3e6Ja",
+          "source_item": "tv-direct:2zwVyv__V9X"
+        }
+      ],
       "state": "pending",
       "player_state": "pending",
       "players_valid": 0
@@ -138,15 +234,33 @@
       "title": "Determinação",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/4fzxZFohdkAru20o3Rn95oKmWpB.jpg",
+      "url": "https://animefire.one/episode/A9p0WgjWxtt",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/-o5CO-hiTs8Rw6UhaEdpx6Ds8ywWd8TJXItsaUnGkGKST1DDHNYoIDa65Vfj2iXQoaSh4wKOYo_NuSKqJgDpxDGWElENTR7u-PlNPkZwjDqu1T3F9DXHk36uk1PW7SVFRdtTNlL2TldffclqLZw/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one/"
+          },
           "quality": "480p",
           "audio": "legendado",
+          "source": "animefire",
           "verified_at": "2026-11-30T10:21:25Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "A9p0WgjWxtt",
+          "url": "https://animefire.one/episode/A9p0WgjWxtt",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 7: Determinação",
+          "thumbnail": "https://image.tmdb.org/t/p/original/4fzxZFohdkAru20o3Rn95oKmWpB.jpg",
+          "source_page": "https://animefire.one/episode/A9p0WgjWxtt",
+          "source_item": "tv-direct:2zwVyv__V9X"
         }
       ],
       "state": "resolved",
@@ -160,8 +274,21 @@
       "title": "Contato",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/3Bi4alH5yMCd71ymSpqkkAAbgx6.jpg",
+      "url": "https://animefire.one/episode/FH7diTrpWDv",
       "audio": "Legendado",
       "players": [],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "FH7diTrpWDv",
+          "url": "https://animefire.one/episode/FH7diTrpWDv",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 8: Contato",
+          "thumbnail": "https://image.tmdb.org/t/p/original/3Bi4alH5yMCd71ymSpqkkAAbgx6.jpg",
+          "source_page": "https://animefire.one/episode/FH7diTrpWDv",
+          "source_item": "tv-direct:2zwVyv__V9X"
+        }
+      ],
       "state": "pending",
       "player_state": "pending",
       "players_valid": 0
@@ -173,15 +300,33 @@
       "title": "Takeda",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/3oZCmqRv90T3XkOEvFmyERr5NQj.jpg",
+      "url": "https://animefire.one/episode/jhC1CYFyKEm",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/AkNII3vSYEegY6Jc32YMiiXNYDqBW8xRcGyHeHUC2sj9ZPFrO2qs-W4bV9y5Ps-0GAJ8AyI9I-Ha3BuBATnBd4FP2sGCjybJ29syM2yPg548Cbt6dWCGDm5vbc9a4vFLZYrfj8Y6QtE3QCGRkdw/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one/"
+          },
           "quality": "480p",
           "audio": "legendado",
+          "source": "animefire",
           "verified_at": "2026-11-30T10:21:25Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "jhC1CYFyKEm",
+          "url": "https://animefire.one/episode/jhC1CYFyKEm",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 9: Takeda",
+          "thumbnail": "https://image.tmdb.org/t/p/original/3oZCmqRv90T3XkOEvFmyERr5NQj.jpg",
+          "source_page": "https://animefire.one/episode/jhC1CYFyKEm",
+          "source_item": "tv-direct:2zwVyv__V9X"
         }
       ],
       "state": "resolved",
@@ -195,8 +340,21 @@
       "title": "Verdade",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/2oq2BckuYvwQS8bTnf9Wu3ZPMZQ.jpg",
+      "url": "https://animefire.one/episode/Yjy2uS3mmFn",
       "audio": "Legendado",
       "players": [],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "Yjy2uS3mmFn",
+          "url": "https://animefire.one/episode/Yjy2uS3mmFn",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 10: Verdade",
+          "thumbnail": "https://image.tmdb.org/t/p/original/2oq2BckuYvwQS8bTnf9Wu3ZPMZQ.jpg",
+          "source_page": "https://animefire.one/episode/Yjy2uS3mmFn",
+          "source_item": "tv-direct:2zwVyv__V9X"
+        }
+      ],
       "state": "pending",
       "player_state": "pending",
       "players_valid": 0
@@ -208,15 +366,33 @@
       "title": "O pecado da família Indo",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/4t1jGgj8cd9x37OTd2YnriI6lmR.jpg",
+      "url": "https://animefire.one/episode/IXsR9AXyysU",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/LTP4UhuezeihxSdad9FUMhG7sMOpQEK3cDFEwwy0WiInSaAOrqC_00fcN5hwUx_WKrxZcrt_5ICv1RM8LbS1UbqfOmAdtSbY6mIUBtban1KnuK3jP4bbbb5-Y5t5tx6NWLOF7acj5GiLMN0rjsoz-Q/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one/"
+          },
           "quality": "480p",
           "audio": "legendado",
+          "source": "animefire",
           "verified_at": "2026-11-30T10:21:25Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "IXsR9AXyysU",
+          "url": "https://animefire.one/episode/IXsR9AXyysU",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 11: O pecado da família Indo",
+          "thumbnail": "https://image.tmdb.org/t/p/original/4t1jGgj8cd9x37OTd2YnriI6lmR.jpg",
+          "source_page": "https://animefire.one/episode/IXsR9AXyysU",
+          "source_item": "tv-direct:2zwVyv__V9X"
         }
       ],
       "state": "resolved",

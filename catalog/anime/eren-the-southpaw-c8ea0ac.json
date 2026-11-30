@@ -17,6 +17,9 @@
     "https://image.tmdb.org/t/p/original/AkhxnKGDcNKikr1xDP4mi1wpfEr.jpg"
   ],
   "cover_fallback": false,
+  "sources": [
+    "animefire"
+  ],
   "updated_at": "2026-11-30T10:36:45Z",
   "episodes": [
     {
@@ -26,8 +29,21 @@
       "title": "Episódio 1: O Basquiat de Yokohama",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/Ab31zo04YwaP1UFYcw5ZGcdC3O.jpg",
+      "url": "https://animefire.one/episode/vx3mEJNANuL",
       "audio": "Legendado",
       "players": [],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "vx3mEJNANuL",
+          "url": "https://animefire.one/episode/vx3mEJNANuL",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 1: Episódio 1: O Basquiat de Yokohama",
+          "thumbnail": "https://image.tmdb.org/t/p/original/Ab31zo04YwaP1UFYcw5ZGcdC3O.jpg",
+          "source_page": "https://animefire.one/episode/vx3mEJNANuL",
+          "source_item": "tv-direct:3g1v8v56uun"
+        }
+      ],
       "state": "pending",
       "player_state": "pending",
       "players_valid": 0
@@ -39,15 +55,33 @@
       "title": "Episódio 2: Há algo além disso, você sabe",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/rVwIRrSCrP55txzCx8c9lBPabKo.jpg",
+      "url": "https://animefire.one/episode/RgztpTLaKXH",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/1rI5N2QcYkX9f_2jkknNndSWOg2t-TlpxHlcEeyaTHK4EXK0VAO8ptu7LeUku9fHoPDaOHmqu6e_SmEGjd-8Wo69dYdnhY-4u49B4vZSo8Hs0f2S-FXaNQDO3Z-ItsK_3wMk-mCN/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one/"
+          },
           "quality": "480p",
           "audio": "legendado",
+          "source": "animefire",
           "verified_at": "2026-11-30T10:21:25Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "RgztpTLaKXH",
+          "url": "https://animefire.one/episode/RgztpTLaKXH",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 2: Episódio 2: Há algo além disso, você sabe",
+          "thumbnail": "https://image.tmdb.org/t/p/original/rVwIRrSCrP55txzCx8c9lBPabKo.jpg",
+          "source_page": "https://animefire.one/episode/RgztpTLaKXH",
+          "source_item": "tv-direct:3g1v8v56uun"
         }
       ],
       "state": "resolved",
@@ -61,15 +95,33 @@
       "title": "Episódio 3: Afinal, tudo que tenho é coragem",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/hUKVEXmoPDgCDGzbUMbmqzBoScY.jpg",
+      "url": "https://animefire.one/episode/0rtXPYyRJXU",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/-N8L4LpPtxwwPI95FFzMQzaYWy2VDn9H7jgIroP_Q4KD1cWwSMuF8EvbeuSO3oLYJeWPH8Pq2T6QGPNqUusUkUc-MB6Dyel57HE48qP0J5IsLpa2ajjuvbOtayj_kZq8HzCtZ3jF/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one/"
+          },
           "quality": "480p",
           "audio": "legendado",
+          "source": "animefire",
           "verified_at": "2026-11-30T10:21:25Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "0rtXPYyRJXU",
+          "url": "https://animefire.one/episode/0rtXPYyRJXU",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 3: Episódio 3: Afinal, tudo que tenho é coragem",
+          "thumbnail": "https://image.tmdb.org/t/p/original/hUKVEXmoPDgCDGzbUMbmqzBoScY.jpg",
+          "source_page": "https://animefire.one/episode/0rtXPYyRJXU",
+          "source_item": "tv-direct:3g1v8v56uun"
         }
       ],
       "state": "resolved",
@@ -83,8 +135,21 @@
       "title": "Episódio 4: Quando você encontra a melhor equipe",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/mCLu8ATi2gQBDILDjSgsRfzrtga.jpg",
+      "url": "https://animefire.one/episode/9QgMqH1ny0J",
       "audio": "Legendado",
       "players": [],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "9QgMqH1ny0J",
+          "url": "https://animefire.one/episode/9QgMqH1ny0J",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 4: Episódio 4: Quando você encontra a melhor equipe",
+          "thumbnail": "https://image.tmdb.org/t/p/original/mCLu8ATi2gQBDILDjSgsRfzrtga.jpg",
+          "source_page": "https://animefire.one/episode/9QgMqH1ny0J",
+          "source_item": "tv-direct:3g1v8v56uun"
+        }
+      ],
       "state": "pending",
       "player_state": "pending",
       "players_valid": 0
@@ -96,15 +161,33 @@
       "title": "Episódio 5: A vida daquele que ilumina a luz",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/qxakSsABZbHBuRtnCjMWn7jA2bQ.jpg",
+      "url": "https://animefire.one/episode/Kx736cnPB_p",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/kSfc0Z_V65qcRMegYwp9W5ve5zK_deCUiWFhhFreG1fMs8UrJxt2eIwUesqg8VdnR7qsSPsWVoahhf9D7VQMWqGyCW48brPBzgGLahzLeHFgLG0Cl4eqbQ62XZtIjrUfKNsrBEly/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one/"
+          },
           "quality": "480p",
           "audio": "legendado",
+          "source": "animefire",
           "verified_at": "2026-11-30T10:21:25Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "Kx736cnPB_p",
+          "url": "https://animefire.one/episode/Kx736cnPB_p",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 5: Episódio 5: A vida daquele que ilumina a luz",
+          "thumbnail": "https://image.tmdb.org/t/p/original/qxakSsABZbHBuRtnCjMWn7jA2bQ.jpg",
+          "source_page": "https://animefire.one/episode/Kx736cnPB_p",
+          "source_item": "tv-direct:3g1v8v56uun"
         }
       ],
       "state": "resolved",
@@ -118,15 +201,33 @@
       "title": "Os dois em margens opostas",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/b7l6WR0P4sRW1pj2Pi0K0AUZ3HE.jpg",
+      "url": "https://animefire.one/episode/8qGgMyaTlOe",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/kCn6OHECz2pFqxWmAEf9uwa_zzQr1vBwRJipJzZwqTwy7-agXzcaX-Z-BLLLeWpGZf9tmFW_BlgNdKQ3jsOntanB5q1enaTD_MhEq2Sv2OSMm86gEOjrSynSdaiMjKBfpKdLnaSs/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one/"
+          },
           "quality": "480p",
           "audio": "legendado",
+          "source": "animefire",
           "verified_at": "2026-11-30T10:21:25Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "8qGgMyaTlOe",
+          "url": "https://animefire.one/episode/8qGgMyaTlOe",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 6: Os dois em margens opostas",
+          "thumbnail": "https://image.tmdb.org/t/p/original/b7l6WR0P4sRW1pj2Pi0K0AUZ3HE.jpg",
+          "source_page": "https://animefire.one/episode/8qGgMyaTlOe",
+          "source_item": "tv-direct:3g1v8v56uun"
         }
       ],
       "state": "resolved",
@@ -140,15 +241,33 @@
       "title": "Não dê felicidade a essa pessoa",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/yyFanQiwK8HxZUKMsdRV1h1iwvX.jpg",
+      "url": "https://animefire.one/episode/AAxiMWEJ3Dq",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/UY7V4GAG7R3BKRAeezEDCITA_SMNCZ9Q0cbLZpn6TFlZmpUcDEpuRfgXhQMQOM6HWPlsumXY5z7Uv6kx67AwOABYSK82zUa6-oLW8uH1qZSuZ_nZ_YTsGvQ0szcUsBWVLUdXA1ED/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one/"
+          },
           "quality": "480p",
           "audio": "legendado",
+          "source": "animefire",
           "verified_at": "2026-11-30T10:21:25Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "AAxiMWEJ3Dq",
+          "url": "https://animefire.one/episode/AAxiMWEJ3Dq",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 7: Não dê felicidade a essa pessoa",
+          "thumbnail": "https://image.tmdb.org/t/p/original/yyFanQiwK8HxZUKMsdRV1h1iwvX.jpg",
+          "source_page": "https://animefire.one/episode/AAxiMWEJ3Dq",
+          "source_item": "tv-direct:3g1v8v56uun"
         }
       ],
       "state": "resolved",
@@ -162,8 +281,21 @@
       "title": "Não se atreva a aceitar este trabalho levianamente",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/61S3CtHSaDSMxSAxVL5BaEMH9KM.jpg",
+      "url": "https://animefire.one/episode/GSyR2qa26uK",
       "audio": "Legendado",
       "players": [],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "GSyR2qa26uK",
+          "url": "https://animefire.one/episode/GSyR2qa26uK",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 8: Não se atreva a aceitar este trabalho levianamente",
+          "thumbnail": "https://image.tmdb.org/t/p/original/61S3CtHSaDSMxSAxVL5BaEMH9KM.jpg",
+          "source_page": "https://animefire.one/episode/GSyR2qa26uK",
+          "source_item": "tv-direct:3g1v8v56uun"
+        }
+      ],
       "state": "pending",
       "player_state": "pending",
       "players_valid": 0
@@ -175,15 +307,33 @@
       "title": "Vou emitir uma luz e desaparecer",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/9Dt3zEVZLAlGcy9K6qN7inUA2KW.jpg",
+      "url": "https://animefire.one/episode/YEYZgXB0LOX",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/8prqLwqoOvHNXLrv6bEDvIcENRWmsFK9m98_PSyBolFfVHzk1UDBE52lAU2pF5aBu4dycYSw0ChYgf-2nuHKqVXIFN1F_k65qeIVgJrYTruxGlQJHuXUKenXdAfpPLCucYCjpb9H/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one/"
+          },
           "quality": "480p",
           "audio": "legendado",
+          "source": "animefire",
           "verified_at": "2026-11-30T10:21:25Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "YEYZgXB0LOX",
+          "url": "https://animefire.one/episode/YEYZgXB0LOX",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 9: Vou emitir uma luz e desaparecer",
+          "thumbnail": "https://image.tmdb.org/t/p/original/9Dt3zEVZLAlGcy9K6qN7inUA2KW.jpg",
+          "source_page": "https://animefire.one/episode/YEYZgXB0LOX",
+          "source_item": "tv-direct:3g1v8v56uun"
         }
       ],
       "state": "resolved",
@@ -197,15 +347,33 @@
       "title": "Afinal, minha vida nunca começou",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/hAevgFhD3gvVgAlTCdOz74mJ0P3.jpg",
+      "url": "https://animefire.one/episode/iAC7IMh970p",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/YRUrxfnfJvOLsfGDrISEej2Pj5qlZtGQ4YHOYX14GmxjD8yJkl1UAbsK_QouH2f2cPVG8EOO-pfG1gzKajLu6VZ0XD5tdgGoxFtxZ3lIyNcYZSPczsd6iyQszAhc_4ES-5QZg7xj6iQ/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one/"
+          },
           "quality": "480p",
           "audio": "legendado",
+          "source": "animefire",
           "verified_at": "2026-11-30T10:21:25Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "iAC7IMh970p",
+          "url": "https://animefire.one/episode/iAC7IMh970p",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 10: Afinal, minha vida nunca começou",
+          "thumbnail": "https://image.tmdb.org/t/p/original/hAevgFhD3gvVgAlTCdOz74mJ0P3.jpg",
+          "source_page": "https://animefire.one/episode/iAC7IMh970p",
+          "source_item": "tv-direct:3g1v8v56uun"
         }
       ],
       "state": "resolved",
@@ -219,15 +387,33 @@
       "title": "Eren, o Canhoto",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/emSev4KffI2XiYg9c2ws1xWcpuk.jpg",
+      "url": "https://animefire.one/episode/qv-JFYA8uOi",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/bSndl6_sGt17ga78ms9_SgnS7dUX8vmHg1t_VEdZ1FQnYyGlKAXVmt3Q9k-ImrVacRGeuFg7jDzq5u6JZmP1G1LyKeaQrOnnnUMNYtXwZXR7dnsiaND-DNEA8jyCylbEtu7QCGHHyhA/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one/"
+          },
           "quality": "480p",
           "audio": "legendado",
+          "source": "animefire",
           "verified_at": "2026-11-30T10:21:25Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "qv-JFYA8uOi",
+          "url": "https://animefire.one/episode/qv-JFYA8uOi",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 11: Eren, o Canhoto",
+          "thumbnail": "https://image.tmdb.org/t/p/original/emSev4KffI2XiYg9c2ws1xWcpuk.jpg",
+          "source_page": "https://animefire.one/episode/qv-JFYA8uOi",
+          "source_item": "tv-direct:3g1v8v56uun"
         }
       ],
       "state": "resolved",
@@ -241,8 +427,21 @@
       "title": "O eu perfeito",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/2ABorpC4xFLYyHdfAdewJPFkCdi.jpg",
+      "url": "https://animefire.one/episode/MgLUqQpyLiM",
       "audio": "Legendado",
       "players": [],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "MgLUqQpyLiM",
+          "url": "https://animefire.one/episode/MgLUqQpyLiM",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 12: O eu perfeito",
+          "thumbnail": "https://image.tmdb.org/t/p/original/2ABorpC4xFLYyHdfAdewJPFkCdi.jpg",
+          "source_page": "https://animefire.one/episode/MgLUqQpyLiM",
+          "source_item": "tv-direct:3g1v8v56uun"
+        }
+      ],
       "state": "pending",
       "player_state": "pending",
       "players_valid": 0
@@ -254,15 +453,33 @@
       "title": "Para todas as pessoas que não conseguiram se tornar gênios",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/eTfVxnDU3wptanh1O7bp6FU8jsQ.jpg",
+      "url": "https://animefire.one/episode/YsY8_spApK_",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/HroBsx5yS9Fhz6TehEgMfGM3_VX9GpTYE7mGycqsxEf5nrFPT_xeByYql2BaAbZgnOuhFIKBvZ2uZJrBAbpojogRvTjGf4fI9jmBzaFOnvNee0k9S9hE5h1v1ZwRfcUjKkuD88TbAlM/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one/"
+          },
           "quality": "480p",
           "audio": "legendado",
+          "source": "animefire",
           "verified_at": "2026-11-30T10:21:25Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "YsY8_spApK_",
+          "url": "https://animefire.one/episode/YsY8_spApK_",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 13: Para todas as pessoas que não conseguiram se tornar gênios",
+          "thumbnail": "https://image.tmdb.org/t/p/original/eTfVxnDU3wptanh1O7bp6FU8jsQ.jpg",
+          "source_page": "https://animefire.one/episode/YsY8_spApK_",
+          "source_item": "tv-direct:3g1v8v56uun"
         }
       ],
       "state": "resolved",

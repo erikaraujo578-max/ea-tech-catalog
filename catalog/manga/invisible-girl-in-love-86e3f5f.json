@@ -31,21 +31,28 @@
     "https://raw.githubusercontent.com/erikaraujo578-max/ea-tech-catalog/main/catalog/fallback/ea-tech-cover.svg"
   ],
   "cover_fallback": true,
+  "sources": [
+    "mangadex"
+  ],
   "updated_at": "2026-11-29T19:25:34.053Z",
   "episodes": [],
   "chapters": [
     {
       "number": "1",
       "title": "Soko wa Chuumon no Ooi Ryouriten",
+      "url": "https://mangadex.org/chapter/729d651f-522b-48a7-b536-32e2f19a39d7",
       "lang": "pt-br",
-      "reader_mode": "waiting",
+      "provider": "mangadex",
+      "reader_mode": "open_source_url",
       "images": []
     },
     {
       "number": "3",
       "title": "Matryoshka",
+      "url": "https://mangadex.org/chapter/0a1c3f97-57b5-4d84-9f71-563d14647333",
       "lang": "pt-br",
-      "reader_mode": "waiting",
+      "provider": "mangadex",
+      "reader_mode": "open_source_url",
       "images": []
     }
   ]

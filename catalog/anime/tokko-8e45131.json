@@ -21,6 +21,9 @@
     "https://image.tmdb.org/t/p/original/bJpyNu7zyeTHsGudJU51OLpY4w5.jpg"
   ],
   "cover_fallback": false,
+  "sources": [
+    "animefire"
+  ],
   "updated_at": "2026-11-30T10:36:45Z",
   "episodes": [
     {
@@ -30,15 +33,33 @@
       "title": "Amanhecer ~ 'despertar'",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/bJpyNu7zyeTHsGudJU51OLpY4w5.jpg",
+      "url": "https://animefire.one/episode/tHALTJy9EUL",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/BLlniJraxmpeTuo-ffbEOowkwKTxFesMugne3UA2_iVDrLfEXEpZXzIhj0rpiWYUuoGuIM2QO-1Vu1Ts0g/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one/"
+          },
           "quality": "360p",
           "audio": "legendado",
+          "source": "animefire",
           "verified_at": "2026-11-30T10:21:25Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "tHALTJy9EUL",
+          "url": "https://animefire.one/episode/tHALTJy9EUL",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 1: Amanhecer ~ 'despertar'",
+          "thumbnail": "https://image.tmdb.org/t/p/original/bJpyNu7zyeTHsGudJU51OLpY4w5.jpg",
+          "source_page": "https://animefire.one/episode/tHALTJy9EUL",
+          "source_item": "tv-direct:1FNPYik5PBq"
         }
       ],
       "state": "resolved",
@@ -52,8 +73,21 @@
       "title": "Sonho ~ 'uma garota aparece'",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/bJpyNu7zyeTHsGudJU51OLpY4w5.jpg",
+      "url": "https://animefire.one/episode/cZDhuYAszHH",
       "audio": "Legendado",
       "players": [],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "cZDhuYAszHH",
+          "url": "https://animefire.one/episode/cZDhuYAszHH",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 2: Sonho ~ 'uma garota aparece'",
+          "thumbnail": "https://image.tmdb.org/t/p/original/bJpyNu7zyeTHsGudJU51OLpY4w5.jpg",
+          "source_page": "https://animefire.one/episode/cZDhuYAszHH",
+          "source_item": "tv-direct:1FNPYik5PBq"
+        }
+      ],
       "state": "pending",
       "player_state": "pending",
       "players_valid": 0
@@ -65,15 +99,33 @@
       "title": "Bond ~ 'momentos seriam perdidos'",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/bJpyNu7zyeTHsGudJU51OLpY4w5.jpg",
+      "url": "https://animefire.one/episode/Gf2F9zEaqBp",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/9t70SGge9WS091BCNh135qRyPfH_qcCA31H15oLQuU4NurKxxpxVemFdWG8X8DVQxACmcLSpbFWfvPgxWQ/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one/"
+          },
           "quality": "360p",
           "audio": "legendado",
+          "source": "animefire",
           "verified_at": "2026-11-30T10:21:25Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "Gf2F9zEaqBp",
+          "url": "https://animefire.one/episode/Gf2F9zEaqBp",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 3: Bond ~ 'momentos seriam perdidos'",
+          "thumbnail": "https://image.tmdb.org/t/p/original/bJpyNu7zyeTHsGudJU51OLpY4w5.jpg",
+          "source_page": "https://animefire.one/episode/Gf2F9zEaqBp",
+          "source_item": "tv-direct:1FNPYik5PBq"
         }
       ],
       "state": "resolved",
@@ -87,15 +139,33 @@
       "title": "Presságio ~ 'cadáveres no laboratório'",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/bJpyNu7zyeTHsGudJU51OLpY4w5.jpg",
+      "url": "https://animefire.one/episode/BOHkYyiEO7y",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/fTxw4HgkqHpVgtrkdIXGLtwCcOidX0v54fExYv0FnWdfpiNvGOS_ny4VLjMnUoYY/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one/"
+          },
           "quality": "480p",
           "audio": "legendado",
+          "source": "animefire",
           "verified_at": "2026-11-30T10:21:25Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "BOHkYyiEO7y",
+          "url": "https://animefire.one/episode/BOHkYyiEO7y",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 4: Presságio ~ 'cadáveres no laboratório'",
+          "thumbnail": "https://image.tmdb.org/t/p/original/bJpyNu7zyeTHsGudJU51OLpY4w5.jpg",
+          "source_page": "https://animefire.one/episode/BOHkYyiEO7y",
+          "source_item": "tv-direct:1FNPYik5PBq"
         }
       ],
       "state": "resolved",
@@ -109,8 +179,21 @@
       "title": "Fantasma ~ 'um pai, sozinho'",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/bJpyNu7zyeTHsGudJU51OLpY4w5.jpg",
+      "url": "https://animefire.one/episode/1VHrEDrGiEi",
       "audio": "Legendado",
       "players": [],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "1VHrEDrGiEi",
+          "url": "https://animefire.one/episode/1VHrEDrGiEi",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 5: Fantasma ~ 'um pai, sozinho'",
+          "thumbnail": "https://image.tmdb.org/t/p/original/bJpyNu7zyeTHsGudJU51OLpY4w5.jpg",
+          "source_page": "https://animefire.one/episode/1VHrEDrGiEi",
+          "source_item": "tv-direct:1FNPYik5PBq"
+        }
+      ],
       "state": "pending",
       "player_state": "pending",
       "players_valid": 0
@@ -122,15 +205,33 @@
       "title": "Tristeza ~ 'quem mata meu irmão'",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/bJpyNu7zyeTHsGudJU51OLpY4w5.jpg",
+      "url": "https://animefire.one/episode/gBJBnTG0VJO",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/ZeP9klKEG9_Xb9xmIPMrqsP6N1DMcQpS0njd0hGKuQFlzwt2nUKU5iMvaHJ2sS3LEX7rsLzqWYnhsMeIyg/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one/"
+          },
           "quality": "360p",
           "audio": "legendado",
+          "source": "animefire",
           "verified_at": "2026-11-30T10:21:25Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "gBJBnTG0VJO",
+          "url": "https://animefire.one/episode/gBJBnTG0VJO",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 6: Tristeza ~ 'quem mata meu irmão'",
+          "thumbnail": "https://image.tmdb.org/t/p/original/bJpyNu7zyeTHsGudJU51OLpY4w5.jpg",
+          "source_page": "https://animefire.one/episode/gBJBnTG0VJO",
+          "source_item": "tv-direct:1FNPYik5PBq"
         }
       ],
       "state": "resolved",
@@ -144,8 +245,21 @@
       "title": "Amor ~ 'um telefonema'",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/bJpyNu7zyeTHsGudJU51OLpY4w5.jpg",
+      "url": "https://animefire.one/episode/-JFLue3YsdW",
       "audio": "Legendado",
       "players": [],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "-JFLue3YsdW",
+          "url": "https://animefire.one/episode/-JFLue3YsdW",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 7: Amor ~ 'um telefonema'",
+          "thumbnail": "https://image.tmdb.org/t/p/original/bJpyNu7zyeTHsGudJU51OLpY4w5.jpg",
+          "source_page": "https://animefire.one/episode/-JFLue3YsdW",
+          "source_item": "tv-direct:1FNPYik5PBq"
+        }
+      ],
       "state": "pending",
       "player_state": "pending",
       "players_valid": 0
@@ -157,15 +271,33 @@
       "title": "Acordado ~ 'hora de dizer adeus'",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/bJpyNu7zyeTHsGudJU51OLpY4w5.jpg",
+      "url": "https://animefire.one/episode/O-S-6hSpfHy",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/UMNPnOR0DKY6O7FEx6rDsoDnTasxiICF94r2iyftVyvj_Sx0DnK_h1wYpBmY5teOCSCY_mxTrnJUXrKq0w/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one/"
+          },
           "quality": "360p",
           "audio": "legendado",
+          "source": "animefire",
           "verified_at": "2026-11-30T10:21:25Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "O-S-6hSpfHy",
+          "url": "https://animefire.one/episode/O-S-6hSpfHy",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 8: Acordado ~ 'hora de dizer adeus'",
+          "thumbnail": "https://image.tmdb.org/t/p/original/bJpyNu7zyeTHsGudJU51OLpY4w5.jpg",
+          "source_page": "https://animefire.one/episode/O-S-6hSpfHy",
+          "source_item": "tv-direct:1FNPYik5PBq"
         }
       ],
       "state": "resolved",
@@ -179,8 +311,21 @@
       "title": "Frio ~ 'nascemos para ser'",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/bJpyNu7zyeTHsGudJU51OLpY4w5.jpg",
+      "url": "https://animefire.one/episode/rxyT4-EDcU3",
       "audio": "Legendado",
       "players": [],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "rxyT4-EDcU3",
+          "url": "https://animefire.one/episode/rxyT4-EDcU3",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 9: Frio ~ 'nascemos para ser'",
+          "thumbnail": "https://image.tmdb.org/t/p/original/bJpyNu7zyeTHsGudJU51OLpY4w5.jpg",
+          "source_page": "https://animefire.one/episode/rxyT4-EDcU3",
+          "source_item": "tv-direct:1FNPYik5PBq"
+        }
+      ],
       "state": "pending",
       "player_state": "pending",
       "players_valid": 0
@@ -192,15 +337,33 @@
       "title": "Agite ~ 'deixa pra lá'",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/bJpyNu7zyeTHsGudJU51OLpY4w5.jpg",
+      "url": "https://animefire.one/episode/IF3kuxXe5F1",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/b8JP7AfVgZLO1H0ByOGpXF5mksNRZHMC0bXLitKvCh5_UEfhS8ZyBA8OXPXRxDMwHor7pWfw2UnW8DJqqQ/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one/"
+          },
           "quality": "360p",
           "audio": "legendado",
+          "source": "animefire",
           "verified_at": "2026-11-30T10:21:25Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "IF3kuxXe5F1",
+          "url": "https://animefire.one/episode/IF3kuxXe5F1",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 10: Agite ~ 'deixa pra lá'",
+          "thumbnail": "https://image.tmdb.org/t/p/original/bJpyNu7zyeTHsGudJU51OLpY4w5.jpg",
+          "source_page": "https://animefire.one/episode/IF3kuxXe5F1",
+          "source_item": "tv-direct:1FNPYik5PBq"
         }
       ],
       "state": "resolved",
@@ -214,15 +377,33 @@
       "title": "Prisão ~ 'Sem mulher, sem choro'",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/bJpyNu7zyeTHsGudJU51OLpY4w5.jpg",
+      "url": "https://animefire.one/episode/tdjEMPzh62t",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/QSfAh1gUDoMS_ddXIiWWgcgr3tcu7ZwcGzCNzubonQLEoqj0JPind0bmz7X69GKyQBCRDFaLGIl384k2Hw/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one/"
+          },
           "quality": "360p",
           "audio": "legendado",
+          "source": "animefire",
           "verified_at": "2026-11-30T10:21:25Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "tdjEMPzh62t",
+          "url": "https://animefire.one/episode/tdjEMPzh62t",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 11: Prisão ~ 'Sem mulher, sem choro'",
+          "thumbnail": "https://image.tmdb.org/t/p/original/bJpyNu7zyeTHsGudJU51OLpY4w5.jpg",
+          "source_page": "https://animefire.one/episode/tdjEMPzh62t",
+          "source_item": "tv-direct:1FNPYik5PBq"
         }
       ],
       "state": "resolved",
@@ -236,15 +417,33 @@
       "title": "Raiva ~ 'se não estiver apaixonado'",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/bJpyNu7zyeTHsGudJU51OLpY4w5.jpg",
+      "url": "https://animefire.one/episode/zLjrsNWh8wn",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/P90t1ikeiUskew7HhSUryhuKiNtCkLFj05Ws1sUh8gu4t3ghSWT_kzBClIKJpLJReSq9_0pePWqDCIERiA/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one/"
+          },
           "quality": "360p",
           "audio": "legendado",
+          "source": "animefire",
           "verified_at": "2026-11-30T10:21:25Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "zLjrsNWh8wn",
+          "url": "https://animefire.one/episode/zLjrsNWh8wn",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 12: Raiva ~ 'se não estiver apaixonado'",
+          "thumbnail": "https://image.tmdb.org/t/p/original/bJpyNu7zyeTHsGudJU51OLpY4w5.jpg",
+          "source_page": "https://animefire.one/episode/zLjrsNWh8wn",
+          "source_item": "tv-direct:1FNPYik5PBq"
         }
       ],
       "state": "resolved",
@@ -258,8 +457,21 @@
       "title": "Escuro ~ 'permanecerem ternos juntos'",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/bJpyNu7zyeTHsGudJU51OLpY4w5.jpg",
+      "url": "https://animefire.one/episode/VzUfnl9L2kF",
       "audio": "Legendado",
       "players": [],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "VzUfnl9L2kF",
+          "url": "https://animefire.one/episode/VzUfnl9L2kF",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 13: Escuro ~ 'permanecerem ternos juntos'",
+          "thumbnail": "https://image.tmdb.org/t/p/original/bJpyNu7zyeTHsGudJU51OLpY4w5.jpg",
+          "source_page": "https://animefire.one/episode/VzUfnl9L2kF",
+          "source_item": "tv-direct:1FNPYik5PBq"
+        }
+      ],
       "state": "pending",
       "player_state": "pending",
       "players_valid": 0

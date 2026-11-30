@@ -19,6 +19,9 @@
     "https://image.tmdb.org/t/p/original/fFsqPtmDYfwxQTOxpKFd0afMn6C.jpg"
   ],
   "cover_fallback": false,
+  "sources": [
+    "animefire"
+  ],
   "updated_at": "2026-11-30T10:36:45Z",
   "episodes": [
     {
@@ -28,19 +31,37 @@
       "title": "O Fantasma de Aço",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/fFsqPtmDYfwxQTOxpKFd0afMn6C.jpg",
+      "url": "https://animefire.one/episode/df3z5u5X11y",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/3fwXKQ7FyDqpn9BrPc8-ubVIjAPhASBSXhCGsHgdeHBAp9tovvj9GpDq6TOMyUTacUQazkxtshivhxlWtmLuA1vn09r8EgEq--E3/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one"
+          },
           "quality": "480p",
           "qualities": [
             "480p"
           ],
           "audio": "legendado",
           "audio_type": "legendado",
+          "source": "animefire",
           "verified_at": "2026-11-30T10:32:08.189Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "df3z5u5X11y",
+          "url": "https://animefire.one/episode/df3z5u5X11y",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 1: O Fantasma de Aço",
+          "thumbnail": "https://image.tmdb.org/t/p/original/fFsqPtmDYfwxQTOxpKFd0afMn6C.jpg",
+          "source_page": "https://animefire.one/episode/df3z5u5X11y",
+          "source_item": "tv-direct:2mIDiM8YirG"
         }
       ],
       "state": "resolved",
@@ -54,19 +75,37 @@
       "title": "Poder Despertar",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/fFsqPtmDYfwxQTOxpKFd0afMn6C.jpg",
+      "url": "https://animefire.one/episode/ncF4AMoXnd2",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/FVrzILlM8KJYp1poZEbDORDnD3HpCZDcV_TqT61tQr8Np7LVT-RCBjG97K4Xa5Ubw5mvzuE71prPt1md8H8FdGH8guMsCCTn_t-4/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one"
+          },
           "quality": "480p",
           "qualities": [
             "480p"
           ],
           "audio": "legendado",
           "audio_type": "legendado",
+          "source": "animefire",
           "verified_at": "2026-11-30T10:32:14.134Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "ncF4AMoXnd2",
+          "url": "https://animefire.one/episode/ncF4AMoXnd2",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 2: Poder Despertar",
+          "thumbnail": "https://image.tmdb.org/t/p/original/fFsqPtmDYfwxQTOxpKFd0afMn6C.jpg",
+          "source_page": "https://animefire.one/episode/ncF4AMoXnd2",
+          "source_item": "tv-direct:2mIDiM8YirG"
         }
       ],
       "state": "resolved",
@@ -80,19 +119,37 @@
       "title": "Terceiro Homem",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/fFsqPtmDYfwxQTOxpKFd0afMn6C.jpg",
+      "url": "https://animefire.one/episode/LYirNKa81o7",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/eEcgRfJrIXvReAI1h3xIqOP6VUDqEGTOwxRSghnkxtuQQjG-Q6tuOPHx-pZYYg5HLkxX0Uop9yH6REXNBoZOwwh-n9JtPtUgXJdZ/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one"
+          },
           "quality": "480p",
           "qualities": [
             "480p"
           ],
           "audio": "legendado",
           "audio_type": "legendado",
+          "source": "animefire",
           "verified_at": "2026-11-30T10:32:19.371Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "LYirNKa81o7",
+          "url": "https://animefire.one/episode/LYirNKa81o7",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 3: Terceiro Homem",
+          "thumbnail": "https://image.tmdb.org/t/p/original/fFsqPtmDYfwxQTOxpKFd0afMn6C.jpg",
+          "source_page": "https://animefire.one/episode/LYirNKa81o7",
+          "source_item": "tv-direct:2mIDiM8YirG"
         }
       ],
       "state": "resolved",
@@ -106,19 +163,37 @@
       "title": "Asas da Catástrofe",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/fFsqPtmDYfwxQTOxpKFd0afMn6C.jpg",
+      "url": "https://animefire.one/episode/_UWBUQgMf2j",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/DWcwjILMmRf5qxOwacEDePyXlX_s94qzfmkiEeBCA93dRokpvKH3w7pbezs7VIv6KQXV1pCzomEp6skEcTqPheCupdz71FmoYmEC/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one"
+          },
           "quality": "480p",
           "qualities": [
             "480p"
           ],
           "audio": "legendado",
           "audio_type": "legendado",
+          "source": "animefire",
           "verified_at": "2026-11-30T10:32:24.387Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "_UWBUQgMf2j",
+          "url": "https://animefire.one/episode/_UWBUQgMf2j",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 4: Asas da Catástrofe",
+          "thumbnail": "https://image.tmdb.org/t/p/original/fFsqPtmDYfwxQTOxpKFd0afMn6C.jpg",
+          "source_page": "https://animefire.one/episode/_UWBUQgMf2j",
+          "source_item": "tv-direct:2mIDiM8YirG"
         }
       ],
       "state": "resolved",
@@ -132,19 +207,37 @@
       "title": "Convidado do Outro Lado",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/fFsqPtmDYfwxQTOxpKFd0afMn6C.jpg",
+      "url": "https://animefire.one/episode/o6mYN6TkOf3",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/GsbhKWwbyhbMRC1CTcp_6vPFG7onDSTZdC9k33riuPPEgisDX8vfEe-wiWqYc_Ah4h2KUqNzdSkf5uBf0r9uoUq4SH_raGl4EeOC/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one"
+          },
           "quality": "480p",
           "qualities": [
             "480p"
           ],
           "audio": "legendado",
           "audio_type": "legendado",
+          "source": "animefire",
           "verified_at": "2026-11-30T10:32:29.411Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "o6mYN6TkOf3",
+          "url": "https://animefire.one/episode/o6mYN6TkOf3",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 5: Convidado do Outro Lado",
+          "thumbnail": "https://image.tmdb.org/t/p/original/fFsqPtmDYfwxQTOxpKFd0afMn6C.jpg",
+          "source_page": "https://animefire.one/episode/o6mYN6TkOf3",
+          "source_item": "tv-direct:2mIDiM8YirG"
         }
       ],
       "state": "resolved",
@@ -158,19 +251,37 @@
       "title": "Diabo Azul",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/fFsqPtmDYfwxQTOxpKFd0afMn6C.jpg",
+      "url": "https://animefire.one/episode/sdVAnLtz9q4",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/op_GgRcMb9dJP8V19mQ4RTti1p5UZEdVsU729FzJ2BCnV81CJUQFqUXBEP1qzhKzgXGouLGCQGyv4fe8l-bG43_lV1-Puzt_odM-/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one"
+          },
           "quality": "480p",
           "qualities": [
             "480p"
           ],
           "audio": "legendado",
           "audio_type": "legendado",
+          "source": "animefire",
           "verified_at": "2026-11-30T10:32:34.452Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "sdVAnLtz9q4",
+          "url": "https://animefire.one/episode/sdVAnLtz9q4",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 6: Diabo Azul",
+          "thumbnail": "https://image.tmdb.org/t/p/original/fFsqPtmDYfwxQTOxpKFd0afMn6C.jpg",
+          "source_page": "https://animefire.one/episode/sdVAnLtz9q4",
+          "source_item": "tv-direct:2mIDiM8YirG"
         }
       ],
       "state": "resolved",
@@ -184,19 +295,37 @@
       "title": "Cruzados Divinos",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/fFsqPtmDYfwxQTOxpKFd0afMn6C.jpg",
+      "url": "https://animefire.one/episode/ny_4GA2sG-4",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/HB9rGTiiaAELgFgYVz9LCQs2ZbceqNNl6ljvrscFu78j4Cq8Sd0dgxGD4vdLmTCCBQPAvaCVf7XqFdVnnfcQHaQBANUzxgt9ORsx/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one"
+          },
           "quality": "480p",
           "qualities": [
             "480p"
           ],
           "audio": "legendado",
           "audio_type": "legendado",
+          "source": "animefire",
           "verified_at": "2026-11-30T10:32:38.398Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "ny_4GA2sG-4",
+          "url": "https://animefire.one/episode/ny_4GA2sG-4",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 7: Cruzados Divinos",
+          "thumbnail": "https://image.tmdb.org/t/p/original/fFsqPtmDYfwxQTOxpKFd0afMn6C.jpg",
+          "source_page": "https://animefire.one/episode/ny_4GA2sG-4",
+          "source_item": "tv-direct:2mIDiM8YirG"
         }
       ],
       "state": "resolved",
@@ -210,19 +339,37 @@
       "title": "Arca de Aço",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/fFsqPtmDYfwxQTOxpKFd0afMn6C.jpg",
+      "url": "https://animefire.one/episode/cPOsfbZ7Mld",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/2Uyslnol7sp7m8l07KaeNwEdUf003AWZrb5Rc-gnvHwUzQZ2v0ZnAPpC1kpRODybMc1rXjatt2oPqwhDzMfCYCTOntaS93iXmXnq/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one"
+          },
           "quality": "480p",
           "qualities": [
             "480p"
           ],
           "audio": "legendado",
           "audio_type": "legendado",
+          "source": "animefire",
           "verified_at": "2026-11-30T10:32:43.512Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "cPOsfbZ7Mld",
+          "url": "https://animefire.one/episode/cPOsfbZ7Mld",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 8: Arca de Aço",
+          "thumbnail": "https://image.tmdb.org/t/p/original/fFsqPtmDYfwxQTOxpKFd0afMn6C.jpg",
+          "source_page": "https://animefire.one/episode/cPOsfbZ7Mld",
+          "source_item": "tv-direct:2mIDiM8YirG"
         }
       ],
       "state": "resolved",
@@ -236,19 +383,37 @@
       "title": "A decolagem de Hagane",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/fFsqPtmDYfwxQTOxpKFd0afMn6C.jpg",
+      "url": "https://animefire.one/episode/Q6JOGKmRTC0",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/YZDQQcaDRj5XJjl0joBahlcT4dPrYDuwv0qsHru-Q7TsB51qzQLgFG8p46kQWY4ox1sYZw31Jay8t9Sn5aqBMCasOhjKEtBH2J9P/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one"
+          },
           "quality": "480p",
           "qualities": [
             "480p"
           ],
           "audio": "legendado",
           "audio_type": "legendado",
+          "source": "animefire",
           "verified_at": "2026-11-30T10:32:48.533Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "Q6JOGKmRTC0",
+          "url": "https://animefire.one/episode/Q6JOGKmRTC0",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 9: A decolagem de Hagane",
+          "thumbnail": "https://image.tmdb.org/t/p/original/fFsqPtmDYfwxQTOxpKFd0afMn6C.jpg",
+          "source_page": "https://animefire.one/episode/Q6JOGKmRTC0",
+          "source_item": "tv-direct:2mIDiM8YirG"
         }
       ],
       "state": "resolved",
@@ -262,19 +427,37 @@
       "title": "O Senhor Elemental do Vento",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/fFsqPtmDYfwxQTOxpKFd0afMn6C.jpg",
+      "url": "https://animefire.one/episode/mRGUBF2GnUU",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/aE5DrK1h6diE8qwXl_YNbGLYRmxB2aA2ccYia3tCpCOcIrkQmRHySJMqrda-o9oDgeSTpjm_lPxN0t0goNKYaoTjkSaToaJCfJPhXg/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one"
+          },
           "quality": "480p",
           "qualities": [
             "480p"
           ],
           "audio": "legendado",
           "audio_type": "legendado",
+          "source": "animefire",
           "verified_at": "2026-11-30T10:32:53.464Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "mRGUBF2GnUU",
+          "url": "https://animefire.one/episode/mRGUBF2GnUU",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 10: O Senhor Elemental do Vento",
+          "thumbnail": "https://image.tmdb.org/t/p/original/fFsqPtmDYfwxQTOxpKFd0afMn6C.jpg",
+          "source_page": "https://animefire.one/episode/mRGUBF2GnUU",
+          "source_item": "tv-direct:2mIDiM8YirG"
         }
       ],
       "state": "resolved",
@@ -288,19 +471,37 @@
       "title": "A escolha de Masaki",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/fFsqPtmDYfwxQTOxpKFd0afMn6C.jpg",
+      "url": "https://animefire.one/episode/lXIuIbGWOXn",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/ncTClQvSnVAEBxS0Va72kQA4KGwCoPO11nBRdRQdcMtXN6eU-S7aBOHE_7SFmkjr1P1i-eNwaFcLLB22p3GzX9JKgw86Q-y4Z94UJg/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one"
+          },
           "quality": "480p",
           "qualities": [
             "480p"
           ],
           "audio": "legendado",
           "audio_type": "legendado",
+          "source": "animefire",
           "verified_at": "2026-11-30T10:32:58.523Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "lXIuIbGWOXn",
+          "url": "https://animefire.one/episode/lXIuIbGWOXn",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 11: A escolha de Masaki",
+          "thumbnail": "https://image.tmdb.org/t/p/original/fFsqPtmDYfwxQTOxpKFd0afMn6C.jpg",
+          "source_page": "https://animefire.one/episode/lXIuIbGWOXn",
+          "source_item": "tv-direct:2mIDiM8YirG"
         }
       ],
       "state": "resolved",
@@ -314,19 +515,37 @@
       "title": "Armadilha",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/fFsqPtmDYfwxQTOxpKFd0afMn6C.jpg",
+      "url": "https://animefire.one/episode/j7rBHI2efXB",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/SjVwX7ipPoFiiFxoMWa29n9Yo7qrDmyJxgB01AhWir7OLOdhyuKWCVGD50dxm7reG0CHoeO3LRoslgA12jrCpfDDCw4UJfDGQjJUeg/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one"
+          },
           "quality": "480p",
           "qualities": [
             "480p"
           ],
           "audio": "legendado",
           "audio_type": "legendado",
+          "source": "animefire",
           "verified_at": "2026-11-30T10:33:03.624Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "j7rBHI2efXB",
+          "url": "https://animefire.one/episode/j7rBHI2efXB",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 12: Armadilha",
+          "thumbnail": "https://image.tmdb.org/t/p/original/fFsqPtmDYfwxQTOxpKFd0afMn6C.jpg",
+          "source_page": "https://animefire.one/episode/j7rBHI2efXB",
+          "source_item": "tv-direct:2mIDiM8YirG"
         }
       ],
       "state": "resolved",
@@ -340,19 +559,37 @@
       "title": "Presságio da Batalha",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/fFsqPtmDYfwxQTOxpKFd0afMn6C.jpg",
+      "url": "https://animefire.one/episode/I0h8yod2mFn",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/H4WS21TtKJr-Skr2UzHaCOCDRX2UTScuGOgKn3SRBb6TkcQRPerF5YHcPlxV01-nfo91iWb8eLGvu1J4D2USuxLqyK9kQ94B3F_jIA/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one"
+          },
           "quality": "480p",
           "qualities": [
             "480p"
           ],
           "audio": "legendado",
           "audio_type": "legendado",
+          "source": "animefire",
           "verified_at": "2026-11-30T10:33:08.610Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "I0h8yod2mFn",
+          "url": "https://animefire.one/episode/I0h8yod2mFn",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 13: Presságio da Batalha",
+          "thumbnail": "https://image.tmdb.org/t/p/original/fFsqPtmDYfwxQTOxpKFd0afMn6C.jpg",
+          "source_page": "https://animefire.one/episode/I0h8yod2mFn",
+          "source_item": "tv-direct:2mIDiM8YirG"
         }
       ],
       "state": "resolved",
@@ -366,19 +603,37 @@
       "title": "Operação Breakout",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/fFsqPtmDYfwxQTOxpKFd0afMn6C.jpg",
+      "url": "https://animefire.one/episode/jdvji39O4iG",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/7idF3CYXcvEmZvHHCjCfPEcWiNrrTIQIDT0l88-4IBBujg83hwsCLR6qd20JoS2dISl131DgYS985X92_L6a9h9vFldb1SmFKq3bZg/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one"
+          },
           "quality": "480p",
           "qualities": [
             "480p"
           ],
           "audio": "legendado",
           "audio_type": "legendado",
+          "source": "animefire",
           "verified_at": "2026-11-30T10:33:13.600Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "jdvji39O4iG",
+          "url": "https://animefire.one/episode/jdvji39O4iG",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 14: Operação Breakout",
+          "thumbnail": "https://image.tmdb.org/t/p/original/fFsqPtmDYfwxQTOxpKFd0afMn6C.jpg",
+          "source_page": "https://animefire.one/episode/jdvji39O4iG",
+          "source_item": "tv-direct:2mIDiM8YirG"
         }
       ],
       "state": "resolved",
@@ -392,19 +647,37 @@
       "title": "Um Golpe dos Céus",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/fFsqPtmDYfwxQTOxpKFd0afMn6C.jpg",
+      "url": "https://animefire.one/episode/ikGfB9mVTc2",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/RO44KzvayahqtOHS-WU4TiRDgVnU57sFsWDtItjwwslGDh4_xkJzoopHSPT9k3Tu6oy8S8v4_sElBCOsN9LXvFn2B3yFGE10V5M4ZA/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one"
+          },
           "quality": "480p",
           "qualities": [
             "480p"
           ],
           "audio": "legendado",
           "audio_type": "legendado",
+          "source": "animefire",
           "verified_at": "2026-11-30T10:33:18.586Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "ikGfB9mVTc2",
+          "url": "https://animefire.one/episode/ikGfB9mVTc2",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 15: Um Golpe dos Céus",
+          "thumbnail": "https://image.tmdb.org/t/p/original/fFsqPtmDYfwxQTOxpKFd0afMn6C.jpg",
+          "source_page": "https://animefire.one/episode/ikGfB9mVTc2",
+          "source_item": "tv-direct:2mIDiM8YirG"
         }
       ],
       "state": "resolved",
@@ -418,19 +691,37 @@
       "title": "Último pedido de Bian",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/fFsqPtmDYfwxQTOxpKFd0afMn6C.jpg",
+      "url": "https://animefire.one/episode/PoTXW263a-W",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/Vyu9Q_4uw5o-6oW_Rn9TE7WNV5baH1mCZDtdeIDFJkhyl64_lTl-jtEFj6HmYVnMduN4Jl40cQZGo38zoUV3INNOsI0cuLIrjaZ6VA/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one"
+          },
           "quality": "480p",
           "qualities": [
             "480p"
           ],
           "audio": "legendado",
           "audio_type": "legendado",
+          "source": "animefire",
           "verified_at": "2026-11-30T10:33:23.618Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "PoTXW263a-W",
+          "url": "https://animefire.one/episode/PoTXW263a-W",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 16: Último pedido de Bian",
+          "thumbnail": "https://image.tmdb.org/t/p/original/fFsqPtmDYfwxQTOxpKFd0afMn6C.jpg",
+          "source_page": "https://animefire.one/episode/PoTXW263a-W",
+          "source_item": "tv-direct:2mIDiM8YirG"
         }
       ],
       "state": "resolved",
@@ -444,19 +735,37 @@
       "title": "Princesinha",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/fFsqPtmDYfwxQTOxpKFd0afMn6C.jpg",
+      "url": "https://animefire.one/episode/4w1S2-tj1i3",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/VRv-ajW8A_dOxplALbhPENUJwcQdQWDA4kG_n_3pSXTmfzIM4yY6S7xs8Zx1A-lvmfiKPq-xBTBQobSrKml_dsSjBO5IjAASuLcvDw/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one"
+          },
           "quality": "480p",
           "qualities": [
             "480p"
           ],
           "audio": "legendado",
           "audio_type": "legendado",
+          "source": "animefire",
           "verified_at": "2026-11-30T10:33:28.685Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "4w1S2-tj1i3",
+          "url": "https://animefire.one/episode/4w1S2-tj1i3",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 17: Princesinha",
+          "thumbnail": "https://image.tmdb.org/t/p/original/fFsqPtmDYfwxQTOxpKFd0afMn6C.jpg",
+          "source_page": "https://animefire.one/episode/4w1S2-tj1i3",
+          "source_item": "tv-direct:2mIDiM8YirG"
         }
       ],
       "state": "resolved",
@@ -470,19 +779,37 @@
       "title": "Ryuune e Valsione",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/fFsqPtmDYfwxQTOxpKFd0afMn6C.jpg",
+      "url": "https://animefire.one/episode/IS0kAWiWfc9",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/8B8w-w4lZlPD5hqYq52G3eORnqDXJfSpEYDlzalQmQU9s7MFNemOd7z390vUk0biNY90VaRZdY9RI1Uq3dQPhkxkm2WgPqeCv8B1MQ/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one"
+          },
           "quality": "480p",
           "qualities": [
             "480p"
           ],
           "audio": "legendado",
           "audio_type": "legendado",
+          "source": "animefire",
           "verified_at": "2026-11-30T10:33:33.600Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "IS0kAWiWfc9",
+          "url": "https://animefire.one/episode/IS0kAWiWfc9",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 18: Ryuune e Valsione",
+          "thumbnail": "https://image.tmdb.org/t/p/original/fFsqPtmDYfwxQTOxpKFd0afMn6C.jpg",
+          "source_page": "https://animefire.one/episode/IS0kAWiWfc9",
+          "source_item": "tv-direct:2mIDiM8YirG"
         }
       ],
       "state": "resolved",
@@ -496,19 +823,37 @@
       "title": "A estrela do mal aparece",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/fFsqPtmDYfwxQTOxpKFd0afMn6C.jpg",
+      "url": "https://animefire.one/episode/FWZkbBeB02Y",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/3b0J9qhjyZbx9GxT8DLIBH-XAlkdDsTxoRG1Xsw6upxza421bXbsqieF9HJJR1wkGj5__Eu7BoWYaTgncoQrnMdJ37Jel5S6auKw2g/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one"
+          },
           "quality": "480p",
           "qualities": [
             "480p"
           ],
           "audio": "legendado",
           "audio_type": "legendado",
+          "source": "animefire",
           "verified_at": "2026-11-30T10:33:39.719Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "FWZkbBeB02Y",
+          "url": "https://animefire.one/episode/FWZkbBeB02Y",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 19: A estrela do mal aparece",
+          "thumbnail": "https://image.tmdb.org/t/p/original/fFsqPtmDYfwxQTOxpKFd0afMn6C.jpg",
+          "source_page": "https://animefire.one/episode/FWZkbBeB02Y",
+          "source_item": "tv-direct:2mIDiM8YirG"
         }
       ],
       "state": "resolved",
@@ -522,19 +867,37 @@
       "title": "Cruzados Divinos (DC) do Sol Poente",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/fFsqPtmDYfwxQTOxpKFd0afMn6C.jpg",
+      "url": "https://animefire.one/episode/boh1j1Ghl-J",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/EqE5CKPU8bmRoONaca-ROR5QsWdlx1xxmWQ9zzh7_PUnHI1UTuUXf96S99M2G-JsCd-Y8_mds4FxPrQ4dsCo2kYg3RJwkgqJ4GvuoQ/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one"
+          },
           "quality": "480p",
           "qualities": [
             "480p"
           ],
           "audio": "legendado",
           "audio_type": "legendado",
+          "source": "animefire",
           "verified_at": "2026-11-30T10:33:45.370Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "boh1j1Ghl-J",
+          "url": "https://animefire.one/episode/boh1j1Ghl-J",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 20: Cruzados Divinos (DC) do Sol Poente",
+          "thumbnail": "https://image.tmdb.org/t/p/original/fFsqPtmDYfwxQTOxpKFd0afMn6C.jpg",
+          "source_page": "https://animefire.one/episode/boh1j1Ghl-J",
+          "source_item": "tv-direct:2mIDiM8YirG"
         }
       ],
       "state": "resolved",
@@ -548,19 +911,37 @@
       "title": "Dúvida",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/fFsqPtmDYfwxQTOxpKFd0afMn6C.jpg",
+      "url": "https://animefire.one/episode/EX9gb_5KLNR",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/x8d39SQBEncR0iz_5ITaTqUC1V9sLTXKoYZlgEppchEH4g7WyK9R6rxRl3NX_BxWvOqKen052luoDj6DRc1WSkO4C-UKX-W3konI8Q/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one"
+          },
           "quality": "480p",
           "qualities": [
             "480p"
           ],
           "audio": "legendado",
           "audio_type": "legendado",
+          "source": "animefire",
           "verified_at": "2026-11-30T10:33:52.383Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "EX9gb_5KLNR",
+          "url": "https://animefire.one/episode/EX9gb_5KLNR",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 21: Dúvida",
+          "thumbnail": "https://image.tmdb.org/t/p/original/fFsqPtmDYfwxQTOxpKFd0afMn6C.jpg",
+          "source_page": "https://animefire.one/episode/EX9gb_5KLNR",
+          "source_item": "tv-direct:2mIDiM8YirG"
         }
       ],
       "state": "resolved",
@@ -574,19 +955,37 @@
       "title": "A mira do Traidor",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/fFsqPtmDYfwxQTOxpKFd0afMn6C.jpg",
+      "url": "https://animefire.one/episode/2lgG9HI_O5T",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/NdznNsMYuv4aDfviMJg8NJcOMuP0Zg42FPsmj74h3eK1USwiKOvVni34riBM06QoPSuaUoczPSRcS05s9w4Acb8_olic7GMX5gF8GA/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one"
+          },
           "quality": "480p",
           "qualities": [
             "480p"
           ],
           "audio": "legendado",
           "audio_type": "legendado",
+          "source": "animefire",
           "verified_at": "2026-11-30T10:33:57.709Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "2lgG9HI_O5T",
+          "url": "https://animefire.one/episode/2lgG9HI_O5T",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 22: A mira do Traidor",
+          "thumbnail": "https://image.tmdb.org/t/p/original/fFsqPtmDYfwxQTOxpKFd0afMn6C.jpg",
+          "source_page": "https://animefire.one/episode/2lgG9HI_O5T",
+          "source_item": "tv-direct:2mIDiM8YirG"
         }
       ],
       "state": "resolved",
@@ -600,19 +999,37 @@
       "title": "Dia da Separação",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/fFsqPtmDYfwxQTOxpKFd0afMn6C.jpg",
+      "url": "https://animefire.one/episode/h1xhah7bTGk",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/3M_8YfQzSVitcB0ht01YsibKFLzS4_LgrzYk3yvFuXYrH1GR7FMb60-ylwK9OXA7MBJwt8r-fnmc4OvzSzp8ZggCSsGF7PsigdMn7Q/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one"
+          },
           "quality": "480p",
           "qualities": [
             "480p"
           ],
           "audio": "legendado",
           "audio_type": "legendado",
+          "source": "animefire",
           "verified_at": "2026-11-30T10:34:02.814Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "h1xhah7bTGk",
+          "url": "https://animefire.one/episode/h1xhah7bTGk",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 23: Dia da Separação",
+          "thumbnail": "https://image.tmdb.org/t/p/original/fFsqPtmDYfwxQTOxpKFd0afMn6C.jpg",
+          "source_page": "https://animefire.one/episode/h1xhah7bTGk",
+          "source_item": "tv-direct:2mIDiM8YirG"
         }
       ],
       "state": "resolved",
@@ -626,19 +1043,37 @@
       "title": "Potência combinada",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/fFsqPtmDYfwxQTOxpKFd0afMn6C.jpg",
+      "url": "https://animefire.one/episode/rS1zB2TS175",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/yRwjKiYzP3loxAoa_MecFgvMfl9dF9i0JkYh_R_TzoBCdqgYcgEr0NT8Cy7X7yZ5Ktrq0JseAiPPe-zIfT8fRcbdLBL7UtvK8mjUBA/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one"
+          },
           "quality": "480p",
           "qualities": [
             "480p"
           ],
           "audio": "legendado",
           "audio_type": "legendado",
+          "source": "animefire",
           "verified_at": "2026-11-30T10:34:07.729Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "rS1zB2TS175",
+          "url": "https://animefire.one/episode/rS1zB2TS175",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 24: Potência combinada",
+          "thumbnail": "https://image.tmdb.org/t/p/original/fFsqPtmDYfwxQTOxpKFd0afMn6C.jpg",
+          "source_page": "https://animefire.one/episode/rS1zB2TS175",
+          "source_item": "tv-direct:2mIDiM8YirG"
         }
       ],
       "state": "resolved",
@@ -652,19 +1087,37 @@
       "title": "Guerras Divinas",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/fFsqPtmDYfwxQTOxpKFd0afMn6C.jpg",
+      "url": "https://animefire.one/episode/kQb8VxtJOFi",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/5XK-rAGnwbCncGtDr5X0DGXNv6e1Xwyv1vnngPXrH83hP4Y2doVsJh2yLPMoh1YRCeF6KbU10TA3peLSgTPDcfxUXb0kflvEXhThxg/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one"
+          },
           "quality": "480p",
           "qualities": [
             "480p"
           ],
           "audio": "legendado",
           "audio_type": "legendado",
+          "source": "animefire",
           "verified_at": "2026-11-30T10:34:12.784Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "kQb8VxtJOFi",
+          "url": "https://animefire.one/episode/kQb8VxtJOFi",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 25: Guerras Divinas",
+          "thumbnail": "https://image.tmdb.org/t/p/original/fFsqPtmDYfwxQTOxpKFd0afMn6C.jpg",
+          "source_page": "https://animefire.one/episode/kQb8VxtJOFi",
+          "source_item": "tv-direct:2mIDiM8YirG"
         }
       ],
       "state": "resolved",
@@ -678,19 +1131,37 @@
       "title": "Episódio 01",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/fFsqPtmDYfwxQTOxpKFd0afMn6C.jpg",
+      "url": "https://animefire.one/episode/_uqkeMmudQe",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/YuLoYAoIDiiE3-ViqueMKmnlLaFg4lUEtrGtgumq1nIxi9kyZkKBxOF9ZJG3fdsdRG2Hr7AwGZGgkY0x0egBaKeuwwSxdjtZ51i6zA/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one"
+          },
           "quality": "480p",
           "qualities": [
             "480p"
           ],
           "audio": "legendado",
           "audio_type": "legendado",
+          "source": "animefire",
           "verified_at": "2026-11-30T10:34:17.788Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "_uqkeMmudQe",
+          "url": "https://animefire.one/episode/_uqkeMmudQe",
+          "audio": "Legendado",
+          "title": "Temporada 2 - Episódio 1: Episódio 1",
+          "thumbnail": "https://image.tmdb.org/t/p/original/fFsqPtmDYfwxQTOxpKFd0afMn6C.jpg",
+          "source_page": "https://animefire.one/episode/_uqkeMmudQe",
+          "source_item": "tv-direct:2mIDiM8YirG"
         }
       ],
       "state": "resolved",

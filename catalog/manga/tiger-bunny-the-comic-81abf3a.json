@@ -26,14 +26,19 @@
     "https://raw.githubusercontent.com/erikaraujo578-max/ea-tech-catalog/main/catalog/fallback/ea-tech-cover.svg"
   ],
   "cover_fallback": true,
+  "sources": [
+    "mangadex"
+  ],
   "updated_at": "2026-11-29T22:26:48.815Z",
   "episodes": [],
   "chapters": [
     {
       "number": "1",
       "title": "Melhor um covarde vivo do que um herói morto...?",
+      "url": "https://mangadex.org/chapter/592fd8ee-d04a-419d-aeec-c6eb91ec4e42",
       "lang": "pt-br",
-      "reader_mode": "waiting",
+      "provider": "mangadex",
+      "reader_mode": "open_source_url",
       "images": []
     }
   ]

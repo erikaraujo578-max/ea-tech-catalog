@@ -25,6 +25,9 @@
     "https://image.tmdb.org/t/p/original/ngMp1zSWfzzPQoP5cj1YiXZtRFM.jpg"
   ],
   "cover_fallback": false,
+  "sources": [
+    "animefire"
+  ],
   "updated_at": "2026-11-30T07:55:06.198Z",
   "episodes": [
     {
@@ -34,12 +37,17 @@
       "title": "Destruição",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/aAioEsMdIXrtv7bWuDbTDD0HfTl.jpg",
+      "url": "https://animefire.one/episode/Ev78bBQn3GJ",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/t11jxkQno4bwI5Vt1Ks_dC3MOFkq6s9NA_aBXnQavTeyOoQgrm-QQBhyJ5kObtFs8wFQ1T0xm2ThQsLvUMD-jety6wXnD--ZGzv7RBc0QFysD9UikfLMsQG0yutmQrB-rLYXIB7MkhQOmQS3J5cw4fZt6io3tGIeRXBAFPt-85yRR_1bXkAEVdiz6d9YkprGZSOniafu/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one"
+          },
           "quality": "720p",
           "qualities": [
             "480p",
@@ -47,7 +55,20 @@
           ],
           "audio": "legendado",
           "audio_type": "legendado",
+          "source": "animefire",
           "verified_at": "2026-11-30T07:53:14.671Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "Ev78bBQn3GJ",
+          "source_item": "Ut_TYfWs-Zj",
+          "url": "https://animefire.one/episode/Ev78bBQn3GJ",
+          "audio": "Legendado",
+          "title": "Destruição",
+          "thumbnail": "https://image.tmdb.org/t/p/original/aAioEsMdIXrtv7bWuDbTDD0HfTl.jpg",
+          "source_page": "https://animefire.one/episode/Ev78bBQn3GJ"
         }
       ],
       "state": "resolved",
@@ -61,12 +82,17 @@
       "title": "Teste",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/dYvT03kkz2kNrFhWBMQhsA5P0RB.jpg",
+      "url": "https://animefire.one/episode/eUds1OZwUGh",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/wKTrWxwOwQCQzNC1jWS8T2du4LvasXZnyrIFQj8f9-NRX_nDD_pogTUZF3YpykcG69Ut-aI2FAB3B7hnCiOvn-IjP14N3nd-jjTVS4oNtTN4d7mTFyu-Iq9y6f5erGLFAYZ8KhNwTIAGTsyi0lH8lLEtBkhCwqakYXL6Spio1c0mrN1Hwcb84DlqnkxHKz4Bu4yhsx_Y7WVaXOr0vhIT7Rj_XBaHxt4L9XYP49aDmfMD3xPRePcwepdHTHDIAF7OexW6pw/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one"
+          },
           "quality": "1080p",
           "qualities": [
             "480p",
@@ -75,7 +101,20 @@
           ],
           "audio": "legendado",
           "audio_type": "legendado",
+          "source": "animefire",
           "verified_at": "2026-11-30T07:53:20.643Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "eUds1OZwUGh",
+          "source_item": "Ut_TYfWs-Zj",
+          "url": "https://animefire.one/episode/eUds1OZwUGh",
+          "audio": "Legendado",
+          "title": "Teste",
+          "thumbnail": "https://image.tmdb.org/t/p/original/dYvT03kkz2kNrFhWBMQhsA5P0RB.jpg",
+          "source_page": "https://animefire.one/episode/eUds1OZwUGh"
         }
       ],
       "state": "resolved",
@@ -89,12 +128,17 @@
       "title": "Companheiros",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/yY6oR4xJGGE0hloF5J26pR5zAv5.jpg",
+      "url": "https://animefire.one/episode/8v9n_y38Mdi",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/0RbhEoadFH3bsu9avEJulLRxqWiKKSZqepb_lz-6q1mkW9Kk_2de4fAsVN9aUX5kgl4mguzIHGsGpqDAfRiTJy_5mZSlyvqzJ1WDM4aIKI-2COLNFZeHrNMxUBCigU0Z9OUIbfKqrXPXDo_wBtdujRUUy1Zj9lGdUSTBuWPyz_SIVCXiGIcRbT5rbiw16Ykmnjonqm8p-bwaUcZVBN0C2JyECb7jVuR-w4InlZJuNrw_lC_xEuoSLOCIK8S17OGN4zHKAg/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one"
+          },
           "quality": "1080p",
           "qualities": [
             "480p",
@@ -103,7 +147,20 @@
           ],
           "audio": "legendado",
           "audio_type": "legendado",
+          "source": "animefire",
           "verified_at": "2026-11-30T07:53:26.687Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "8v9n_y38Mdi",
+          "source_item": "Ut_TYfWs-Zj",
+          "url": "https://animefire.one/episode/8v9n_y38Mdi",
+          "audio": "Legendado",
+          "title": "Companheiros",
+          "thumbnail": "https://image.tmdb.org/t/p/original/yY6oR4xJGGE0hloF5J26pR5zAv5.jpg",
+          "source_page": "https://animefire.one/episode/8v9n_y38Mdi"
         }
       ],
       "state": "resolved",
@@ -117,12 +174,17 @@
       "title": "Formando um grupo",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/aiVQy19kxggwEInt1PP042cqD6f.jpg",
+      "url": "https://animefire.one/episode/UTujqRK6Zc5",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/SUDRRaWrTFosmnCqEVgSjwP9m8jzeveMOSRT1wkzOklQuCyEuNN1JBKKgJv3W5fzsZqFoXC6Eh6gkeQcwBI4lhkCwldgVNSVfC1lVnuRl-ILhbwMBP6jjbnxuDAWqul8vYQZmmdaIHGpfRZ24FjYWr4yd7Upwzbo5tcF0A9PXSQVLCKVEAGL65dIECCzxoKmIWl-Ifzh7J63Z2rB9BxWCYztxr7PMaMxHSansayWldtuK3zSgPonCt8eQsLLYougLatbCA/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one"
+          },
           "quality": "1080p",
           "qualities": [
             "480p",
@@ -131,7 +193,20 @@
           ],
           "audio": "legendado",
           "audio_type": "legendado",
+          "source": "animefire",
           "verified_at": "2026-11-30T07:53:32.680Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "UTujqRK6Zc5",
+          "source_item": "Ut_TYfWs-Zj",
+          "url": "https://animefire.one/episode/UTujqRK6Zc5",
+          "audio": "Legendado",
+          "title": "Formando um grupo",
+          "thumbnail": "https://image.tmdb.org/t/p/original/aiVQy19kxggwEInt1PP042cqD6f.jpg",
+          "source_page": "https://animefire.one/episode/UTujqRK6Zc5"
         }
       ],
       "state": "resolved",
@@ -145,12 +220,17 @@
       "title": "Florete",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/glWZLUKd08FKbudtK2YfZgRO6qR.jpg",
+      "url": "https://animefire.one/episode/FjsCkvkR7Fw",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/NKCBd5dBoHC57wXtHNQHuvJ1fG_vkJugDRFFg8tZZgnw7lRzV8k6SaL4ABPwAKkwflyLM2l2bjf6vcixjeWeQP4wN6iM22S-dTUK4u50yiAHuLYadBYgKBwWSmetlcahhAoVmoOy57JG6mW5WWNyWT5eqhw9AF2SwKwu2fNPu86ZtlJjo_r3ys4eHQQBOnaH1cuaZrXdB2292jwwookHCLUsnfiZxKDTgRIi2JUTfkWOCEn98sAalogTxZH8mf2htZ0WnA/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one"
+          },
           "quality": "1080p",
           "qualities": [
             "480p",
@@ -159,7 +239,20 @@
           ],
           "audio": "legendado",
           "audio_type": "legendado",
+          "source": "animefire",
           "verified_at": "2026-11-30T07:53:38.720Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "FjsCkvkR7Fw",
+          "source_item": "Ut_TYfWs-Zj",
+          "url": "https://animefire.one/episode/FjsCkvkR7Fw",
+          "audio": "Legendado",
+          "title": "Florete",
+          "thumbnail": "https://image.tmdb.org/t/p/original/glWZLUKd08FKbudtK2YfZgRO6qR.jpg",
+          "source_page": "https://animefire.one/episode/FjsCkvkR7Fw"
         }
       ],
       "state": "resolved",
@@ -173,12 +266,17 @@
       "title": "Rodada final",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/xS8erdpU16FJWNGVD79KVrD4Qry.jpg",
+      "url": "https://animefire.one/episode/Avzq4N_hl9c",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/JxdUGdrHWyoi2ig7wCADklWEt3-7qyggV_PfM_VmL2OJvvuEm0EMBrDB1RBMS6W8kPj3tJx4m31zWPgSgRJ3GMD11xsTPhURzpc5DLGqJAb5Kv1ZCAlmfDdxPPpqbbc4TteJd4K5c9HrEh3DHjHBFvjis-vyKV2g9KifwTU6mX5yjf-bMz0HOgSjff0_IrF-W6WRSjRnje2NSSkzY_KN-a0Ar7ebyel3OtWQWNSoa-b66KeP-0nTWlisraHgfcyfpGh2uA/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one"
+          },
           "quality": "1080p",
           "qualities": [
             "480p",
@@ -187,7 +285,20 @@
           ],
           "audio": "legendado",
           "audio_type": "legendado",
+          "source": "animefire",
           "verified_at": "2026-11-30T07:53:46.063Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "Avzq4N_hl9c",
+          "source_item": "Ut_TYfWs-Zj",
+          "url": "https://animefire.one/episode/Avzq4N_hl9c",
+          "audio": "Legendado",
+          "title": "Rodada final",
+          "thumbnail": "https://image.tmdb.org/t/p/original/xS8erdpU16FJWNGVD79KVrD4Qry.jpg",
+          "source_page": "https://animefire.one/episode/Avzq4N_hl9c"
         }
       ],
       "state": "resolved",
@@ -201,12 +312,17 @@
       "title": "Besta mágica",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/9fIcsbkzQwOTeuk8y9PfBCPAe66.jpg",
+      "url": "https://animefire.one/episode/j9nafNKGjfb",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/b13cDTgLqwSFFok8Ylqwx2_RqyqyTRrGLSpY-TaQ1Azw4j-NA0jOztHhem2CjFJAtboJOEHKR6965EeWXebZWUdTELdwDZ0vHKoCNGwxyn9ppZeSk5aOvgCAtf_P4BfD7KcZQcYmdD8Pd8DSMmx-nuR7kgqlpegg3ZdCV3-VcmSJa88IEEGAnRN0XMO4JQFe9PM8AV-Dtji2C5XoBFNRWuiL-oOlh9GBfa8UED71XPvFSHQK40PXxO39fVpzozqYOY0ncw/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one"
+          },
           "quality": "1080p",
           "qualities": [
             "480p",
@@ -215,7 +331,20 @@
           ],
           "audio": "legendado",
           "audio_type": "legendado",
+          "source": "animefire",
           "verified_at": "2026-11-30T07:53:50.781Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "j9nafNKGjfb",
+          "source_item": "Ut_TYfWs-Zj",
+          "url": "https://animefire.one/episode/j9nafNKGjfb",
+          "audio": "Legendado",
+          "title": "Besta mágica",
+          "thumbnail": "https://image.tmdb.org/t/p/original/9fIcsbkzQwOTeuk8y9PfBCPAe66.jpg",
+          "source_page": "https://animefire.one/episode/j9nafNKGjfb"
         }
       ],
       "state": "resolved",
@@ -229,12 +358,17 @@
       "title": "Colisão",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/ilrUKqgNI2kcv2TLjsDftQ3pOZl.jpg",
+      "url": "https://animefire.one/episode/fiQymZ3Wa-6",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/FdB_R-0M4v0Ru0XN-T_XtfjokEVq-nFqvHHJY7Sw39O_9sXySI8BF8-tW6XXFwLfyUX_PlCY7lWti4it73kzdVQ-AZzV7dsix2YUPYUxQP650LiUJsjS5M0up_EIeXOvHvu8zkwt3bIgDfQ827EuJ2Mu2FuMncehp9XogbV6lku0hTGqXnXvM79SUpuHa433vVxSxo_oW0xnb_ic0O7-e_ZkCx5I8RcHN9olNbn4_MzwPtnkrl-tQFPsWA4e7frq9VRtug/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one"
+          },
           "quality": "1080p",
           "qualities": [
             "480p",
@@ -243,7 +377,20 @@
           ],
           "audio": "legendado",
           "audio_type": "legendado",
+          "source": "animefire",
           "verified_at": "2026-11-30T07:53:56.748Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "fiQymZ3Wa-6",
+          "source_item": "Ut_TYfWs-Zj",
+          "url": "https://animefire.one/episode/fiQymZ3Wa-6",
+          "audio": "Legendado",
+          "title": "Colisão",
+          "thumbnail": "https://image.tmdb.org/t/p/original/ilrUKqgNI2kcv2TLjsDftQ3pOZl.jpg",
+          "source_page": "https://animefire.one/episode/fiQymZ3Wa-6"
         }
       ],
       "state": "resolved",
@@ -257,12 +404,17 @@
       "title": "Desfecho",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/6WMnhXFAoix9JLoK4rGWMHuwP8I.jpg",
+      "url": "https://animefire.one/episode/XJmU3743FM2",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/Cafsnxc8lJ6PQbzQpQHKl_TtZVvMarZ0FjfAIlSxQUhA_4W5pjVHmBpcgUbNHq7bfcaOTDT-F5qDIJgGZBZFOiJlY4U2o5C6-UxEJqrsbjbqsl7j258ycb85kHxvVOk35odJ2ZJ62RGHC56fuAAE0B7MEgDnzqdx2xrqN4FpjPhpCxrgyqAw62a669U8aK0dxGKSs2IkWpZoFFMJJQynhH3W-9QwkRMc4Rn1yJ1gOhJ84i_iwMzbAnGfz6biNOSV01mvJg/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one"
+          },
           "quality": "1080p",
           "qualities": [
             "480p",
@@ -271,7 +423,20 @@
           ],
           "audio": "legendado",
           "audio_type": "legendado",
+          "source": "animefire",
           "verified_at": "2026-11-30T07:54:01.804Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "XJmU3743FM2",
+          "source_item": "Ut_TYfWs-Zj",
+          "url": "https://animefire.one/episode/XJmU3743FM2",
+          "audio": "Legendado",
+          "title": "Desfecho",
+          "thumbnail": "https://image.tmdb.org/t/p/original/6WMnhXFAoix9JLoK4rGWMHuwP8I.jpg",
+          "source_page": "https://animefire.one/episode/XJmU3743FM2"
         }
       ],
       "state": "resolved",
@@ -285,12 +450,17 @@
       "title": "Descanso",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/fUxg8rXAOn8sUpDONiSHCKKxcLf.jpg",
+      "url": "https://animefire.one/episode/s_mtbjgXk1e",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/vGqS3lWq1KBU2vXC9H8RmG3FG2Oe37eZu9uQpSonyj7r5K8tOSo8-6h7xG2c2M5NLPdMC3HO7lgFZ3OC18mJJM9h14DDwEPAW848QUQ23IOhBKyGWIxYsD4h7Sg6X5qxFV1sz-rIEjFaPWXlngekrrSZIOJ_p42us6csxi82cMaWgIBb56JBVOnxIfIkZp_S7M8vF8gU0lYuTQxoQdkWMrqNjVlM_x166GmVSt6XgfrLximbb5xuI07xVaqWsb_53Wd1Lcr73w/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one"
+          },
           "quality": "1080p",
           "qualities": [
             "480p",
@@ -299,7 +469,20 @@
           ],
           "audio": "legendado",
           "audio_type": "legendado",
+          "source": "animefire",
           "verified_at": "2026-11-30T07:54:07.739Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "s_mtbjgXk1e",
+          "source_item": "Ut_TYfWs-Zj",
+          "url": "https://animefire.one/episode/s_mtbjgXk1e",
+          "audio": "Legendado",
+          "title": "Descanso",
+          "thumbnail": "https://image.tmdb.org/t/p/original/fUxg8rXAOn8sUpDONiSHCKKxcLf.jpg",
+          "source_page": "https://animefire.one/episode/s_mtbjgXk1e"
         }
       ],
       "state": "resolved",
@@ -313,12 +496,17 @@
       "title": "Ataque",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/2CnGwBx7rrW4tDeiiLfUIEJgUO4.jpg",
+      "url": "https://animefire.one/episode/A6Sy0knRjNk",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/F1KclfC4RHFKZ27XpIPFRa6umqfjrPd9lwDwiTqiIjuuhG1va5pQObfOc7mESGm7lf4uTAss6NWgc4HsShxwHcQx9dqdp4lqVnvHXtSPdlTLqHkxJTv_E8fUGLK6MDEXxg6MeNJVn0p4uuq99aSJjaminfKFXJjLMuZwPoCMRwtRfy_l7tbo7PmqUNABrrEAqPPtBUeQTW7SuiOhVUMOhYUVmxieYfSIBFl85em4Pg4FRTId6o2VPERIbfVkGzZJDwzA0z3c6w/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one"
+          },
           "quality": "1080p",
           "qualities": [
             "480p",
@@ -327,7 +515,20 @@
           ],
           "audio": "legendado",
           "audio_type": "legendado",
+          "source": "animefire",
           "verified_at": "2026-11-30T07:54:13.905Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "A6Sy0knRjNk",
+          "source_item": "Ut_TYfWs-Zj",
+          "url": "https://animefire.one/episode/A6Sy0knRjNk",
+          "audio": "Legendado",
+          "title": "Ataque",
+          "thumbnail": "https://image.tmdb.org/t/p/original/2CnGwBx7rrW4tDeiiLfUIEJgUO4.jpg",
+          "source_page": "https://animefire.one/episode/A6Sy0knRjNk"
         }
       ],
       "state": "resolved",
@@ -341,12 +542,17 @@
       "title": "Anti-mago",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/q2Ve2IOmGBUEVrIbXpmZh5BP0gU.jpg",
+      "url": "https://animefire.one/episode/HCC9i1-d3Dh",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/1DB2bmNHLT0eyttNqkuHNHB5OQZFnQdXUMsmXM-aAZqyYOlSgWt2wqgyVyUPty8rscRq6o_JNTtlL8IvS1MtuKcJzw5o7RuRe8aUCxnmhsMmKManSu7mSGE1CH0fEBeEXWguiF1IU_-_1Gqe37Vp63N1xQ90klikHPnUCW9QNz3VZdiGsEFeRbLwbmZ5V7rsB6ohaqt6gL0crOSvSbT9l8Czy5Vq1TdTca0ajMiCwWUH57dezTnB7-Qe3Hq4p-BisgK5Wu-nYQ/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one"
+          },
           "quality": "1080p",
           "qualities": [
             "480p",
@@ -355,7 +561,20 @@
           ],
           "audio": "legendado",
           "audio_type": "legendado",
+          "source": "animefire",
           "verified_at": "2026-11-30T07:54:19.819Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "HCC9i1-d3Dh",
+          "source_item": "Ut_TYfWs-Zj",
+          "url": "https://animefire.one/episode/HCC9i1-d3Dh",
+          "audio": "Legendado",
+          "title": "Anti-mago",
+          "thumbnail": "https://image.tmdb.org/t/p/original/q2Ve2IOmGBUEVrIbXpmZh5BP0gU.jpg",
+          "source_page": "https://animefire.one/episode/HCC9i1-d3Dh"
         }
       ],
       "state": "resolved",
@@ -369,12 +588,17 @@
       "title": "Nas sombras",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/eUVjpJOjKIzof4v2jpAjVWKHpiS.jpg",
+      "url": "https://animefire.one/episode/1UkIYlgvGtG",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/_0JWlb9-Y0BvsqexuoMn5c7nuGs7cAt7s_qbSH13TWiTtgsf6fyIFVHqMUPQMwrLYG1pMgI4NMvFHmovgQpbXsJRS0VL-6CS2GDmTsfX81qUXd4/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one"
+          },
           "quality": "1080p",
           "qualities": [
             "480p",
@@ -383,7 +607,20 @@
           ],
           "audio": "legendado",
           "audio_type": "legendado",
+          "source": "animefire",
           "verified_at": "2026-11-30T07:54:25.922Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "1UkIYlgvGtG",
+          "source_item": "Ut_TYfWs-Zj",
+          "url": "https://animefire.one/episode/1UkIYlgvGtG",
+          "audio": "Legendado",
+          "title": "Nas sombras",
+          "thumbnail": "https://image.tmdb.org/t/p/original/eUVjpJOjKIzof4v2jpAjVWKHpiS.jpg",
+          "source_page": "https://animefire.one/episode/1UkIYlgvGtG"
         }
       ],
       "state": "resolved",
@@ -397,12 +634,17 @@
       "title": "Julgamento",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/qlsynqFZga28Wis2q3sT2hkwUxC.jpg",
+      "url": "https://animefire.one/episode/XEV8X3FyeZg",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/H1V__qX5Pv427HPgIqdDMH-XWrAYh2RSezEFxswn5zPAT8fDQ3aNtAOYeg1bsXCqoHulSIJ7VEDrzx-nsWsYY-CW0eZzSoT0utgN_U_VItRumyY/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one"
+          },
           "quality": "1080p",
           "qualities": [
             "480p",
@@ -411,7 +653,20 @@
           ],
           "audio": "legendado",
           "audio_type": "legendado",
+          "source": "animefire",
           "verified_at": "2026-11-30T07:54:31.827Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "XEV8X3FyeZg",
+          "source_item": "Ut_TYfWs-Zj",
+          "url": "https://animefire.one/episode/XEV8X3FyeZg",
+          "audio": "Legendado",
+          "title": "Julgamento",
+          "thumbnail": "https://image.tmdb.org/t/p/original/qlsynqFZga28Wis2q3sT2hkwUxC.jpg",
+          "source_page": "https://animefire.one/episode/XEV8X3FyeZg"
         }
       ],
       "state": "resolved",
@@ -425,12 +680,17 @@
       "title": "Oceano Amarelo",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/wXFuA7q9sgiQhFlkI2FFgSeuEnW.jpg",
+      "url": "https://animefire.one/episode/VNTCbOTggXB",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/d0tKnL8IWX6c-OvzYDdadtdw9mFcA8TWDngWuZs8o3ZyWgmzEYLlxDEWSovNFXSjeINLFS3ln671eZLIeGr9MznRo_Kr8FGCYRWXkAl87HAi_BI/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one"
+          },
           "quality": "1080p",
           "qualities": [
             "480p",
@@ -439,7 +699,20 @@
           ],
           "audio": "legendado",
           "audio_type": "legendado",
+          "source": "animefire",
           "verified_at": "2026-11-30T07:54:37.841Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "VNTCbOTggXB",
+          "source_item": "Ut_TYfWs-Zj",
+          "url": "https://animefire.one/episode/VNTCbOTggXB",
+          "audio": "Legendado",
+          "title": "Oceano Amarelo",
+          "thumbnail": "https://image.tmdb.org/t/p/original/wXFuA7q9sgiQhFlkI2FFgSeuEnW.jpg",
+          "source_page": "https://animefire.one/episode/VNTCbOTggXB"
         }
       ],
       "state": "resolved",
@@ -453,12 +726,17 @@
       "title": "Começo",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/dOVcn2eDLCWChHGqnOspJwaTJ9E.jpg",
+      "url": "https://animefire.one/episode/XZ-Ur47pFDn",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/XNfb1fIKXafmSGJ-RL7ygPu1kM7korwmWF6vzLEQMsIWNE6GhOH4dPLcvECOiIB_MFkA03wklLd5NpMYQFEFK1G-0vwqR9wUnfcNee_SWlf6C1Y/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one"
+          },
           "quality": "1080p",
           "qualities": [
             "480p",
@@ -467,7 +745,20 @@
           ],
           "audio": "legendado",
           "audio_type": "legendado",
+          "source": "animefire",
           "verified_at": "2026-11-30T07:54:43.842Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "XZ-Ur47pFDn",
+          "source_item": "Ut_TYfWs-Zj",
+          "url": "https://animefire.one/episode/XZ-Ur47pFDn",
+          "audio": "Legendado",
+          "title": "Começo",
+          "thumbnail": "https://image.tmdb.org/t/p/original/dOVcn2eDLCWChHGqnOspJwaTJ9E.jpg",
+          "source_page": "https://animefire.one/episode/XZ-Ur47pFDn"
         }
       ],
       "state": "resolved",
@@ -481,12 +772,17 @@
       "title": "Erro",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/rhYfALuA75fidn4iOGgDw2lvYQm.jpg",
+      "url": "https://animefire.one/episode/rdCRx48ON9w",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/0OrBYhL1BtXSkvgh2EfhyexdsLUTadCe2RLGckQvooxUUdipxGmvwkrU2Vw6KgjSLq0R6S3IE0qJpkm7YRWZOzGvd2hD9-pAzMWS31MUs92RtEw/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one"
+          },
           "quality": "1080p",
           "qualities": [
             "480p",
@@ -495,7 +791,20 @@
           ],
           "audio": "legendado",
           "audio_type": "legendado",
+          "source": "animefire",
           "verified_at": "2026-11-30T07:54:48.844Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "rdCRx48ON9w",
+          "source_item": "Ut_TYfWs-Zj",
+          "url": "https://animefire.one/episode/rdCRx48ON9w",
+          "audio": "Legendado",
+          "title": "Erro",
+          "thumbnail": "https://image.tmdb.org/t/p/original/rhYfALuA75fidn4iOGgDw2lvYQm.jpg",
+          "source_page": "https://animefire.one/episode/rdCRx48ON9w"
         }
       ],
       "state": "resolved",
@@ -509,12 +818,17 @@
       "title": "Arco Mago",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/y2CiwnwGoHAIBkIsL2ff7sPT9Zy.jpg",
+      "url": "https://animefire.one/episode/mP2O_lDWrxH",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/HpTTA3pRuHkb9KzZyWJSo75P8k12GjKrSf1m8nAYEbz9qO8PBNnYLjbv_Mhz8dUV2AwoCMJClFmTxL4vo3K8rg0eLOahiuVbgTF-bm9cpzGpdsg/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one"
+          },
           "quality": "1080p",
           "qualities": [
             "480p",
@@ -523,7 +837,20 @@
           ],
           "audio": "legendado",
           "audio_type": "legendado",
+          "source": "animefire",
           "verified_at": "2026-11-30T07:54:56.315Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "mP2O_lDWrxH",
+          "source_item": "Ut_TYfWs-Zj",
+          "url": "https://animefire.one/episode/mP2O_lDWrxH",
+          "audio": "Legendado",
+          "title": "Arco Mago",
+          "thumbnail": "https://image.tmdb.org/t/p/original/y2CiwnwGoHAIBkIsL2ff7sPT9Zy.jpg",
+          "source_page": "https://animefire.one/episode/mP2O_lDWrxH"
         }
       ],
       "state": "resolved",
@@ -537,12 +864,17 @@
       "title": "Despertar",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/qSbxGylXkQUKYQRrc8ld27e05GZ.jpg",
+      "url": "https://animefire.one/episode/eHltau4sqU7",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/u09wiFBPl34_8CnFkq6mXSJdVPNh2KUFKCLTyL2MNF4R9sYDcoPBokt0L_OU09eccHiBlpQS8es-CxZ3yvLJhcI6QVeXZ5JAuh50j5sV5rpBL8Q/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one"
+          },
           "quality": "1080p",
           "qualities": [
             "480p",
@@ -551,7 +883,20 @@
           ],
           "audio": "legendado",
           "audio_type": "legendado",
+          "source": "animefire",
           "verified_at": "2026-11-30T07:55:00.912Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "eHltau4sqU7",
+          "source_item": "Ut_TYfWs-Zj",
+          "url": "https://animefire.one/episode/eHltau4sqU7",
+          "audio": "Legendado",
+          "title": "Despertar",
+          "thumbnail": "https://image.tmdb.org/t/p/original/qSbxGylXkQUKYQRrc8ld27e05GZ.jpg",
+          "source_page": "https://animefire.one/episode/eHltau4sqU7"
         }
       ],
       "state": "resolved",
@@ -565,12 +910,17 @@
       "title": "Palavras de Destruição",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/Ag8VcLB08VYvOqm9vsCHnWglXjU.jpg",
+      "url": "https://animefire.one/episode/qDb9Of-PByq",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/iWWYI6o4WKvTLlHjnVN2o7Rens_H7UT0hJUBaTjproXaYkXFk8JU1QHv8ACGEoQNAG24eeb4LHJ5QypbAzpSUg0yzVAHOIMHnX2n1XX6Nab7aw/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one"
+          },
           "quality": "1080p",
           "qualities": [
             "480p",
@@ -579,7 +929,20 @@
           ],
           "audio": "legendado",
           "audio_type": "legendado",
+          "source": "animefire",
           "verified_at": "2026-11-30T07:55:06.198Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "qDb9Of-PByq",
+          "source_item": "Ut_TYfWs-Zj",
+          "url": "https://animefire.one/episode/qDb9Of-PByq",
+          "audio": "Legendado",
+          "title": "Palavras de Destruição",
+          "thumbnail": "https://image.tmdb.org/t/p/original/Ag8VcLB08VYvOqm9vsCHnWglXjU.jpg",
+          "source_page": "https://animefire.one/episode/qDb9Of-PByq"
         }
       ],
       "state": "resolved",

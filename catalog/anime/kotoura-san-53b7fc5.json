@@ -20,6 +20,9 @@
     "https://image.tmdb.org/t/p/original/10X9r3dFXMJHSeiUOLIZc0DP79K.jpg"
   ],
   "cover_fallback": false,
+  "sources": [
+    "animefire"
+  ],
   "updated_at": "2026-11-30T10:36:45Z",
   "episodes": [
     {
@@ -29,12 +32,17 @@
       "title": "Kotoura-san e Manabe-kun",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/pJkjRooFScGTtE8rifVODL0zMe6.jpg",
+      "url": "https://animefire.one/episode/S5qrVdRhWxH",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/ldDZQYH5nJ-4wAB5PhYty5XZyR5PYVRxlYTvId-ed0n1cIJdWQaJlpclyMOUhFT5kxiexOElTQcWuATlob8X8bteXQ/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one"
+          },
           "quality": "480p",
           "qualities": [
             "360p",
@@ -42,7 +50,20 @@
           ],
           "audio": "legendado",
           "audio_type": "legendado",
+          "source": "animefire",
           "verified_at": "2026-11-30T10:19:48.533Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "S5qrVdRhWxH",
+          "url": "https://animefire.one/episode/S5qrVdRhWxH",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 1: Kotoura-san e Manabe-kun",
+          "thumbnail": "https://image.tmdb.org/t/p/original/pJkjRooFScGTtE8rifVODL0zMe6.jpg",
+          "source_page": "https://animefire.one/episode/S5qrVdRhWxH",
+          "source_item": "tv-direct:0XrQDZdsdYC"
         }
       ],
       "state": "resolved",
@@ -56,8 +77,21 @@
       "title": "O primeiro...",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/2Jzo83XNUJq5UzCMEGuv0aIlIki.jpg",
+      "url": "https://animefire.one/episode/pxPD7si7s-N",
       "audio": "Legendado",
       "players": [],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "pxPD7si7s-N",
+          "url": "https://animefire.one/episode/pxPD7si7s-N",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 2: O primeiro...",
+          "thumbnail": "https://image.tmdb.org/t/p/original/2Jzo83XNUJq5UzCMEGuv0aIlIki.jpg",
+          "source_page": "https://animefire.one/episode/pxPD7si7s-N",
+          "source_item": "tv-direct:0XrQDZdsdYC"
+        }
+      ],
       "state": "unavailable",
       "player_state": "unavailable",
       "players_valid": 0
@@ -69,12 +103,17 @@
       "title": "Tão feliz, tão divertido",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/fzRDw8TP0lt7WU5LeyooGwClNeF.jpg",
+      "url": "https://animefire.one/episode/GZLGutH1zOX",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/U7hyaSy5Xuz7rdnHvBIjAlZBhgm2Hykt-RGKlxyJXUTvwWGHwyC8aXtVb9KcuBv-spduZZrR_5xDjXywDXjIvHLv_g/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one"
+          },
           "quality": "480p",
           "qualities": [
             "360p",
@@ -82,7 +121,20 @@
           ],
           "audio": "legendado",
           "audio_type": "legendado",
+          "source": "animefire",
           "verified_at": "2026-11-30T10:19:58.390Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "GZLGutH1zOX",
+          "url": "https://animefire.one/episode/GZLGutH1zOX",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 3: Tão feliz, tão divertido",
+          "thumbnail": "https://image.tmdb.org/t/p/original/fzRDw8TP0lt7WU5LeyooGwClNeF.jpg",
+          "source_page": "https://animefire.one/episode/GZLGutH1zOX",
+          "source_item": "tv-direct:0XrQDZdsdYC"
         }
       ],
       "state": "resolved",
@@ -96,19 +148,37 @@
       "title": "Mudando o mundo",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/rNknKqttixqDhwOehvfeoZV1XhC.jpg",
+      "url": "https://animefire.one/episode/ZZQcQn8xX-T",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/t1yvU4miuEHnLIe3Nzcaw7rgjzsFyCkf_ng5ISg_h_ue3G0QLmNCNn3belLTPVjvek03z4u7Xe8aSd8UIJM/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one"
+          },
           "quality": "360p",
           "qualities": [
             "360p"
           ],
           "audio": "legendado",
           "audio_type": "legendado",
+          "source": "animefire",
           "verified_at": "2026-11-30T10:20:05.649Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "ZZQcQn8xX-T",
+          "url": "https://animefire.one/episode/ZZQcQn8xX-T",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 4: Mudando o mundo",
+          "thumbnail": "https://image.tmdb.org/t/p/original/rNknKqttixqDhwOehvfeoZV1XhC.jpg",
+          "source_page": "https://animefire.one/episode/ZZQcQn8xX-T",
+          "source_item": "tv-direct:0XrQDZdsdYC"
         }
       ],
       "state": "resolved",
@@ -122,12 +192,17 @@
       "title": "Escola Paraíso?",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/mRrTRKEd5JJmqZ5gZK3rdE1ISDU.jpg",
+      "url": "https://animefire.one/episode/3fbNtjGdfnQ",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/ILudywKgwIx0brNqX_B8SsIPvDuzWngICft2R8pxIaCeqrx5vwL6XGNifcL07t1CnxWlKropC-_6TlV36pPtZ53zEQ/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one"
+          },
           "quality": "480p",
           "qualities": [
             "360p",
@@ -135,7 +210,20 @@
           ],
           "audio": "legendado",
           "audio_type": "legendado",
+          "source": "animefire",
           "verified_at": "2026-11-30T10:20:10.694Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "3fbNtjGdfnQ",
+          "url": "https://animefire.one/episode/3fbNtjGdfnQ",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 5: Escola Paraíso?",
+          "thumbnail": "https://image.tmdb.org/t/p/original/mRrTRKEd5JJmqZ5gZK3rdE1ISDU.jpg",
+          "source_page": "https://animefire.one/episode/3fbNtjGdfnQ",
+          "source_item": "tv-direct:0XrQDZdsdYC"
         }
       ],
       "state": "resolved",
@@ -149,15 +237,33 @@
       "title": "Férias de verão!",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/o8x9B0tqBa9VkA0XAhxEtl3YaJd.jpg",
+      "url": "https://animefire.one/episode/FbsZnD0fV-u",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/iDldAxq3OSFf6YR8cvlMqIPN08CnFw9ECkn6WSMdX60osOeRgSz-HtjqxA6AGdkersh3q-PVBZnu_-vQ_xY/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one/"
+          },
           "quality": "360p",
           "audio": "legendado",
+          "source": "animefire",
           "verified_at": "2026-11-30T10:21:25Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "FbsZnD0fV-u",
+          "url": "https://animefire.one/episode/FbsZnD0fV-u",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 6: Férias de verão!",
+          "thumbnail": "https://image.tmdb.org/t/p/original/o8x9B0tqBa9VkA0XAhxEtl3YaJd.jpg",
+          "source_page": "https://animefire.one/episode/FbsZnD0fV-u",
+          "source_item": "tv-direct:0XrQDZdsdYC"
         }
       ],
       "state": "resolved",
@@ -171,15 +277,33 @@
       "title": "Neste mundo, eu...",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/8ZFPZGPYmRXrVJ6KaWoYBPcSapI.jpg",
+      "url": "https://animefire.one/episode/cZFG29AlqAf",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/tBNwwqWfbXBDMwBIexxw1J1NGxOk6CqwKvkfOsWTU_Iikfhy57eZwmkXLDEdynxrXBDFXNzfKz_vrs1yULjrH32MyQ/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one/"
+          },
           "quality": "360p",
           "audio": "legendado",
+          "source": "animefire",
           "verified_at": "2026-11-30T10:21:25Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "cZFG29AlqAf",
+          "url": "https://animefire.one/episode/cZFG29AlqAf",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 7: Neste mundo, eu...",
+          "thumbnail": "https://image.tmdb.org/t/p/original/8ZFPZGPYmRXrVJ6KaWoYBPcSapI.jpg",
+          "source_page": "https://animefire.one/episode/cZFG29AlqAf",
+          "source_item": "tv-direct:0XrQDZdsdYC"
         }
       ],
       "state": "resolved",
@@ -193,19 +317,37 @@
       "title": "Não é um encontro",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/pZ9h0TYsMbPyQNcPOjLFelvfy8E.jpg",
+      "url": "https://animefire.one/episode/UdaOEIUsDLx",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/jeBI0hyy7STEcbjMSn5XAszMAaXqP_5GBK2yyFIWNtr0dCL8N-Mhxqt3F960YN6PLVsKvtyLKRNxwGwDyp8/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one"
+          },
           "quality": "360p",
           "qualities": [
             "360p"
           ],
           "audio": "legendado",
           "audio_type": "legendado",
+          "source": "animefire",
           "verified_at": "2026-11-30T10:20:26.679Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "UdaOEIUsDLx",
+          "url": "https://animefire.one/episode/UdaOEIUsDLx",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 8: Não é um encontro",
+          "thumbnail": "https://image.tmdb.org/t/p/original/pZ9h0TYsMbPyQNcPOjLFelvfy8E.jpg",
+          "source_page": "https://animefire.one/episode/UdaOEIUsDLx",
+          "source_item": "tv-direct:0XrQDZdsdYC"
         }
       ],
       "state": "resolved",
@@ -219,15 +361,33 @@
       "title": "Todo mundo está ao meu redor",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/cXtwlWx0VVsiCVeFN1OphJC7DDv.jpg",
+      "url": "https://animefire.one/episode/zJqk2IBi0Rb",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/5_4JuOjLfaCXuoIeEAxx8cR4j20qxiGFK-_nLLQYh43b0ZjkZPw52lu5--1W5uVZkRKxU6GIJaS41ttj_oOTFQ-Z7w/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one/"
+          },
           "quality": "360p",
           "audio": "legendado",
+          "source": "animefire",
           "verified_at": "2026-11-30T10:21:25Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "zJqk2IBi0Rb",
+          "url": "https://animefire.one/episode/zJqk2IBi0Rb",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 9: Todo mundo está ao meu redor",
+          "thumbnail": "https://image.tmdb.org/t/p/original/cXtwlWx0VVsiCVeFN1OphJC7DDv.jpg",
+          "source_page": "https://animefire.one/episode/zJqk2IBi0Rb",
+          "source_item": "tv-direct:0XrQDZdsdYC"
         }
       ],
       "state": "resolved",
@@ -241,15 +401,33 @@
       "title": "Mas você não está aqui",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/fYDIVXp4gqERYEhQiqdzldTYHTM.jpg",
+      "url": "https://animefire.one/episode/xvc8ckcSeUf",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/VmQcU0BCaM-9-VngAP-erVGB_T4BXyvYioOTMMQF3pODk9Nr9PLOOuIg5p9N_28qT9lUn8FCsa3lm8L0D_8/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one/"
+          },
           "quality": "360p",
           "audio": "legendado",
+          "source": "animefire",
           "verified_at": "2026-11-30T10:21:25Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "xvc8ckcSeUf",
+          "url": "https://animefire.one/episode/xvc8ckcSeUf",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 10: Mas você não está aqui",
+          "thumbnail": "https://image.tmdb.org/t/p/original/fYDIVXp4gqERYEhQiqdzldTYHTM.jpg",
+          "source_page": "https://animefire.one/episode/xvc8ckcSeUf",
+          "source_item": "tv-direct:0XrQDZdsdYC"
         }
       ],
       "state": "resolved",
@@ -263,15 +441,33 @@
       "title": "Fique do meu lado",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/hLA6xCyEjq2dysNoPqXWdOYZwgi.jpg",
+      "url": "https://animefire.one/episode/JnQxF90fLoZ",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/zcBj0f3x_4r4ji2K9KnstM8Yfo29c_8NJwrVnAch2TDdI1V9gyP9gRSy1UcPG5jXoQmlrkQHci7IL8ZPcQi5lOAbOQ/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one/"
+          },
           "quality": "360p",
           "audio": "legendado",
+          "source": "animefire",
           "verified_at": "2026-11-30T10:21:25Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "JnQxF90fLoZ",
+          "url": "https://animefire.one/episode/JnQxF90fLoZ",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 11: Fique do meu lado",
+          "thumbnail": "https://image.tmdb.org/t/p/original/hLA6xCyEjq2dysNoPqXWdOYZwgi.jpg",
+          "source_page": "https://animefire.one/episode/JnQxF90fLoZ",
+          "source_item": "tv-direct:0XrQDZdsdYC"
         }
       ],
       "state": "resolved",
@@ -285,19 +481,37 @@
       "title": "As coisas que quero te contar",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/feo19gQZEcGnGkBQLly4yhMP4G4.jpg",
+      "url": "https://animefire.one/episode/GSTp1YQe1tP",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/uw3d1K9G0hUcbNsECC41KJdWT0h2KjgdCHtp6vskus48aTBuRv9wZEkrn-lvq523YmcjfRBAwQS8iPFVnzM/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one"
+          },
           "quality": "360p",
           "qualities": [
             "360p"
           ],
           "audio": "legendado",
           "audio_type": "legendado",
+          "source": "animefire",
           "verified_at": "2026-11-30T10:20:50.686Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "GSTp1YQe1tP",
+          "url": "https://animefire.one/episode/GSTp1YQe1tP",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 12: As coisas que quero te contar",
+          "thumbnail": "https://image.tmdb.org/t/p/original/feo19gQZEcGnGkBQLly4yhMP4G4.jpg",
+          "source_page": "https://animefire.one/episode/GSTp1YQe1tP",
+          "source_item": "tv-direct:0XrQDZdsdYC"
         }
       ],
       "state": "resolved",

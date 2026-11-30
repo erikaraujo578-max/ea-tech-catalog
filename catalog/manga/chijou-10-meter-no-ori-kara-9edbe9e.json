@@ -29,21 +29,28 @@
     "https://raw.githubusercontent.com/erikaraujo578-max/ea-tech-catalog/main/catalog/fallback/ea-tech-cover.svg"
   ],
   "cover_fallback": true,
+  "sources": [
+    "mangadex"
+  ],
   "updated_at": "2026-11-29T21:48:44.748Z",
   "episodes": [],
   "chapters": [
     {
       "number": "2",
       "title": "Canaria",
+      "url": "https://mangadex.org/chapter/1b1b45c6-e753-455a-8e32-0e017885da37",
       "lang": "pt-br",
-      "reader_mode": "waiting",
+      "provider": "mangadex",
+      "reader_mode": "open_source_url",
       "images": []
     },
     {
       "number": "3",
       "title": "o Paradoxo de um Leão",
+      "url": "https://mangadex.org/chapter/27228a43-211d-4ecc-8a85-e8b32757f300",
       "lang": "pt-br",
-      "reader_mode": "waiting",
+      "provider": "mangadex",
+      "reader_mode": "open_source_url",
       "images": []
     }
   ]

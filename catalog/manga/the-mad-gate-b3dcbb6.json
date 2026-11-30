@@ -20,28 +20,37 @@
     "https://cdn.leituramanga.net/the-mad-gate/cover-md.webp"
   ],
   "cover_fallback": false,
+  "sources": [
+    "leituramanga"
+  ],
   "updated_at": "2026-11-29T19:20:54.426Z",
   "episodes": [],
   "chapters": [
     {
       "number": "0",
       "title": "Capítulo 0",
+      "url": "https://leituramanga.net/manga/the-mad-gate/chapter/0",
       "lang": "pt-br",
-      "reader_mode": "waiting",
+      "provider": "leituramanga",
+      "reader_mode": "open_source_url",
       "images": []
     },
     {
       "number": "1",
       "title": "Capítulo 1",
+      "url": "https://leituramanga.net/manga/the-mad-gate/chapter/1",
       "lang": "pt-br",
-      "reader_mode": "waiting",
+      "provider": "leituramanga",
+      "reader_mode": "open_source_url",
       "images": []
     },
     {
       "number": "2",
       "title": "Capítulo 2",
+      "url": "https://leituramanga.net/manga/the-mad-gate/chapter/2",
       "lang": "pt-br",
-      "reader_mode": "waiting",
+      "provider": "leituramanga",
+      "reader_mode": "open_source_url",
       "images": []
     }
   ]

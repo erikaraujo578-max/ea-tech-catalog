@@ -28,21 +28,28 @@
     "https://raw.githubusercontent.com/erikaraujo578-max/ea-tech-catalog/main/catalog/fallback/ea-tech-cover.svg"
   ],
   "cover_fallback": true,
+  "sources": [
+    "mangadex"
+  ],
   "updated_at": "2026-11-29T22:35:53.326Z",
   "episodes": [],
   "chapters": [
     {
       "number": "1",
       "title": "Parte A - O criminoso do jardim fechado",
+      "url": "https://mangadex.org/chapter/8b8acf1c-ccc7-4f85-aa71-f676525e1b19",
       "lang": "pt-br",
-      "reader_mode": "waiting",
+      "provider": "mangadex",
+      "reader_mode": "open_source_url",
       "images": []
     },
     {
       "number": "2",
       "title": "Parte B - A gaiola num reino subterrâneo",
+      "url": "https://mangadex.org/chapter/cafa21bd-b58b-4bcc-85cd-61da2cd7a0a1",
       "lang": "pt-br",
-      "reader_mode": "waiting",
+      "provider": "mangadex",
+      "reader_mode": "open_source_url",
       "images": []
     }
   ]

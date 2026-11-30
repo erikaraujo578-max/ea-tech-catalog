@@ -26,14 +26,19 @@
     "https://raw.githubusercontent.com/erikaraujo578-max/ea-tech-catalog/main/catalog/fallback/ea-tech-cover.svg"
   ],
   "cover_fallback": true,
+  "sources": [
+    "mangadex"
+  ],
   "updated_at": "2026-11-29T20:49:56.313Z",
   "episodes": [],
   "chapters": [
     {
       "number": "3",
       "title": "Harumachi Platform",
+      "url": "https://mangadex.org/chapter/de6ad842-7d60-457d-9709-db94fade1b2e",
       "lang": "pt-br",
-      "reader_mode": "waiting",
+      "provider": "mangadex",
+      "reader_mode": "open_source_url",
       "images": []
     }
   ]

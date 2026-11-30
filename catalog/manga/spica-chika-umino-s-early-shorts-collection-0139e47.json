@@ -32,14 +32,19 @@
     "https://raw.githubusercontent.com/erikaraujo578-max/ea-tech-catalog/main/catalog/fallback/ea-tech-cover.svg"
   ],
   "cover_fallback": true,
+  "sources": [
+    "mangadex"
+  ],
   "updated_at": "2026-11-29T22:29:31.252Z",
   "episodes": [],
   "chapters": [
     {
       "number": "1",
       "title": "A Girafa do Inverno",
+      "url": "https://mangadex.org/chapter/3d00675d-1334-4cb7-89ff-da1718801e2a",
       "lang": "pt-br",
-      "reader_mode": "waiting",
+      "provider": "mangadex",
+      "reader_mode": "open_source_url",
       "images": []
     }
   ]

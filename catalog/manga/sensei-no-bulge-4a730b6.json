@@ -33,14 +33,19 @@
     "https://raw.githubusercontent.com/erikaraujo578-max/ea-tech-catalog/main/catalog/fallback/ea-tech-cover.svg"
   ],
   "cover_fallback": true,
+  "sources": [
+    "mangadex"
+  ],
   "updated_at": "2026-11-29T21:27:19.015Z",
   "episodes": [],
   "chapters": [
     {
       "number": "1",
       "title": "A Lança do Falso Príncipe",
+      "url": "https://mangadex.org/chapter/92f9fbbf-3c23-4abe-897f-1e2e331c8234",
       "lang": "pt-br",
-      "reader_mode": "waiting",
+      "provider": "mangadex",
+      "reader_mode": "open_source_url",
       "images": []
     }
   ]

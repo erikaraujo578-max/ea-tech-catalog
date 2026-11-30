@@ -31,14 +31,19 @@
     "https://raw.githubusercontent.com/erikaraujo578-max/ea-tech-catalog/main/catalog/fallback/ea-tech-cover.svg"
   ],
   "cover_fallback": true,
+  "sources": [
+    "mangadex"
+  ],
   "updated_at": "2026-11-29T20:35:23.314Z",
   "episodes": [],
   "chapters": [
     {
       "number": "1",
       "title": "Garota Campeã Nacional",
+      "url": "https://mangadex.org/chapter/37992d93-e124-44b3-b300-c9f1afb8a445",
       "lang": "pt-br",
-      "reader_mode": "waiting",
+      "provider": "mangadex",
+      "reader_mode": "open_source_url",
       "images": []
     }
   ]

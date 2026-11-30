@@ -40,28 +40,37 @@
     "https://raw.githubusercontent.com/erikaraujo578-max/ea-tech-catalog/main/catalog/fallback/ea-tech-cover.svg"
   ],
   "cover_fallback": true,
+  "sources": [
+    "mangadex"
+  ],
   "updated_at": "2026-11-29T18:21:42.797Z",
   "episodes": [],
   "chapters": [
     {
       "number": "1",
       "title": "Bem vindo à Oumagadoki",
+      "url": "https://mangadex.org/chapter/a6552ac4-8db3-4f7a-ac7b-f84224457abd",
       "lang": "pt-br",
-      "reader_mode": "waiting",
+      "provider": "mangadex",
+      "reader_mode": "open_source_url",
       "images": []
     },
     {
       "number": "2",
       "title": "O coelho, o gorila e a detentora de animais",
+      "url": "https://mangadex.org/chapter/417fd406-a897-4713-9dfd-977287c0043d",
       "lang": "pt-br",
-      "reader_mode": "waiting",
+      "provider": "mangadex",
+      "reader_mode": "open_source_url",
       "images": []
     },
     {
       "number": "3",
       "title": "Coelho, onça e a exibição de comportamento",
+      "url": "https://mangadex.org/chapter/1ce63b70-8f44-4795-87c9-e22f6ec21899",
       "lang": "pt-br",
-      "reader_mode": "waiting",
+      "provider": "mangadex",
+      "reader_mode": "open_source_url",
       "images": []
     }
   ]

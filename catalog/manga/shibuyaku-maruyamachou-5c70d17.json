@@ -30,21 +30,28 @@
     "https://raw.githubusercontent.com/erikaraujo578-max/ea-tech-catalog/main/catalog/fallback/ea-tech-cover.svg"
   ],
   "cover_fallback": true,
+  "sources": [
+    "mangadex"
+  ],
   "updated_at": "2026-11-29T21:54:02.456Z",
   "episodes": [],
   "chapters": [
     {
       "number": "1",
       "title": "Distrito de Shibuya, cidade de Maruyama: Depois do Colégio - Parte A",
+      "url": "https://mangadex.org/chapter/dfd273ed-f01f-40fd-9ed2-e6aa30cd395d",
       "lang": "pt-br",
-      "reader_mode": "waiting",
+      "provider": "mangadex",
+      "reader_mode": "open_source_url",
       "images": []
     },
     {
       "number": "2",
       "title": "Distrito de Shibuya, cidade de Murayama: Depois do Colégio - Parte B",
+      "url": "https://mangadex.org/chapter/0709b822-d2aa-4fc5-937a-76f7973caf8d",
       "lang": "pt-br",
-      "reader_mode": "waiting",
+      "provider": "mangadex",
+      "reader_mode": "open_source_url",
       "images": []
     }
   ]

@@ -23,6 +23,9 @@
     "https://image.tmdb.org/t/p/original/cz5GWcafuaYpES7Pc47WIA52XbE.jpg"
   ],
   "cover_fallback": false,
+  "sources": [
+    "animefire"
+  ],
   "updated_at": "2026-11-29T22:06:34.023Z",
   "episodes": [
     {
@@ -32,8 +35,21 @@
       "title": "Deixando o grupo",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/80cJylUX1yB2u9mQGqWxxUk2ZWV.jpg",
+      "url": "https://animefire.one/episode/h7D4hiTPlFW",
       "audio": "Legendado",
       "players": [],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "h7D4hiTPlFW",
+          "source_item": "3KE_2fdlXqr",
+          "url": "https://animefire.one/episode/h7D4hiTPlFW",
+          "audio": "Legendado",
+          "title": "Deixando o grupo",
+          "thumbnail": "https://image.tmdb.org/t/p/original/80cJylUX1yB2u9mQGqWxxUk2ZWV.jpg",
+          "source_page": "https://animefire.one/episode/h7D4hiTPlFW"
+        }
+      ],
       "state": "pending",
       "player_state": "pending",
       "players_valid": 0
@@ -45,8 +61,21 @@
       "title": "O retorno à Avancia",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/vu1FhsQ7KoB3kspLb7yhn3LTOhq.jpg",
+      "url": "https://animefire.one/episode/3BhjQDc2hMc",
       "audio": "Legendado",
       "players": [],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "3BhjQDc2hMc",
+          "source_item": "3KE_2fdlXqr",
+          "url": "https://animefire.one/episode/3BhjQDc2hMc",
+          "audio": "Legendado",
+          "title": "O retorno à Avancia",
+          "thumbnail": "https://image.tmdb.org/t/p/original/vu1FhsQ7KoB3kspLb7yhn3LTOhq.jpg",
+          "source_page": "https://animefire.one/episode/3BhjQDc2hMc"
+        }
+      ],
       "state": "pending",
       "player_state": "pending",
       "players_valid": 0

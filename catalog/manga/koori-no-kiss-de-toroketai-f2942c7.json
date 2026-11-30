@@ -29,14 +29,19 @@
     "https://raw.githubusercontent.com/erikaraujo578-max/ea-tech-catalog/main/catalog/fallback/ea-tech-cover.svg"
   ],
   "cover_fallback": true,
+  "sources": [
+    "mangadex"
+  ],
   "updated_at": "2026-11-29T23:02:07.201Z",
   "episodes": [],
   "chapters": [
     {
       "number": "5",
       "title": "Super Prince [Side Story 2]",
+      "url": "https://mangadex.org/chapter/ed5435d7-e80b-4ff8-8842-372857f3a1b1",
       "lang": "pt-br",
-      "reader_mode": "waiting",
+      "provider": "mangadex",
+      "reader_mode": "open_source_url",
       "images": []
     }
   ]

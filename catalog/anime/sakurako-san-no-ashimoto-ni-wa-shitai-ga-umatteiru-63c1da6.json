@@ -18,6 +18,9 @@
     "https://image.tmdb.org/t/p/original/zZVY6Sx4mFOuWsWwOKXhyTrxYZy.jpg"
   ],
   "cover_fallback": false,
+  "sources": [
+    "animefire"
+  ],
   "updated_at": "2026-11-30T10:36:45Z",
   "episodes": [
     {
@@ -27,8 +30,21 @@
       "title": "Princesa que ama os ossos",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/4Vj2NfRoszKDbPhk7jxvzTtlMkc.jpg",
+      "url": "https://animefire.one/episode/0x46to-_DJE",
       "audio": "Legendado",
       "players": [],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "0x46to-_DJE",
+          "url": "https://animefire.one/episode/0x46to-_DJE",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 1: Princesa que ama os ossos",
+          "thumbnail": "https://image.tmdb.org/t/p/original/4Vj2NfRoszKDbPhk7jxvzTtlMkc.jpg",
+          "source_page": "https://animefire.one/episode/0x46to-_DJE",
+          "source_item": "tv-direct:0lZMm1uaG4g"
+        }
+      ],
       "state": "pending",
       "player_state": "pending",
       "players_valid": 0
@@ -40,8 +56,21 @@
       "title": "Onde está sua casa?",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/om4nDImpVrlmqM6EeFTBl6oY5yi.jpg",
+      "url": "https://animefire.one/episode/GDsKuzsDRWV",
       "audio": "Legendado",
       "players": [],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "GDsKuzsDRWV",
+          "url": "https://animefire.one/episode/GDsKuzsDRWV",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 2: Onde está sua casa?",
+          "thumbnail": "https://image.tmdb.org/t/p/original/om4nDImpVrlmqM6EeFTBl6oY5yi.jpg",
+          "source_page": "https://animefire.one/episode/GDsKuzsDRWV",
+          "source_item": "tv-direct:0lZMm1uaG4g"
+        }
+      ],
       "state": "pending",
       "player_state": "pending",
       "players_valid": 0
@@ -53,15 +82,33 @@
       "title": "Os ossos que dormem no verão",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/xpq0xDwNmJc9ebWkxOdWgSW5gfp.jpg",
+      "url": "https://animefire.one/episode/wAMYCklToRL",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/tYJ2Iq5IahE9gLJM4N7smGKX6Z4hUB7klHAQ6AcOIrUWMCcLw0bWkneAERknXKo9fDmYNBnfx2lhXVgO9g/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one/"
+          },
           "quality": "360p",
           "audio": "legendado",
+          "source": "animefire",
           "verified_at": "2026-11-30T10:21:25Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "wAMYCklToRL",
+          "url": "https://animefire.one/episode/wAMYCklToRL",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 3: Os ossos que dormem no verão",
+          "thumbnail": "https://image.tmdb.org/t/p/original/xpq0xDwNmJc9ebWkxOdWgSW5gfp.jpg",
+          "source_page": "https://animefire.one/episode/wAMYCklToRL",
+          "source_item": "tv-direct:0lZMm1uaG4g"
         }
       ],
       "state": "resolved",
@@ -75,15 +122,33 @@
       "title": "O Homem Amaldiçoado (Parte Um)",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/8OO6QsXBGZnejmzKxCKnxuRc2o.jpg",
+      "url": "https://animefire.one/episode/2FuZqpwF4s9",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/ep2iO0eqifpMhU048z9ctxc7EogY_mZtr3oxhUKtq_GQW8rZ7FMOIyp6KEd_sWkdndOtVkRvBfJm2CCj9Q/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one/"
+          },
           "quality": "360p",
           "audio": "legendado",
+          "source": "animefire",
           "verified_at": "2026-11-30T10:21:25Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "2FuZqpwF4s9",
+          "url": "https://animefire.one/episode/2FuZqpwF4s9",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 4: O Homem Amaldiçoado (Parte Um)",
+          "thumbnail": "https://image.tmdb.org/t/p/original/8OO6QsXBGZnejmzKxCKnxuRc2o.jpg",
+          "source_page": "https://animefire.one/episode/2FuZqpwF4s9",
+          "source_item": "tv-direct:0lZMm1uaG4g"
         }
       ],
       "state": "resolved",
@@ -97,15 +162,33 @@
       "title": "O Homem Amaldiçoado (Parte Dois)",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/guuA6EyXlMb11p5qZADJssEZOdU.jpg",
+      "url": "https://animefire.one/episode/1jydtlnjRiL",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/mpntFnq-EAzoYfzgFMMZ8jWPftjxGfXfMMu7SBghxb09QJUylRhqlvqHxEfqDHZZAyCPuJmqGnXNlmX8AQ/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one/"
+          },
           "quality": "360p",
           "audio": "legendado",
+          "source": "animefire",
           "verified_at": "2026-11-30T10:21:25Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "1jydtlnjRiL",
+          "url": "https://animefire.one/episode/1jydtlnjRiL",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 5: O Homem Amaldiçoado (Parte Dois)",
+          "thumbnail": "https://image.tmdb.org/t/p/original/guuA6EyXlMb11p5qZADJssEZOdU.jpg",
+          "source_page": "https://animefire.one/episode/1jydtlnjRiL",
+          "source_item": "tv-direct:0lZMm1uaG4g"
         }
       ],
       "state": "resolved",
@@ -119,8 +202,21 @@
       "title": "Irregulares da Ponte Asahi",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/2ujmyd20Hkwcvv3R9BkCZtF7UM4.jpg",
+      "url": "https://animefire.one/episode/GkJ7nnPnPJK",
       "audio": "Legendado",
       "players": [],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "GkJ7nnPnPJK",
+          "url": "https://animefire.one/episode/GkJ7nnPnPJK",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 6: Irregulares da Ponte Asahi",
+          "thumbnail": "https://image.tmdb.org/t/p/original/2ujmyd20Hkwcvv3R9BkCZtF7UM4.jpg",
+          "source_page": "https://animefire.one/episode/GkJ7nnPnPJK",
+          "source_item": "tv-direct:0lZMm1uaG4g"
+        }
+      ],
       "state": "pending",
       "player_state": "pending",
       "players_valid": 0
@@ -132,15 +228,33 @@
       "title": "Os Ossos Confiados (Parte Um)",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/gor3HIPAHoJswkr7CBSrXkgwuBT.jpg",
+      "url": "https://animefire.one/episode/DbTQj8wDKFQ",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/3wq5WDqmgaxUHBzEf86qY3u2LEIpsjTyqqJ5grn5zoDi5QLiYrE4tzJ3MSs4JzO3-0JsTksABBpEGk--BQ/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one/"
+          },
           "quality": "360p",
           "audio": "legendado",
+          "source": "animefire",
           "verified_at": "2026-11-30T10:21:25Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "DbTQj8wDKFQ",
+          "url": "https://animefire.one/episode/DbTQj8wDKFQ",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 7: Os Ossos Confiados (Parte Um)",
+          "thumbnail": "https://image.tmdb.org/t/p/original/gor3HIPAHoJswkr7CBSrXkgwuBT.jpg",
+          "source_page": "https://animefire.one/episode/DbTQj8wDKFQ",
+          "source_item": "tv-direct:0lZMm1uaG4g"
         }
       ],
       "state": "resolved",
@@ -154,15 +268,33 @@
       "title": "Os Ossos Confiados (Parte Dois)",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/9jllJvhWTYs5FAK61kcnQJ2LnRR.jpg",
+      "url": "https://animefire.one/episode/rk7kkVKKT_g",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/hJdcqf0zyTzhOLaikCrD-hsOZ5EAj--11Ar2wL50n8BWfkHLiM8GCoCoFUbZ8ui1mhum9dXJcLB3LRJOjA/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one/"
+          },
           "quality": "360p",
           "audio": "legendado",
+          "source": "animefire",
           "verified_at": "2026-11-30T10:21:25Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "rk7kkVKKT_g",
+          "url": "https://animefire.one/episode/rk7kkVKKT_g",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 8: Os Ossos Confiados (Parte Dois)",
+          "thumbnail": "https://image.tmdb.org/t/p/original/9jllJvhWTYs5FAK61kcnQJ2LnRR.jpg",
+          "source_page": "https://animefire.one/episode/rk7kkVKKT_g",
+          "source_item": "tv-direct:0lZMm1uaG4g"
         }
       ],
       "state": "resolved",
@@ -176,8 +308,21 @@
       "title": "Pudim da vovó",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/vHOIE1XQCZXOEAHVMUzsYm3goMe.jpg",
+      "url": "https://animefire.one/episode/7LUHkZOaVux",
       "audio": "Legendado",
       "players": [],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "7LUHkZOaVux",
+          "url": "https://animefire.one/episode/7LUHkZOaVux",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 9: Pudim da vovó",
+          "thumbnail": "https://image.tmdb.org/t/p/original/vHOIE1XQCZXOEAHVMUzsYm3goMe.jpg",
+          "source_page": "https://animefire.one/episode/7LUHkZOaVux",
+          "source_item": "tv-direct:0lZMm1uaG4g"
+        }
+      ],
       "state": "pending",
       "player_state": "pending",
       "players_valid": 0
@@ -189,15 +334,33 @@
       "title": "Uma borboleta desapareceu em novembro (parte 1)",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/4NWHP3BhQENnXqmIw6QAbxJBLx7.jpg",
+      "url": "https://animefire.one/episode/c0WFybEuvns",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/YewNrbJ6LR0QXWGUohYqD0DUFyIGP84fB6XGX0Tz7lNv2kAcdLRcxDC06k4VbBgvxfh5nS_UTR7fOLS_7Q/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one/"
+          },
           "quality": "360p",
           "audio": "legendado",
+          "source": "animefire",
           "verified_at": "2026-11-30T10:21:25Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "c0WFybEuvns",
+          "url": "https://animefire.one/episode/c0WFybEuvns",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 10: Uma borboleta desapareceu em novembro (parte 1)",
+          "thumbnail": "https://image.tmdb.org/t/p/original/4NWHP3BhQENnXqmIw6QAbxJBLx7.jpg",
+          "source_page": "https://animefire.one/episode/c0WFybEuvns",
+          "source_item": "tv-direct:0lZMm1uaG4g"
         }
       ],
       "state": "resolved",
@@ -211,8 +374,21 @@
       "title": "Uma borboleta desapareceu em novembro (parte 2)",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/1nUGMrt3myEi9Hck5e2qpjFw3MG.jpg",
+      "url": "https://animefire.one/episode/vcTGJvuUYfo",
       "audio": "Legendado",
       "players": [],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "vcTGJvuUYfo",
+          "url": "https://animefire.one/episode/vcTGJvuUYfo",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 11: Uma borboleta desapareceu em novembro (parte 2)",
+          "thumbnail": "https://image.tmdb.org/t/p/original/1nUGMrt3myEi9Hck5e2qpjFw3MG.jpg",
+          "source_page": "https://animefire.one/episode/vcTGJvuUYfo",
+          "source_item": "tv-direct:0lZMm1uaG4g"
+        }
+      ],
       "state": "pending",
       "player_state": "pending",
       "players_valid": 0
@@ -224,8 +400,21 @@
       "title": "O que há por baixo de Sakurako...",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/qJyutQKg3IZn4ugBrj3mt2WyhPp.jpg",
+      "url": "https://animefire.one/episode/LTbP1_Yp2r6",
       "audio": "Legendado",
       "players": [],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "LTbP1_Yp2r6",
+          "url": "https://animefire.one/episode/LTbP1_Yp2r6",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 12: O que há por baixo de Sakurako...",
+          "thumbnail": "https://image.tmdb.org/t/p/original/qJyutQKg3IZn4ugBrj3mt2WyhPp.jpg",
+          "source_page": "https://animefire.one/episode/LTbP1_Yp2r6",
+          "source_item": "tv-direct:0lZMm1uaG4g"
+        }
+      ],
       "state": "pending",
       "player_state": "pending",
       "players_valid": 0

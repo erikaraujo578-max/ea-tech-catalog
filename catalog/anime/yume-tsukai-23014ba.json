@@ -25,6 +25,9 @@
     "https://image.tmdb.org/t/p/original/5cDwMFYUPftaSP5jtdjNmcXNdKA.jpg"
   ],
   "cover_fallback": false,
+  "sources": [
+    "animefire"
+  ],
   "updated_at": "2026-11-30T10:36:45Z",
   "episodes": [
     {
@@ -34,15 +37,33 @@
       "title": "O Começo do Sonho: A Sala de Aula da Chuva",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/5cDwMFYUPftaSP5jtdjNmcXNdKA.jpg",
+      "url": "https://animefire.one/episode/HqED7iq03Fx",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/-FCB25X-ovG7_tE8ruQOqZwFi1U6J7jtSAfIFg2bG-RNQTCLplWPmY87yQpB8B3PsvFoIzc/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one/"
+          },
           "quality": "480p",
           "audio": "legendado",
+          "source": "animefire",
           "verified_at": "2026-11-30T10:21:25Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "HqED7iq03Fx",
+          "url": "https://animefire.one/episode/HqED7iq03Fx",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 1: O Começo do Sonho: A Sala de Aula da Chuva",
+          "thumbnail": "https://image.tmdb.org/t/p/original/5cDwMFYUPftaSP5jtdjNmcXNdKA.jpg",
+          "source_page": "https://animefire.one/episode/HqED7iq03Fx",
+          "source_item": "tv-direct:1-TPO9SqkzU"
         }
       ],
       "state": "resolved",
@@ -56,15 +77,33 @@
       "title": "Passos gentis",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/5cDwMFYUPftaSP5jtdjNmcXNdKA.jpg",
+      "url": "https://animefire.one/episode/Ab1JIkIPxpU",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/SCV43zaQGYjSDOqFVWyn5jxIUC7_sx8vUBCPoUlVINW83Pe9dDVVUJKg_EgcdwRyX4qgp9Y/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one/"
+          },
           "quality": "480p",
           "audio": "legendado",
+          "source": "animefire",
           "verified_at": "2026-11-30T10:21:25Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "Ab1JIkIPxpU",
+          "url": "https://animefire.one/episode/Ab1JIkIPxpU",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 2: Passos gentis",
+          "thumbnail": "https://image.tmdb.org/t/p/original/5cDwMFYUPftaSP5jtdjNmcXNdKA.jpg",
+          "source_page": "https://animefire.one/episode/Ab1JIkIPxpU",
+          "source_item": "tv-direct:1-TPO9SqkzU"
         }
       ],
       "state": "resolved",
@@ -78,15 +117,33 @@
       "title": "Os crescentes sentimentos de amor",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/5cDwMFYUPftaSP5jtdjNmcXNdKA.jpg",
+      "url": "https://animefire.one/episode/S24ae19HYfV",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/07J1oeo31xIUcIwiRUNqzMdGXt7lORKVABoI4sj4ApNE104R9LX9wpQrRoKMo5q4lP60M88/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one/"
+          },
           "quality": "480p",
           "audio": "legendado",
+          "source": "animefire",
           "verified_at": "2026-11-30T10:21:25Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "S24ae19HYfV",
+          "url": "https://animefire.one/episode/S24ae19HYfV",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 3: Os crescentes sentimentos de amor",
+          "thumbnail": "https://image.tmdb.org/t/p/original/5cDwMFYUPftaSP5jtdjNmcXNdKA.jpg",
+          "source_page": "https://animefire.one/episode/S24ae19HYfV",
+          "source_item": "tv-direct:1-TPO9SqkzU"
         }
       ],
       "state": "resolved",
@@ -100,8 +157,21 @@
       "title": "O Doyousei aparece",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/5cDwMFYUPftaSP5jtdjNmcXNdKA.jpg",
+      "url": "https://animefire.one/episode/R2yHueW37HH",
       "audio": "Legendado",
       "players": [],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "R2yHueW37HH",
+          "url": "https://animefire.one/episode/R2yHueW37HH",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 4: O Doyousei aparece",
+          "thumbnail": "https://image.tmdb.org/t/p/original/5cDwMFYUPftaSP5jtdjNmcXNdKA.jpg",
+          "source_page": "https://animefire.one/episode/R2yHueW37HH",
+          "source_item": "tv-direct:1-TPO9SqkzU"
+        }
+      ],
       "state": "pending",
       "player_state": "pending",
       "players_valid": 0
@@ -113,15 +183,33 @@
       "title": "Assuntos Familiares",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/5cDwMFYUPftaSP5jtdjNmcXNdKA.jpg",
+      "url": "https://animefire.one/episode/YpZV6EIzD7y",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/hfLZrTnrva3f299a4K_D3PlwVutIZlGvXGojJXg5PgN4w22RQSmGjS55R4bsG6jleJb4QUY/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one/"
+          },
           "quality": "480p",
           "audio": "legendado",
+          "source": "animefire",
           "verified_at": "2026-11-30T10:21:25Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "YpZV6EIzD7y",
+          "url": "https://animefire.one/episode/YpZV6EIzD7y",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 5: Assuntos Familiares",
+          "thumbnail": "https://image.tmdb.org/t/p/original/5cDwMFYUPftaSP5jtdjNmcXNdKA.jpg",
+          "source_page": "https://animefire.one/episode/YpZV6EIzD7y",
+          "source_item": "tv-direct:1-TPO9SqkzU"
         }
       ],
       "state": "resolved",
@@ -135,15 +223,33 @@
       "title": "Umas férias de sonhos",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/5cDwMFYUPftaSP5jtdjNmcXNdKA.jpg",
+      "url": "https://animefire.one/episode/-odIPn5IpuJ",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/1gmXqjKT51G4gvNes2xoX4Dm-HGw1tq3gemUUnS2K_XJozrLvoO6x0faGWXLsYLsfW50_U0/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one/"
+          },
           "quality": "480p",
           "audio": "legendado",
+          "source": "animefire",
           "verified_at": "2026-11-30T10:21:25Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "-odIPn5IpuJ",
+          "url": "https://animefire.one/episode/-odIPn5IpuJ",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 6: Umas férias de sonhos",
+          "thumbnail": "https://image.tmdb.org/t/p/original/5cDwMFYUPftaSP5jtdjNmcXNdKA.jpg",
+          "source_page": "https://animefire.one/episode/-odIPn5IpuJ",
+          "source_item": "tv-direct:1-TPO9SqkzU"
         }
       ],
       "state": "resolved",
@@ -157,15 +263,33 @@
       "title": "Um jardim de flores secreto",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/5cDwMFYUPftaSP5jtdjNmcXNdKA.jpg",
+      "url": "https://animefire.one/episode/0dy9fUpRBN0",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/0PPr0SxDVBhdpjhOEZlmGHtvuG0oJfrx51EWRsmk1r5baylDMwKh2YraKt115F6C0u0CN0I/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one/"
+          },
           "quality": "480p",
           "audio": "legendado",
+          "source": "animefire",
           "verified_at": "2026-11-30T10:21:25Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "0dy9fUpRBN0",
+          "url": "https://animefire.one/episode/0dy9fUpRBN0",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 7: Um jardim de flores secreto",
+          "thumbnail": "https://image.tmdb.org/t/p/original/5cDwMFYUPftaSP5jtdjNmcXNdKA.jpg",
+          "source_page": "https://animefire.one/episode/0dy9fUpRBN0",
+          "source_item": "tv-direct:1-TPO9SqkzU"
         }
       ],
       "state": "resolved",
@@ -179,8 +303,21 @@
       "title": "Que essas memórias desapareçam",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/5cDwMFYUPftaSP5jtdjNmcXNdKA.jpg",
+      "url": "https://animefire.one/episode/8VziJvPpgNS",
       "audio": "Legendado",
       "players": [],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "8VziJvPpgNS",
+          "url": "https://animefire.one/episode/8VziJvPpgNS",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 8: Que essas memórias desapareçam",
+          "thumbnail": "https://image.tmdb.org/t/p/original/5cDwMFYUPftaSP5jtdjNmcXNdKA.jpg",
+          "source_page": "https://animefire.one/episode/8VziJvPpgNS",
+          "source_item": "tv-direct:1-TPO9SqkzU"
+        }
+      ],
       "state": "pending",
       "player_state": "pending",
       "players_valid": 0
@@ -192,8 +329,21 @@
       "title": "Um menino escondido na escuridão",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/5cDwMFYUPftaSP5jtdjNmcXNdKA.jpg",
+      "url": "https://animefire.one/episode/7Xb7U_JSNTd",
       "audio": "Legendado",
       "players": [],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "7Xb7U_JSNTd",
+          "url": "https://animefire.one/episode/7Xb7U_JSNTd",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 9: Um menino escondido na escuridão",
+          "thumbnail": "https://image.tmdb.org/t/p/original/5cDwMFYUPftaSP5jtdjNmcXNdKA.jpg",
+          "source_page": "https://animefire.one/episode/7Xb7U_JSNTd",
+          "source_item": "tv-direct:1-TPO9SqkzU"
+        }
+      ],
       "state": "pending",
       "player_state": "pending",
       "players_valid": 0
@@ -205,8 +355,21 @@
       "title": "Misako vai trabalhar",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/5cDwMFYUPftaSP5jtdjNmcXNdKA.jpg",
+      "url": "https://animefire.one/episode/24Fb0m2pzjm",
       "audio": "Legendado",
       "players": [],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "24Fb0m2pzjm",
+          "url": "https://animefire.one/episode/24Fb0m2pzjm",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 10: Misako vai trabalhar",
+          "thumbnail": "https://image.tmdb.org/t/p/original/5cDwMFYUPftaSP5jtdjNmcXNdKA.jpg",
+          "source_page": "https://animefire.one/episode/24Fb0m2pzjm",
+          "source_item": "tv-direct:1-TPO9SqkzU"
+        }
+      ],
       "state": "pending",
       "player_state": "pending",
       "players_valid": 0
@@ -218,8 +381,21 @@
       "title": "Um pesadelo do passado",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/5cDwMFYUPftaSP5jtdjNmcXNdKA.jpg",
+      "url": "https://animefire.one/episode/C0FnrWOyR4y",
       "audio": "Legendado",
       "players": [],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "C0FnrWOyR4y",
+          "url": "https://animefire.one/episode/C0FnrWOyR4y",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 11: Um pesadelo do passado",
+          "thumbnail": "https://image.tmdb.org/t/p/original/5cDwMFYUPftaSP5jtdjNmcXNdKA.jpg",
+          "source_page": "https://animefire.one/episode/C0FnrWOyR4y",
+          "source_item": "tv-direct:1-TPO9SqkzU"
+        }
+      ],
       "state": "pending",
       "player_state": "pending",
       "players_valid": 0
@@ -231,15 +407,33 @@
       "title": "O Fim do Sonho: A Escolha de Touko",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/5cDwMFYUPftaSP5jtdjNmcXNdKA.jpg",
+      "url": "https://animefire.one/episode/22sF3mrk2h3",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/CqDTSMnhk2SJwI3IoRyiqa3y9NoEheHFlYEmMGwKBGwszX7BH3xOzgCOdq0ZJMdEC1t47qFt/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one/"
+          },
           "quality": "480p",
           "audio": "legendado",
+          "source": "animefire",
           "verified_at": "2026-11-30T10:21:25Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "22sF3mrk2h3",
+          "url": "https://animefire.one/episode/22sF3mrk2h3",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 12: O Fim do Sonho: A Escolha de Touko",
+          "thumbnail": "https://image.tmdb.org/t/p/original/5cDwMFYUPftaSP5jtdjNmcXNdKA.jpg",
+          "source_page": "https://animefire.one/episode/22sF3mrk2h3",
+          "source_item": "tv-direct:1-TPO9SqkzU"
         }
       ],
       "state": "resolved",

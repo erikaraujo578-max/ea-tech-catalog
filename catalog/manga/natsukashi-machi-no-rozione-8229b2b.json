@@ -26,21 +26,28 @@
     "https://raw.githubusercontent.com/erikaraujo578-max/ea-tech-catalog/main/catalog/fallback/ea-tech-cover.svg"
   ],
   "cover_fallback": true,
+  "sources": [
+    "mangadex"
+  ],
   "updated_at": "2026-11-29T21:52:06.865Z",
   "episodes": [],
   "chapters": [
     {
       "number": "1",
       "title": "Natsukashi Machi no Rozione",
+      "url": "https://mangadex.org/chapter/dca680d9-9d1a-43da-b1f9-8ff3834f423e",
       "lang": "pt-br",
-      "reader_mode": "waiting",
+      "provider": "mangadex",
+      "reader_mode": "open_source_url",
       "images": []
     },
     {
       "number": "2",
       "title": "Icchoume Kikyouya no Hime-sama",
+      "url": "https://mangadex.org/chapter/07e986d3-d21b-4a98-8759-80cb2f1cc813",
       "lang": "pt-br",
-      "reader_mode": "waiting",
+      "provider": "mangadex",
+      "reader_mode": "open_source_url",
       "images": []
     }
   ]

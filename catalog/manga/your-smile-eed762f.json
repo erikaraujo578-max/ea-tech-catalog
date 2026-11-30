@@ -27,14 +27,19 @@
     "https://raw.githubusercontent.com/erikaraujo578-max/ea-tech-catalog/main/catalog/fallback/ea-tech-cover.svg"
   ],
   "cover_fallback": true,
+  "sources": [
+    "mangadex"
+  ],
   "updated_at": "2026-11-29T20:26:59.906Z",
   "episodes": [],
   "chapters": [
     {
       "number": "2",
       "title": "1/16000 Honesty",
+      "url": "https://mangadex.org/chapter/0fabd12b-4cee-41aa-9c41-348e81f26910",
       "lang": "pt-br",
-      "reader_mode": "waiting",
+      "provider": "mangadex",
+      "reader_mode": "open_source_url",
       "images": []
     }
   ]

@@ -24,6 +24,10 @@
     "https://animesdigital.org/wp-content/uploads/2026/07/Tomb-Raider-King-dublado.jpg"
   ],
   "cover_fallback": false,
+  "sources": [
+    "animefire",
+    "animesdigital"
+  ],
   "updated_at": "2026-11-29T22:12:32.996Z",
   "episodes": [
     {
@@ -33,12 +37,17 @@
       "title": "Episódio 01",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/tQLJ7h3XxIPwloSEhVUGHTVn4aE.jpg",
+      "url": "https://animesdigital.org/video/a/137478z002",
       "audio": "Dublado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/CNlSrSy_TItDF18kjVi4lCD9VExXsvu8NwHsTigbgu6kNEeN0FZd5plp54b_COSGpE4KCJjDZka2Y5dQ-PT94rDbwetGx2CmV00FGugj0qbzkuwyUxFlumrzC-5c7fvWKa4/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one"
+          },
           "quality": "720p",
           "qualities": [
             "480p",
@@ -46,7 +55,30 @@
           ],
           "audio": "legendado",
           "audio_type": "legendado",
+          "source": "animefire",
           "verified_at": "2026-11-29T20:26:31.950Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "dPYZeXGp5eD",
+          "source_item": "OZLtRqzPHBm",
+          "url": "https://animefire.one/episode/dPYZeXGp5eD",
+          "audio": "Legendado",
+          "title": "Mais uma vez, desde o fim",
+          "thumbnail": "https://image.tmdb.org/t/p/original/tQLJ7h3XxIPwloSEhVUGHTVn4aE.jpg",
+          "source_page": "https://animefire.one/episode/dPYZeXGp5eD"
+        },
+        {
+          "provider": "animesdigital",
+          "source_id": "137478z002",
+          "source_item": "tomb-raider-king-dublado",
+          "url": "https://animesdigital.org/video/a/137478z002",
+          "audio": "Dublado",
+          "title": "Tomb Raider King Dublado Episódio 01",
+          "thumbnail": "https://animesdigital.org/wp-content/uploads/2026/07/Tomb-Raider-King-dublado.jpg",
+          "source_page": "https://animesdigital.org/video/a/137478z002"
         }
       ],
       "state": "resolved",
@@ -60,12 +92,17 @@
       "title": "Episódio 02",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/6GCVImS5QXTqE1HXEP03QnvkLM0.jpg",
+      "url": "https://animesdigital.org/video/a/137590/",
       "audio": "Dublado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/_vGEM5GqmBJYP5WQDpf6jmwM9JFv-dda_9PavIFwHah0sVBYk4y7Wi8PnmmRtjDRz644Y5LTqHQXjg7KCU8hI3jYgHMxOPTLCHIeKrSm25D3lvisJWU6PtkPJ0JpHhUKVqk/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one"
+          },
           "quality": "720p",
           "qualities": [
             "480p",
@@ -73,7 +110,30 @@
           ],
           "audio": "legendado",
           "audio_type": "legendado",
+          "source": "animefire",
           "verified_at": "2026-11-29T20:26:34.701Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "Vlesdzg4Hoa",
+          "source_item": "OZLtRqzPHBm",
+          "url": "https://animefire.one/episode/Vlesdzg4Hoa",
+          "audio": "Legendado",
+          "title": "Aquele que tentar se tornar o mestre das relíquias",
+          "thumbnail": "https://image.tmdb.org/t/p/original/6GCVImS5QXTqE1HXEP03QnvkLM0.jpg",
+          "source_page": "https://animefire.one/episode/Vlesdzg4Hoa"
+        },
+        {
+          "provider": "animesdigital",
+          "source_id": "137590",
+          "source_item": "tomb-raider-king-dublado",
+          "url": "https://animesdigital.org/video/a/137590/",
+          "audio": "Dublado",
+          "title": "Tomb Raider King Dublado Episódio 02",
+          "thumbnail": "https://animesdigital.org/wp-content/uploads/2026/07/Tomb-Raider-King-dublado.jpg",
+          "source_page": "https://animesdigital.org/video/a/137590/"
         }
       ],
       "state": "resolved",
@@ -87,12 +147,17 @@
       "title": "Episódio 03",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/nnX6lJXEL1et4KAYjD8544o08Ny.jpg",
+      "url": "https://animesdigital.org/video/a/137949/",
       "audio": "Dublado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/5dB5fkSc3Uw_nfd9wmal1urIGLKn5JC6OWSiXUSCacC0gJXabP8v3W8mBKEbmLjpRTnPOeqULq4O6Vcp2n3NLhGq6L7rbyJ33l7hOIk9qimS1mh-Z6uQvq96qeNWor4vLt4/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one"
+          },
           "quality": "720p",
           "qualities": [
             "480p",
@@ -100,7 +165,30 @@
           ],
           "audio": "legendado",
           "audio_type": "legendado",
+          "source": "animefire",
           "verified_at": "2026-11-29T20:26:37.323Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "utRcCxRHQFT",
+          "source_item": "OZLtRqzPHBm",
+          "url": "https://animefire.one/episode/utRcCxRHQFT",
+          "audio": "Legendado",
+          "title": "Aquele que é apto à dominância",
+          "thumbnail": "https://image.tmdb.org/t/p/original/nnX6lJXEL1et4KAYjD8544o08Ny.jpg",
+          "source_page": "https://animefire.one/episode/utRcCxRHQFT"
+        },
+        {
+          "provider": "animesdigital",
+          "source_id": "137949",
+          "source_item": "tomb-raider-king-dublado",
+          "url": "https://animesdigital.org/video/a/137949/",
+          "audio": "Dublado",
+          "title": "Tomb Raider King Dublado Episódio 03",
+          "thumbnail": "https://animesdigital.org/wp-content/uploads/2026/07/Tomb-Raider-King-dublado.jpg",
+          "source_page": "https://animesdigital.org/video/a/137949/"
         }
       ],
       "state": "resolved",
@@ -114,12 +202,17 @@
       "title": "Aquele que roubou o futuro",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/151YJJCC8wNhK3bLAbO1Uo0lROW.jpg",
+      "url": "https://animefire.one/episode/gSb3xwMJfnw",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/FAjx8Oi9A_SUeIX9Qo0nIj6A8HXS0ZIRkG59RaARDgGcGKOB-pwKY1Q8tKew1i57tjT48N7yd_07KpoWHFvEdLO2mfxiGKL1COXg1Pz641WzAJfl4hNybEVgG-1iS5olc14/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one"
+          },
           "quality": "720p",
           "qualities": [
             "480p",
@@ -127,7 +220,20 @@
           ],
           "audio": "legendado",
           "audio_type": "legendado",
+          "source": "animefire",
           "verified_at": "2026-11-29T20:26:46.525Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "gSb3xwMJfnw",
+          "source_item": "OZLtRqzPHBm",
+          "url": "https://animefire.one/episode/gSb3xwMJfnw",
+          "audio": "Legendado",
+          "title": "Aquele que roubou o futuro",
+          "thumbnail": "https://image.tmdb.org/t/p/original/151YJJCC8wNhK3bLAbO1Uo0lROW.jpg",
+          "source_page": "https://animefire.one/episode/gSb3xwMJfnw"
         }
       ],
       "state": "resolved",
@@ -141,12 +247,17 @@
       "title": "O mestre da Erva da Imortalidade",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/wmvw6aM5c2k7mBC1hvGiTLrxkxC.jpg",
+      "url": "https://animefire.one/episode/xc7Xbw6h1ou",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/BAybwYh6UdCzvbIOTcI9nxkE8wmz8_-ifdgAmqoh4-piJm0HIoELVUMqWftwcstavS497KfGI-VOY_j9mTP57WkIA5PNyZSBdgFdkEnMwvQ7qzkXvYtCUlbApAnoptxFxoc/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one"
+          },
           "quality": "720p",
           "qualities": [
             "480p",
@@ -154,7 +265,20 @@
           ],
           "audio": "legendado",
           "audio_type": "legendado",
+          "source": "animefire",
           "verified_at": "2026-11-29T20:26:50.696Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "xc7Xbw6h1ou",
+          "source_item": "OZLtRqzPHBm",
+          "url": "https://animefire.one/episode/xc7Xbw6h1ou",
+          "audio": "Legendado",
+          "title": "O mestre da Erva da Imortalidade",
+          "thumbnail": "https://image.tmdb.org/t/p/original/wmvw6aM5c2k7mBC1hvGiTLrxkxC.jpg",
+          "source_page": "https://animefire.one/episode/xc7Xbw6h1ou"
         }
       ],
       "state": "resolved",
@@ -168,12 +292,17 @@
       "title": "Grande Entumbamento",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/8V7SRioQA2KvQSzF3PL4emIJfxf.jpg",
+      "url": "https://animefire.one/episode/pLNdFm66Dxh",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/nK4KJG0K4PzDMG2BpcqcoAA29rU-g50KyEwJpEsdzgXYVZJ6fSMuqD6-m8TZrPdPjq_Lllyu6su-yamI4OQ8xN61yZ1hjhq3Mdw52MKc1ya3_8w53gOR1hwv2TS7Bzfc3vY/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one"
+          },
           "quality": "720p",
           "qualities": [
             "480p",
@@ -181,7 +310,20 @@
           ],
           "audio": "legendado",
           "audio_type": "legendado",
+          "source": "animefire",
           "verified_at": "2026-11-29T20:26:55.818Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "pLNdFm66Dxh",
+          "source_item": "OZLtRqzPHBm",
+          "url": "https://animefire.one/episode/pLNdFm66Dxh",
+          "audio": "Legendado",
+          "title": "Grande Entumbamento",
+          "thumbnail": "https://image.tmdb.org/t/p/original/8V7SRioQA2KvQSzF3PL4emIJfxf.jpg",
+          "source_page": "https://animefire.one/episode/pLNdFm66Dxh"
         }
       ],
       "state": "resolved",
@@ -195,12 +337,17 @@
       "title": "Restauração das Relíquias",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/6YIa7k5B6Dyucn29QeKy75zvpwG.jpg",
+      "url": "https://animefire.one/episode/xNxw3x_vvu8",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/pkMW1ex1uxuf2uwly8gPkQQNXGfuII0mz_UQvNBTSoTftFE8Kx07sDUGMr6WJ_xai9GP3m3DcWZIEPODx0rfj2_l9WHzIq9KV1wT4lAC_PN0gtGnf1A9Kr-oiR1yD6ZWASI/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one"
+          },
           "quality": "720p",
           "qualities": [
             "480p",
@@ -208,7 +355,20 @@
           ],
           "audio": "legendado",
           "audio_type": "legendado",
+          "source": "animefire",
           "verified_at": "2026-11-29T20:26:57.605Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "xNxw3x_vvu8",
+          "source_item": "OZLtRqzPHBm",
+          "url": "https://animefire.one/episode/xNxw3x_vvu8",
+          "audio": "Legendado",
+          "title": "Restauração das Relíquias",
+          "thumbnail": "https://image.tmdb.org/t/p/original/6YIa7k5B6Dyucn29QeKy75zvpwG.jpg",
+          "source_page": "https://animefire.one/episode/xNxw3x_vvu8"
         }
       ],
       "state": "resolved",
@@ -222,12 +382,17 @@
       "title": "O segredo do Corvo",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/4jP8YpKfXPmpGCUUFeEyUKPZVUk.jpg",
+      "url": "https://animefire.one/episode/unJg27MzrAA",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/jZ56hw4HhiPNpsJ6wfvKC-AEX-jw5MGBd7Py6Hh25LtbJctuLgI5X5ckvqGFyqe3n7xpizH1SES0w9FlbPpzMmsCINmtWvL52mjj5GdSEWwGnFINILKCrIMHUw36Ff7sGKw/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one"
+          },
           "quality": "720p",
           "qualities": [
             "480p",
@@ -235,7 +400,20 @@
           ],
           "audio": "legendado",
           "audio_type": "legendado",
+          "source": "animefire",
           "verified_at": "2026-11-29T20:27:00.289Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "unJg27MzrAA",
+          "source_item": "OZLtRqzPHBm",
+          "url": "https://animefire.one/episode/unJg27MzrAA",
+          "audio": "Legendado",
+          "title": "O segredo do Corvo",
+          "thumbnail": "https://image.tmdb.org/t/p/original/4jP8YpKfXPmpGCUUFeEyUKPZVUk.jpg",
+          "source_page": "https://animefire.one/episode/unJg27MzrAA"
         }
       ],
       "state": "resolved",
@@ -249,12 +427,17 @@
       "title": "Aquele que reina sobre as relíquias",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/9Dh5qL3279BVWHhrSBVgqO8jCm8.jpg",
+      "url": "https://animefire.one/episode/Ohsnb1Ye-jG",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/s2UPLiRlcX-3fDooBApDc5bk8am5llQ4fRmpV0803uJLVjwt8AmskGQ7FjClq2AjaMTz5dtM7vjFcjhlv9G6aSyhBZItwVEP0Y-aSxnsu16R0wFhZqraQ4EEIF8EsGmbyto/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one"
+          },
           "quality": "720p",
           "qualities": [
             "480p",
@@ -262,7 +445,20 @@
           ],
           "audio": "legendado",
           "audio_type": "legendado",
+          "source": "animefire",
           "verified_at": "2026-11-29T20:27:03.372Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "Ohsnb1Ye-jG",
+          "source_item": "OZLtRqzPHBm",
+          "url": "https://animefire.one/episode/Ohsnb1Ye-jG",
+          "audio": "Legendado",
+          "title": "Aquele que reina sobre as relíquias",
+          "thumbnail": "https://image.tmdb.org/t/p/original/9Dh5qL3279BVWHhrSBVgqO8jCm8.jpg",
+          "source_page": "https://animefire.one/episode/Ohsnb1Ye-jG"
         }
       ],
       "state": "resolved",
@@ -276,12 +472,17 @@
       "title": "A maldição das relíquias",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/3vEqqvr8LKrA2mWgZFz7nachHbM.jpg",
+      "url": "https://animefire.one/episode/2DF44VlJEKi",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/EGrgduKwS3PxFZT7ViwApraUFZ-xtZk5SGaqQuf5zgm6M10H4rKDF3jjdHIFfYWFf1Q6xLKHGqTDg_-Fv_019Arkz2kDJryV/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one"
+          },
           "quality": "1080p",
           "qualities": [
             "480p",
@@ -290,7 +491,20 @@
           ],
           "audio": "legendado",
           "audio_type": "legendado",
+          "source": "animefire",
           "verified_at": "2026-11-29T20:27:07.310Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "2DF44VlJEKi",
+          "source_item": "OZLtRqzPHBm",
+          "url": "https://animefire.one/episode/2DF44VlJEKi",
+          "audio": "Legendado",
+          "title": "A maldição das relíquias",
+          "thumbnail": "https://image.tmdb.org/t/p/original/3vEqqvr8LKrA2mWgZFz7nachHbM.jpg",
+          "source_page": "https://animefire.one/episode/2DF44VlJEKi"
         }
       ],
       "state": "resolved",
@@ -304,12 +518,17 @@
       "title": "A Relíquia de Tian Fu",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/yO8W8j7zhwDeDFKThdDai7XeHhz.jpg",
+      "url": "https://animefire.one/episode/agBI4h7PQv-",
       "audio": "Dublado & Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/V_V_iNKdPGpQj3M6YtWmRw2jIVWfe07_Te4UxVJmmprUI0pT6tfJ7zoF1eXisDplMaMZAzQoTg2mo7z7RmViZlo14bZR3_xDYqz3GAOxedFxF58/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one"
+          },
           "quality": "1080p",
           "qualities": [
             "480p",
@@ -318,12 +537,17 @@
           ],
           "audio": "dublado",
           "audio_type": "dublado",
+          "source": "animefire",
           "verified_at": "2026-11-29T20:27:09.605Z"
         },
         {
           "label": "Player 2",
           "type": "hls",
           "url": "https://akumast.net/i/r5z4CyuzzpE0z14Lqcnv7i7Z42nFkacm4NUuFUXrDdikMg0A3drgJbVboBEKSZLjnL5T5BcHma2tji1arnP2w2xmEljqd-TJEPg4O_R91Yu1-iE/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one"
+          },
           "quality": "1080p",
           "qualities": [
             "480p",
@@ -332,7 +556,20 @@
           ],
           "audio": "legendado",
           "audio_type": "legendado",
+          "source": "animefire",
           "verified_at": "2026-11-29T20:27:11.454Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "agBI4h7PQv-",
+          "source_item": "OZLtRqzPHBm",
+          "url": "https://animefire.one/episode/agBI4h7PQv-",
+          "audio": "Dublado & Legendado",
+          "title": "A Relíquia de Tian Fu",
+          "thumbnail": "https://image.tmdb.org/t/p/original/yO8W8j7zhwDeDFKThdDai7XeHhz.jpg",
+          "source_page": "https://animefire.one/episode/agBI4h7PQv-"
         }
       ],
       "state": "resolved",
@@ -346,12 +583,17 @@
       "title": "Episódio 12",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/yzWCytDsX3I3MEuF78DWHGJmjpb.jpg",
+      "url": "https://animefire.one/episode/3yBBx4G2tnw",
       "audio": "Dublado & Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/GBSHKtPAS05_iVBixo1tVM9pauukG6ePPiu2U_X5xNOhf2wo6hYqyP2-csOWKe0tCC3wOWVHM0kMSNPDFQnV_q2BSStZm5IiLKw3KktN6_9ojZ4/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one"
+          },
           "quality": "1080p",
           "qualities": [
             "480p",
@@ -360,12 +602,17 @@
           ],
           "audio": "dublado",
           "audio_type": "dublado",
+          "source": "animefire",
           "verified_at": "2026-11-29T20:27:13.747Z"
         },
         {
           "label": "Player 2",
           "type": "hls",
           "url": "https://akumast.net/i/hP27-Oh1a_MdNTJPetivDLLzpANzak_hpezSaS02U8PtPznC1-9pSejnDy_CP4XNjLGEbfX3cH1BhN_UrMvRoxlQ5YK3dy3JWnL2zO45eoYUnl0/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one"
+          },
           "quality": "1080p",
           "qualities": [
             "480p",
@@ -374,7 +621,20 @@
           ],
           "audio": "legendado",
           "audio_type": "legendado",
+          "source": "animefire",
           "verified_at": "2026-11-29T20:27:14.920Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "3yBBx4G2tnw",
+          "source_item": "OZLtRqzPHBm",
+          "url": "https://animefire.one/episode/3yBBx4G2tnw",
+          "audio": "Dublado & Legendado",
+          "title": "Tomb Raider King",
+          "thumbnail": "https://image.tmdb.org/t/p/original/yzWCytDsX3I3MEuF78DWHGJmjpb.jpg",
+          "source_page": "https://animefire.one/episode/3yBBx4G2tnw"
         }
       ],
       "state": "resolved",

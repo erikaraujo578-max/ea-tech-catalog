@@ -32,28 +32,37 @@
     "https://raw.githubusercontent.com/erikaraujo578-max/ea-tech-catalog/main/catalog/fallback/ea-tech-cover.svg"
   ],
   "cover_fallback": true,
+  "sources": [
+    "mangadex"
+  ],
   "updated_at": "2026-11-29T20:19:39.668Z",
   "episodes": [],
   "chapters": [
     {
       "number": "2",
       "title": "O Caso de Assassinato do Ursinho de Pelúcia",
+      "url": "https://mangadex.org/chapter/d9e63487-ba40-4833-bed9-8ee17514b6d8",
       "lang": "pt-br",
-      "reader_mode": "waiting",
+      "provider": "mangadex",
+      "reader_mode": "open_source_url",
       "images": []
     },
     {
       "number": "5",
       "title": "Menina da Cama, Menina do Ateliê",
+      "url": "https://mangadex.org/chapter/f2a72038-2b1b-45c8-8bf4-83b1f16379cc",
       "lang": "pt-br",
-      "reader_mode": "waiting",
+      "provider": "mangadex",
+      "reader_mode": "open_source_url",
       "images": []
     },
     {
       "number": "6",
       "title": "B&W",
+      "url": "https://mangadex.org/chapter/f7172c35-95ba-43f2-a49a-3d32ddd968c5",
       "lang": "pt-br",
-      "reader_mode": "waiting",
+      "provider": "mangadex",
+      "reader_mode": "open_source_url",
       "images": []
     }
   ]

@@ -23,14 +23,19 @@
     "https://raw.githubusercontent.com/erikaraujo578-max/ea-tech-catalog/main/catalog/fallback/ea-tech-cover.svg"
   ],
   "cover_fallback": true,
+  "sources": [
+    "mangadex"
+  ],
   "updated_at": "2026-11-29T21:43:08.388Z",
   "episodes": [],
   "chapters": [
     {
       "number": "0",
       "title": "Doujin",
+      "url": "https://mangadex.org/chapter/23f3497d-dc3f-426b-b883-8a702bcdc7ff",
       "lang": "pt-br",
-      "reader_mode": "waiting",
+      "provider": "mangadex",
+      "reader_mode": "open_source_url",
       "images": []
     }
   ]

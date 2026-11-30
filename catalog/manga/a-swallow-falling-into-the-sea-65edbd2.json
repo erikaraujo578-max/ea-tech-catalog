@@ -30,35 +30,46 @@
     "https://raw.githubusercontent.com/erikaraujo578-max/ea-tech-catalog/main/catalog/fallback/ea-tech-cover.svg"
   ],
   "cover_fallback": true,
+  "sources": [
+    "mangadex"
+  ],
   "updated_at": "2026-11-29T22:32:14.190Z",
   "episodes": [],
   "chapters": [
     {
       "number": "1.1",
       "title": "Umi ni Ochiru Tsubame (Parte 1)",
+      "url": "https://mangadex.org/chapter/e09d3ecf-202c-4597-a592-a48013572515",
       "lang": "pt-br",
-      "reader_mode": "waiting",
+      "provider": "mangadex",
+      "reader_mode": "open_source_url",
       "images": []
     },
     {
       "number": "1.2",
       "title": "Umi ni Ochiru Tsubame (Parte 2)",
+      "url": "https://mangadex.org/chapter/d12e1109-1b3b-4bf1-b040-6f722dea2980",
       "lang": "pt-br",
-      "reader_mode": "waiting",
+      "provider": "mangadex",
+      "reader_mode": "open_source_url",
       "images": []
     },
     {
       "number": "2",
       "title": "Kioku no Ashioto",
+      "url": "https://mangadex.org/chapter/2f234b01-3549-43fd-931a-978cf8eb373d",
       "lang": "pt-br",
-      "reader_mode": "waiting",
+      "provider": "mangadex",
+      "reader_mode": "open_source_url",
       "images": []
     },
     {
       "number": "3",
       "title": "Shikeidai no 72 jikan",
+      "url": "https://mangadex.org/chapter/b532411b-b410-4264-85c0-4018296f9046",
       "lang": "pt-br",
-      "reader_mode": "waiting",
+      "provider": "mangadex",
+      "reader_mode": "open_source_url",
       "images": []
     }
   ]

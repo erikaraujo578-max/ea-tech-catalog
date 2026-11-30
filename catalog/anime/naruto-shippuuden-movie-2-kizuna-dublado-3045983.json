@@ -21,6 +21,9 @@
     "https://animesdigital.org/wp-content/uploads/2023/08/Naruto-Shippuden-filme-2.jpg"
   ],
   "cover_fallback": false,
+  "sources": [
+    "animesdigital"
+  ],
   "updated_at": "2026-11-30T03:48:46.770Z",
   "episodes": [
     {
@@ -30,8 +33,50 @@
       "title": "Naruto Shippuuden: Movie 2 – Kizuna Dublado Episódio 01",
       "kind": "movie",
       "thumbnail": "https://animesdigital.org/wp-content/uploads/2023/08/Naruto-Shippuden-filme-2.jpg",
+      "url": "https://animesdigital.org/video/a/101321/",
       "audio": "Dublado",
-      "players": [],
+      "players": [
+        {
+          "url": "https://api.anivideo.net/cdn/v1.DSnVPwFAP-_y1_YJzR2VuCxjkGD_ZfucIjQPqhKiNy8KX49KOs3lC3-EFByWTeZAZgQAhpGTNIsRY1eh5CITmzxCrc8fwZuueNi5VnOF-hrQcB9CTdKYC6jrPidPPTmcaqJb_vch52nBL_pPeXiUlow5Y2Y4BBTWyoOMDqekp4TRPaFZEHBVRIje1zRiRA?i=https%3A%2F%2Fanimesdigital.org%2Fwp-content%2Fuploads%2F2023%2F08%2FNaruto-Shippuden-filme-2.jpg",
+          "label": "Embed 1",
+          "headers": {
+            "Referer": "https://animesdigital.org/video/a/101266/"
+          },
+          "audio": "",
+          "type": "embed"
+        },
+        {
+          "url": "https://api.anivideo.net/cdn/v1.KclwZr8nIjCyGaAf_wIz-jThby5TSdwDFfpsHFoSyeIyI2WE_tb7qZOyN3GZTdgrbNfPtN6iyHisn1fa69J5kdVeuIKfkuT6kV1HUpTQQWN-d-XbBOqlk7gT3XlTh6CXJ7wPWrKcKJmpYCLBqZ3Zy5j3qs4dwY8Bi64Bgfb3hBDPATU-258oI2PrV2-NAHQI7PA-OW0?i=https%3A%2F%2Fanimesdigital.org%2Fwp-content%2Fuploads%2F2023%2F08%2FNaruto-Shippuden-filme-2.jpg",
+          "label": "Embed 1",
+          "headers": {
+            "Referer": "https://animesdigital.org/video/a/101321/"
+          },
+          "audio": "Dublado",
+          "type": "embed"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animesdigital",
+          "source_id": "101266",
+          "source_item": "naruto-shippuuden-movie-2-kizuna",
+          "url": "https://animesdigital.org/video/a/101266/",
+          "audio": "",
+          "title": "Naruto Shippuuden: Movie 2 – Kizuna Episódio 01",
+          "thumbnail": "https://animesdigital.org/wp-content/uploads/2023/08/Naruto-Shippuden-filme-2.jpg",
+          "source_page": "https://animesdigital.org/video/a/101266/"
+        },
+        {
+          "provider": "animesdigital",
+          "source_id": "101321",
+          "source_item": "naruto-shippuuden-movie-2-kizuna-2",
+          "url": "https://animesdigital.org/video/a/101321/",
+          "audio": "Dublado",
+          "title": "Naruto Shippuuden: Movie 2 – Kizuna Dublado Episódio 01",
+          "thumbnail": "https://animesdigital.org/wp-content/uploads/2023/08/Naruto-Shippuden-filme-2.jpg",
+          "source_page": "https://animesdigital.org/video/a/101321/"
+        }
+      ],
       "state": "resolved",
       "player_state": "resolved",
       "players_valid": 1

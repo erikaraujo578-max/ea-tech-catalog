@@ -20,6 +20,9 @@
     "https://image.tmdb.org/t/p/original/forHpJl9oJoLFPEYIcaMUAj4tPA.jpg"
   ],
   "cover_fallback": false,
+  "sources": [
+    "animefire"
+  ],
   "updated_at": "2026-11-30T10:36:45Z",
   "episodes": [
     {
@@ -29,15 +32,33 @@
       "title": "Bem-vindos ao berçário",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/1XVXWvOR0q9YKCU9njBRPxCsOjW.jpg",
+      "url": "https://animefire.one/episode/BQ9i7qbGO0Q",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/AlYBttm68tQNvSe_hhTKfStoHPd-aH4pPxJPDE9JU7jjTyTsO-V2FaeQIjFzstBxqhmwWuD1DW6JL0WveTZ19-koZUwBDAp4VaJvzSZ06u6697vMkThbsVPjLVc2NAXx1WmWC4O_TCaFhweezftAnA/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one/"
+          },
           "quality": "480p",
           "audio": "legendado",
+          "source": "animefire",
           "verified_at": "2026-11-30T10:21:25Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "BQ9i7qbGO0Q",
+          "url": "https://animefire.one/episode/BQ9i7qbGO0Q",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 1: Bem-vindos ao berçário",
+          "thumbnail": "https://image.tmdb.org/t/p/original/1XVXWvOR0q9YKCU9njBRPxCsOjW.jpg",
+          "source_page": "https://animefire.one/episode/BQ9i7qbGO0Q",
+          "source_item": "tv-direct:1idryxU9kIi"
         }
       ],
       "state": "resolved",
@@ -51,15 +72,33 @@
       "title": "Turbilhão de intrigas e parentalidade",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/lBbXBjqDcXz5SqQlJSO5pizVm9Y.jpg",
+      "url": "https://animefire.one/episode/1-TRD976vGx",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/Nqwk7M3s3rMpLHqBeXsRwX5NOXbHWXyZ1djRVJs1-q5k3xgAvB7eeXjjE8OOYH8_6QtFZuobhxdeN7J99wgW4cSiOvogoOQNEz8ZhlNQ-_KvGLiTwMwsNSYpgyX9e02uk7PecxgJPgsqx-00V2XZMw/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one/"
+          },
           "quality": "480p",
           "audio": "legendado",
+          "source": "animefire",
           "verified_at": "2026-11-30T10:21:25Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "1-TRD976vGx",
+          "url": "https://animefire.one/episode/1-TRD976vGx",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 2: Turbilhão de intrigas e parentalidade",
+          "thumbnail": "https://image.tmdb.org/t/p/original/lBbXBjqDcXz5SqQlJSO5pizVm9Y.jpg",
+          "source_page": "https://animefire.one/episode/1-TRD976vGx",
+          "source_item": "tv-direct:1idryxU9kIi"
         }
       ],
       "state": "resolved",
@@ -73,8 +112,21 @@
       "title": "A sombra que se aproxima",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/iIrjbKa4Cmy4obkoulZNB3f07nl.jpg",
+      "url": "https://animefire.one/episode/VUHgqms1PIl",
       "audio": "Legendado",
       "players": [],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "VUHgqms1PIl",
+          "url": "https://animefire.one/episode/VUHgqms1PIl",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 3: A sombra que se aproxima",
+          "thumbnail": "https://image.tmdb.org/t/p/original/iIrjbKa4Cmy4obkoulZNB3f07nl.jpg",
+          "source_page": "https://animefire.one/episode/VUHgqms1PIl",
+          "source_item": "tv-direct:1idryxU9kIi"
+        }
+      ],
       "state": "pending",
       "player_state": "pending",
       "players_valid": 0
@@ -86,15 +138,33 @@
       "title": "Uma maldição chamada \"amor\"",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/4SSX5g1qirpN4FrHay9NbZrLyf1.jpg",
+      "url": "https://animefire.one/episode/4LDfTVhFAPe",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/MdI1ftBO2Va7eJKImuuRKSf3EvFLBbjm7_iEjiC9pK7mwvcVsMfKAFkPv0SJmyS8ZsRTwrlmU3_V41dz0FVtvNIwsdpObmPr-cYQcre5gl5-GTLWALyh1I-w3tVXnFzEzpTqs9KlEc5uXGR4lxhmkA/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one/"
+          },
           "quality": "480p",
           "audio": "legendado",
+          "source": "animefire",
           "verified_at": "2026-11-30T10:21:25Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "4LDfTVhFAPe",
+          "url": "https://animefire.one/episode/4LDfTVhFAPe",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 4: Uma maldição chamada \"amor\"",
+          "thumbnail": "https://image.tmdb.org/t/p/original/4SSX5g1qirpN4FrHay9NbZrLyf1.jpg",
+          "source_page": "https://animefire.one/episode/4LDfTVhFAPe",
+          "source_item": "tv-direct:1idryxU9kIi"
         }
       ],
       "state": "resolved",
@@ -108,15 +178,33 @@
       "title": "A segunda creche",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/vaJlAy3u19xNAYQUU8aqahn5Swk.jpg",
+      "url": "https://animefire.one/episode/Nd_hjveNvMi",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/T2PZYd4SGm19pO5dkNqCg0BffejE5daTmZ36kurRL4wItluxCEnTZESUMKmGbTXElDJxu31kJhYDG9HZt8cpxQ6xDYqrZ2SgsAmgSEl_L69BjwzO4ew2AmPIJaowwWpwdHoN21YHdfMJj8aOXx4qEg/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one/"
+          },
           "quality": "480p",
           "audio": "legendado",
+          "source": "animefire",
           "verified_at": "2026-11-30T10:21:25Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "Nd_hjveNvMi",
+          "url": "https://animefire.one/episode/Nd_hjveNvMi",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 5: A segunda creche",
+          "thumbnail": "https://image.tmdb.org/t/p/original/vaJlAy3u19xNAYQUU8aqahn5Swk.jpg",
+          "source_page": "https://animefire.one/episode/Nd_hjveNvMi",
+          "source_item": "tv-direct:1idryxU9kIi"
         }
       ],
       "state": "resolved",
@@ -130,8 +218,21 @@
       "title": "Uma pequena aventura",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/hlu8ett23tk5o2z3jgkovG76zPv.jpg",
+      "url": "https://animefire.one/episode/Un4YQEMvt-v",
       "audio": "Legendado",
       "players": [],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "Un4YQEMvt-v",
+          "url": "https://animefire.one/episode/Un4YQEMvt-v",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 6: Uma pequena aventura",
+          "thumbnail": "https://image.tmdb.org/t/p/original/hlu8ett23tk5o2z3jgkovG76zPv.jpg",
+          "source_page": "https://animefire.one/episode/Un4YQEMvt-v",
+          "source_item": "tv-direct:1idryxU9kIi"
+        }
+      ],
       "state": "pending",
       "player_state": "pending",
       "players_valid": 0
@@ -143,15 +244,33 @@
       "title": "Batalha em meio às chamas",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/94nfAdCwTySqUk4nMOM0PsAYmfq.jpg",
+      "url": "https://animefire.one/episode/XZVxyazUXg2",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/EoLndpEISESQdNhayjm1BHdh4712--OrY8RW7-veKZ8lZy4AKkagJ7YeS1ulxPHwoyIBYOIYolhMfNmGIlKqmfFHYR2xCEN3GhoL_DdDi_-LD5LLLP72rTOmSkaQSKQEL0sT3Nj2cICq0QDmF4gxBA/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one/"
+          },
           "quality": "480p",
           "audio": "legendado",
+          "source": "animefire",
           "verified_at": "2026-11-30T10:21:25Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "XZVxyazUXg2",
+          "url": "https://animefire.one/episode/XZVxyazUXg2",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 7: Batalha em meio às chamas",
+          "thumbnail": "https://image.tmdb.org/t/p/original/94nfAdCwTySqUk4nMOM0PsAYmfq.jpg",
+          "source_page": "https://animefire.one/episode/XZVxyazUXg2",
+          "source_item": "tv-direct:1idryxU9kIi"
         }
       ],
       "state": "resolved",
@@ -165,8 +284,21 @@
       "title": "Assim falou Juras",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/99lUu98FJWJQG6n8d34KQsH8yWD.jpg",
+      "url": "https://animefire.one/episode/u7AiadJBZS4",
       "audio": "Legendado",
       "players": [],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "u7AiadJBZS4",
+          "url": "https://animefire.one/episode/u7AiadJBZS4",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 8: Assim falou Juras",
+          "thumbnail": "https://image.tmdb.org/t/p/original/99lUu98FJWJQG6n8d34KQsH8yWD.jpg",
+          "source_page": "https://animefire.one/episode/u7AiadJBZS4",
+          "source_item": "tv-direct:1idryxU9kIi"
+        }
+      ],
       "state": "pending",
       "player_state": "pending",
       "players_valid": 0
@@ -178,15 +310,33 @@
       "title": "A Batalha da Cidade do Gato Cinza",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/qtUveZcSgIx19TZFiiLH7lFlHDN.jpg",
+      "url": "https://animefire.one/episode/1xn6smAFtcl",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/jnz0Vm7PfR6QYldyM2meRHROPHWqsHMgJ6duDhAyHo4EMfQLnYJmwOHZA3BLZ8p6Nu9KZDt3ZKT31rK_w3vnjfnVUzhEcnBA0b8fYEZzxZlexGusQFoynzCr3qvfUBQ6dy4/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one/"
+          },
           "quality": "480p",
           "audio": "legendado",
+          "source": "animefire",
           "verified_at": "2026-11-30T10:21:25Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "1xn6smAFtcl",
+          "url": "https://animefire.one/episode/1xn6smAFtcl",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 9: A Batalha da Cidade do Gato Cinza",
+          "thumbnail": "https://image.tmdb.org/t/p/original/qtUveZcSgIx19TZFiiLH7lFlHDN.jpg",
+          "source_page": "https://animefire.one/episode/1xn6smAFtcl",
+          "source_item": "tv-direct:1idryxU9kIi"
         }
       ],
       "state": "resolved",
@@ -200,8 +350,21 @@
       "title": "Como Matar Deus",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/fASZyXZxsPJtCvRL1wFewPIX1jz.jpg",
+      "url": "https://animefire.one/episode/71cGYwgYt61",
       "audio": "Legendado",
       "players": [],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "71cGYwgYt61",
+          "url": "https://animefire.one/episode/71cGYwgYt61",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 10: Como Matar Deus",
+          "thumbnail": "https://image.tmdb.org/t/p/original/fASZyXZxsPJtCvRL1wFewPIX1jz.jpg",
+          "source_page": "https://animefire.one/episode/71cGYwgYt61",
+          "source_item": "tv-direct:1idryxU9kIi"
+        }
+      ],
       "state": "pending",
       "player_state": "pending",
       "players_valid": 0
@@ -213,8 +376,21 @@
       "title": "O Festival do Clã",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/c0vP9pSMZgz9Pk2ap2qizlpJduO.jpg",
+      "url": "https://animefire.one/episode/rwMMgSXVPOR",
       "audio": "Legendado",
       "players": [],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "rwMMgSXVPOR",
+          "url": "https://animefire.one/episode/rwMMgSXVPOR",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 11: O Festival do Clã",
+          "thumbnail": "https://image.tmdb.org/t/p/original/c0vP9pSMZgz9Pk2ap2qizlpJduO.jpg",
+          "source_page": "https://animefire.one/episode/rwMMgSXVPOR",
+          "source_item": "tv-direct:1idryxU9kIi"
+        }
+      ],
       "state": "pending",
       "player_state": "pending",
       "players_valid": 0
@@ -226,15 +402,33 @@
       "title": "Doces Sonhos",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/7633Kcm1y1QBZbrn8AO6wbVCKBK.jpg",
+      "url": "https://animefire.one/episode/w1sAAgYn4Sq",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/FQkcUxp6imQEUwJU05c56-Kky5ITjvaDqcu8XTHC7ZbmSrw8igvuQjn0xWeanTcDtX0nxL8kA2FDq-SXxNMBKa11UGHijV5LTBExfnCTH3uNmWhpW-WwcJdWSgBjfYs0sIfer9yQqkq80OJWYgsEJSP3/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one/"
+          },
           "quality": "480p",
           "audio": "legendado",
+          "source": "animefire",
           "verified_at": "2026-11-30T10:21:25Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "w1sAAgYn4Sq",
+          "url": "https://animefire.one/episode/w1sAAgYn4Sq",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 12: Doces Sonhos",
+          "thumbnail": "https://image.tmdb.org/t/p/original/7633Kcm1y1QBZbrn8AO6wbVCKBK.jpg",
+          "source_page": "https://animefire.one/episode/w1sAAgYn4Sq",
+          "source_item": "tv-direct:1idryxU9kIi"
         }
       ],
       "state": "resolved",
@@ -248,8 +442,21 @@
       "title": "Adeus, Creche",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/cAZWievVUqs9jRgYu1QwtfWqE4.jpg",
+      "url": "https://animefire.one/episode/nCVjYlkBifQ",
       "audio": "Legendado",
       "players": [],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "nCVjYlkBifQ",
+          "url": "https://animefire.one/episode/nCVjYlkBifQ",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 13: Adeus, Creche",
+          "thumbnail": "https://image.tmdb.org/t/p/original/cAZWievVUqs9jRgYu1QwtfWqE4.jpg",
+          "source_page": "https://animefire.one/episode/nCVjYlkBifQ",
+          "source_item": "tv-direct:1idryxU9kIi"
+        }
+      ],
       "state": "pending",
       "player_state": "pending",
       "players_valid": 0

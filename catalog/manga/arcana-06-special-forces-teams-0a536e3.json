@@ -27,21 +27,28 @@
     "https://raw.githubusercontent.com/erikaraujo578-max/ea-tech-catalog/main/catalog/fallback/ea-tech-cover.svg"
   ],
   "cover_fallback": true,
+  "sources": [
+    "mangadex"
+  ],
   "updated_at": "2026-11-29T21:18:49.200Z",
   "episodes": [],
   "chapters": [
     {
       "number": "2",
       "title": "Monach Sacred",
+      "url": "https://mangadex.org/chapter/c527762f-dd31-4e6b-a660-5d0fab7ad1b7",
       "lang": "pt-br",
-      "reader_mode": "waiting",
+      "provider": "mangadex",
+      "reader_mode": "open_source_url",
       "images": []
     },
     {
       "number": "16",
       "title": "O Touro Cerimonial",
+      "url": "https://mangadex.org/chapter/0759669c-7a25-40fb-9b41-7531dd38ef29",
       "lang": "pt-br",
-      "reader_mode": "waiting",
+      "provider": "mangadex",
+      "reader_mode": "open_source_url",
       "images": []
     }
   ]

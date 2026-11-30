@@ -20,7 +20,10 @@
     "https://image.tmdb.org/t/p/original/nY95nbirfKebWxCKEeVWr5AYFmO.jpg"
   ],
   "cover_fallback": false,
-  "updated_at": "2026-11-30T10:41:59.949Z",
+  "sources": [
+    "animefire"
+  ],
+  "updated_at": "2026-11-30T10:43:04.134Z",
   "episodes": [
     {
       "id": "ep-b3f0b75cbea78c054acff75c",
@@ -29,12 +32,17 @@
       "title": "Bem-vindos ao Ensino Médio",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/apkpc5aB584fgaR45Xk2m3eWzgw.jpg",
+      "url": "https://animefire.one/episode/5ZY3feR0zxg",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/BDGBM1wwqtg7WSoeSby3lIJ1Xl841nyeV4kBPDIJw1a434KHN4Xn7PSXt8u0x4G-6wkwpf3r7p-uc92A_N1XKVq_/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one"
+          },
           "quality": "480p",
           "qualities": [
             "360p",
@@ -42,7 +50,20 @@
           ],
           "audio": "legendado",
           "audio_type": "legendado",
+          "source": "animefire",
           "verified_at": "2026-11-30T10:39:39.543Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "5ZY3feR0zxg",
+          "url": "https://animefire.one/episode/5ZY3feR0zxg",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 1: Bem-vindos ao Ensino Médio",
+          "thumbnail": "https://image.tmdb.org/t/p/original/apkpc5aB584fgaR45Xk2m3eWzgw.jpg",
+          "source_page": "https://animefire.one/episode/5ZY3feR0zxg",
+          "source_item": "tv-direct:3qCPx-irhi4"
         }
       ],
       "state": "resolved",
@@ -56,19 +77,37 @@
       "title": "Prazer em conhecê-lo, Eufônio",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/pO0dC5dnQmaJ0YZBmNXT14pvog9.jpg",
+      "url": "https://animefire.one/episode/Ct2xj4cKsYd",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/GtFl74S2NX4FTTiHtw1E5QX7u3mix7vyjwbcZ9JzFw9kGiEPfjkSCbVrkBeG7K-XCQxRH1vqdAiOFAObjw/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one"
+          },
           "quality": "360p",
           "qualities": [
             "360p"
           ],
           "audio": "legendado",
           "audio_type": "legendado",
+          "source": "animefire",
           "verified_at": "2026-11-30T10:39:44.469Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "Ct2xj4cKsYd",
+          "url": "https://animefire.one/episode/Ct2xj4cKsYd",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 2: Prazer em conhecê-lo, Eufônio",
+          "thumbnail": "https://image.tmdb.org/t/p/original/pO0dC5dnQmaJ0YZBmNXT14pvog9.jpg",
+          "source_page": "https://animefire.one/episode/Ct2xj4cKsYd",
+          "source_item": "tv-direct:3qCPx-irhi4"
         }
       ],
       "state": "resolved",
@@ -82,12 +121,17 @@
       "title": "O Primeiro Agrupamento",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/3QVWKVcNf25jnhza6JVl76HWYny.jpg",
+      "url": "https://animefire.one/episode/4GAndvfCUP2",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/9siG9prvNkxh8fikfdkn1eb5HZ6Vu4whykKQwxsBR6-JPHj6BIP1AJx4MW2eya-UIh2mF8ykX7ch8mYSbvwPmJwZ/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one"
+          },
           "quality": "480p",
           "qualities": [
             "360p",
@@ -95,7 +139,20 @@
           ],
           "audio": "legendado",
           "audio_type": "legendado",
+          "source": "animefire",
           "verified_at": "2026-11-30T10:39:49.549Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "4GAndvfCUP2",
+          "url": "https://animefire.one/episode/4GAndvfCUP2",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 3: O Primeiro Agrupamento",
+          "thumbnail": "https://image.tmdb.org/t/p/original/3QVWKVcNf25jnhza6JVl76HWYny.jpg",
+          "source_page": "https://animefire.one/episode/4GAndvfCUP2",
+          "source_item": "tv-direct:3qCPx-irhi4"
         }
       ],
       "state": "resolved",
@@ -109,19 +166,37 @@
       "title": "Cantando o Solfejo",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/xRxCytZsNtb2gqZN0eiXNRdUV4l.jpg",
+      "url": "https://animefire.one/episode/QgSe1T1yY6i",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/3YBX3PhipIF6nCsD3Sl0BJpHLQEHoOJiN-heskSC6oQvlNGa4qT-HXiZuJkOKlQgdsti7kCXRO7V1Ocq1Q/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one"
+          },
           "quality": "360p",
           "qualities": [
             "360p"
           ],
           "audio": "legendado",
           "audio_type": "legendado",
+          "source": "animefire",
           "verified_at": "2026-11-30T10:39:57.533Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "QgSe1T1yY6i",
+          "url": "https://animefire.one/episode/QgSe1T1yY6i",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 4: Cantando o Solfejo",
+          "thumbnail": "https://image.tmdb.org/t/p/original/xRxCytZsNtb2gqZN0eiXNRdUV4l.jpg",
+          "source_page": "https://animefire.one/episode/QgSe1T1yY6i",
+          "source_item": "tv-direct:3qCPx-irhi4"
         }
       ],
       "state": "resolved",
@@ -135,19 +210,37 @@
       "title": "Estamos de Volta, Festival",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/nLoznwdn2KCvjMSWxQ4KisnDud9.jpg",
+      "url": "https://animefire.one/episode/GEyEIFVxpQv",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/OQ91g0SBKuqZNrCGxHwAIktc6ktBhFbvqTS91HT5MIL5UE8Kqt_6EtcvyVYfbU4SZt6FIQS0QJlRynu0Tg/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one"
+          },
           "quality": "360p",
           "qualities": [
             "360p"
           ],
           "audio": "legendado",
           "audio_type": "legendado",
+          "source": "animefire",
           "verified_at": "2026-11-30T10:40:03.322Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "GEyEIFVxpQv",
+          "url": "https://animefire.one/episode/GEyEIFVxpQv",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 5: Estamos de Volta, Festival",
+          "thumbnail": "https://image.tmdb.org/t/p/original/nLoznwdn2KCvjMSWxQ4KisnDud9.jpg",
+          "source_page": "https://animefire.one/episode/GEyEIFVxpQv",
+          "source_item": "tv-direct:3qCPx-irhi4"
         }
       ],
       "state": "resolved",
@@ -161,19 +254,37 @@
       "title": "Brilha, Brilha, Tubinha",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/twgmFFb1cgZR7cUeZGvc4clfQQz.jpg",
+      "url": "https://animefire.one/episode/HxJNgo7rApA",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/W1BVniQHv964ATFUl_7YIS0bild8vM00UWIE9tXhwST4soJ15y5i_vkmuvCuZGh02l0gviHmLOEJkY8jJg/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one"
+          },
           "quality": "360p",
           "qualities": [
             "360p"
           ],
           "audio": "legendado",
           "audio_type": "legendado",
+          "source": "animefire",
           "verified_at": "2026-11-30T10:40:08.626Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "HxJNgo7rApA",
+          "url": "https://animefire.one/episode/HxJNgo7rApA",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 6: Brilha, Brilha, Tubinha",
+          "thumbnail": "https://image.tmdb.org/t/p/original/twgmFFb1cgZR7cUeZGvc4clfQQz.jpg",
+          "source_page": "https://animefire.one/episode/HxJNgo7rApA",
+          "source_item": "tv-direct:3qCPx-irhi4"
         }
       ],
       "state": "resolved",
@@ -187,19 +298,37 @@
       "title": "Saxofone Chorona",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/i4TIKw2ttYQSHKqCgDIHd8LZpWq.jpg",
+      "url": "https://animefire.one/episode/zCUN0PZfHbP",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/pb7rmnfZGxGxe8sb3vUCeu5s6mYYs8pMwJQwTmReg95w1IsfjeeDXg4H5_8XaE1Y3vwMi5r5IChA06u2Gg/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one"
+          },
           "quality": "360p",
           "qualities": [
             "360p"
           ],
           "audio": "legendado",
           "audio_type": "legendado",
+          "source": "animefire",
           "verified_at": "2026-11-30T10:40:13.762Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "zCUN0PZfHbP",
+          "url": "https://animefire.one/episode/zCUN0PZfHbP",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 7: Saxofone Chorona",
+          "thumbnail": "https://image.tmdb.org/t/p/original/i4TIKw2ttYQSHKqCgDIHd8LZpWq.jpg",
+          "source_page": "https://animefire.one/episode/zCUN0PZfHbP",
+          "source_item": "tv-direct:3qCPx-irhi4"
         }
       ],
       "state": "resolved",
@@ -213,19 +342,37 @@
       "title": "Festival do Triângulo",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/yXtwkNsXwqpcUBIqzWAU0WCf7vQ.jpg",
+      "url": "https://animefire.one/episode/RyTQdek3AXn",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/ipDDNZd_yOUL2xJ-_v8w5SiIGkU_V-t_T-azjlkx8Q6bmceogqVqZSC5KMCW5PyRnXuR6zXRy4k-D1O9_w/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one"
+          },
           "quality": "360p",
           "qualities": [
             "360p"
           ],
           "audio": "legendado",
           "audio_type": "legendado",
+          "source": "animefire",
           "verified_at": "2026-11-30T10:40:18.685Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "RyTQdek3AXn",
+          "url": "https://animefire.one/episode/RyTQdek3AXn",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 8: Festival do Triângulo",
+          "thumbnail": "https://image.tmdb.org/t/p/original/yXtwkNsXwqpcUBIqzWAU0WCf7vQ.jpg",
+          "source_page": "https://animefire.one/episode/RyTQdek3AXn",
+          "source_item": "tv-direct:3qCPx-irhi4"
         }
       ],
       "state": "resolved",
@@ -239,19 +386,37 @@
       "title": "Por favor, Audição",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/exzIkyNDlu7NmunuVgDPbXKFoYY.jpg",
+      "url": "https://animefire.one/episode/JK2-pGBeiwo",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/Pq5NcBcFCxrr6g00THDuavlvdTHrjbmkyJFbKSZRzRPH0lZpfufGiWQ0vkNlYpAN8FIG-8fWm-FOvm1SkQ/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one"
+          },
           "quality": "360p",
           "qualities": [
             "360p"
           ],
           "audio": "legendado",
           "audio_type": "legendado",
+          "source": "animefire",
           "verified_at": "2026-11-30T10:40:23.682Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "JK2-pGBeiwo",
+          "url": "https://animefire.one/episode/JK2-pGBeiwo",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 9: Por favor, Audição",
+          "thumbnail": "https://image.tmdb.org/t/p/original/exzIkyNDlu7NmunuVgDPbXKFoYY.jpg",
+          "source_page": "https://animefire.one/episode/JK2-pGBeiwo",
+          "source_item": "tv-direct:3qCPx-irhi4"
         }
       ],
       "state": "resolved",
@@ -265,19 +430,37 @@
       "title": "Trompete Sincero",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/iudFRnbBHqiUwBeDbSdAtwBWsrG.jpg",
+      "url": "https://animefire.one/episode/E1DgWyAvxKz",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/EoBSsQzSyzE-yIWyzScOVRt0fox-Zu63BsX0gv6R6qJGkz9lc8wYvpJr0uf-DiKduajbOIizXaWhnwck2g/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one"
+          },
           "quality": "360p",
           "qualities": [
             "360p"
           ],
           "audio": "legendado",
           "audio_type": "legendado",
+          "source": "animefire",
           "verified_at": "2026-11-30T10:40:28.691Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "E1DgWyAvxKz",
+          "url": "https://animefire.one/episode/E1DgWyAvxKz",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 10: Trompete Sincero",
+          "thumbnail": "https://image.tmdb.org/t/p/original/iudFRnbBHqiUwBeDbSdAtwBWsrG.jpg",
+          "source_page": "https://animefire.one/episode/E1DgWyAvxKz",
+          "source_item": "tv-direct:3qCPx-irhi4"
         }
       ],
       "state": "resolved",
@@ -291,19 +474,37 @@
       "title": "Bem-vindas de volta, Audições",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/pyC63OD5BDzjVE0W25ac3OQOsIe.jpg",
+      "url": "https://animefire.one/episode/-oaQNe9u5mf",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/YH62wGVbYYEWatwtOgJez7t0jko1140NhPBRRajbExEMMS4CphKbDz6-Tzt9QYB5Rw-lyiLmF4uw9iaO8w/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one"
+          },
           "quality": "360p",
           "qualities": [
             "360p"
           ],
           "audio": "legendado",
           "audio_type": "legendado",
+          "source": "animefire",
           "verified_at": "2026-11-30T10:40:33.669Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "-oaQNe9u5mf",
+          "url": "https://animefire.one/episode/-oaQNe9u5mf",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 11: Bem-vindas de volta, Audições",
+          "thumbnail": "https://image.tmdb.org/t/p/original/pyC63OD5BDzjVE0W25ac3OQOsIe.jpg",
+          "source_page": "https://animefire.one/episode/-oaQNe9u5mf",
+          "source_item": "tv-direct:3qCPx-irhi4"
         }
       ],
       "state": "resolved",
@@ -317,19 +518,37 @@
       "title": "Meu Eufônio",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/8E85SU02HnkwiV1ocHSuhkGhlKC.jpg",
+      "url": "https://animefire.one/episode/6sPJSOOF4cp",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/1OSaWagFJqQ8NXs6Y7Xsuzpn6II76Tci4FVfmMCFc-Zakum_PGJvhQ8ywnS25VA-ccAdJAkaqIw_lxOJsA/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one"
+          },
           "quality": "360p",
           "qualities": [
             "360p"
           ],
           "audio": "legendado",
           "audio_type": "legendado",
+          "source": "animefire",
           "verified_at": "2026-11-30T10:40:41.513Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "6sPJSOOF4cp",
+          "url": "https://animefire.one/episode/6sPJSOOF4cp",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 12: Meu Eufônio",
+          "thumbnail": "https://image.tmdb.org/t/p/original/8E85SU02HnkwiV1ocHSuhkGhlKC.jpg",
+          "source_page": "https://animefire.one/episode/6sPJSOOF4cp",
+          "source_item": "tv-direct:3qCPx-irhi4"
         }
       ],
       "state": "resolved",
@@ -343,19 +562,37 @@
       "title": "Até mais, Concurso",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/6ZMAWfoukXaOsAVuuTNSU3OrLqL.jpg",
+      "url": "https://animefire.one/episode/pLoyO4C9ixq",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/UNB2EzURzbui-L5UkzBPn1x1ACKgVESVWVd-NB0b8xHgUXc0mwjzcO-HtR7KzYIv5d1tuA2RjhbVylM3ew/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one"
+          },
           "quality": "360p",
           "qualities": [
             "360p"
           ],
           "audio": "legendado",
           "audio_type": "legendado",
+          "source": "animefire",
           "verified_at": "2026-11-30T10:40:47.529Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "pLoyO4C9ixq",
+          "url": "https://animefire.one/episode/pLoyO4C9ixq",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 13: Até mais, Concurso",
+          "thumbnail": "https://image.tmdb.org/t/p/original/6ZMAWfoukXaOsAVuuTNSU3OrLqL.jpg",
+          "source_page": "https://animefire.one/episode/pLoyO4C9ixq",
+          "source_item": "tv-direct:3qCPx-irhi4"
         }
       ],
       "state": "resolved",
@@ -369,19 +606,37 @@
       "title": "Fanfarra de verão",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/sSMR4GLwvfMsGLjmwUCbOUyUBRt.jpg",
+      "url": "https://animefire.one/episode/_aP3atm_3K-",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/lAkEjcMRWbNpJu4lU_OyZIDmq7dXQZ_cDq89R7l5iRDJJ61MOA1jPQaVcICRMvevGoBIW4dEcY7NVxrTpA/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one"
+          },
           "quality": "360p",
           "qualities": [
             "360p"
           ],
           "audio": "legendado",
           "audio_type": "legendado",
+          "source": "animefire",
           "verified_at": "2026-11-30T10:40:52.795Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "_aP3atm_3K-",
+          "url": "https://animefire.one/episode/_aP3atm_3K-",
+          "audio": "Legendado",
+          "title": "Temporada 2 - Episódio 1: Fanfarra de verão",
+          "thumbnail": "https://image.tmdb.org/t/p/original/sSMR4GLwvfMsGLjmwUCbOUyUBRt.jpg",
+          "source_page": "https://animefire.one/episode/_aP3atm_3K-",
+          "source_item": "tv-direct:3qCPx-irhi4"
         }
       ],
       "state": "resolved",
@@ -395,12 +650,17 @@
       "title": "Flauta hesitante",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/sfIHk12KNJSMSMhLeVaSfmKWAht.jpg",
+      "url": "https://animefire.one/episode/Rflis4Z9Xum",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/QQaNBGULd-8oRpEFWTD0624hpBCgY5jQdDHh9aK8afT28akzi4ALZEuGTnJHOJfT9vpWOHfc_R1dkv6Clx8_3kMG/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one"
+          },
           "quality": "480p",
           "qualities": [
             "360p",
@@ -408,7 +668,20 @@
           ],
           "audio": "legendado",
           "audio_type": "legendado",
+          "source": "animefire",
           "verified_at": "2026-11-30T10:40:57.764Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "Rflis4Z9Xum",
+          "url": "https://animefire.one/episode/Rflis4Z9Xum",
+          "audio": "Legendado",
+          "title": "Temporada 2 - Episódio 2: Flauta hesitante",
+          "thumbnail": "https://image.tmdb.org/t/p/original/sfIHk12KNJSMSMhLeVaSfmKWAht.jpg",
+          "source_page": "https://animefire.one/episode/Rflis4Z9Xum",
+          "source_item": "tv-direct:3qCPx-irhi4"
         }
       ],
       "state": "resolved",
@@ -422,19 +695,37 @@
       "title": "Noturnos problemáticos",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/17zrsHiUF9b6DPpB6m1UpvDA9qD.jpg",
+      "url": "https://animefire.one/episode/ug8xs_BRpTX",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/k7vdWTGiK6DyEVDJAoJ38JPeEe_7GION8KqRaO05Acmb7MWbNLTHY-6R6LMKAd5KCSh2NOUJQfJs9Urlxg/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one"
+          },
           "quality": "360p",
           "qualities": [
             "360p"
           ],
           "audio": "legendado",
           "audio_type": "legendado",
+          "source": "animefire",
           "verified_at": "2026-11-30T10:41:03.423Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "ug8xs_BRpTX",
+          "url": "https://animefire.one/episode/ug8xs_BRpTX",
+          "audio": "Legendado",
+          "title": "Temporada 2 - Episódio 3: Noturnos problemáticos",
+          "thumbnail": "https://image.tmdb.org/t/p/original/17zrsHiUF9b6DPpB6m1UpvDA9qD.jpg",
+          "source_page": "https://animefire.one/episode/ug8xs_BRpTX",
+          "source_item": "tv-direct:3qCPx-irhi4"
         }
       ],
       "state": "resolved",
@@ -448,12 +739,17 @@
       "title": "Despertando o oboé",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/nIcH8z7B4bGBDd5Fq9ynZKl2Rfm.jpg",
+      "url": "https://animefire.one/episode/05BEvmidCvJ",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/loPNEpZYJqzCOZvg5Nj699i8mIvSZ4bPbawRlcEoOrEEOxk85c1nwKZYjfsRc2LyMmvV7TODe_CDqQ65v2H5NFAC/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one"
+          },
           "quality": "480p",
           "qualities": [
             "360p",
@@ -461,7 +757,20 @@
           ],
           "audio": "legendado",
           "audio_type": "legendado",
+          "source": "animefire",
           "verified_at": "2026-11-30T10:41:11.673Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "05BEvmidCvJ",
+          "url": "https://animefire.one/episode/05BEvmidCvJ",
+          "audio": "Legendado",
+          "title": "Temporada 2 - Episódio 4: Despertando o oboé",
+          "thumbnail": "https://image.tmdb.org/t/p/original/nIcH8z7B4bGBDd5Fq9ynZKl2Rfm.jpg",
+          "source_page": "https://animefire.one/episode/05BEvmidCvJ",
+          "source_item": "tv-direct:3qCPx-irhi4"
         }
       ],
       "state": "resolved",
@@ -475,12 +784,17 @@
       "title": "Harmonia milagrosa",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/ojcBYtHM5L4A3Lw7Jr1Mq62X1if.jpg",
+      "url": "https://animefire.one/episode/DYOJ9h-3j6C",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/hnd2VMMXy3jyJ69M8RBGrXqA3gqrgGjR7zEwjA0U31mC9zy3S2EgZX0SJel-3OIR_wSolwyT5omUBVr49w5x0ttP/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one"
+          },
           "quality": "480p",
           "qualities": [
             "360p",
@@ -488,7 +802,20 @@
           ],
           "audio": "legendado",
           "audio_type": "legendado",
+          "source": "animefire",
           "verified_at": "2026-11-30T10:41:17.435Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "DYOJ9h-3j6C",
+          "url": "https://animefire.one/episode/DYOJ9h-3j6C",
+          "audio": "Legendado",
+          "title": "Temporada 2 - Episódio 5: Harmonia milagrosa",
+          "thumbnail": "https://image.tmdb.org/t/p/original/ojcBYtHM5L4A3Lw7Jr1Mq62X1if.jpg",
+          "source_page": "https://animefire.one/episode/DYOJ9h-3j6C",
+          "source_item": "tv-direct:3qCPx-irhi4"
         }
       ],
       "state": "resolved",
@@ -502,19 +829,37 @@
       "title": "Condutor tempestuoso",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/2SMNWFxP6NXOpqv6IQs2ll6aqZk.jpg",
+      "url": "https://animefire.one/episode/jms2JKip8H4",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/loBOZLiB7oGL9uhlm6_XHcn111am278rK6aX8iQmTjaf3MpZekfQ7O8_P_f6VQ1XQl90C-uTfcmSRa8jCA/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one"
+          },
           "quality": "360p",
           "qualities": [
             "360p"
           ],
           "audio": "legendado",
           "audio_type": "legendado",
+          "source": "animefire",
           "verified_at": "2026-11-30T10:41:22.761Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "jms2JKip8H4",
+          "url": "https://animefire.one/episode/jms2JKip8H4",
+          "audio": "Legendado",
+          "title": "Temporada 2 - Episódio 6: Condutor tempestuoso",
+          "thumbnail": "https://image.tmdb.org/t/p/original/2SMNWFxP6NXOpqv6IQs2ll6aqZk.jpg",
+          "source_page": "https://animefire.one/episode/jms2JKip8H4",
+          "source_item": "tv-direct:3qCPx-irhi4"
         }
       ],
       "state": "resolved",
@@ -528,12 +873,17 @@
       "title": "Concerto na estação",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/dOkXQF1dTuwhgCtxXoOL5584vBW.jpg",
+      "url": "https://animefire.one/episode/kV8W4Yi3FDK",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/9rhtdUxRWZLopIDwVmHblLulECalLDMaQTvH-09batZOwXUO5Z5BjCfxrqMuis4lK097s9Iqdytnj_QaKxKUhw4m/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one"
+          },
           "quality": "480p",
           "qualities": [
             "360p",
@@ -541,7 +891,20 @@
           ],
           "audio": "legendado",
           "audio_type": "legendado",
+          "source": "animefire",
           "verified_at": "2026-11-30T10:41:27.897Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "kV8W4Yi3FDK",
+          "url": "https://animefire.one/episode/kV8W4Yi3FDK",
+          "audio": "Legendado",
+          "title": "Temporada 2 - Episódio 7: Concerto na estação",
+          "thumbnail": "https://image.tmdb.org/t/p/original/dOkXQF1dTuwhgCtxXoOL5584vBW.jpg",
+          "source_page": "https://animefire.one/episode/kV8W4Yi3FDK",
+          "source_item": "tv-direct:3qCPx-irhi4"
         }
       ],
       "state": "resolved",
@@ -555,12 +918,17 @@
       "title": "Rapsódia em gripe",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/lAqLOLNqBmI6SbZHQMv9TRMvCgD.jpg",
+      "url": "https://animefire.one/episode/qDM912RAV0N",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/jTalEnsBJLxHG4qqTY4Q2pPgkpiU1agp4Y6ivcrtF9arnPemqYNqwrP9p9nKHBecvfbY-kDs5ZocDcs5gYV4PvJm/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one"
+          },
           "quality": "480p",
           "qualities": [
             "360p",
@@ -568,7 +936,20 @@
           ],
           "audio": "legendado",
           "audio_type": "legendado",
+          "source": "animefire",
           "verified_at": "2026-11-30T10:41:32.900Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "qDM912RAV0N",
+          "url": "https://animefire.one/episode/qDM912RAV0N",
+          "audio": "Legendado",
+          "title": "Temporada 2 - Episódio 8: Rapsódia em gripe",
+          "thumbnail": "https://image.tmdb.org/t/p/original/lAqLOLNqBmI6SbZHQMv9TRMvCgD.jpg",
+          "source_page": "https://animefire.one/episode/qDM912RAV0N",
+          "source_item": "tv-direct:3qCPx-irhi4"
         }
       ],
       "state": "resolved",
@@ -582,12 +963,17 @@
       "title": "Som! Eufônio",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/lxJEbrz5gDxASq3M5VhuUny2NyE.jpg",
+      "url": "https://animefire.one/episode/Z9Ys8VaK6PS",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/XEx_ax-Q7bMlTHxYKT9hgSj0dQtHe5FxoTiIDQ15bWs6zbCn_a0YeSXvtynvFtk5c_M8o0x5CjGkkwC_E4CubL51/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one"
+          },
           "quality": "480p",
           "qualities": [
             "360p",
@@ -595,7 +981,20 @@
           ],
           "audio": "legendado",
           "audio_type": "legendado",
+          "source": "animefire",
           "verified_at": "2026-11-30T10:41:36.849Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "Z9Ys8VaK6PS",
+          "url": "https://animefire.one/episode/Z9Ys8VaK6PS",
+          "audio": "Legendado",
+          "title": "Temporada 2 - Episódio 9: Som! Eufônio",
+          "thumbnail": "https://image.tmdb.org/t/p/original/lxJEbrz5gDxASq3M5VhuUny2NyE.jpg",
+          "source_page": "https://animefire.one/episode/Z9Ys8VaK6PS",
+          "source_item": "tv-direct:3qCPx-irhi4"
         }
       ],
       "state": "resolved",
@@ -609,12 +1008,17 @@
       "title": "Obbligato vespertino",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/mTZl0MZpnf6HtlHgv4ExbUKudNO.jpg",
+      "url": "https://animefire.one/episode/J1hiN8OwRcs",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/V77kqsJ3tWS2DijOQKC-1snCL06_GHT0vfLSJZX4rE2o6_19yWvjJwX9dBwRONXTlgc1s-M-oPKZ9t1SaiMsB8Id/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one"
+          },
           "quality": "480p",
           "qualities": [
             "360p",
@@ -622,7 +1026,20 @@
           ],
           "audio": "legendado",
           "audio_type": "legendado",
+          "source": "animefire",
           "verified_at": "2026-11-30T10:41:41.962Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "J1hiN8OwRcs",
+          "url": "https://animefire.one/episode/J1hiN8OwRcs",
+          "audio": "Legendado",
+          "title": "Temporada 2 - Episódio 10: Obbligato vespertino",
+          "thumbnail": "https://image.tmdb.org/t/p/original/mTZl0MZpnf6HtlHgv4ExbUKudNO.jpg",
+          "source_page": "https://animefire.one/episode/J1hiN8OwRcs",
+          "source_item": "tv-direct:3qCPx-irhi4"
         }
       ],
       "state": "resolved",
@@ -636,12 +1053,17 @@
       "title": "Trompete do primeiro amor",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/7Sngih1zBS5Pg654ga5iXuRJ5Wd.jpg",
+      "url": "https://animefire.one/episode/3XL51FRwp9O",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/pSlUO0608p9k9JnLHOK_YDdIfBn2ax4N1SuSkr9KrxeUeU9nkLN7A7tvYuutjIN_IHqS7NLtGcT5Tc5zhISvuzIS/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one"
+          },
           "quality": "480p",
           "qualities": [
             "360p",
@@ -649,7 +1071,20 @@
           ],
           "audio": "legendado",
           "audio_type": "legendado",
+          "source": "animefire",
           "verified_at": "2026-11-30T10:41:45.973Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "3XL51FRwp9O",
+          "url": "https://animefire.one/episode/3XL51FRwp9O",
+          "audio": "Legendado",
+          "title": "Temporada 2 - Episódio 11: Trompete do primeiro amor",
+          "thumbnail": "https://image.tmdb.org/t/p/original/7Sngih1zBS5Pg654ga5iXuRJ5Wd.jpg",
+          "source_page": "https://animefire.one/episode/3XL51FRwp9O",
+          "source_item": "tv-direct:3qCPx-irhi4"
         }
       ],
       "state": "resolved",
@@ -663,12 +1098,17 @@
       "title": "A última competição",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/aOZ5kjYnDrtL50VrH09NHLWw8qR.jpg",
+      "url": "https://animefire.one/episode/FMuGrMLkB0C",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/rh5xpvQqIOGvgCnE71Tef8MG6NBO-Ba7f3EVBbaPTFA7OXs8saVotQdYF7idE0WQY5gdAjjVuGg6q7QO-HI7YQoO/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one"
+          },
           "quality": "480p",
           "qualities": [
             "360p",
@@ -676,7 +1116,20 @@
           ],
           "audio": "legendado",
           "audio_type": "legendado",
+          "source": "animefire",
           "verified_at": "2026-11-30T10:41:50.945Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "FMuGrMLkB0C",
+          "url": "https://animefire.one/episode/FMuGrMLkB0C",
+          "audio": "Legendado",
+          "title": "Temporada 2 - Episódio 12: A última competição",
+          "thumbnail": "https://image.tmdb.org/t/p/original/aOZ5kjYnDrtL50VrH09NHLWw8qR.jpg",
+          "source_page": "https://animefire.one/episode/FMuGrMLkB0C",
+          "source_item": "tv-direct:3qCPx-irhi4"
         }
       ],
       "state": "resolved",
@@ -690,12 +1143,17 @@
       "title": "Epílogo do começo da primavera",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/4D1zNCuHIoogKmitH5Ln31v6TMp.jpg",
+      "url": "https://animefire.one/episode/KpIcwTBeiga",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/UeQGOanG0jbBT-jCeEfd60NrE4CKcRXD09ZDxDEa5QtgtoDF5rehrkrBIWfZOZkiuQHOOUUYr53WZXOCUVCbxuLx/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one"
+          },
           "quality": "480p",
           "qualities": [
             "360p",
@@ -703,7 +1161,20 @@
           ],
           "audio": "legendado",
           "audio_type": "legendado",
+          "source": "animefire",
           "verified_at": "2026-11-30T10:41:54.940Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "KpIcwTBeiga",
+          "url": "https://animefire.one/episode/KpIcwTBeiga",
+          "audio": "Legendado",
+          "title": "Temporada 2 - Episódio 13: Epílogo do começo da primavera",
+          "thumbnail": "https://image.tmdb.org/t/p/original/4D1zNCuHIoogKmitH5Ln31v6TMp.jpg",
+          "source_page": "https://animefire.one/episode/KpIcwTBeiga",
+          "source_item": "tv-direct:3qCPx-irhi4"
         }
       ],
       "state": "resolved",
@@ -717,12 +1188,17 @@
       "title": "Novo Eufônio",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/jAhYMKMYN1Xg1ATgwArcCR7oDzD.jpg",
+      "url": "https://animefire.one/episode/Ic-nlsK9-xp",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/Om_0PW-BCn-Wnhhe1d1cc2Y8K_yVDvmVHlp01P7ubAtr8MHDJYx6Nz0k3xsFYa7Ph5eL814_qH_fn4aDVKl03Nm7swSNgR_ZfUmVGc5jeQoCAkzixKkJjjLkbpt6Xc-Q0VUtSnso/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one"
+          },
           "quality": "720p",
           "qualities": [
             "480p",
@@ -730,7 +1206,20 @@
           ],
           "audio": "legendado",
           "audio_type": "legendado",
+          "source": "animefire",
           "verified_at": "2026-11-30T10:41:59.949Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "Ic-nlsK9-xp",
+          "url": "https://animefire.one/episode/Ic-nlsK9-xp",
+          "audio": "Legendado",
+          "title": "Temporada 3 - Episódio 1: Novo Eufônio",
+          "thumbnail": "https://image.tmdb.org/t/p/original/jAhYMKMYN1Xg1ATgwArcCR7oDzD.jpg",
+          "source_page": "https://animefire.one/episode/Ic-nlsK9-xp",
+          "source_item": "tv-direct:3qCPx-irhi4"
         }
       ],
       "state": "resolved",
@@ -744,12 +1233,17 @@
       "title": "Sincopação Triangular",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/rSVhf50Y4en7DEWm1Tu26MNNjBb.jpg",
+      "url": "https://animefire.one/episode/ymGFmQEwQnL",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/4DkuIVAxTa0ZfqdQF_p8ROuScqweeRkxw8y4-Aoc3ppGMqMemX3b--F-BHOBnKpxPfCvsl6wpinNhGsFqhYLQF9jrjunQUtTOJHVBOOH7gauR42yNGEBwXdbkVCcjIwGDgBZ8Add/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one"
+          },
           "quality": "720p",
           "qualities": [
             "480p",
@@ -757,7 +1251,20 @@
           ],
           "audio": "legendado",
           "audio_type": "legendado",
+          "source": "animefire",
           "verified_at": "2026-11-30T10:42:05.767Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "ymGFmQEwQnL",
+          "url": "https://animefire.one/episode/ymGFmQEwQnL",
+          "audio": "Legendado",
+          "title": "Temporada 3 - Episódio 2: Sincopação Triangular",
+          "thumbnail": "https://image.tmdb.org/t/p/original/rSVhf50Y4en7DEWm1Tu26MNNjBb.jpg",
+          "source_page": "https://animefire.one/episode/ymGFmQEwQnL",
+          "source_item": "tv-direct:3qCPx-irhi4"
         }
       ],
       "state": "resolved",
@@ -771,15 +1278,38 @@
       "title": "Prelúdio Azul",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/iPytTguViqvxYmcWns853om5taU.jpg",
+      "url": "https://animefire.one/episode/d0FeObP5bCW",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/8IpB1dWqHNs3YD0M8vlYYGnghqeh0kMvCAURpFICtfjV_eDAftjGrBchWNPyQvM88Dr9DxNZU9Ii_BFGguY0fkn-iMxl-rKSujAfa1kNI-Yl7FldypXocCsluNOIJB0DYVUZoUN_/h.jpg",
-          "quality": "480p",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one"
+          },
+          "quality": "720p",
+          "qualities": [
+            "480p",
+            "720p"
+          ],
           "audio": "legendado",
-          "verified_at": "2026-11-30T10:21:25Z"
+          "audio_type": "legendado",
+          "source": "animefire",
+          "verified_at": "2026-11-30T10:42:12.908Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "d0FeObP5bCW",
+          "url": "https://animefire.one/episode/d0FeObP5bCW",
+          "audio": "Legendado",
+          "title": "Temporada 3 - Episódio 3: Prelúdio Azul",
+          "thumbnail": "https://image.tmdb.org/t/p/original/iPytTguViqvxYmcWns853om5taU.jpg",
+          "source_page": "https://animefire.one/episode/d0FeObP5bCW",
+          "source_item": "tv-direct:3qCPx-irhi4"
         }
       ],
       "state": "resolved",
@@ -793,15 +1323,38 @@
       "title": "Estudo com você",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/ll6O7olWmPZzYlcwKEIsGvl9rSK.jpg",
+      "url": "https://animefire.one/episode/dpb4AWQyivy",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/4HMwQlnk0bQTS8qYC33f0wKudp3Sxu3KBghqRgseYtcd_4j6qAS6i3_Tnu5CkSiLo2SmVBWZkys85Ydx8TTseNGWqQToUK1YOxTAwk6JOblngzW-A8y_BRb_nkbVF5lp5bZYDvfa/h.jpg",
-          "quality": "480p",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one"
+          },
+          "quality": "720p",
+          "qualities": [
+            "480p",
+            "720p"
+          ],
           "audio": "legendado",
-          "verified_at": "2026-11-30T10:21:25Z"
+          "audio_type": "legendado",
+          "source": "animefire",
+          "verified_at": "2026-11-30T10:42:19.680Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "dpb4AWQyivy",
+          "url": "https://animefire.one/episode/dpb4AWQyivy",
+          "audio": "Legendado",
+          "title": "Temporada 3 - Episódio 4: Estudo com você",
+          "thumbnail": "https://image.tmdb.org/t/p/original/ll6O7olWmPZzYlcwKEIsGvl9rSK.jpg",
+          "source_page": "https://animefire.one/episode/dpb4AWQyivy",
+          "source_item": "tv-direct:3qCPx-irhi4"
         }
       ],
       "state": "resolved",
@@ -815,11 +1368,43 @@
       "title": "Crepúsculo para dois",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/4ytU0zZNRExususNcynvSVdINZU.jpg",
+      "url": "https://animefire.one/episode/MG1xL8374Et",
       "audio": "Legendado",
-      "players": [],
-      "state": "pending",
-      "player_state": "pending",
-      "players_valid": 0
+      "players": [
+        {
+          "label": "Player 1",
+          "type": "hls",
+          "url": "https://akumast.net/i/FUmP_5onbUJxCDn5GzXsP8oW9W4IPpexNKzwlG3o7y553YYiZEcdQTTlh81bj1dzTIADO2CTxN1IuG3CYefL1BWJyydT6vHjmflGUFQfJrsBmfzc82IZ1EIMYVi0jqeFAT7JAIhK/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one"
+          },
+          "quality": "720p",
+          "qualities": [
+            "480p",
+            "720p"
+          ],
+          "audio": "legendado",
+          "audio_type": "legendado",
+          "source": "animefire",
+          "verified_at": "2026-11-30T10:42:25.051Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "MG1xL8374Et",
+          "url": "https://animefire.one/episode/MG1xL8374Et",
+          "audio": "Legendado",
+          "title": "Temporada 3 - Episódio 5: Crepúsculo para dois",
+          "thumbnail": "https://image.tmdb.org/t/p/original/4ytU0zZNRExususNcynvSVdINZU.jpg",
+          "source_page": "https://animefire.one/episode/MG1xL8374Et",
+          "source_item": "tv-direct:3qCPx-irhi4"
+        }
+      ],
+      "state": "resolved",
+      "player_state": "resolved",
+      "players_valid": 1
     },
     {
       "id": "ep-eb7ddaf2efa9df4ad0706168",
@@ -828,15 +1413,38 @@
       "title": "Dissonância vacilante",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/2moR7WQRBc4eN7QNfLfTLtuQ3lX.jpg",
+      "url": "https://animefire.one/episode/6qvNJ4oH45f",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/1T24UvD8VLKahHzo1ISEwDnh5_6fAWj6YqeMca8wXcFwjJV2ENITxolj8fQ_vqauLEffE06o0sMOmAmfXF2KSWw39_J2dmk7__9g_Ga0IHikRKzFjODDecoChLIqAY14HIUt5hZ7/h.jpg",
-          "quality": "480p",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one"
+          },
+          "quality": "720p",
+          "qualities": [
+            "480p",
+            "720p"
+          ],
           "audio": "legendado",
-          "verified_at": "2026-11-30T10:21:25Z"
+          "audio_type": "legendado",
+          "source": "animefire",
+          "verified_at": "2026-11-30T10:42:30.010Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "6qvNJ4oH45f",
+          "url": "https://animefire.one/episode/6qvNJ4oH45f",
+          "audio": "Legendado",
+          "title": "Temporada 3 - Episódio 6: Dissonância vacilante",
+          "thumbnail": "https://image.tmdb.org/t/p/original/2moR7WQRBc4eN7QNfLfTLtuQ3lX.jpg",
+          "source_page": "https://animefire.one/episode/6qvNJ4oH45f",
+          "source_item": "tv-direct:3qCPx-irhi4"
         }
       ],
       "state": "resolved",
@@ -850,15 +1458,38 @@
       "title": "Verão parou",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/e1ORReca5rPgjoiZDh65veaRbjY.jpg",
+      "url": "https://animefire.one/episode/EwLEIxCdwAg",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/JwhKDwqpPZOYJNWNGZIZt_mbrqKinpZWtt_qreGS5qmRGRKTIUeQw5ivaipGo65WHzeSiyTd3hCDRHZVZXjPoWBeMrDzBF7Vp5z0BPJ2CNRDRIkoBKrv55C8o8w9t7Y5rI-g-9wd/h.jpg",
-          "quality": "480p",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one"
+          },
+          "quality": "720p",
+          "qualities": [
+            "480p",
+            "720p"
+          ],
           "audio": "legendado",
-          "verified_at": "2026-11-30T10:21:25Z"
+          "audio_type": "legendado",
+          "source": "animefire",
+          "verified_at": "2026-11-30T10:42:34.009Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "EwLEIxCdwAg",
+          "url": "https://animefire.one/episode/EwLEIxCdwAg",
+          "audio": "Legendado",
+          "title": "Temporada 3 - Episódio 7: Verão parou",
+          "thumbnail": "https://image.tmdb.org/t/p/original/e1ORReca5rPgjoiZDh65veaRbjY.jpg",
+          "source_page": "https://animefire.one/episode/EwLEIxCdwAg",
+          "source_item": "tv-direct:3qCPx-irhi4"
         }
       ],
       "state": "resolved",
@@ -872,15 +1503,38 @@
       "title": "Ostinato Melancolia",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/42LjZAVYjdn2OuboaamkmW6NgW6.jpg",
+      "url": "https://animefire.one/episode/mVjVdcCW8FL",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/I4mxddVRBS4Mi_VHjHJ92ypjSna89DK5uRFcIsWaIwTkDGL9WdIXAx6Uf-hHbvbicM9p7d7cKlNY4m7xwkXnbMxkdIRpO-w18smeUhvvMxhLYdtvkkggjFvmMQ8WAizE9aIjzGyn/h.jpg",
-          "quality": "480p",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one"
+          },
+          "quality": "720p",
+          "qualities": [
+            "480p",
+            "720p"
+          ],
           "audio": "legendado",
-          "verified_at": "2026-11-30T10:21:25Z"
+          "audio_type": "legendado",
+          "source": "animefire",
+          "verified_at": "2026-11-30T10:42:38.152Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "mVjVdcCW8FL",
+          "url": "https://animefire.one/episode/mVjVdcCW8FL",
+          "audio": "Legendado",
+          "title": "Temporada 3 - Episódio 8: Ostinato Melancolia",
+          "thumbnail": "https://image.tmdb.org/t/p/original/42LjZAVYjdn2OuboaamkmW6NgW6.jpg",
+          "source_page": "https://animefire.one/episode/mVjVdcCW8FL",
+          "source_item": "tv-direct:3qCPx-irhi4"
         }
       ],
       "state": "resolved",
@@ -894,11 +1548,43 @@
       "title": "Afinação Dissonante",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/ri8xdXxha9qdQ9umH2LAwXpoQcv.jpg",
+      "url": "https://animefire.one/episode/ZRp9YGnTiWF",
       "audio": "Legendado",
-      "players": [],
-      "state": "pending",
-      "player_state": "pending",
-      "players_valid": 0
+      "players": [
+        {
+          "label": "Player 1",
+          "type": "hls",
+          "url": "https://akumast.net/i/UiDz9WLqiFB0eCJ83311H6Dy7kykhecf0MfTYj4zcTiQNyeF7T88mpH7fzU3SsgbShZEZs_api2Ckw8mPtGK5XXCK_ZTiOdN83dK_BqWxyUGp9lcAo6XC2zxGnBC2PDx-V8VoP24/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one"
+          },
+          "quality": "720p",
+          "qualities": [
+            "480p",
+            "720p"
+          ],
+          "audio": "legendado",
+          "audio_type": "legendado",
+          "source": "animefire",
+          "verified_at": "2026-11-30T10:42:43.038Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "ZRp9YGnTiWF",
+          "url": "https://animefire.one/episode/ZRp9YGnTiWF",
+          "audio": "Legendado",
+          "title": "Temporada 3 - Episódio 9: Afinação Dissonante",
+          "thumbnail": "https://image.tmdb.org/t/p/original/ri8xdXxha9qdQ9umH2LAwXpoQcv.jpg",
+          "source_page": "https://animefire.one/episode/ZRp9YGnTiWF",
+          "source_item": "tv-direct:3qCPx-irhi4"
+        }
+      ],
+      "state": "resolved",
+      "player_state": "resolved",
+      "players_valid": 1
     },
     {
       "id": "ep-537b4915652e13b2f2a0475e",
@@ -907,15 +1593,38 @@
       "title": "Expressando Arpejos",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/7cDMTXhUiqsKftliSrutOddSnct.jpg",
+      "url": "https://animefire.one/episode/LxZJbdamUmD",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/kSHhqX8reUljESVOKOgVbxzH7zao_0-FwB8E0hSEAuAhOuevA2DvBhvs_XEToObz11AsAg2DS6EDbYyMT8bzTmNrBDNPHgm1QmaAbBiinImr3Fg3e-kS2J3Kcwb8SqagYk473QHFSN0/h.jpg",
-          "quality": "480p",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one"
+          },
+          "quality": "720p",
+          "qualities": [
+            "480p",
+            "720p"
+          ],
           "audio": "legendado",
-          "verified_at": "2026-11-30T10:21:25Z"
+          "audio_type": "legendado",
+          "source": "animefire",
+          "verified_at": "2026-11-30T10:42:48.772Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "LxZJbdamUmD",
+          "url": "https://animefire.one/episode/LxZJbdamUmD",
+          "audio": "Legendado",
+          "title": "Temporada 3 - Episódio 10: Expressando Arpejos",
+          "thumbnail": "https://image.tmdb.org/t/p/original/7cDMTXhUiqsKftliSrutOddSnct.jpg",
+          "source_page": "https://animefire.one/episode/LxZJbdamUmD",
+          "source_item": "tv-direct:3qCPx-irhi4"
         }
       ],
       "state": "resolved",
@@ -929,15 +1638,38 @@
       "title": "Orquestra para o Futuro",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/ezfJKrph25VStgKDeYozBomg67M.jpg",
+      "url": "https://animefire.one/episode/LqiO1g1J54x",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/3BdOSgns1hwRfBMvpzq4RjkRqL5L-OjpD2pwcPSyE4OrGwPhM002UOli9pA4-Gn2FdGZpwcsjcuVbnC9DBfF_md28ySYeiDJE6xme6Iq1By4EWRekhX8X_FgPJl9GXUAB2c9Sf-4dug/h.jpg",
-          "quality": "480p",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one"
+          },
+          "quality": "720p",
+          "qualities": [
+            "480p",
+            "720p"
+          ],
           "audio": "legendado",
-          "verified_at": "2026-11-30T10:21:25Z"
+          "audio_type": "legendado",
+          "source": "animefire",
+          "verified_at": "2026-11-30T10:42:54.739Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "LqiO1g1J54x",
+          "url": "https://animefire.one/episode/LqiO1g1J54x",
+          "audio": "Legendado",
+          "title": "Temporada 3 - Episódio 11: Orquestra para o Futuro",
+          "thumbnail": "https://image.tmdb.org/t/p/original/ezfJKrph25VStgKDeYozBomg67M.jpg",
+          "source_page": "https://animefire.one/episode/LqiO1g1J54x",
+          "source_item": "tv-direct:3qCPx-irhi4"
         }
       ],
       "state": "resolved",
@@ -951,15 +1683,38 @@
       "title": "O Último Solista",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/lpt7dMcZmE0P9qFrmkr2kPdMVhm.jpg",
+      "url": "https://animefire.one/episode/g7kZpLlaWL9",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/4-aEDy7XwIj9eVmRZ-1ReMIJBrFyHlPo1pN9AXXSw8HkJV2Ssiu4eXC8Hdi0HEwM17dOWTbib6dpB97VDa4KtXdJQar4_FcqPAo18VMMSUz8qRwyIl4KTtSI8r_qjMzdJR7bZqLkHN4/h.jpg",
-          "quality": "480p",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one"
+          },
+          "quality": "720p",
+          "qualities": [
+            "480p",
+            "720p"
+          ],
           "audio": "legendado",
-          "verified_at": "2026-11-30T10:21:25Z"
+          "audio_type": "legendado",
+          "source": "animefire",
+          "verified_at": "2026-11-30T10:43:00.229Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "g7kZpLlaWL9",
+          "url": "https://animefire.one/episode/g7kZpLlaWL9",
+          "audio": "Legendado",
+          "title": "Temporada 3 - Episódio 12: O Último Solista",
+          "thumbnail": "https://image.tmdb.org/t/p/original/lpt7dMcZmE0P9qFrmkr2kPdMVhm.jpg",
+          "source_page": "https://animefire.one/episode/g7kZpLlaWL9",
+          "source_item": "tv-direct:3qCPx-irhi4"
         }
       ],
       "state": "resolved",
@@ -973,11 +1728,43 @@
       "title": "Conectando Melodias",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/8Nlp6SBsHOsVf0gWFLntxhsWt6P.jpg",
+      "url": "https://animefire.one/episode/hPpK9A-lAHC",
       "audio": "Legendado",
-      "players": [],
-      "state": "pending",
-      "player_state": "pending",
-      "players_valid": 0
+      "players": [
+        {
+          "label": "Player 1",
+          "type": "hls",
+          "url": "https://akumast.net/i/tKWSrXO23LUZ0Xdz191CWcyBHiSOPkX3W5f_QMPXMmBqdWGpwu4pqrmS6ANvIsoyni3JyrZJfFVbdph8hDf3eqztn5avmVJXFnCQz3Lml0ZZ1ERlMWBPDLJ44g-drzKTx6B6yLawFAU/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one"
+          },
+          "quality": "720p",
+          "qualities": [
+            "480p",
+            "720p"
+          ],
+          "audio": "legendado",
+          "audio_type": "legendado",
+          "source": "animefire",
+          "verified_at": "2026-11-30T10:43:04.134Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "hPpK9A-lAHC",
+          "url": "https://animefire.one/episode/hPpK9A-lAHC",
+          "audio": "Legendado",
+          "title": "Temporada 3 - Episódio 13: Conectando Melodias",
+          "thumbnail": "https://image.tmdb.org/t/p/original/8Nlp6SBsHOsVf0gWFLntxhsWt6P.jpg",
+          "source_page": "https://animefire.one/episode/hPpK9A-lAHC",
+          "source_item": "tv-direct:3qCPx-irhi4"
+        }
+      ],
+      "state": "resolved",
+      "player_state": "resolved",
+      "players_valid": 1
     }
   ],
   "chapters": []

@@ -19,14 +19,19 @@
     "https://cdn.leituramanga.net/por-onde-flui/cover-md.webp"
   ],
   "cover_fallback": false,
+  "sources": [
+    "leituramanga"
+  ],
   "updated_at": "2026-11-29T18:31:44.482Z",
   "episodes": [],
   "chapters": [
     {
       "number": "1",
       "title": "Capítulo 1",
+      "url": "https://leituramanga.net/manga/por-onde-flui/chapter/1",
       "lang": "pt-br",
-      "reader_mode": "waiting",
+      "provider": "leituramanga",
+      "reader_mode": "open_source_url",
       "images": []
     }
   ]

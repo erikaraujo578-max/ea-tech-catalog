@@ -19,6 +19,9 @@
     "https://image.tmdb.org/t/p/original/e0HIphKTbM0YjWCASdCsjYtESHG.jpg"
   ],
   "cover_fallback": false,
+  "sources": [
+    "animefire"
+  ],
   "updated_at": "2026-11-30T10:36:45Z",
   "episodes": [
     {
@@ -28,15 +31,33 @@
       "title": "O começo de todas as batalhas",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/AaSmc2HRQv2PnJzmzbvSR6qUZz0.jpg",
+      "url": "https://animefire.one/episode/O-zJSRo2U0K",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/PpEchFB3RMNonozwzTkLAezBeZVtzxgTxJMzPIygYpE7A_ccG7bg3-Z2t9DuGFSSSaMtEkw5-gn74LV5CO4ajks5Ne0RV8heCfuZojDJtEUrDn1fsrMxjdjzZ60AcXLw/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one/"
+          },
           "quality": "480p",
           "audio": "legendado",
+          "source": "animefire",
           "verified_at": "2026-11-30T10:21:25Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "O-zJSRo2U0K",
+          "url": "https://animefire.one/episode/O-zJSRo2U0K",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 1: O começo de todas as batalhas",
+          "thumbnail": "https://image.tmdb.org/t/p/original/AaSmc2HRQv2PnJzmzbvSR6qUZz0.jpg",
+          "source_page": "https://animefire.one/episode/O-zJSRo2U0K",
+          "source_item": "tv-direct:2z2W-H8-lK5"
         }
       ],
       "state": "resolved",
@@ -50,8 +71,21 @@
       "title": "Orações a uma terra perfumada",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/x0Px91bCx5EUBU31vwxSq0OX3EK.jpg",
+      "url": "https://animefire.one/episode/vwPDTDi-7M0",
       "audio": "Legendado",
       "players": [],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "vwPDTDi-7M0",
+          "url": "https://animefire.one/episode/vwPDTDi-7M0",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 2: Orações a uma terra perfumada",
+          "thumbnail": "https://image.tmdb.org/t/p/original/x0Px91bCx5EUBU31vwxSq0OX3EK.jpg",
+          "source_page": "https://animefire.one/episode/vwPDTDi-7M0",
+          "source_item": "tv-direct:2z2W-H8-lK5"
+        }
+      ],
       "state": "pending",
       "player_state": "pending",
       "players_valid": 0
@@ -63,8 +97,21 @@
       "title": "Assim Falou a Vontade",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/9SwQks8Dc8ki95gmrAEPNotukPc.jpg",
+      "url": "https://animefire.one/episode/BV2mdNEooCg",
       "audio": "Legendado",
       "players": [],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "BV2mdNEooCg",
+          "url": "https://animefire.one/episode/BV2mdNEooCg",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 3: Assim Falou a Vontade",
+          "thumbnail": "https://image.tmdb.org/t/p/original/9SwQks8Dc8ki95gmrAEPNotukPc.jpg",
+          "source_page": "https://animefire.one/episode/BV2mdNEooCg",
+          "source_item": "tv-direct:2z2W-H8-lK5"
+        }
+      ],
       "state": "pending",
       "player_state": "pending",
       "players_valid": 0
@@ -76,8 +123,21 @@
       "title": "Feito pela mão do homem",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/wAWTSG1eboNm63ADbrD7w7YiId3.jpg",
+      "url": "https://animefire.one/episode/V1V_X1_n59v",
       "audio": "Legendado",
       "players": [],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "V1V_X1_n59v",
+          "url": "https://animefire.one/episode/V1V_X1_n59v",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 4: Feito pela mão do homem",
+          "thumbnail": "https://image.tmdb.org/t/p/original/wAWTSG1eboNm63ADbrD7w7YiId3.jpg",
+          "source_page": "https://animefire.one/episode/V1V_X1_n59v",
+          "source_item": "tv-direct:2z2W-H8-lK5"
+        }
+      ],
       "state": "pending",
       "player_state": "pending",
       "players_valid": 0
@@ -89,15 +149,33 @@
       "title": "O Estranho da Divisão de Vinhos",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/jcB5c6TOxelDDWbkjpinWtmWfpg.jpg",
+      "url": "https://animefire.one/episode/Hthb1Yz8K7r",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/pFdeM3goSKiL39r3BB_6BGSg0NmFfrAcmzij0AtimPphEgao6pQVvEE4sVftT-h2w44eZsoh5vrIXCln-bT_TOvLiTfp_FmBdTrJxulMKld5iwtiG4i_DDGbMuf_aldD/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one/"
+          },
           "quality": "480p",
           "audio": "legendado",
+          "source": "animefire",
           "verified_at": "2026-11-30T10:21:25Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "Hthb1Yz8K7r",
+          "url": "https://animefire.one/episode/Hthb1Yz8K7r",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 5: O Estranho da Divisão de Vinhos",
+          "thumbnail": "https://image.tmdb.org/t/p/original/jcB5c6TOxelDDWbkjpinWtmWfpg.jpg",
+          "source_page": "https://animefire.one/episode/Hthb1Yz8K7r",
+          "source_item": "tv-direct:2z2W-H8-lK5"
         }
       ],
       "state": "resolved",
@@ -111,8 +189,21 @@
       "title": "Traga de volta o sorriso daquele dia",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/z1cuVkZMPbmcuyidUwkWOvvteqO.jpg",
+      "url": "https://animefire.one/episode/BCswtN1StpY",
       "audio": "Legendado",
       "players": [],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "BCswtN1StpY",
+          "url": "https://animefire.one/episode/BCswtN1StpY",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 6: Traga de volta o sorriso daquele dia",
+          "thumbnail": "https://image.tmdb.org/t/p/original/z1cuVkZMPbmcuyidUwkWOvvteqO.jpg",
+          "source_page": "https://animefire.one/episode/BCswtN1StpY",
+          "source_item": "tv-direct:2z2W-H8-lK5"
+        }
+      ],
       "state": "pending",
       "player_state": "pending",
       "players_valid": 0
@@ -124,8 +215,21 @@
       "title": "O Pégaso nos Céus",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/3c5a24mbpKPouDo9glUZJ9nEcwZ.jpg",
+      "url": "https://animefire.one/episode/-6D93Hzan7h",
       "audio": "Legendado",
       "players": [],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "-6D93Hzan7h",
+          "url": "https://animefire.one/episode/-6D93Hzan7h",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 7: O Pégaso nos Céus",
+          "thumbnail": "https://image.tmdb.org/t/p/original/3c5a24mbpKPouDo9glUZJ9nEcwZ.jpg",
+          "source_page": "https://animefire.one/episode/-6D93Hzan7h",
+          "source_item": "tv-direct:2z2W-H8-lK5"
+        }
+      ],
       "state": "pending",
       "player_state": "pending",
       "players_valid": 0
@@ -137,15 +241,33 @@
       "title": "Um sorriso misterioso",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/tsG5ERIpMver0MmN4ldS5y6oFBu.jpg",
+      "url": "https://animefire.one/episode/t-LbfB-TkP0",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/eXWxGmNN9m82XlB_tCxnuvO5ecNqk8V6IJhJ3mB5z-bGq1NMKdUZGNAxvBkiCriK8c7JMnbiKfrTPZ_KDAxYnH5EQjP4Z96M0GGRUyOfFjmmpqf_8wxJ_uu490IX4bdli_eBQhuHw9yap16VyTM/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one/"
+          },
           "quality": "480p",
           "audio": "legendado",
+          "source": "animefire",
           "verified_at": "2026-11-30T10:21:25Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "t-LbfB-TkP0",
+          "url": "https://animefire.one/episode/t-LbfB-TkP0",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 8: Um sorriso misterioso",
+          "thumbnail": "https://image.tmdb.org/t/p/original/tsG5ERIpMver0MmN4ldS5y6oFBu.jpg",
+          "source_page": "https://animefire.one/episode/t-LbfB-TkP0",
+          "source_item": "tv-direct:2z2W-H8-lK5"
         }
       ],
       "state": "resolved",
@@ -159,8 +281,21 @@
       "title": "Um sorriso refrescante e curativo",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/tC6TJiIeMn1PnwQOBbqDIgH8Sx2.jpg",
+      "url": "https://animefire.one/episode/C25S4mHE2eg",
       "audio": "Legendado",
       "players": [],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "C25S4mHE2eg",
+          "url": "https://animefire.one/episode/C25S4mHE2eg",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 9: Um sorriso refrescante e curativo",
+          "thumbnail": "https://image.tmdb.org/t/p/original/tC6TJiIeMn1PnwQOBbqDIgH8Sx2.jpg",
+          "source_page": "https://animefire.one/episode/C25S4mHE2eg",
+          "source_item": "tv-direct:2z2W-H8-lK5"
+        }
+      ],
       "state": "pending",
       "player_state": "pending",
       "players_valid": 0
@@ -172,8 +307,21 @@
       "title": "No Grande Fluxo do Tempo",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/r93O9LoAVDd68CTCr73jPxoXDDc.jpg",
+      "url": "https://animefire.one/episode/JZBljRbC98e",
       "audio": "Legendado",
       "players": [],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "JZBljRbC98e",
+          "url": "https://animefire.one/episode/JZBljRbC98e",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 10: No Grande Fluxo do Tempo",
+          "thumbnail": "https://image.tmdb.org/t/p/original/r93O9LoAVDd68CTCr73jPxoXDDc.jpg",
+          "source_page": "https://animefire.one/episode/JZBljRbC98e",
+          "source_item": "tv-direct:2z2W-H8-lK5"
+        }
+      ],
       "state": "pending",
       "player_state": "pending",
       "players_valid": 0
@@ -185,8 +333,21 @@
       "title": "Uma grande mão encontrada em um lugar nostálgico",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/MSGckI4AhtMZo15zWtTlqJoQu7.jpg",
+      "url": "https://animefire.one/episode/6rkqoY1RY_-",
       "audio": "Legendado",
       "players": [],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "6rkqoY1RY_-",
+          "url": "https://animefire.one/episode/6rkqoY1RY_-",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 11: Uma grande mão encontrada em um lugar nostálgico",
+          "thumbnail": "https://image.tmdb.org/t/p/original/MSGckI4AhtMZo15zWtTlqJoQu7.jpg",
+          "source_page": "https://animefire.one/episode/6rkqoY1RY_-",
+          "source_item": "tv-direct:2z2W-H8-lK5"
+        }
+      ],
       "state": "pending",
       "player_state": "pending",
       "players_valid": 0
@@ -198,15 +359,33 @@
       "title": "Pegue o caminho distante",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/caCyPbQuYYbuIADUlCnQ6n10xmm.jpg",
+      "url": "https://animefire.one/episode/CCzoRyfDOrR",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/BpP0pH7_We2daRTYpLyObpcbuH8HNg1baaAa1D0X5C7U-IFNHkwQGiwjsv1W6U4mb0GsmcKbkUFz7BbYJd8jtMzXJtqx7u_MlQR6Fp5K5n5p3NCah_mLAIt28jVTz8W67-o/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one/"
+          },
           "quality": "480p",
           "audio": "legendado",
+          "source": "animefire",
           "verified_at": "2026-11-30T10:21:25Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "CCzoRyfDOrR",
+          "url": "https://animefire.one/episode/CCzoRyfDOrR",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 12: Pegue o caminho distante",
+          "thumbnail": "https://image.tmdb.org/t/p/original/caCyPbQuYYbuIADUlCnQ6n10xmm.jpg",
+          "source_page": "https://animefire.one/episode/CCzoRyfDOrR",
+          "source_item": "tv-direct:2z2W-H8-lK5"
         }
       ],
       "state": "resolved",
@@ -220,15 +399,33 @@
       "title": "Você me lembra do meu primeiro amor",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/4B6XfnKscQ7ClQ6rCL5lyLLPbsV.jpg",
+      "url": "https://animefire.one/episode/SZsSArEClei",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/Ii9tpK8BuiZ4tKrWTTqPG18qQ5b6KYHjvKYIZzbJnX8CkLgFxwfy3Og2kGXQM27LghDt-HcpapD5A4wlRjlPd7Pt8_Ejeiz2hlIoaZAHHZFuk2d5pGmYwYQCt4rue6jGA6k/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one/"
+          },
           "quality": "480p",
           "audio": "legendado",
+          "source": "animefire",
           "verified_at": "2026-11-30T10:21:25Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "SZsSArEClei",
+          "url": "https://animefire.one/episode/SZsSArEClei",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 13: Você me lembra do meu primeiro amor",
+          "thumbnail": "https://image.tmdb.org/t/p/original/4B6XfnKscQ7ClQ6rCL5lyLLPbsV.jpg",
+          "source_page": "https://animefire.one/episode/SZsSArEClei",
+          "source_item": "tv-direct:2z2W-H8-lK5"
         }
       ],
       "state": "resolved",
@@ -242,15 +439,33 @@
       "title": "As Deusas Desaparecidas",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/5DJkekBItg1ybJmzgfA32xvvAaX.jpg",
+      "url": "https://animefire.one/episode/dPtj7oBOO5p",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/li6mvF3nH4L7yx5-xlpjUKUBWaTT3YCZ6_tCz8-vllopMy00md3CrG9z-kU3bnx67WT1D0VGCOHHPTD4b8dGgixF-zdCGf4FxZXrpPfWv3HhHD04_k8XtF3m1It2INt3c7o/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one/"
+          },
           "quality": "480p",
           "audio": "legendado",
+          "source": "animefire",
           "verified_at": "2026-11-30T10:21:25Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "dPtj7oBOO5p",
+          "url": "https://animefire.one/episode/dPtj7oBOO5p",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 14: As Deusas Desaparecidas",
+          "thumbnail": "https://image.tmdb.org/t/p/original/5DJkekBItg1ybJmzgfA32xvvAaX.jpg",
+          "source_page": "https://animefire.one/episode/dPtj7oBOO5p",
+          "source_item": "tv-direct:2z2W-H8-lK5"
         }
       ],
       "state": "resolved",
@@ -264,15 +479,33 @@
       "title": "Vinho, Servido com Mistério",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/pvVHODRrrHGY56zoLvIjvdQolvb.jpg",
+      "url": "https://animefire.one/episode/b12cMnifsMN",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/wfW8Irc0vF8C03dCyMmLZJ-d3I3etzEs5bpfkwcnd-xm3o58ERzthAEt1jsy8RB468LKOA3pXCkfWERLD8IyKeB0z9ng5rvk4vRPe5R7gvzzXzubzYtIdPH8dO2ey3aWVIY/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one/"
+          },
           "quality": "480p",
           "audio": "legendado",
+          "source": "animefire",
           "verified_at": "2026-11-30T10:21:25Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "b12cMnifsMN",
+          "url": "https://animefire.one/episode/b12cMnifsMN",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 15: Vinho, Servido com Mistério",
+          "thumbnail": "https://image.tmdb.org/t/p/original/pvVHODRrrHGY56zoLvIjvdQolvb.jpg",
+          "source_page": "https://animefire.one/episode/b12cMnifsMN",
+          "source_item": "tv-direct:2z2W-H8-lK5"
         }
       ],
       "state": "resolved",
@@ -286,15 +519,33 @@
       "title": "Linda Deusa Prateada",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/mh41rsaOuqWHbFZWDxSxK813r6U.jpg",
+      "url": "https://animefire.one/episode/594IgsgVbeY",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/H9B9Eoki-1usFGltFo1SkITcgFuh8hMl7G1NqQZ6CZzar2mOeLlWIZzvGWoWVueHl236M3zNElfc68BFVUwSx0ejpn9eIdYkI408BEvV73X01XTc8In2GcEMUhagzyQbXBI/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one/"
+          },
           "quality": "480p",
           "audio": "legendado",
+          "source": "animefire",
           "verified_at": "2026-11-30T10:21:25Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "594IgsgVbeY",
+          "url": "https://animefire.one/episode/594IgsgVbeY",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 16: Linda Deusa Prateada",
+          "thumbnail": "https://image.tmdb.org/t/p/original/mh41rsaOuqWHbFZWDxSxK813r6U.jpg",
+          "source_page": "https://animefire.one/episode/594IgsgVbeY",
+          "source_item": "tv-direct:2z2W-H8-lK5"
         }
       ],
       "state": "resolved",
@@ -308,8 +559,21 @@
       "title": "Uma voz estrita, mas gentil",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/rZi9lPpC7beMejcnFdxXz8H14Bn.jpg",
+      "url": "https://animefire.one/episode/Rvjtp8ug7vj",
       "audio": "Legendado",
       "players": [],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "Rvjtp8ug7vj",
+          "url": "https://animefire.one/episode/Rvjtp8ug7vj",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 17: Uma voz estrita, mas gentil",
+          "thumbnail": "https://image.tmdb.org/t/p/original/rZi9lPpC7beMejcnFdxXz8H14Bn.jpg",
+          "source_page": "https://animefire.one/episode/Rvjtp8ug7vj",
+          "source_item": "tv-direct:2z2W-H8-lK5"
+        }
+      ],
       "state": "pending",
       "player_state": "pending",
       "players_valid": 0
@@ -321,15 +585,33 @@
       "title": "Abraçado pelo Universo Eterno",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/nJQb0MyQu5HIxHZ0wHSWga3P3Ah.jpg",
+      "url": "https://animefire.one/episode/Z-PstcnwdLX",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/3x4B7ZOKxoadxqZ788hbOGixOuin2cr3ZwWKyDuAU-ZOWpvti3oncv5dMi7kd6EFKdkRxUyi6HtzL9PweSdGY7_thnJWnoYQtvKZvIzaMLWtTspUqBo-OWNyemBtQFdZ0Qk/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one/"
+          },
           "quality": "480p",
           "audio": "legendado",
+          "source": "animefire",
           "verified_at": "2026-11-30T10:21:25Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "Z-PstcnwdLX",
+          "url": "https://animefire.one/episode/Z-PstcnwdLX",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 18: Abraçado pelo Universo Eterno",
+          "thumbnail": "https://image.tmdb.org/t/p/original/nJQb0MyQu5HIxHZ0wHSWga3P3Ah.jpg",
+          "source_page": "https://animefire.one/episode/Z-PstcnwdLX",
+          "source_item": "tv-direct:2z2W-H8-lK5"
         }
       ],
       "state": "resolved",
@@ -343,8 +625,21 @@
       "title": "Uma lua pálida brilha à distância",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/ntUO0akfsvlk7ij6KZjn8l660ey.jpg",
+      "url": "https://animefire.one/episode/4S2m7pqr-zG",
       "audio": "Legendado",
       "players": [],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "4S2m7pqr-zG",
+          "url": "https://animefire.one/episode/4S2m7pqr-zG",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 19: Uma lua pálida brilha à distância",
+          "thumbnail": "https://image.tmdb.org/t/p/original/ntUO0akfsvlk7ij6KZjn8l660ey.jpg",
+          "source_page": "https://animefire.one/episode/4S2m7pqr-zG",
+          "source_item": "tv-direct:2z2W-H8-lK5"
+        }
+      ],
       "state": "pending",
       "player_state": "pending",
       "players_valid": 0
@@ -356,15 +651,33 @@
       "title": "Uma nova mão, envolta em um véu",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/pf0oOkcpVZQQ82PnG1HQhucVLfM.jpg",
+      "url": "https://animefire.one/episode/45GUgfG4G7H",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/j27r63s5wK83BGxRWj3_BgzdLZee3Tz-C0aSgk5LvTByJHVfUqnjFEbbGpxknBIRae-GyxadiG0-Bswfj8QCZ7dVvUTbX_Otc5A7Rb2gvVI67bzGS1UMqyCJqwM2MFMNc44/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one/"
+          },
           "quality": "480p",
           "audio": "legendado",
+          "source": "animefire",
           "verified_at": "2026-11-30T10:21:25Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "45GUgfG4G7H",
+          "url": "https://animefire.one/episode/45GUgfG4G7H",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 20: Uma nova mão, envolta em um véu",
+          "thumbnail": "https://image.tmdb.org/t/p/original/pf0oOkcpVZQQ82PnG1HQhucVLfM.jpg",
+          "source_page": "https://animefire.one/episode/45GUgfG4G7H",
+          "source_item": "tv-direct:2z2W-H8-lK5"
         }
       ],
       "state": "resolved",
@@ -378,15 +691,33 @@
       "title": "Orações e sabedoria sem fim",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/aJVgmqIhl392fYQO0tRwZNu3XW.jpg",
+      "url": "https://animefire.one/episode/lWf3E6S2dpn",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/9zDlosCDq3fZo7LnSV1C1_3b_1vSZCoTilO7rPRCTOZYSlVF8BEApZeIP2gXi-o2hYa8KjdUXrMeQOxgEVdOJGPC4NPlZu9bgy7NuQRTFLbW4TMMx1W9J8-DsLZBdugmIAs/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one/"
+          },
           "quality": "480p",
           "audio": "legendado",
+          "source": "animefire",
           "verified_at": "2026-11-30T10:21:25Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "lWf3E6S2dpn",
+          "url": "https://animefire.one/episode/lWf3E6S2dpn",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 21: Orações e sabedoria sem fim",
+          "thumbnail": "https://image.tmdb.org/t/p/original/aJVgmqIhl392fYQO0tRwZNu3XW.jpg",
+          "source_page": "https://animefire.one/episode/lWf3E6S2dpn",
+          "source_item": "tv-direct:2z2W-H8-lK5"
         }
       ],
       "state": "resolved",
@@ -400,15 +731,33 @@
       "title": "Fragrância Suave de Dias Distantes",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/gEWOUBfLMDYFvoDr2qrMkD1Zp5C.jpg",
+      "url": "https://animefire.one/episode/xL2D2WRcLrS",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/mxfRXQ5NW5fyjCfruhxXeMQwJXuWjjYp2d5QzuihiWH_tFS8pNewqRPs30xcP3L-QyK93cahwOaO6tnNXLjpbn0x85Z_ePi0Cg/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one/"
+          },
           "quality": "480p",
           "audio": "legendado",
+          "source": "animefire",
           "verified_at": "2026-11-30T10:21:25Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "xL2D2WRcLrS",
+          "url": "https://animefire.one/episode/xL2D2WRcLrS",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 22: Fragrância Suave de Dias Distantes",
+          "thumbnail": "https://image.tmdb.org/t/p/original/gEWOUBfLMDYFvoDr2qrMkD1Zp5C.jpg",
+          "source_page": "https://animefire.one/episode/xL2D2WRcLrS",
+          "source_item": "tv-direct:2z2W-H8-lK5"
         }
       ],
       "state": "resolved",
@@ -422,8 +771,21 @@
       "title": "Ah, jovem",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/yztV9586ObPJURTaipBrP68rR5.jpg",
+      "url": "https://animefire.one/episode/0jssMkpfdtZ",
       "audio": "Legendado",
       "players": [],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "0jssMkpfdtZ",
+          "url": "https://animefire.one/episode/0jssMkpfdtZ",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 23: Ah, jovem",
+          "thumbnail": "https://image.tmdb.org/t/p/original/yztV9586ObPJURTaipBrP68rR5.jpg",
+          "source_page": "https://animefire.one/episode/0jssMkpfdtZ",
+          "source_item": "tv-direct:2z2W-H8-lK5"
+        }
+      ],
       "state": "pending",
       "player_state": "pending",
       "players_valid": 0
@@ -435,8 +797,21 @@
       "title": "Uma luz em um longo caminho",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/5dlIKCNbU1r0FxPjqLbCVtnRBNm.jpg",
+      "url": "https://animefire.one/episode/iU2z3neO0RV",
       "audio": "Legendado",
       "players": [],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "iU2z3neO0RV",
+          "url": "https://animefire.one/episode/iU2z3neO0RV",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 24: Uma luz em um longo caminho",
+          "thumbnail": "https://image.tmdb.org/t/p/original/5dlIKCNbU1r0FxPjqLbCVtnRBNm.jpg",
+          "source_page": "https://animefire.one/episode/iU2z3neO0RV",
+          "source_item": "tv-direct:2z2W-H8-lK5"
+        }
+      ],
       "state": "pending",
       "player_state": "pending",
       "players_valid": 0

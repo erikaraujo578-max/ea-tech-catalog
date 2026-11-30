@@ -23,21 +23,28 @@
     "https://raw.githubusercontent.com/erikaraujo578-max/ea-tech-catalog/main/catalog/fallback/ea-tech-cover.svg"
   ],
   "cover_fallback": true,
+  "sources": [
+    "mangadex"
+  ],
   "updated_at": "2026-11-29T20:08:20.874Z",
   "episodes": [],
   "chapters": [
     {
       "number": "5",
       "title": " White Clouds",
+      "url": "https://mangadex.org/chapter/da0ede89-af71-4335-b368-9332cf3e71e7",
       "lang": "pt-br",
-      "reader_mode": "waiting",
+      "provider": "mangadex",
+      "reader_mode": "open_source_url",
       "images": []
     },
     {
       "number": "13",
       "title": "Hoppie's Bear",
+      "url": "https://mangadex.org/chapter/88ad1ebf-9d41-4dca-97da-6080a6f6bc6d",
       "lang": "pt-br",
-      "reader_mode": "waiting",
+      "provider": "mangadex",
+      "reader_mode": "open_source_url",
       "images": []
     }
   ]

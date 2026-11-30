@@ -18,7 +18,10 @@
     "https://image.tmdb.org/t/p/original/A7XhFSI4fK4CxVjohB82TLTGJvQ.jpg"
   ],
   "cover_fallback": false,
-  "updated_at": "2026-11-30T10:36:45Z",
+  "sources": [
+    "animefire"
+  ],
+  "updated_at": "2026-11-30T10:43:18.826Z",
   "episodes": [
     {
       "id": "ep-f8a11798591d95e7cbbd44c4",
@@ -27,10 +30,23 @@
       "title": "Começo",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/paDva2ki8sw5URuYgVoYBpxyiKe.jpg",
+      "url": "https://animefire.one/episode/omFfQqO2doK",
       "audio": "Legendado",
       "players": [],
-      "state": "pending",
-      "player_state": "pending",
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "omFfQqO2doK",
+          "url": "https://animefire.one/episode/omFfQqO2doK",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 1: Começo",
+          "thumbnail": "https://image.tmdb.org/t/p/original/paDva2ki8sw5URuYgVoYBpxyiKe.jpg",
+          "source_page": "https://animefire.one/episode/omFfQqO2doK",
+          "source_item": "tv-direct:3poin8gBOED"
+        }
+      ],
+      "state": "unavailable",
+      "player_state": "unavailable",
       "players_valid": 0
     },
     {
@@ -40,15 +56,37 @@
       "title": "Moradores de Tóquio",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/8ZFJScWTf9aCadrrWyFXakHaT0T.jpg",
+      "url": "https://animefire.one/episode/BdPDF8_Bjr3",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/2cUpSUvss1kSDQrOskpaSBjrXeYZzYBX7X3YFMAQEGjZTB7xvLGEh78b6O7GuJl_1raZ8OMqG4vxzOAZ7xM/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one"
+          },
           "quality": "360p",
+          "qualities": [
+            "360p"
+          ],
           "audio": "legendado",
-          "verified_at": "2026-11-30T10:21:25Z"
+          "audio_type": "legendado",
+          "source": "animefire",
+          "verified_at": "2026-11-30T10:43:13.113Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "BdPDF8_Bjr3",
+          "url": "https://animefire.one/episode/BdPDF8_Bjr3",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 2: Moradores de Tóquio",
+          "thumbnail": "https://image.tmdb.org/t/p/original/8ZFJScWTf9aCadrrWyFXakHaT0T.jpg",
+          "source_page": "https://animefire.one/episode/BdPDF8_Bjr3",
+          "source_item": "tv-direct:3poin8gBOED"
         }
       ],
       "state": "resolved",
@@ -62,15 +100,37 @@
       "title": "Eu vou permitir isso",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/9jqwR2j4P9A4zJg7a7MmVSOsjCy.jpg",
+      "url": "https://animefire.one/episode/ihYNf7_lSVt",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/k-k0qSqWBEiinkd6YPSMB-NMwJZvThDFLfIH1C3Ecv5yJsgceqdcte5XMC2jUIT4EEHXYvg1IY8BpZ5ozXI/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one"
+          },
           "quality": "360p",
+          "qualities": [
+            "360p"
+          ],
           "audio": "legendado",
-          "verified_at": "2026-11-30T10:21:25Z"
+          "audio_type": "legendado",
+          "source": "animefire",
+          "verified_at": "2026-11-30T10:43:18.825Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "ihYNf7_lSVt",
+          "url": "https://animefire.one/episode/ihYNf7_lSVt",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 3: Eu vou permitir isso",
+          "thumbnail": "https://image.tmdb.org/t/p/original/9jqwR2j4P9A4zJg7a7MmVSOsjCy.jpg",
+          "source_page": "https://animefire.one/episode/ihYNf7_lSVt",
+          "source_item": "tv-direct:3poin8gBOED"
         }
       ],
       "state": "resolved",
@@ -84,8 +144,21 @@
       "title": "Não há boas fotos",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/9kbbY23gju971OfZwFrdZ8y1t06.jpg",
+      "url": "https://animefire.one/episode/cGN6dUQDMqY",
       "audio": "Legendado",
       "players": [],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "cGN6dUQDMqY",
+          "url": "https://animefire.one/episode/cGN6dUQDMqY",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 4: Não há boas fotos",
+          "thumbnail": "https://image.tmdb.org/t/p/original/9kbbY23gju971OfZwFrdZ8y1t06.jpg",
+          "source_page": "https://animefire.one/episode/cGN6dUQDMqY",
+          "source_item": "tv-direct:3poin8gBOED"
+        }
+      ],
       "state": "pending",
       "player_state": "pending",
       "players_valid": 0
@@ -97,8 +170,21 @@
       "title": "Não vou te ensinar",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/gb3Ki4yr8dqVYmMtY8TBJFpwP7n.jpg",
+      "url": "https://animefire.one/episode/T1Qg07_DeaC",
       "audio": "Legendado",
       "players": [],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "T1Qg07_DeaC",
+          "url": "https://animefire.one/episode/T1Qg07_DeaC",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 5: Não vou te ensinar",
+          "thumbnail": "https://image.tmdb.org/t/p/original/gb3Ki4yr8dqVYmMtY8TBJFpwP7n.jpg",
+          "source_page": "https://animefire.one/episode/T1Qg07_DeaC",
+          "source_item": "tv-direct:3poin8gBOED"
+        }
+      ],
       "state": "pending",
       "player_state": "pending",
       "players_valid": 0
@@ -110,15 +196,33 @@
       "title": "Vamos para Sugakiya",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/v7GplMnOlY2GANXJnxFgiPhmbk3.jpg",
+      "url": "https://animefire.one/episode/RWbdHJ7XJ00",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/ouQziqOpaQ5XDEXcFo6XNGOfZ-a4flI2kCv9aTIwurK47V7jtvt9aGB6ftQG-DYp3ysssN08pXgDBVhfhSKMMLrb1A/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one/"
+          },
           "quality": "360p",
           "audio": "legendado",
+          "source": "animefire",
           "verified_at": "2026-11-30T10:21:25Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "RWbdHJ7XJ00",
+          "url": "https://animefire.one/episode/RWbdHJ7XJ00",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 6: Vamos para Sugakiya",
+          "thumbnail": "https://image.tmdb.org/t/p/original/v7GplMnOlY2GANXJnxFgiPhmbk3.jpg",
+          "source_page": "https://animefire.one/episode/RWbdHJ7XJ00",
+          "source_item": "tv-direct:3poin8gBOED"
         }
       ],
       "state": "resolved",
@@ -132,8 +236,21 @@
       "title": "Não assim",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/wNyJBM5kwFyx7adsymSsPFdDS26.jpg",
+      "url": "https://animefire.one/episode/xHA9tQwVyw1",
       "audio": "Legendado",
       "players": [],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "xHA9tQwVyw1",
+          "url": "https://animefire.one/episode/xHA9tQwVyw1",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 7: Não assim",
+          "thumbnail": "https://image.tmdb.org/t/p/original/wNyJBM5kwFyx7adsymSsPFdDS26.jpg",
+          "source_page": "https://animefire.one/episode/xHA9tQwVyw1",
+          "source_item": "tv-direct:3poin8gBOED"
+        }
+      ],
       "state": "pending",
       "player_state": "pending",
       "players_valid": 0
@@ -145,15 +262,33 @@
       "title": "Este não é Akiba",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/qw7wbA3u5Q5sPJMR1CwgrTJ3pQc.jpg",
+      "url": "https://animefire.one/episode/Q51VZKdmhto",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/JU7K2J-Z4IEI98yRKq4VgFvo3vrTgJIKp__eoVFTnoyQS2OrOjXP51W2j4Rhcn1nqERzQTzGv1CXCIJW76EG-gs1jA/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one/"
+          },
           "quality": "360p",
           "audio": "legendado",
+          "source": "animefire",
           "verified_at": "2026-11-30T10:21:25Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "Q51VZKdmhto",
+          "url": "https://animefire.one/episode/Q51VZKdmhto",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 8: Este não é Akiba",
+          "thumbnail": "https://image.tmdb.org/t/p/original/qw7wbA3u5Q5sPJMR1CwgrTJ3pQc.jpg",
+          "source_page": "https://animefire.one/episode/Q51VZKdmhto",
+          "source_item": "tv-direct:3poin8gBOED"
         }
       ],
       "state": "resolved",
@@ -167,15 +302,33 @@
       "title": "Nada a ver com isso",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/4i9hwH4AEh15aAa5eC5C2bN1hzv.jpg",
+      "url": "https://animefire.one/episode/habeYVWe1VC",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/C6BKlzxAWYkSALAnFX86EfuxeGh1AlDqgwn5C0Gk0Px-llMLjaDwF6JkvpetHzLm9x6TcjqeKJZxFh_Ip3fw4rTm9A/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one/"
+          },
           "quality": "360p",
           "audio": "legendado",
+          "source": "animefire",
           "verified_at": "2026-11-30T10:21:25Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "habeYVWe1VC",
+          "url": "https://animefire.one/episode/habeYVWe1VC",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 9: Nada a ver com isso",
+          "thumbnail": "https://image.tmdb.org/t/p/original/4i9hwH4AEh15aAa5eC5C2bN1hzv.jpg",
+          "source_page": "https://animefire.one/episode/habeYVWe1VC",
+          "source_item": "tv-direct:3poin8gBOED"
         }
       ],
       "state": "resolved",
@@ -189,8 +342,21 @@
       "title": "Só preciso colocar um pouco",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/37EVSJrb0Bg6Fw1Hnw2DOrizfMT.jpg",
+      "url": "https://animefire.one/episode/X05nlhIxfmT",
       "audio": "Legendado",
       "players": [],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "X05nlhIxfmT",
+          "url": "https://animefire.one/episode/X05nlhIxfmT",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 10: Só preciso colocar um pouco",
+          "thumbnail": "https://image.tmdb.org/t/p/original/37EVSJrb0Bg6Fw1Hnw2DOrizfMT.jpg",
+          "source_page": "https://animefire.one/episode/X05nlhIxfmT",
+          "source_item": "tv-direct:3poin8gBOED"
+        }
+      ],
       "state": "pending",
       "player_state": "pending",
       "players_valid": 0
@@ -202,15 +368,33 @@
       "title": "Não é legal aqui",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/xBuOLnIwc09iAtKO2atYpAdoZhl.jpg",
+      "url": "https://animefire.one/episode/ujewFHNfDpU",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/vlG_V2vBJ1DMOM1tO328BeQ5Md4G4VA-X5Mya2BhoXQbTJBa_W9XtQpoBa-p87tqv-WIcGsHD9yRr2C1UHA/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one/"
+          },
           "quality": "360p",
           "audio": "legendado",
+          "source": "animefire",
           "verified_at": "2026-11-30T10:21:25Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "ujewFHNfDpU",
+          "url": "https://animefire.one/episode/ujewFHNfDpU",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 11: Não é legal aqui",
+          "thumbnail": "https://image.tmdb.org/t/p/original/xBuOLnIwc09iAtKO2atYpAdoZhl.jpg",
+          "source_page": "https://animefire.one/episode/ujewFHNfDpU",
+          "source_item": "tv-direct:3poin8gBOED"
         }
       ],
       "state": "resolved",
@@ -224,8 +408,21 @@
       "title": "Ver vocês de novo",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/idUzZMndwAshCkaGcBmVgbPtLIs.jpg",
+      "url": "https://animefire.one/episode/PodpMxHFXjC",
       "audio": "Legendado",
       "players": [],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "PodpMxHFXjC",
+          "url": "https://animefire.one/episode/PodpMxHFXjC",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 12: Ver vocês de novo",
+          "thumbnail": "https://image.tmdb.org/t/p/original/idUzZMndwAshCkaGcBmVgbPtLIs.jpg",
+          "source_page": "https://animefire.one/episode/PodpMxHFXjC",
+          "source_item": "tv-direct:3poin8gBOED"
+        }
+      ],
       "state": "pending",
       "player_state": "pending",
       "players_valid": 0

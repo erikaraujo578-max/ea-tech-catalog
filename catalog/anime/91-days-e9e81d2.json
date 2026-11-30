@@ -18,6 +18,9 @@
     "https://image.tmdb.org/t/p/original/cPn42jFjw0ia1o5oL3SsTsEKgFP.jpg"
   ],
   "cover_fallback": false,
+  "sources": [
+    "animefire"
+  ],
   "updated_at": "2026-11-30T10:36:45Z",
   "episodes": [
     {
@@ -27,15 +30,33 @@
       "title": "Noite do crime",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/SUgtFqvAvORizKAvqmWooLM84B.jpg",
+      "url": "https://animefire.one/episode/re1Hun2Bgjj",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/DsaKXLCYaJOuwZEkmAynv7KbFWVuU66ivMlGFEwfe0yiqdftof90seJgoX7UL2nSoNcG1AdvSyHAQpyENqxmjwGvcKolJ2zdZwCRWMcUrY0nUQ/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one/"
+          },
           "quality": "480p",
           "audio": "legendado",
+          "source": "animefire",
           "verified_at": "2026-11-30T10:21:25Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "re1Hun2Bgjj",
+          "url": "https://animefire.one/episode/re1Hun2Bgjj",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 1: Noite do crime",
+          "thumbnail": "https://image.tmdb.org/t/p/original/SUgtFqvAvORizKAvqmWooLM84B.jpg",
+          "source_page": "https://animefire.one/episode/re1Hun2Bgjj",
+          "source_item": "tv-direct:0dPXShtvwTe"
         }
       ],
       "state": "resolved",
@@ -49,8 +70,21 @@
       "title": "Fantasma da Falsidade",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/zjIVfr2mQWk9PQnLMw4fX0JiAzf.jpg",
+      "url": "https://animefire.one/episode/aN347vCXVJ1",
       "audio": "Legendado",
       "players": [],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "aN347vCXVJ1",
+          "url": "https://animefire.one/episode/aN347vCXVJ1",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 2:  Fantasma da Falsidade",
+          "thumbnail": "https://image.tmdb.org/t/p/original/zjIVfr2mQWk9PQnLMw4fX0JiAzf.jpg",
+          "source_page": "https://animefire.one/episode/aN347vCXVJ1",
+          "source_item": "tv-direct:0dPXShtvwTe"
+        }
+      ],
       "state": "pending",
       "player_state": "pending",
       "players_valid": 0
@@ -62,8 +96,21 @@
       "title": "Aonde conduzem as pegadas",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/7rTENP1H87G2NbP4c74fSw2sIrK.jpg",
+      "url": "https://animefire.one/episode/XmPyOkcZ5dJ",
       "audio": "Legendado",
       "players": [],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "XmPyOkcZ5dJ",
+          "url": "https://animefire.one/episode/XmPyOkcZ5dJ",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 3: Aonde conduzem as pegadas",
+          "thumbnail": "https://image.tmdb.org/t/p/original/7rTENP1H87G2NbP4c74fSw2sIrK.jpg",
+          "source_page": "https://animefire.one/episode/XmPyOkcZ5dJ",
+          "source_item": "tv-direct:0dPXShtvwTe"
+        }
+      ],
       "state": "pending",
       "player_state": "pending",
       "players_valid": 0
@@ -75,15 +122,33 @@
       "title": "Perder para ganhar, e o que vem depois",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/dzZQ3vjmXtLHOa7Hq7L9jXyIX2B.jpg",
+      "url": "https://animefire.one/episode/rMTPMCWLY--",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/TtoyhQCwftrYqYifMdlszFrtdsyYk-tFU4MZhL-7pZwKCK9ZE3xn7owq1Lf-O2NTjc0gxTB4Jzof9YMR4PMMBLVjMNv59cGHIcCp3X8DGzoGrQ/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one/"
+          },
           "quality": "480p",
           "audio": "legendado",
+          "source": "animefire",
           "verified_at": "2026-11-30T10:21:25Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "rMTPMCWLY--",
+          "url": "https://animefire.one/episode/rMTPMCWLY--",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 4: Perder para ganhar, e o que vem depois",
+          "thumbnail": "https://image.tmdb.org/t/p/original/dzZQ3vjmXtLHOa7Hq7L9jXyIX2B.jpg",
+          "source_page": "https://animefire.one/episode/rMTPMCWLY--",
+          "source_item": "tv-direct:0dPXShtvwTe"
         }
       ],
       "state": "resolved",
@@ -97,15 +162,33 @@
       "title": "Sangue pede sangue",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/o4fBtvyEvNAdElZ8HJ5IG4dtrTi.jpg",
+      "url": "https://animefire.one/episode/wTlzFfnT5Vt",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/4LD4kbkujap-X9m1gSIP90AZ3hPyHGI4T7UMalVff7QDgdjalYQVs1dKQJdxMcyvMNnULbQNJ-ZpH5jCL17DnVkl1l6teiEMUoGZQNjubMVbkA/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one/"
+          },
           "quality": "480p",
           "audio": "legendado",
+          "source": "animefire",
           "verified_at": "2026-11-30T10:21:25Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "wTlzFfnT5Vt",
+          "url": "https://animefire.one/episode/wTlzFfnT5Vt",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 5: Sangue pede sangue",
+          "thumbnail": "https://image.tmdb.org/t/p/original/o4fBtvyEvNAdElZ8HJ5IG4dtrTi.jpg",
+          "source_page": "https://animefire.one/episode/wTlzFfnT5Vt",
+          "source_item": "tv-direct:0dPXShtvwTe"
         }
       ],
       "state": "resolved",
@@ -119,8 +202,21 @@
       "title": "Para matar um porco",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/7oB7PhRdoZ1rgJvNyMrd4pJzOEq.jpg",
+      "url": "https://animefire.one/episode/fBoV93VsjYe",
       "audio": "Legendado",
       "players": [],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "fBoV93VsjYe",
+          "url": "https://animefire.one/episode/fBoV93VsjYe",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 6: Para matar um porco",
+          "thumbnail": "https://image.tmdb.org/t/p/original/7oB7PhRdoZ1rgJvNyMrd4pJzOEq.jpg",
+          "source_page": "https://animefire.one/episode/fBoV93VsjYe",
+          "source_item": "tv-direct:0dPXShtvwTe"
+        }
+      ],
       "state": "pending",
       "player_state": "pending",
       "players_valid": 0
@@ -132,15 +228,33 @@
       "title": "Um pobre cômico",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/bhJ0gMASwMVLp2P1t2wf7u3OfU2.jpg",
+      "url": "https://animefire.one/episode/zBpaorRW4vS",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/PeHnySZzRPiBQ8Kc67eyutChavXDV_P9ZapqUIl09URGPL-vXP6Bw47w7_nukNZFp8E-tkLd4USW_ef2D1ozK5s64QNP9YW4s7YqmKpufdi9MHE/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one/"
+          },
           "quality": "480p",
           "audio": "legendado",
+          "source": "animefire",
           "verified_at": "2026-11-30T10:21:25Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "zBpaorRW4vS",
+          "url": "https://animefire.one/episode/zBpaorRW4vS",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 7: Um pobre cômico",
+          "thumbnail": "https://image.tmdb.org/t/p/original/bhJ0gMASwMVLp2P1t2wf7u3OfU2.jpg",
+          "source_page": "https://animefire.one/episode/zBpaorRW4vS",
+          "source_item": "tv-direct:0dPXShtvwTe"
         }
       ],
       "state": "resolved",
@@ -154,15 +268,33 @@
       "title": "Atrás da cortina",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/c7TxgY4r9OXGqRxyDD3YWwqcQip.jpg",
+      "url": "https://animefire.one/episode/k2IHOdvAlv1",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/3PZakedsSoeyC1q7Ht-SN41Sa5UiT_VNOEO1Rqe0uLy8P_HhKsBrYNG1yZtFhEPnEDdnM2T4QGQpiZv1sw/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one/"
+          },
           "quality": "360p",
           "audio": "legendado",
+          "source": "animefire",
           "verified_at": "2026-11-30T10:21:25Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "k2IHOdvAlv1",
+          "url": "https://animefire.one/episode/k2IHOdvAlv1",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 8: Atrás da cortina",
+          "thumbnail": "https://image.tmdb.org/t/p/original/c7TxgY4r9OXGqRxyDD3YWwqcQip.jpg",
+          "source_page": "https://animefire.one/episode/k2IHOdvAlv1",
+          "source_item": "tv-direct:0dPXShtvwTe"
         }
       ],
       "state": "resolved",
@@ -176,15 +308,33 @@
       "title": "Desejos pretos e profundos",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/vDvT4QVC4SHeHc6xwbSKZwQIIAT.jpg",
+      "url": "https://animefire.one/episode/om7XOaTJRfW",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/5cEOWgEww0KozNfb4WOp3IfXhnRc4Vg24zbDouxkb5GrqOWUi0oPLx1VZ-OMJoFw3oUzHZjQTBHvMRihuw/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one/"
+          },
           "quality": "360p",
           "audio": "legendado",
+          "source": "animefire",
           "verified_at": "2026-11-30T10:21:25Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "om7XOaTJRfW",
+          "url": "https://animefire.one/episode/om7XOaTJRfW",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 9: Desejos pretos e profundos",
+          "thumbnail": "https://image.tmdb.org/t/p/original/vDvT4QVC4SHeHc6xwbSKZwQIIAT.jpg",
+          "source_page": "https://animefire.one/episode/om7XOaTJRfW",
+          "source_item": "tv-direct:0dPXShtvwTe"
         }
       ],
       "state": "resolved",
@@ -198,8 +348,21 @@
       "title": "Prova da Boa Fé",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/NTndRRvVu4RYgtsrvFbLAovoLR.jpg",
+      "url": "https://animefire.one/episode/MY50lfYo3T1",
       "audio": "Legendado",
       "players": [],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "MY50lfYo3T1",
+          "url": "https://animefire.one/episode/MY50lfYo3T1",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 10: Prova da Boa Fé",
+          "thumbnail": "https://image.tmdb.org/t/p/original/NTndRRvVu4RYgtsrvFbLAovoLR.jpg",
+          "source_page": "https://animefire.one/episode/MY50lfYo3T1",
+          "source_item": "tv-direct:0dPXShtvwTe"
+        }
+      ],
       "state": "pending",
       "player_state": "pending",
       "players_valid": 0
@@ -211,8 +374,21 @@
       "title": "Tudo por nada",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/1Y0hNxtd4p6n6Md3jfCnZJkjXAY.jpg",
+      "url": "https://animefire.one/episode/mzMwSDH1V4-",
       "audio": "Legendado",
       "players": [],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "mzMwSDH1V4-",
+          "url": "https://animefire.one/episode/mzMwSDH1V4-",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 11: Tudo por nada",
+          "thumbnail": "https://image.tmdb.org/t/p/original/1Y0hNxtd4p6n6Md3jfCnZJkjXAY.jpg",
+          "source_page": "https://animefire.one/episode/mzMwSDH1V4-",
+          "source_item": "tv-direct:0dPXShtvwTe"
+        }
+      ],
       "state": "pending",
       "player_state": "pending",
       "players_valid": 0
@@ -224,15 +400,33 @@
       "title": "Escorregando pelo céu sujo",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/oHzdm1MaxPbt1QKb0rFCK42fcxp.jpg",
+      "url": "https://animefire.one/episode/EmtgAza8UWz",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/P8S206w9VT_345DBk3Tw7WsrALtLRWsthkBKtCgL4RnHoIGBKG7P4LX0fyrrfgY2AKR9U04ZIaAGI8MGJ1mTbR9u/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one/"
+          },
           "quality": "360p",
           "audio": "legendado",
+          "source": "animefire",
           "verified_at": "2026-11-30T10:21:25Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "EmtgAza8UWz",
+          "url": "https://animefire.one/episode/EmtgAza8UWz",
+          "audio": "Legendado",
+          "title": "Temporada 1 - Episódio 12: Escorregando pelo céu sujo",
+          "thumbnail": "https://image.tmdb.org/t/p/original/oHzdm1MaxPbt1QKb0rFCK42fcxp.jpg",
+          "source_page": "https://animefire.one/episode/EmtgAza8UWz",
+          "source_item": "tv-direct:0dPXShtvwTe"
         }
       ],
       "state": "resolved",
