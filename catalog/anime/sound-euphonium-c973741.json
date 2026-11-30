@@ -20,7 +20,7 @@
     "https://image.tmdb.org/t/p/original/nY95nbirfKebWxCKEeVWr5AYFmO.jpg"
   ],
   "cover_fallback": false,
-  "updated_at": "2026-11-30T10:36:45Z",
+  "updated_at": "2026-11-30T10:41:59.949Z",
   "episodes": [
     {
       "id": "ep-b3f0b75cbea78c054acff75c",
@@ -29,20 +29,20 @@
       "title": "Bem-vindos ao Ensino Médio",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/apkpc5aB584fgaR45Xk2m3eWzgw.jpg",
-      "url": "https://animefire.one/episode/5ZY3feR0zxg",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/BDGBM1wwqtg7WSoeSby3lIJ1Xl841nyeV4kBPDIJw1a434KHN4Xn7PSXt8u0x4G-6wkwpf3r7p-uc92A_N1XKVq_/h.jpg",
-          "headers": {
-            "Referer": "https://animefire.one/",
-            "Origin": "https://animefire.one/"
-          },
-          "quality": "360p",
+          "quality": "480p",
+          "qualities": [
+            "360p",
+            "480p"
+          ],
           "audio": "legendado",
-          "verified_at": "2026-11-30T10:21:25Z"
+          "audio_type": "legendado",
+          "verified_at": "2026-11-30T10:39:39.543Z"
         }
       ],
       "state": "resolved",
@@ -56,12 +56,24 @@
       "title": "Prazer em conhecê-lo, Eufônio",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/pO0dC5dnQmaJ0YZBmNXT14pvog9.jpg",
-      "url": "https://animefire.one/episode/Ct2xj4cKsYd",
       "audio": "Legendado",
-      "players": [],
-      "state": "pending",
-      "player_state": "pending",
-      "players_valid": 0
+      "players": [
+        {
+          "label": "Player 1",
+          "type": "hls",
+          "url": "https://akumast.net/i/GtFl74S2NX4FTTiHtw1E5QX7u3mix7vyjwbcZ9JzFw9kGiEPfjkSCbVrkBeG7K-XCQxRH1vqdAiOFAObjw/h.jpg",
+          "quality": "360p",
+          "qualities": [
+            "360p"
+          ],
+          "audio": "legendado",
+          "audio_type": "legendado",
+          "verified_at": "2026-11-30T10:39:44.469Z"
+        }
+      ],
+      "state": "resolved",
+      "player_state": "resolved",
+      "players_valid": 1
     },
     {
       "id": "ep-810a0340b45960b97843672d",
@@ -70,12 +82,25 @@
       "title": "O Primeiro Agrupamento",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/3QVWKVcNf25jnhza6JVl76HWYny.jpg",
-      "url": "https://animefire.one/episode/4GAndvfCUP2",
       "audio": "Legendado",
-      "players": [],
-      "state": "pending",
-      "player_state": "pending",
-      "players_valid": 0
+      "players": [
+        {
+          "label": "Player 1",
+          "type": "hls",
+          "url": "https://akumast.net/i/9siG9prvNkxh8fikfdkn1eb5HZ6Vu4whykKQwxsBR6-JPHj6BIP1AJx4MW2eya-UIh2mF8ykX7ch8mYSbvwPmJwZ/h.jpg",
+          "quality": "480p",
+          "qualities": [
+            "360p",
+            "480p"
+          ],
+          "audio": "legendado",
+          "audio_type": "legendado",
+          "verified_at": "2026-11-30T10:39:49.549Z"
+        }
+      ],
+      "state": "resolved",
+      "player_state": "resolved",
+      "players_valid": 1
     },
     {
       "id": "ep-109ea0dc7a898bbb15d508f5",
@@ -84,20 +109,19 @@
       "title": "Cantando o Solfejo",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/xRxCytZsNtb2gqZN0eiXNRdUV4l.jpg",
-      "url": "https://animefire.one/episode/QgSe1T1yY6i",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/3YBX3PhipIF6nCsD3Sl0BJpHLQEHoOJiN-heskSC6oQvlNGa4qT-HXiZuJkOKlQgdsti7kCXRO7V1Ocq1Q/h.jpg",
-          "headers": {
-            "Referer": "https://animefire.one/",
-            "Origin": "https://animefire.one/"
-          },
           "quality": "360p",
+          "qualities": [
+            "360p"
+          ],
           "audio": "legendado",
-          "verified_at": "2026-11-30T10:21:25Z"
+          "audio_type": "legendado",
+          "verified_at": "2026-11-30T10:39:57.533Z"
         }
       ],
       "state": "resolved",
@@ -111,12 +135,24 @@
       "title": "Estamos de Volta, Festival",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/nLoznwdn2KCvjMSWxQ4KisnDud9.jpg",
-      "url": "https://animefire.one/episode/GEyEIFVxpQv",
       "audio": "Legendado",
-      "players": [],
-      "state": "pending",
-      "player_state": "pending",
-      "players_valid": 0
+      "players": [
+        {
+          "label": "Player 1",
+          "type": "hls",
+          "url": "https://akumast.net/i/OQ91g0SBKuqZNrCGxHwAIktc6ktBhFbvqTS91HT5MIL5UE8Kqt_6EtcvyVYfbU4SZt6FIQS0QJlRynu0Tg/h.jpg",
+          "quality": "360p",
+          "qualities": [
+            "360p"
+          ],
+          "audio": "legendado",
+          "audio_type": "legendado",
+          "verified_at": "2026-11-30T10:40:03.322Z"
+        }
+      ],
+      "state": "resolved",
+      "player_state": "resolved",
+      "players_valid": 1
     },
     {
       "id": "ep-1d48fec08e042c9d3c906b1e",
@@ -125,20 +161,19 @@
       "title": "Brilha, Brilha, Tubinha",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/twgmFFb1cgZR7cUeZGvc4clfQQz.jpg",
-      "url": "https://animefire.one/episode/HxJNgo7rApA",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/W1BVniQHv964ATFUl_7YIS0bild8vM00UWIE9tXhwST4soJ15y5i_vkmuvCuZGh02l0gviHmLOEJkY8jJg/h.jpg",
-          "headers": {
-            "Referer": "https://animefire.one/",
-            "Origin": "https://animefire.one/"
-          },
           "quality": "360p",
+          "qualities": [
+            "360p"
+          ],
           "audio": "legendado",
-          "verified_at": "2026-11-30T10:21:25Z"
+          "audio_type": "legendado",
+          "verified_at": "2026-11-30T10:40:08.626Z"
         }
       ],
       "state": "resolved",
@@ -152,12 +187,24 @@
       "title": "Saxofone Chorona",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/i4TIKw2ttYQSHKqCgDIHd8LZpWq.jpg",
-      "url": "https://animefire.one/episode/zCUN0PZfHbP",
       "audio": "Legendado",
-      "players": [],
-      "state": "pending",
-      "player_state": "pending",
-      "players_valid": 0
+      "players": [
+        {
+          "label": "Player 1",
+          "type": "hls",
+          "url": "https://akumast.net/i/pb7rmnfZGxGxe8sb3vUCeu5s6mYYs8pMwJQwTmReg95w1IsfjeeDXg4H5_8XaE1Y3vwMi5r5IChA06u2Gg/h.jpg",
+          "quality": "360p",
+          "qualities": [
+            "360p"
+          ],
+          "audio": "legendado",
+          "audio_type": "legendado",
+          "verified_at": "2026-11-30T10:40:13.762Z"
+        }
+      ],
+      "state": "resolved",
+      "player_state": "resolved",
+      "players_valid": 1
     },
     {
       "id": "ep-9173302c100e962e99b86c43",
@@ -166,20 +213,19 @@
       "title": "Festival do Triângulo",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/yXtwkNsXwqpcUBIqzWAU0WCf7vQ.jpg",
-      "url": "https://animefire.one/episode/RyTQdek3AXn",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/ipDDNZd_yOUL2xJ-_v8w5SiIGkU_V-t_T-azjlkx8Q6bmceogqVqZSC5KMCW5PyRnXuR6zXRy4k-D1O9_w/h.jpg",
-          "headers": {
-            "Referer": "https://animefire.one/",
-            "Origin": "https://animefire.one/"
-          },
           "quality": "360p",
+          "qualities": [
+            "360p"
+          ],
           "audio": "legendado",
-          "verified_at": "2026-11-30T10:21:25Z"
+          "audio_type": "legendado",
+          "verified_at": "2026-11-30T10:40:18.685Z"
         }
       ],
       "state": "resolved",
@@ -193,12 +239,24 @@
       "title": "Por favor, Audição",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/exzIkyNDlu7NmunuVgDPbXKFoYY.jpg",
-      "url": "https://animefire.one/episode/JK2-pGBeiwo",
       "audio": "Legendado",
-      "players": [],
-      "state": "pending",
-      "player_state": "pending",
-      "players_valid": 0
+      "players": [
+        {
+          "label": "Player 1",
+          "type": "hls",
+          "url": "https://akumast.net/i/Pq5NcBcFCxrr6g00THDuavlvdTHrjbmkyJFbKSZRzRPH0lZpfufGiWQ0vkNlYpAN8FIG-8fWm-FOvm1SkQ/h.jpg",
+          "quality": "360p",
+          "qualities": [
+            "360p"
+          ],
+          "audio": "legendado",
+          "audio_type": "legendado",
+          "verified_at": "2026-11-30T10:40:23.682Z"
+        }
+      ],
+      "state": "resolved",
+      "player_state": "resolved",
+      "players_valid": 1
     },
     {
       "id": "ep-ad7722f991d4359e2e252bcc",
@@ -207,20 +265,19 @@
       "title": "Trompete Sincero",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/iudFRnbBHqiUwBeDbSdAtwBWsrG.jpg",
-      "url": "https://animefire.one/episode/E1DgWyAvxKz",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/EoBSsQzSyzE-yIWyzScOVRt0fox-Zu63BsX0gv6R6qJGkz9lc8wYvpJr0uf-DiKduajbOIizXaWhnwck2g/h.jpg",
-          "headers": {
-            "Referer": "https://animefire.one/",
-            "Origin": "https://animefire.one/"
-          },
           "quality": "360p",
+          "qualities": [
+            "360p"
+          ],
           "audio": "legendado",
-          "verified_at": "2026-11-30T10:21:25Z"
+          "audio_type": "legendado",
+          "verified_at": "2026-11-30T10:40:28.691Z"
         }
       ],
       "state": "resolved",
@@ -234,12 +291,24 @@
       "title": "Bem-vindas de volta, Audições",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/pyC63OD5BDzjVE0W25ac3OQOsIe.jpg",
-      "url": "https://animefire.one/episode/-oaQNe9u5mf",
       "audio": "Legendado",
-      "players": [],
-      "state": "pending",
-      "player_state": "pending",
-      "players_valid": 0
+      "players": [
+        {
+          "label": "Player 1",
+          "type": "hls",
+          "url": "https://akumast.net/i/YH62wGVbYYEWatwtOgJez7t0jko1140NhPBRRajbExEMMS4CphKbDz6-Tzt9QYB5Rw-lyiLmF4uw9iaO8w/h.jpg",
+          "quality": "360p",
+          "qualities": [
+            "360p"
+          ],
+          "audio": "legendado",
+          "audio_type": "legendado",
+          "verified_at": "2026-11-30T10:40:33.669Z"
+        }
+      ],
+      "state": "resolved",
+      "player_state": "resolved",
+      "players_valid": 1
     },
     {
       "id": "ep-65602019a729208c983c108f",
@@ -248,20 +317,19 @@
       "title": "Meu Eufônio",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/8E85SU02HnkwiV1ocHSuhkGhlKC.jpg",
-      "url": "https://animefire.one/episode/6sPJSOOF4cp",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/1OSaWagFJqQ8NXs6Y7Xsuzpn6II76Tci4FVfmMCFc-Zakum_PGJvhQ8ywnS25VA-ccAdJAkaqIw_lxOJsA/h.jpg",
-          "headers": {
-            "Referer": "https://animefire.one/",
-            "Origin": "https://animefire.one/"
-          },
           "quality": "360p",
+          "qualities": [
+            "360p"
+          ],
           "audio": "legendado",
-          "verified_at": "2026-11-30T10:21:25Z"
+          "audio_type": "legendado",
+          "verified_at": "2026-11-30T10:40:41.513Z"
         }
       ],
       "state": "resolved",
@@ -275,12 +343,24 @@
       "title": "Até mais, Concurso",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/6ZMAWfoukXaOsAVuuTNSU3OrLqL.jpg",
-      "url": "https://animefire.one/episode/pLoyO4C9ixq",
       "audio": "Legendado",
-      "players": [],
-      "state": "pending",
-      "player_state": "pending",
-      "players_valid": 0
+      "players": [
+        {
+          "label": "Player 1",
+          "type": "hls",
+          "url": "https://akumast.net/i/UNB2EzURzbui-L5UkzBPn1x1ACKgVESVWVd-NB0b8xHgUXc0mwjzcO-HtR7KzYIv5d1tuA2RjhbVylM3ew/h.jpg",
+          "quality": "360p",
+          "qualities": [
+            "360p"
+          ],
+          "audio": "legendado",
+          "audio_type": "legendado",
+          "verified_at": "2026-11-30T10:40:47.529Z"
+        }
+      ],
+      "state": "resolved",
+      "player_state": "resolved",
+      "players_valid": 1
     },
     {
       "id": "ep-51c3867a5670b78f39a59484",
@@ -289,20 +369,19 @@
       "title": "Fanfarra de verão",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/sSMR4GLwvfMsGLjmwUCbOUyUBRt.jpg",
-      "url": "https://animefire.one/episode/_aP3atm_3K-",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/lAkEjcMRWbNpJu4lU_OyZIDmq7dXQZ_cDq89R7l5iRDJJ61MOA1jPQaVcICRMvevGoBIW4dEcY7NVxrTpA/h.jpg",
-          "headers": {
-            "Referer": "https://animefire.one/",
-            "Origin": "https://animefire.one/"
-          },
           "quality": "360p",
+          "qualities": [
+            "360p"
+          ],
           "audio": "legendado",
-          "verified_at": "2026-11-30T10:21:25Z"
+          "audio_type": "legendado",
+          "verified_at": "2026-11-30T10:40:52.795Z"
         }
       ],
       "state": "resolved",
@@ -316,12 +395,25 @@
       "title": "Flauta hesitante",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/sfIHk12KNJSMSMhLeVaSfmKWAht.jpg",
-      "url": "https://animefire.one/episode/Rflis4Z9Xum",
       "audio": "Legendado",
-      "players": [],
-      "state": "pending",
-      "player_state": "pending",
-      "players_valid": 0
+      "players": [
+        {
+          "label": "Player 1",
+          "type": "hls",
+          "url": "https://akumast.net/i/QQaNBGULd-8oRpEFWTD0624hpBCgY5jQdDHh9aK8afT28akzi4ALZEuGTnJHOJfT9vpWOHfc_R1dkv6Clx8_3kMG/h.jpg",
+          "quality": "480p",
+          "qualities": [
+            "360p",
+            "480p"
+          ],
+          "audio": "legendado",
+          "audio_type": "legendado",
+          "verified_at": "2026-11-30T10:40:57.764Z"
+        }
+      ],
+      "state": "resolved",
+      "player_state": "resolved",
+      "players_valid": 1
     },
     {
       "id": "ep-f0dcdf7aba1e7c67362b47e7",
@@ -330,20 +422,19 @@
       "title": "Noturnos problemáticos",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/17zrsHiUF9b6DPpB6m1UpvDA9qD.jpg",
-      "url": "https://animefire.one/episode/ug8xs_BRpTX",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/k7vdWTGiK6DyEVDJAoJ38JPeEe_7GION8KqRaO05Acmb7MWbNLTHY-6R6LMKAd5KCSh2NOUJQfJs9Urlxg/h.jpg",
-          "headers": {
-            "Referer": "https://animefire.one/",
-            "Origin": "https://animefire.one/"
-          },
           "quality": "360p",
+          "qualities": [
+            "360p"
+          ],
           "audio": "legendado",
-          "verified_at": "2026-11-30T10:21:25Z"
+          "audio_type": "legendado",
+          "verified_at": "2026-11-30T10:41:03.423Z"
         }
       ],
       "state": "resolved",
@@ -357,12 +448,25 @@
       "title": "Despertando o oboé",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/nIcH8z7B4bGBDd5Fq9ynZKl2Rfm.jpg",
-      "url": "https://animefire.one/episode/05BEvmidCvJ",
       "audio": "Legendado",
-      "players": [],
-      "state": "pending",
-      "player_state": "pending",
-      "players_valid": 0
+      "players": [
+        {
+          "label": "Player 1",
+          "type": "hls",
+          "url": "https://akumast.net/i/loPNEpZYJqzCOZvg5Nj699i8mIvSZ4bPbawRlcEoOrEEOxk85c1nwKZYjfsRc2LyMmvV7TODe_CDqQ65v2H5NFAC/h.jpg",
+          "quality": "480p",
+          "qualities": [
+            "360p",
+            "480p"
+          ],
+          "audio": "legendado",
+          "audio_type": "legendado",
+          "verified_at": "2026-11-30T10:41:11.673Z"
+        }
+      ],
+      "state": "resolved",
+      "player_state": "resolved",
+      "players_valid": 1
     },
     {
       "id": "ep-e76a8329ec756c2b5edc97b5",
@@ -371,20 +475,20 @@
       "title": "Harmonia milagrosa",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/ojcBYtHM5L4A3Lw7Jr1Mq62X1if.jpg",
-      "url": "https://animefire.one/episode/DYOJ9h-3j6C",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/hnd2VMMXy3jyJ69M8RBGrXqA3gqrgGjR7zEwjA0U31mC9zy3S2EgZX0SJel-3OIR_wSolwyT5omUBVr49w5x0ttP/h.jpg",
-          "headers": {
-            "Referer": "https://animefire.one/",
-            "Origin": "https://animefire.one/"
-          },
-          "quality": "360p",
+          "quality": "480p",
+          "qualities": [
+            "360p",
+            "480p"
+          ],
           "audio": "legendado",
-          "verified_at": "2026-11-30T10:21:25Z"
+          "audio_type": "legendado",
+          "verified_at": "2026-11-30T10:41:17.435Z"
         }
       ],
       "state": "resolved",
@@ -398,12 +502,24 @@
       "title": "Condutor tempestuoso",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/2SMNWFxP6NXOpqv6IQs2ll6aqZk.jpg",
-      "url": "https://animefire.one/episode/jms2JKip8H4",
       "audio": "Legendado",
-      "players": [],
-      "state": "pending",
-      "player_state": "pending",
-      "players_valid": 0
+      "players": [
+        {
+          "label": "Player 1",
+          "type": "hls",
+          "url": "https://akumast.net/i/loBOZLiB7oGL9uhlm6_XHcn111am278rK6aX8iQmTjaf3MpZekfQ7O8_P_f6VQ1XQl90C-uTfcmSRa8jCA/h.jpg",
+          "quality": "360p",
+          "qualities": [
+            "360p"
+          ],
+          "audio": "legendado",
+          "audio_type": "legendado",
+          "verified_at": "2026-11-30T10:41:22.761Z"
+        }
+      ],
+      "state": "resolved",
+      "player_state": "resolved",
+      "players_valid": 1
     },
     {
       "id": "ep-81ca8eb542aea5d68e9533e6",
@@ -412,12 +528,25 @@
       "title": "Concerto na estação",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/dOkXQF1dTuwhgCtxXoOL5584vBW.jpg",
-      "url": "https://animefire.one/episode/kV8W4Yi3FDK",
       "audio": "Legendado",
-      "players": [],
-      "state": "pending",
-      "player_state": "pending",
-      "players_valid": 0
+      "players": [
+        {
+          "label": "Player 1",
+          "type": "hls",
+          "url": "https://akumast.net/i/9rhtdUxRWZLopIDwVmHblLulECalLDMaQTvH-09batZOwXUO5Z5BjCfxrqMuis4lK097s9Iqdytnj_QaKxKUhw4m/h.jpg",
+          "quality": "480p",
+          "qualities": [
+            "360p",
+            "480p"
+          ],
+          "audio": "legendado",
+          "audio_type": "legendado",
+          "verified_at": "2026-11-30T10:41:27.897Z"
+        }
+      ],
+      "state": "resolved",
+      "player_state": "resolved",
+      "players_valid": 1
     },
     {
       "id": "ep-84edf5ce528ffb2a171ab446",
@@ -426,12 +555,25 @@
       "title": "Rapsódia em gripe",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/lAqLOLNqBmI6SbZHQMv9TRMvCgD.jpg",
-      "url": "https://animefire.one/episode/qDM912RAV0N",
       "audio": "Legendado",
-      "players": [],
-      "state": "pending",
-      "player_state": "pending",
-      "players_valid": 0
+      "players": [
+        {
+          "label": "Player 1",
+          "type": "hls",
+          "url": "https://akumast.net/i/jTalEnsBJLxHG4qqTY4Q2pPgkpiU1agp4Y6ivcrtF9arnPemqYNqwrP9p9nKHBecvfbY-kDs5ZocDcs5gYV4PvJm/h.jpg",
+          "quality": "480p",
+          "qualities": [
+            "360p",
+            "480p"
+          ],
+          "audio": "legendado",
+          "audio_type": "legendado",
+          "verified_at": "2026-11-30T10:41:32.900Z"
+        }
+      ],
+      "state": "resolved",
+      "player_state": "resolved",
+      "players_valid": 1
     },
     {
       "id": "ep-a04a8fd1e465729b8e159f27",
@@ -440,12 +582,25 @@
       "title": "Som! Eufônio",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/lxJEbrz5gDxASq3M5VhuUny2NyE.jpg",
-      "url": "https://animefire.one/episode/Z9Ys8VaK6PS",
       "audio": "Legendado",
-      "players": [],
-      "state": "pending",
-      "player_state": "pending",
-      "players_valid": 0
+      "players": [
+        {
+          "label": "Player 1",
+          "type": "hls",
+          "url": "https://akumast.net/i/XEx_ax-Q7bMlTHxYKT9hgSj0dQtHe5FxoTiIDQ15bWs6zbCn_a0YeSXvtynvFtk5c_M8o0x5CjGkkwC_E4CubL51/h.jpg",
+          "quality": "480p",
+          "qualities": [
+            "360p",
+            "480p"
+          ],
+          "audio": "legendado",
+          "audio_type": "legendado",
+          "verified_at": "2026-11-30T10:41:36.849Z"
+        }
+      ],
+      "state": "resolved",
+      "player_state": "resolved",
+      "players_valid": 1
     },
     {
       "id": "ep-8931e97d80f2226a26b34845",
@@ -454,12 +609,25 @@
       "title": "Obbligato vespertino",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/mTZl0MZpnf6HtlHgv4ExbUKudNO.jpg",
-      "url": "https://animefire.one/episode/J1hiN8OwRcs",
       "audio": "Legendado",
-      "players": [],
-      "state": "pending",
-      "player_state": "pending",
-      "players_valid": 0
+      "players": [
+        {
+          "label": "Player 1",
+          "type": "hls",
+          "url": "https://akumast.net/i/V77kqsJ3tWS2DijOQKC-1snCL06_GHT0vfLSJZX4rE2o6_19yWvjJwX9dBwRONXTlgc1s-M-oPKZ9t1SaiMsB8Id/h.jpg",
+          "quality": "480p",
+          "qualities": [
+            "360p",
+            "480p"
+          ],
+          "audio": "legendado",
+          "audio_type": "legendado",
+          "verified_at": "2026-11-30T10:41:41.962Z"
+        }
+      ],
+      "state": "resolved",
+      "player_state": "resolved",
+      "players_valid": 1
     },
     {
       "id": "ep-7f19b3da66e1ca02107f8726",
@@ -468,20 +636,20 @@
       "title": "Trompete do primeiro amor",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/7Sngih1zBS5Pg654ga5iXuRJ5Wd.jpg",
-      "url": "https://animefire.one/episode/3XL51FRwp9O",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/pSlUO0608p9k9JnLHOK_YDdIfBn2ax4N1SuSkr9KrxeUeU9nkLN7A7tvYuutjIN_IHqS7NLtGcT5Tc5zhISvuzIS/h.jpg",
-          "headers": {
-            "Referer": "https://animefire.one/",
-            "Origin": "https://animefire.one/"
-          },
-          "quality": "360p",
+          "quality": "480p",
+          "qualities": [
+            "360p",
+            "480p"
+          ],
           "audio": "legendado",
-          "verified_at": "2026-11-30T10:21:25Z"
+          "audio_type": "legendado",
+          "verified_at": "2026-11-30T10:41:45.973Z"
         }
       ],
       "state": "resolved",
@@ -495,12 +663,25 @@
       "title": "A última competição",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/aOZ5kjYnDrtL50VrH09NHLWw8qR.jpg",
-      "url": "https://animefire.one/episode/FMuGrMLkB0C",
       "audio": "Legendado",
-      "players": [],
-      "state": "pending",
-      "player_state": "pending",
-      "players_valid": 0
+      "players": [
+        {
+          "label": "Player 1",
+          "type": "hls",
+          "url": "https://akumast.net/i/rh5xpvQqIOGvgCnE71Tef8MG6NBO-Ba7f3EVBbaPTFA7OXs8saVotQdYF7idE0WQY5gdAjjVuGg6q7QO-HI7YQoO/h.jpg",
+          "quality": "480p",
+          "qualities": [
+            "360p",
+            "480p"
+          ],
+          "audio": "legendado",
+          "audio_type": "legendado",
+          "verified_at": "2026-11-30T10:41:50.945Z"
+        }
+      ],
+      "state": "resolved",
+      "player_state": "resolved",
+      "players_valid": 1
     },
     {
       "id": "ep-3c653a3ef9083aaf27cda573",
@@ -509,20 +690,20 @@
       "title": "Epílogo do começo da primavera",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/4D1zNCuHIoogKmitH5Ln31v6TMp.jpg",
-      "url": "https://animefire.one/episode/KpIcwTBeiga",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/UeQGOanG0jbBT-jCeEfd60NrE4CKcRXD09ZDxDEa5QtgtoDF5rehrkrBIWfZOZkiuQHOOUUYr53WZXOCUVCbxuLx/h.jpg",
-          "headers": {
-            "Referer": "https://animefire.one/",
-            "Origin": "https://animefire.one/"
-          },
-          "quality": "360p",
+          "quality": "480p",
+          "qualities": [
+            "360p",
+            "480p"
+          ],
           "audio": "legendado",
-          "verified_at": "2026-11-30T10:21:25Z"
+          "audio_type": "legendado",
+          "verified_at": "2026-11-30T10:41:54.940Z"
         }
       ],
       "state": "resolved",
@@ -536,12 +717,25 @@
       "title": "Novo Eufônio",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/jAhYMKMYN1Xg1ATgwArcCR7oDzD.jpg",
-      "url": "https://animefire.one/episode/Ic-nlsK9-xp",
       "audio": "Legendado",
-      "players": [],
-      "state": "pending",
-      "player_state": "pending",
-      "players_valid": 0
+      "players": [
+        {
+          "label": "Player 1",
+          "type": "hls",
+          "url": "https://akumast.net/i/Om_0PW-BCn-Wnhhe1d1cc2Y8K_yVDvmVHlp01P7ubAtr8MHDJYx6Nz0k3xsFYa7Ph5eL814_qH_fn4aDVKl03Nm7swSNgR_ZfUmVGc5jeQoCAkzixKkJjjLkbpt6Xc-Q0VUtSnso/h.jpg",
+          "quality": "720p",
+          "qualities": [
+            "480p",
+            "720p"
+          ],
+          "audio": "legendado",
+          "audio_type": "legendado",
+          "verified_at": "2026-11-30T10:41:59.949Z"
+        }
+      ],
+      "state": "resolved",
+      "player_state": "resolved",
+      "players_valid": 1
     },
     {
       "id": "ep-2cb8b47fb5d3d852c9937cc7",
@@ -550,20 +744,20 @@
       "title": "Sincopação Triangular",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/rSVhf50Y4en7DEWm1Tu26MNNjBb.jpg",
-      "url": "https://animefire.one/episode/ymGFmQEwQnL",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/4DkuIVAxTa0ZfqdQF_p8ROuScqweeRkxw8y4-Aoc3ppGMqMemX3b--F-BHOBnKpxPfCvsl6wpinNhGsFqhYLQF9jrjunQUtTOJHVBOOH7gauR42yNGEBwXdbkVCcjIwGDgBZ8Add/h.jpg",
-          "headers": {
-            "Referer": "https://animefire.one/",
-            "Origin": "https://animefire.one/"
-          },
-          "quality": "480p",
+          "quality": "720p",
+          "qualities": [
+            "480p",
+            "720p"
+          ],
           "audio": "legendado",
-          "verified_at": "2026-11-30T10:21:25Z"
+          "audio_type": "legendado",
+          "verified_at": "2026-11-30T10:42:05.767Z"
         }
       ],
       "state": "resolved",
@@ -577,17 +771,12 @@
       "title": "Prelúdio Azul",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/iPytTguViqvxYmcWns853om5taU.jpg",
-      "url": "https://animefire.one/episode/d0FeObP5bCW",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/8IpB1dWqHNs3YD0M8vlYYGnghqeh0kMvCAURpFICtfjV_eDAftjGrBchWNPyQvM88Dr9DxNZU9Ii_BFGguY0fkn-iMxl-rKSujAfa1kNI-Yl7FldypXocCsluNOIJB0DYVUZoUN_/h.jpg",
-          "headers": {
-            "Referer": "https://animefire.one/",
-            "Origin": "https://animefire.one/"
-          },
           "quality": "480p",
           "audio": "legendado",
           "verified_at": "2026-11-30T10:21:25Z"
@@ -604,17 +793,12 @@
       "title": "Estudo com você",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/ll6O7olWmPZzYlcwKEIsGvl9rSK.jpg",
-      "url": "https://animefire.one/episode/dpb4AWQyivy",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/4HMwQlnk0bQTS8qYC33f0wKudp3Sxu3KBghqRgseYtcd_4j6qAS6i3_Tnu5CkSiLo2SmVBWZkys85Ydx8TTseNGWqQToUK1YOxTAwk6JOblngzW-A8y_BRb_nkbVF5lp5bZYDvfa/h.jpg",
-          "headers": {
-            "Referer": "https://animefire.one/",
-            "Origin": "https://animefire.one/"
-          },
           "quality": "480p",
           "audio": "legendado",
           "verified_at": "2026-11-30T10:21:25Z"
@@ -631,7 +815,6 @@
       "title": "Crepúsculo para dois",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/4ytU0zZNRExususNcynvSVdINZU.jpg",
-      "url": "https://animefire.one/episode/MG1xL8374Et",
       "audio": "Legendado",
       "players": [],
       "state": "pending",
@@ -645,17 +828,12 @@
       "title": "Dissonância vacilante",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/2moR7WQRBc4eN7QNfLfTLtuQ3lX.jpg",
-      "url": "https://animefire.one/episode/6qvNJ4oH45f",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/1T24UvD8VLKahHzo1ISEwDnh5_6fAWj6YqeMca8wXcFwjJV2ENITxolj8fQ_vqauLEffE06o0sMOmAmfXF2KSWw39_J2dmk7__9g_Ga0IHikRKzFjODDecoChLIqAY14HIUt5hZ7/h.jpg",
-          "headers": {
-            "Referer": "https://animefire.one/",
-            "Origin": "https://animefire.one/"
-          },
           "quality": "480p",
           "audio": "legendado",
           "verified_at": "2026-11-30T10:21:25Z"
@@ -672,17 +850,12 @@
       "title": "Verão parou",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/e1ORReca5rPgjoiZDh65veaRbjY.jpg",
-      "url": "https://animefire.one/episode/EwLEIxCdwAg",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/JwhKDwqpPZOYJNWNGZIZt_mbrqKinpZWtt_qreGS5qmRGRKTIUeQw5ivaipGo65WHzeSiyTd3hCDRHZVZXjPoWBeMrDzBF7Vp5z0BPJ2CNRDRIkoBKrv55C8o8w9t7Y5rI-g-9wd/h.jpg",
-          "headers": {
-            "Referer": "https://animefire.one/",
-            "Origin": "https://animefire.one/"
-          },
           "quality": "480p",
           "audio": "legendado",
           "verified_at": "2026-11-30T10:21:25Z"
@@ -699,17 +872,12 @@
       "title": "Ostinato Melancolia",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/42LjZAVYjdn2OuboaamkmW6NgW6.jpg",
-      "url": "https://animefire.one/episode/mVjVdcCW8FL",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/I4mxddVRBS4Mi_VHjHJ92ypjSna89DK5uRFcIsWaIwTkDGL9WdIXAx6Uf-hHbvbicM9p7d7cKlNY4m7xwkXnbMxkdIRpO-w18smeUhvvMxhLYdtvkkggjFvmMQ8WAizE9aIjzGyn/h.jpg",
-          "headers": {
-            "Referer": "https://animefire.one/",
-            "Origin": "https://animefire.one/"
-          },
           "quality": "480p",
           "audio": "legendado",
           "verified_at": "2026-11-30T10:21:25Z"
@@ -726,7 +894,6 @@
       "title": "Afinação Dissonante",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/ri8xdXxha9qdQ9umH2LAwXpoQcv.jpg",
-      "url": "https://animefire.one/episode/ZRp9YGnTiWF",
       "audio": "Legendado",
       "players": [],
       "state": "pending",
@@ -740,17 +907,12 @@
       "title": "Expressando Arpejos",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/7cDMTXhUiqsKftliSrutOddSnct.jpg",
-      "url": "https://animefire.one/episode/LxZJbdamUmD",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/kSHhqX8reUljESVOKOgVbxzH7zao_0-FwB8E0hSEAuAhOuevA2DvBhvs_XEToObz11AsAg2DS6EDbYyMT8bzTmNrBDNPHgm1QmaAbBiinImr3Fg3e-kS2J3Kcwb8SqagYk473QHFSN0/h.jpg",
-          "headers": {
-            "Referer": "https://animefire.one/",
-            "Origin": "https://animefire.one/"
-          },
           "quality": "480p",
           "audio": "legendado",
           "verified_at": "2026-11-30T10:21:25Z"
@@ -767,17 +929,12 @@
       "title": "Orquestra para o Futuro",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/ezfJKrph25VStgKDeYozBomg67M.jpg",
-      "url": "https://animefire.one/episode/LqiO1g1J54x",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/3BdOSgns1hwRfBMvpzq4RjkRqL5L-OjpD2pwcPSyE4OrGwPhM002UOli9pA4-Gn2FdGZpwcsjcuVbnC9DBfF_md28ySYeiDJE6xme6Iq1By4EWRekhX8X_FgPJl9GXUAB2c9Sf-4dug/h.jpg",
-          "headers": {
-            "Referer": "https://animefire.one/",
-            "Origin": "https://animefire.one/"
-          },
           "quality": "480p",
           "audio": "legendado",
           "verified_at": "2026-11-30T10:21:25Z"
@@ -794,17 +951,12 @@
       "title": "O Último Solista",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/lpt7dMcZmE0P9qFrmkr2kPdMVhm.jpg",
-      "url": "https://animefire.one/episode/g7kZpLlaWL9",
       "audio": "Legendado",
       "players": [
         {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/4-aEDy7XwIj9eVmRZ-1ReMIJBrFyHlPo1pN9AXXSw8HkJV2Ssiu4eXC8Hdi0HEwM17dOWTbib6dpB97VDa4KtXdJQar4_FcqPAo18VMMSUz8qRwyIl4KTtSI8r_qjMzdJR7bZqLkHN4/h.jpg",
-          "headers": {
-            "Referer": "https://animefire.one/",
-            "Origin": "https://animefire.one/"
-          },
           "quality": "480p",
           "audio": "legendado",
           "verified_at": "2026-11-30T10:21:25Z"
@@ -821,7 +973,6 @@
       "title": "Conectando Melodias",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/8Nlp6SBsHOsVf0gWFLntxhsWt6P.jpg",
-      "url": "https://animefire.one/episode/hPpK9A-lAHC",
       "audio": "Legendado",
       "players": [],
       "state": "pending",
