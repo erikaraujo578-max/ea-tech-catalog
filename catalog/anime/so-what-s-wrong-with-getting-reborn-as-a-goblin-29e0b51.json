@@ -26,7 +26,7 @@
     "https://image.tmdb.org/t/p/original/3EMDTHdIMRRKbNCjTkAGg1hMiCG.jpg"
   ],
   "cover_fallback": false,
-  "updated_at": "2026-11-30T09:34:01.162Z",
+  "updated_at": "2026-11-30T22:54:14.689Z",
   "episodes": [
     {
       "id": "ep-27413c6ff8948267cd4f8933",
@@ -131,6 +131,34 @@
       "state": "pending",
       "player_state": "pending",
       "players_valid": 0
+    },
+    {
+      "id": "ep-54138005dbec0d73ce73e4c5",
+      "number": 9,
+      "season": 1,
+      "title": "Episódio 09",
+      "kind": "episode",
+      "thumbnail": "https://image.tmdb.org/t/p/original/3EMDTHdIMRRKbNCjTkAGg1hMiCG.jpg",
+      "audio": "Legendado",
+      "players": [
+        {
+          "label": "Player 1",
+          "type": "hls",
+          "url": "https://akumast.net/i/-G6vRVHO9DukGCijxRQgn8daGTsphM_LmMhu_FG2hZfBeMD-2YGU2WrapGiNtsYps1jW_soTwuK4gIUzuGZMMufAWlGxRQ_BqMgOWKS_a1-HqA/h.jpg",
+          "quality": "1080p",
+          "qualities": [
+            "480p",
+            "720p",
+            "1080p"
+          ],
+          "audio": "legendado",
+          "audio_type": "legendado",
+          "verified_at": "2026-11-30T22:54:14.688Z"
+        }
+      ],
+      "state": "resolved",
+      "player_state": "resolved",
+      "players_valid": 1
     }
   ],
   "chapters": []
