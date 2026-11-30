@@ -29,7 +29,7 @@
   "sources": [
     "animefire"
   ],
-  "updated_at": "2026-11-29T21:38:59.864Z",
+  "updated_at": "2026-11-30T10:14:00.985Z",
   "episodes": [
     {
       "id": "ep-d435f4ff44972f560dfc2a05",
@@ -238,6 +238,52 @@
       "state": "pending",
       "player_state": "pending",
       "players_valid": 0
+    },
+    {
+      "id": "ep-be013f33ca4f59b8381edf27",
+      "number": 9,
+      "season": 1,
+      "title": "Ascender",
+      "kind": "episode",
+      "thumbnail": "https://image.tmdb.org/t/p/original/magainR4Jx6W4m9pNm75CMsVCG8.jpg",
+      "url": "https://animefire.one/episode/4C3IRy3Wa-g",
+      "audio": "Legendado",
+      "players": [
+        {
+          "label": "Player 1",
+          "type": "hls",
+          "url": "https://akumast.net/i/1lotensSDn6-hQpUp5afpuG86PwX616PR37ZhakmM_cvdaETtuFpYy4817IKP08TL6IOZDKDDG9wkyHCgdxgm5qS5skJnzir2f21drgPiMJ--w/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one"
+          },
+          "quality": "1080p",
+          "qualities": [
+            "480p",
+            "720p",
+            "1080p"
+          ],
+          "audio": "legendado",
+          "audio_type": "legendado",
+          "source": "animefire",
+          "verified_at": "2026-11-30T10:14:00.984Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "4C3IRy3Wa-g",
+          "source_item": "ILtQ5As0P-v",
+          "url": "https://animefire.one/episode/4C3IRy3Wa-g",
+          "audio": "Legendado",
+          "title": "Ascender",
+          "thumbnail": "https://image.tmdb.org/t/p/original/magainR4Jx6W4m9pNm75CMsVCG8.jpg",
+          "source_page": "https://animefire.one/episode/4C3IRy3Wa-g"
+        }
+      ],
+      "state": "resolved",
+      "player_state": "resolved",
+      "players_valid": 1
     }
   ],
   "chapters": []

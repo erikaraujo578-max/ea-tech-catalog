@@ -21,7 +21,7 @@
   "sources": [
     "animesdigital"
   ],
-  "updated_at": "2026-11-29T23:50:18.789Z",
+  "updated_at": "2026-11-29T23:55:00.703Z",
   "episodes": [
     {
       "id": "ep-f870395320d7fb1d16ce209d",
@@ -257,7 +257,26 @@
       "thumbnail": "https://animesdigital.org/wp-content/uploads/2024/04/assistir-himouto-umaru-chan-r-todos-os-episodios-online-animes-online.jpg",
       "url": "https://animesdigital.org/video/a/114706/",
       "audio": "",
-      "players": [],
+      "players": [
+        {
+          "url": "https://api.anivideo.net/cdn/v1.eWwTnZ73NziDhuiH_DfYkTHBZ3g6EbkfsvQ_Ni4MpbHwad2dnvmabCwOkDI8IfjRVSMQGCRlhSdmBHcazyoKTyJ5ooIpuIa0Yjz_siSg4oP307SojPSnBtHT3FORlT-lPgal8Leg7CXqnDmxsTD0yNXWZ7TD6l8xmG3wFiG_CWveZk9LDoqp2k6W?i=https%3A%2F%2Fanimesdigital.org%2Fwp-content%2Fuploads%2F2024%2F04%2Fassistir-himouto-umaru-chan-r-todos-os-episodios-online-animes-online.jpg",
+          "label": "Embed 1",
+          "headers": {
+            "Referer": "https://animesdigital.org/video/a/114706/"
+          },
+          "audio": "",
+          "type": "embed"
+        },
+        {
+          "url": "https://animesdigital.org/aHR0cHM6Ly9yZWJvcm5wa20uYmxvZ3Nwb3QuY29tLzIwMjIvMTIvaGltb3V0by11bWFydS1jaC1yLmh0bWw=/5/bg.mp4?p=2&q=SGltb3V0byEgVW1hcnUtY2hhbiBSIEVwaXPDs2RpbyAwNg==&nocache1795996500",
+          "label": "Embed 2",
+          "headers": {
+            "Referer": "https://animesdigital.org/video/a/114706/"
+          },
+          "audio": "",
+          "type": "embed"
+        }
+      ],
       "sources": [
         {
           "provider": "animesdigital",
@@ -270,8 +289,8 @@
           "source_page": "https://animesdigital.org/video/a/114706/"
         }
       ],
-      "state": "pending",
-      "player_state": "pending",
+      "state": "embed_only",
+      "player_state": "embed_only",
       "players_valid": 0
     },
     {

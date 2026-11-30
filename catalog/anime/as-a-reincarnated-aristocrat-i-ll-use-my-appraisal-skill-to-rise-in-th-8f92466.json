@@ -25,7 +25,7 @@
   "sources": [
     "animefire"
   ],
-  "updated_at": "2026-11-29T21:08:33.115Z",
+  "updated_at": "2026-11-30T09:33:55.943Z",
   "episodes": [
     {
       "id": "ep-e45696e1ea12516efba64820",
@@ -884,6 +884,52 @@
       "state": "pending",
       "player_state": "pending",
       "players_valid": 0
+    },
+    {
+      "id": "ep-468baffed3487c9f999192eb",
+      "number": 34,
+      "season": 1,
+      "title": "Dois Talentos Excepcionais",
+      "kind": "episode",
+      "thumbnail": "https://image.tmdb.org/t/p/original/xktglt8Uzi75efkKTadfElpH7bD.jpg",
+      "url": "https://animefire.one/episode/-UY1UzUCmv-",
+      "audio": "Legendado",
+      "players": [
+        {
+          "label": "Player 1",
+          "type": "hls",
+          "url": "https://akumast.net/i/6c8TajRP3glq_Ino5X3ud0N4CyFN7eqL_19yQ6Pe3RVkePTkmUGi-tUyGrXgRvzknoeK7yCcNRZF-EW6tdQifWbKE3F9RPgTkOVkZTVi_xZYZw/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one"
+          },
+          "quality": "1080p",
+          "qualities": [
+            "480p",
+            "720p",
+            "1080p"
+          ],
+          "audio": "legendado",
+          "audio_type": "legendado",
+          "source": "animefire",
+          "verified_at": "2026-11-30T09:33:55.943Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "-UY1UzUCmv-",
+          "source_item": "w1QinTateZe",
+          "url": "https://animefire.one/episode/-UY1UzUCmv-",
+          "audio": "Legendado",
+          "title": "Dois Talentos Excepcionais",
+          "thumbnail": "https://image.tmdb.org/t/p/original/xktglt8Uzi75efkKTadfElpH7bD.jpg",
+          "source_page": "https://animefire.one/episode/-UY1UzUCmv-"
+        }
+      ],
+      "state": "resolved",
+      "player_state": "resolved",
+      "players_valid": 1
     }
   ],
   "chapters": []

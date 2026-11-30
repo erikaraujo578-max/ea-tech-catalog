@@ -26,7 +26,7 @@
     "animesdigital",
     "animefire"
   ],
-  "updated_at": "2026-11-29T21:46:41.325Z",
+  "updated_at": "2026-11-30T10:19:28.049Z",
   "episodes": [
     {
       "id": "ep-102df9aa3dfbc78b7d60af32",
@@ -703,6 +703,52 @@
       "state": "pending",
       "player_state": "pending",
       "players_valid": 0
+    },
+    {
+      "id": "ep-9988ee0ac81f843560484d52",
+      "number": 9,
+      "season": 2,
+      "title": "Pássaro Errante",
+      "kind": "episode",
+      "thumbnail": "https://image.tmdb.org/t/p/original/94Mujecr5l9zklJZtEHWVkGrDQv.jpg",
+      "url": "https://animefire.one/episode/q3EeGQXLcWp",
+      "audio": "Legendado",
+      "players": [
+        {
+          "label": "Player 1",
+          "type": "hls",
+          "url": "https://akumast.net/i/ldrZYgUImyxo0A9YfAvOHkP6bxZ_T64QkYh2tggTKMl8Kfex-GEXlAZNxqCI_JPtJsPHVQYeC5JT8VXjQDIjLeR0kpafXnICsW-f5h6B66hC1w/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one"
+          },
+          "quality": "1080p",
+          "qualities": [
+            "480p",
+            "720p",
+            "1080p"
+          ],
+          "audio": "legendado",
+          "audio_type": "legendado",
+          "source": "animefire",
+          "verified_at": "2026-11-30T10:19:28.049Z"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "animefire",
+          "source_id": "q3EeGQXLcWp",
+          "source_item": "RHV3YfrCDkg",
+          "url": "https://animefire.one/episode/q3EeGQXLcWp",
+          "audio": "Legendado",
+          "title": "Pássaro Errante",
+          "thumbnail": "https://image.tmdb.org/t/p/original/94Mujecr5l9zklJZtEHWVkGrDQv.jpg",
+          "source_page": "https://animefire.one/episode/q3EeGQXLcWp"
+        }
+      ],
+      "state": "resolved",
+      "player_state": "resolved",
+      "players_valid": 1
     }
   ],
   "chapters": []
