@@ -13,31 +13,63 @@
     "Comédia",
     "Romance",
     "Slice of life",
-    "Vida escolar"
+    "Vida escolar",
+    "Comédia Romântica",
+    "Slice Of Life"
   ],
   "year": 2023,
   "status": "completed",
   "audio": "Legendado",
-  "cover": "https://image.tmdb.org/t/p/original/bC8Bx0VHLZzvPCXzuDnvTIbzVIU.jpg",
+  "cover": "https://animesdigital.org/wp-content/uploads/2023/03/Boku-no-Kokoro-no-Yabai-YatsuEp.jpg",
   "covers": [
-    "https://image.tmdb.org/t/p/original/bC8Bx0VHLZzvPCXzuDnvTIbzVIU.jpg"
+    "https://image.tmdb.org/t/p/original/bC8Bx0VHLZzvPCXzuDnvTIbzVIU.jpg",
+    "https://animesdigital.org/wp-content/uploads/2023/03/Boku-no-Kokoro-no-Yabai-YatsuEp.jpg"
   ],
   "cover_fallback": false,
   "sources": [
-    "animefire"
+    "animefire",
+    "animesdigital"
   ],
-  "updated_at": "2026-11-29T21:44:49.499Z",
+  "updated_at": "2026-11-30T16:28:58.785Z",
   "episodes": [
     {
       "id": "ep-4f7b021be27a0350a386bd7b",
       "number": 1,
       "season": 1,
-      "title": "Eu Fui Roubado",
+      "title": "Episódio 01",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/tLeR2p8Gw1jmMCZnak6lzy7QJ5b.jpg",
       "url": "https://animefire.one/episode/zxX1Xv0RWRu",
       "audio": "Legendado",
-      "players": [],
+      "players": [
+        {
+          "url": "https://api.anivideo.net/cdn/v1.3M_fdCrNIxW8wDmhSepY3MWgNgEDFcCadUGllVTWXX4z8D-wi_Aiq_ff2p2rBOO3uL9zs82rjZtbF-EyGzeB9BtcyD3hCNfpWKgrqDFpn4lTpnfOv6FqkFtt-yferyTYryS5fYbB9UhD3C1VvQ6FxMjCBBgjzle2SowOhkiWvqXkMTmUp-_n2IPLykKrGvh_m6TT?i=https%3A%2F%2Fanimesdigital.org%2Fwp-content%2Fuploads%2F2023%2F03%2FBoku-no-Kokoro-no-Yabai-YatsuEp.jpg",
+          "label": "Embed 1",
+          "headers": {
+            "Referer": "https://animesdigital.org/video/a/68958/"
+          },
+          "audio": "",
+          "type": "embed"
+        },
+        {
+          "url": "https://animesdigital.org/nUE0pUZ6Yl9lMJWipz5jn20hLzkiM3Ajo3DhL29gYmVjZwZiZQZiLz9eqF1hol1eo2gipz8goz8grF15Yzu0oJj=/0/0/bg.mp4?p=2&q=Qm9rdSBubyBLb2tvcm8gbm8gWWFiYWkgWWF0c3UgRXBpc8OzZGlvIDAx&nocache1796056131",
+          "label": "Embed 2",
+          "headers": {
+            "Referer": "https://animesdigital.org/video/a/68958/"
+          },
+          "audio": "",
+          "type": "embed"
+        },
+        {
+          "url": "https://api.anivideo.net/cdn/v1.70Pq-HO3s6A3HJ7fSO_hqxfVDi_VE5FkLcNA3WG-G5dLsMPpuBHaGMOBxzwAQlL7og9jt78bYxMoiDgfflAAHDFcwVS8IeCs7ZjByEv6V33W6uCcF6UhIiVXTOdAvph0NlJqoPKegUrRofzOTzH5Nbnee-m75xAjEPIxP_wpvDoTzIs8yPBIeqU0RXeHtbm60ZB2?i=https%3A%2F%2Fanimesdigital.org%2Fwp-content%2Fuploads%2F2023%2F03%2FBoku-no-Kokoro-no-Yabai-YatsuEp.jpg",
+          "label": "Embed 3",
+          "headers": {
+            "Referer": "https://animesdigital.org/video/a/68958/"
+          },
+          "audio": "",
+          "type": "embed"
+        }
+      ],
       "sources": [
         {
           "provider": "animefire",
@@ -48,22 +80,60 @@
           "title": "Eu Fui Roubado",
           "thumbnail": "https://image.tmdb.org/t/p/original/tLeR2p8Gw1jmMCZnak6lzy7QJ5b.jpg",
           "source_page": "https://animefire.one/episode/zxX1Xv0RWRu"
+        },
+        {
+          "provider": "animesdigital",
+          "source_id": "68958",
+          "source_item": "boku-no-kokoro-no-yabai-yatsu",
+          "url": "https://animesdigital.org/video/a/68958/",
+          "audio": "",
+          "title": "Boku no Kokoro no Yabai Yatsu Episódio 01",
+          "thumbnail": "https://animesdigital.org/wp-content/uploads/2023/03/Boku-no-Kokoro-no-Yabai-YatsuEp.jpg",
+          "source_page": "https://animesdigital.org/video/a/68958/"
         }
       ],
-      "state": "pending",
-      "player_state": "pending",
+      "state": "embed_only",
+      "player_state": "embed_only",
       "players_valid": 0
     },
     {
       "id": "ep-797da6c1e2b650c2cb873dfa",
       "number": 2,
       "season": 1,
-      "title": "Eu Morri",
+      "title": "Episódio 02",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/db5YmNNbbFBq7mk7aL7EunsKYh6.jpg",
       "url": "https://animefire.one/episode/M_fnhfdjOXG",
       "audio": "Legendado",
-      "players": [],
+      "players": [
+        {
+          "url": "https://api.anivideo.net/cdn/v1.08OmH0EV9F-tuu9ckkmyn4RMVjQwAkxiXt9O9L3Yi6uTTxq3Vfl1ddUwXkRb9MDpLjB0OIf7vd5qYK66ltnV01P11OFt8J80O0JHfY_pERUOcyIwr_e15pEDQAWSL5LQY6BYImYNSJW2r_jxQxj8an9hwCrXGfXA_OsRTwt6hn7DOSleL-SW_tznWr1XEA-HGNyG?i=https%3A%2F%2Fanimesdigital.org%2Fwp-content%2Fuploads%2F2023%2F03%2FBoku-no-Kokoro-no-Yabai-YatsuEp.jpg",
+          "label": "Embed 1",
+          "headers": {
+            "Referer": "https://animesdigital.org/video/a/68959/"
+          },
+          "audio": "",
+          "type": "embed"
+        },
+        {
+          "url": "https://animesdigital.org/nUE0pUZ6Yl9lMJWipz5jn20hLzkiM3Ajo3DhL29gYmVjZwZiZQZiLz9eqF1hol1eo2gipz8goz8grF15Yzu0oJj=/0/1/bg.mp4?p=2&q=Qm9rdSBubyBLb2tvcm8gbm8gWWFiYWkgWWF0c3UgRXBpc8OzZGlvIDAy&nocache1796056135",
+          "label": "Embed 2",
+          "headers": {
+            "Referer": "https://animesdigital.org/video/a/68959/"
+          },
+          "audio": "",
+          "type": "embed"
+        },
+        {
+          "url": "https://api.anivideo.net/cdn/v1.e2xYBnVIw2E5z6Bk2IvRIYnyScQg7k5Bmz1r5r954p26Wof26-yVQg2Mycezt30xOytkkj2n1UhbfJ0PAvMGNkn_1wqEUH7cYhKCRiY8W_5UPYqtS0rMkiSBzMFdlkevErelAj88phrP8Imo8vLDXkOfHppUKYWv15PpI5UI6j6Z5_2-rIc-kJ5ru7kBtrxam4HS?i=https%3A%2F%2Fanimesdigital.org%2Fwp-content%2Fuploads%2F2023%2F03%2FBoku-no-Kokoro-no-Yabai-YatsuEp.jpg",
+          "label": "Embed 3",
+          "headers": {
+            "Referer": "https://animesdigital.org/video/a/68959/"
+          },
+          "audio": "",
+          "type": "embed"
+        }
+      ],
       "sources": [
         {
           "provider": "animefire",
@@ -74,22 +144,60 @@
           "title": "Eu Morri",
           "thumbnail": "https://image.tmdb.org/t/p/original/db5YmNNbbFBq7mk7aL7EunsKYh6.jpg",
           "source_page": "https://animefire.one/episode/M_fnhfdjOXG"
+        },
+        {
+          "provider": "animesdigital",
+          "source_id": "68959",
+          "source_item": "boku-no-kokoro-no-yabai-yatsu",
+          "url": "https://animesdigital.org/video/a/68959/",
+          "audio": "",
+          "title": "Boku no Kokoro no Yabai Yatsu Episódio 02",
+          "thumbnail": "https://animesdigital.org/wp-content/uploads/2023/03/Boku-no-Kokoro-no-Yabai-YatsuEp.jpg",
+          "source_page": "https://animesdigital.org/video/a/68959/"
         }
       ],
-      "state": "pending",
-      "player_state": "pending",
+      "state": "embed_only",
+      "player_state": "embed_only",
       "players_valid": 0
     },
     {
       "id": "ep-969745e9e0dffd030a86f5b9",
       "number": 3,
       "season": 1,
-      "title": "Eu Quero Te Abraçar",
+      "title": "Episódio 03",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/cXSHDh3gKt7WBliqbggXQbM1p2N.jpg",
       "url": "https://animefire.one/episode/v8mTtrUBoHQ",
       "audio": "Legendado",
-      "players": [],
+      "players": [
+        {
+          "url": "https://api.anivideo.net/cdn/v1.MIIvj1iNVT-6v-OIEXYng3TpjFQwb6V4CtXA1s5nt9IwYSyzdTa4Aum_UOrU2egon6uAyo33R3p62DsisxNluaxhgNvLnyhaL1E5NrJRzhiIp5y4LeL8RZhZldLb0Mzs9ykuCnNsQmPsotpcJEDVo1RdvhFomt8LpRkRFTkrDnhkgNnY49Tsv8UeWgrWtz1PRtlC?i=https%3A%2F%2Fanimesdigital.org%2Fwp-content%2Fuploads%2F2023%2F03%2FBoku-no-Kokoro-no-Yabai-YatsuEp.jpg",
+          "label": "Embed 1",
+          "headers": {
+            "Referer": "https://animesdigital.org/video/a/68960/"
+          },
+          "audio": "",
+          "type": "embed"
+        },
+        {
+          "url": "https://animesdigital.org/nUE0pUZ6Yl9lMJWipz5jn20hLzkiM3Ajo3DhL29gYmVjZwZiZQZiLz9eqF1hol1eo2gipz8goz8grF15Yzu0oJj=/0/2/bg.mp4?p=2&q=Qm9rdSBubyBLb2tvcm8gbm8gWWFiYWkgWWF0c3UgRXBpc8OzZGlvIDAz&nocache1796056136",
+          "label": "Embed 2",
+          "headers": {
+            "Referer": "https://animesdigital.org/video/a/68960/"
+          },
+          "audio": "",
+          "type": "embed"
+        },
+        {
+          "url": "https://api.anivideo.net/cdn/v1.k7Cjxzlygpc9jTt_U5OPd6ATgzu7v5WzABPpMG543pY0AJq4CiykRZaT4AgxHNzEhPnwNj8pVHwe0VHoexmCUrQUJ5WicWb4xmqVaghx62KfEVxxwXsoC3beSKfZwmnb21hQmK32rdR0VCcOG5Qy6I7yy3RA3T-DAo5ynUQSQwfvvp9EDNMueTAE4dmlehvmh1J2?i=https%3A%2F%2Fanimesdigital.org%2Fwp-content%2Fuploads%2F2023%2F03%2FBoku-no-Kokoro-no-Yabai-YatsuEp.jpg",
+          "label": "Embed 3",
+          "headers": {
+            "Referer": "https://animesdigital.org/video/a/68960/"
+          },
+          "audio": "",
+          "type": "embed"
+        }
+      ],
       "sources": [
         {
           "provider": "animefire",
@@ -100,22 +208,51 @@
           "title": "Eu Quero Te Abraçar",
           "thumbnail": "https://image.tmdb.org/t/p/original/cXSHDh3gKt7WBliqbggXQbM1p2N.jpg",
           "source_page": "https://animefire.one/episode/v8mTtrUBoHQ"
+        },
+        {
+          "provider": "animesdigital",
+          "source_id": "68960",
+          "source_item": "boku-no-kokoro-no-yabai-yatsu",
+          "url": "https://animesdigital.org/video/a/68960/",
+          "audio": "",
+          "title": "Boku no Kokoro no Yabai Yatsu Episódio 03",
+          "thumbnail": "https://animesdigital.org/wp-content/uploads/2023/03/Boku-no-Kokoro-no-Yabai-YatsuEp.jpg",
+          "source_page": "https://animesdigital.org/video/a/68960/"
         }
       ],
-      "state": "pending",
-      "player_state": "pending",
+      "state": "embed_only",
+      "player_state": "embed_only",
       "players_valid": 0
     },
     {
       "id": "ep-1a22739360e6fe3554ca6a7c",
       "number": 4,
       "season": 1,
-      "title": "Eu Tenho Uma Doença Mental",
+      "title": "Episódio 04",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/dWRrzoH5tI9Lm5LIfxO4gexAocE.jpg",
       "url": "https://animefire.one/episode/6Xa82ZXz7t3",
       "audio": "Legendado",
-      "players": [],
+      "players": [
+        {
+          "url": "https://api.anivideo.net/cdn/v1.8TvqOR5FyD9voFllj41yHL8n5C0WT_Xg350fJVF-MxqX1nDstgzPlYfxQ96u5qaCfXRvn8Ohj8ALCEg9jeAfQq9XGqZFtMAGOifjR32o8YX5uUsfognahev75bt25LwAX9kVGw9oBLK1lLSJ_lS056Di3Gunc4s-q8RCW7zpjDOLHcgY9O0eI93OoMfnUd2rlABb?i=https%3A%2F%2Fanimesdigital.org%2Fwp-content%2Fuploads%2F2023%2F03%2FBoku-no-Kokoro-no-Yabai-YatsuEp.jpg",
+          "label": "Embed 1",
+          "headers": {
+            "Referer": "https://animesdigital.org/video/a/68961/"
+          },
+          "audio": "",
+          "type": "embed"
+        },
+        {
+          "url": "https://animesdigital.org/nUE0pUZ6Yl9lMJWipz5jn20hLzkiM3Ajo3DhL29gYmVjZwZiZQZiLz9eqF1hol1eo2gipz8goz8grF15Yzu0oJj=/0/3/bg.mp4?p=2&q=Qm9rdSBubyBLb2tvcm8gbm8gWWFiYWkgWWF0c3UgRXBpc8OzZGlvIDA0&nocache1796056138",
+          "label": "Embed 2",
+          "headers": {
+            "Referer": "https://animesdigital.org/video/a/68961/"
+          },
+          "audio": "",
+          "type": "embed"
+        }
+      ],
       "sources": [
         {
           "provider": "animefire",
@@ -126,17 +263,27 @@
           "title": "Eu Tenho Uma Doença Mental",
           "thumbnail": "https://image.tmdb.org/t/p/original/dWRrzoH5tI9Lm5LIfxO4gexAocE.jpg",
           "source_page": "https://animefire.one/episode/6Xa82ZXz7t3"
+        },
+        {
+          "provider": "animesdigital",
+          "source_id": "68961",
+          "source_item": "boku-no-kokoro-no-yabai-yatsu",
+          "url": "https://animesdigital.org/video/a/68961/",
+          "audio": "",
+          "title": "Boku no Kokoro no Yabai Yatsu Episódio 04",
+          "thumbnail": "https://animesdigital.org/wp-content/uploads/2023/03/Boku-no-Kokoro-no-Yabai-YatsuEp.jpg",
+          "source_page": "https://animesdigital.org/video/a/68961/"
         }
       ],
-      "state": "pending",
-      "player_state": "pending",
+      "state": "embed_only",
+      "player_state": "embed_only",
       "players_valid": 0
     },
     {
       "id": "ep-d63fd0bfcde4b0a7b026008e",
       "number": 5,
       "season": 1,
-      "title": "Nós nos Separamos",
+      "title": "Episódio 05",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/mKHd4EJOB6KItwz29IjSEh5KqHx.jpg",
       "url": "https://animefire.one/episode/LtWB3MdTMD-",
@@ -152,6 +299,16 @@
           "title": "Nós nos Separamos",
           "thumbnail": "https://image.tmdb.org/t/p/original/mKHd4EJOB6KItwz29IjSEh5KqHx.jpg",
           "source_page": "https://animefire.one/episode/LtWB3MdTMD-"
+        },
+        {
+          "provider": "animesdigital",
+          "source_id": "68962",
+          "source_item": "boku-no-kokoro-no-yabai-yatsu",
+          "url": "https://animesdigital.org/video/a/68962/",
+          "audio": "",
+          "title": "Boku no Kokoro no Yabai Yatsu Episódio 05",
+          "thumbnail": "https://animesdigital.org/wp-content/uploads/2023/03/Boku-no-Kokoro-no-Yabai-YatsuEp.jpg",
+          "source_page": "https://animesdigital.org/video/a/68962/"
         }
       ],
       "state": "pending",
@@ -162,7 +319,7 @@
       "id": "ep-915265b706c75bc21313a494",
       "number": 6,
       "season": 1,
-      "title": "Eu Derreti",
+      "title": "Episódio 06",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/7qFGFcHkYhmOLM0KYz4TM1Mas6b.jpg",
       "url": "https://animefire.one/episode/eXX8aXr61Q5",
@@ -178,6 +335,16 @@
           "title": "Eu Derreti",
           "thumbnail": "https://image.tmdb.org/t/p/original/7qFGFcHkYhmOLM0KYz4TM1Mas6b.jpg",
           "source_page": "https://animefire.one/episode/eXX8aXr61Q5"
+        },
+        {
+          "provider": "animesdigital",
+          "source_id": "68963",
+          "source_item": "boku-no-kokoro-no-yabai-yatsu",
+          "url": "https://animesdigital.org/video/a/68963/",
+          "audio": "",
+          "title": "Boku no Kokoro no Yabai Yatsu Episódio 06",
+          "thumbnail": "https://animesdigital.org/wp-content/uploads/2023/03/Boku-no-Kokoro-no-Yabai-YatsuEp.jpg",
+          "source_page": "https://animesdigital.org/video/a/68963/"
         }
       ],
       "state": "pending",
@@ -188,7 +355,7 @@
       "id": "ep-102806b65f1f7f89a0d32eb2",
       "number": 7,
       "season": 1,
-      "title": "Nós Trocamos de Lugar",
+      "title": "Episódio 07",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/lXaoFtj2NJIuNX3jsK7m8a5inf6.jpg",
       "url": "https://animefire.one/episode/gdSkT1mJkil",
@@ -204,6 +371,16 @@
           "title": "Nós Trocamos de Lugar",
           "thumbnail": "https://image.tmdb.org/t/p/original/lXaoFtj2NJIuNX3jsK7m8a5inf6.jpg",
           "source_page": "https://animefire.one/episode/gdSkT1mJkil"
+        },
+        {
+          "provider": "animesdigital",
+          "source_id": "68964",
+          "source_item": "boku-no-kokoro-no-yabai-yatsu",
+          "url": "https://animesdigital.org/video/a/68964/",
+          "audio": "",
+          "title": "Boku no Kokoro no Yabai Yatsu Episódio 07",
+          "thumbnail": "https://animesdigital.org/wp-content/uploads/2023/03/Boku-no-Kokoro-no-Yabai-YatsuEp.jpg",
+          "source_page": "https://animesdigital.org/video/a/68964/"
         }
       ],
       "state": "pending",
@@ -214,7 +391,7 @@
       "id": "ep-9f50816a31a2ff4b5af7d3db",
       "number": 8,
       "season": 1,
-      "title": "Eu Tive Um Sonho",
+      "title": "Episódio 08",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/jEmVoY91RzGICX9gnTaAs47Z7rr.jpg",
       "url": "https://animefire.one/episode/gsvfYR_yHhy",
@@ -230,6 +407,16 @@
           "title": "Eu Tive Um Sonho",
           "thumbnail": "https://image.tmdb.org/t/p/original/jEmVoY91RzGICX9gnTaAs47Z7rr.jpg",
           "source_page": "https://animefire.one/episode/gsvfYR_yHhy"
+        },
+        {
+          "provider": "animesdigital",
+          "source_id": "68965",
+          "source_item": "boku-no-kokoro-no-yabai-yatsu",
+          "url": "https://animesdigital.org/video/a/68965/",
+          "audio": "",
+          "title": "Boku no Kokoro no Yabai Yatsu Episódio 08",
+          "thumbnail": "https://animesdigital.org/wp-content/uploads/2023/03/Boku-no-Kokoro-no-Yabai-YatsuEp.jpg",
+          "source_page": "https://animesdigital.org/video/a/68965/"
         }
       ],
       "state": "pending",
@@ -240,7 +427,7 @@
       "id": "ep-795fde2d2b02a53d4bab1a8e",
       "number": 9,
       "season": 1,
-      "title": "Eu Odeio a Yamada",
+      "title": "Episódio 09",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/soEradEZRdUac8DgBpcmcfxgNaM.jpg",
       "url": "https://animefire.one/episode/apubIa4D_7B",
@@ -256,6 +443,16 @@
           "title": "Eu Odeio a Yamada",
           "thumbnail": "https://image.tmdb.org/t/p/original/soEradEZRdUac8DgBpcmcfxgNaM.jpg",
           "source_page": "https://animefire.one/episode/apubIa4D_7B"
+        },
+        {
+          "provider": "animesdigital",
+          "source_id": "80047",
+          "source_item": "boku-no-kokoro-no-yabai-yatsu",
+          "url": "https://animesdigital.org/video/a/80047/",
+          "audio": "",
+          "title": "Boku no Kokoro no Yabai Yatsu Episódio 09",
+          "thumbnail": "https://animesdigital.org/wp-content/uploads/2023/03/Boku-no-Kokoro-no-Yabai-YatsuEp.jpg",
+          "source_page": "https://animesdigital.org/video/a/80047/"
         }
       ],
       "state": "pending",
@@ -266,7 +463,7 @@
       "id": "ep-4d3d1485cdcf2575851ae4d2",
       "number": 10,
       "season": 1,
-      "title": "Nós Lentamente Caminhamos",
+      "title": "Episódio 10",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/vm80w0Es4fsq2scnMmhpw2m5fHa.jpg",
       "url": "https://animefire.one/episode/VeJtbM57ZNR",
@@ -282,6 +479,16 @@
           "title": "Nós Lentamente Caminhamos",
           "thumbnail": "https://image.tmdb.org/t/p/original/vm80w0Es4fsq2scnMmhpw2m5fHa.jpg",
           "source_page": "https://animefire.one/episode/VeJtbM57ZNR"
+        },
+        {
+          "provider": "animesdigital",
+          "source_id": "68966",
+          "source_item": "boku-no-kokoro-no-yabai-yatsu",
+          "url": "https://animesdigital.org/video/a/68966/",
+          "audio": "",
+          "title": "Boku no Kokoro no Yabai Yatsu Episódio 10",
+          "thumbnail": "https://animesdigital.org/wp-content/uploads/2023/03/Boku-no-Kokoro-no-Yabai-YatsuEp.jpg",
+          "source_page": "https://animesdigital.org/video/a/68966/"
         }
       ],
       "state": "pending",
@@ -292,7 +499,7 @@
       "id": "ep-e710c5714dbd16c4ecf45b91",
       "number": 11,
       "season": 1,
-      "title": "Nós Somos Um Pouco Similares",
+      "title": "Episódio 11",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/ofFh6DxYhnOcPWKmcLHCudVkRfv.jpg",
       "url": "https://animefire.one/episode/aS1DubCScDN",
@@ -308,6 +515,16 @@
           "title": "Nós Somos Um Pouco Similares",
           "thumbnail": "https://image.tmdb.org/t/p/original/ofFh6DxYhnOcPWKmcLHCudVkRfv.jpg",
           "source_page": "https://animefire.one/episode/aS1DubCScDN"
+        },
+        {
+          "provider": "animesdigital",
+          "source_id": "82391",
+          "source_item": "boku-no-kokoro-no-yabai-yatsu",
+          "url": "https://animesdigital.org/video/a/82391/",
+          "audio": "",
+          "title": "Boku no Kokoro no Yabai Yatsu Episódio 11",
+          "thumbnail": "https://animesdigital.org/wp-content/uploads/2023/03/Boku-no-Kokoro-no-Yabai-YatsuEp.jpg",
+          "source_page": "https://animesdigital.org/video/a/82391/"
         }
       ],
       "state": "pending",
@@ -318,7 +535,7 @@
       "id": "ep-65a2562dc8c2ab4bb2d219ce",
       "number": 12,
       "season": 1,
-      "title": "Eu Queria Que Ela Me Conhecesse",
+      "title": "Episódio 12",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/ovHH1VXaNOFQM97wvmyEnciYmUj.jpg",
       "url": "https://animefire.one/episode/DoIEEVLxBhm",
@@ -334,6 +551,16 @@
           "title": "Eu Queria Que Ela Me Conhecesse",
           "thumbnail": "https://image.tmdb.org/t/p/original/ovHH1VXaNOFQM97wvmyEnciYmUj.jpg",
           "source_page": "https://animefire.one/episode/DoIEEVLxBhm"
+        },
+        {
+          "provider": "animesdigital",
+          "source_id": "68969",
+          "source_item": "boku-no-kokoro-no-yabai-yatsu",
+          "url": "https://animesdigital.org/video/a/68969/",
+          "audio": "",
+          "title": "Boku no Kokoro no Yabai Yatsu Episódio 12",
+          "thumbnail": "https://animesdigital.org/wp-content/uploads/2023/03/Boku-no-Kokoro-no-Yabai-YatsuEp.jpg",
+          "source_page": "https://animesdigital.org/video/a/68969/"
         }
       ],
       "state": "pending",
