@@ -24,7 +24,7 @@
   "sources": [
     "animesdigital"
   ],
-  "updated_at": "2026-11-30T18:04:11.793Z",
+  "updated_at": "2026-11-30T18:04:26.248Z",
   "episodes": [
     {
       "id": "ep-c48956bb934d111229a62b87",
@@ -575,7 +575,17 @@
       "thumbnail": "https://animesdigital.org/wp-content/uploads/2021/11/assistir-star-wars-the-bad-batch-1a-temporada-dublado-todos-os-episodios-online-animes-online.jpg",
       "url": "https://animesdigital.org/video/a/49646x002ccvd",
       "audio": "Dublado",
-      "players": [],
+      "players": [
+        {
+          "url": "https://api.anivideo.net/cdn/v1.zxkUzv470enkpt7bVJWHwKIeFmN7bA1JSSRscaGc-kQyXAVTdoiE9p-Qg_xKd-jzbbFmDktHaPZ7oawHM0sNZVaRhCQGd3R0bLRTZlVf6Rhl7f_7QX5mR3UZruWpQ1NZC--sUEvEM0W71FZ8o2y-oo6zpj1cbCtyKuADhGC4qfFg23M6BvwsL-gKjOvR0rXE-9D5MrXraQ?i=https%3A%2F%2Fanimesdigital.org%2Fwp-content%2Fuploads%2F2021%2F11%2Fassistir-star-wars-the-bad-batch-1a-temporada-dublado-todos-os-episodios-online-animes-online.jpg",
+          "label": "Embed 1",
+          "headers": {
+            "Referer": "https://animesdigital.org/video/a/49646x002ccvd"
+          },
+          "audio": "Dublado",
+          "type": "embed"
+        }
+      ],
       "sources": [
         {
           "provider": "animesdigital",
@@ -588,8 +598,8 @@
           "source_page": "https://animesdigital.org/video/a/49646x002ccvd"
         }
       ],
-      "state": "pending",
-      "player_state": "pending",
+      "state": "embed_only",
+      "player_state": "embed_only",
       "players_valid": 0
     }
   ],
