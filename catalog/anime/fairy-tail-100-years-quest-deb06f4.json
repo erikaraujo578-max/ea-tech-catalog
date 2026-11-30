@@ -18,7 +18,7 @@
   "sources": [
     "animefire"
   ],
-  "updated_at": "2026-11-30T10:48:22.388Z",
+  "updated_at": "2026-11-30T10:48:49.881Z",
   "episodes": [
     {
       "id": "ep-d864bf7d28b4a290ff0013e0",
@@ -396,12 +396,17 @@
           "url": "https://akumast.net/i/LclAM5437Lk5rxX8OkaBOaXz8b-LQGTFKZ7Uxoi3FmIgGLSzIViimBf1-1sFdRnH9c68OiLVIE4iL2xomuUBPaSUXyKEsgEPM3V2NkKRfmOgUTOznYFq89rI79MHTufzLqAldssdNx-ojqCHAX5IRgpZ/h.jpg",
           "headers": {
             "Referer": "https://animefire.one/",
-            "Origin": "https://animefire.one/"
+            "Origin": "https://animefire.one"
           },
-          "quality": "480p",
+          "quality": "720p",
+          "qualities": [
+            "480p",
+            "720p"
+          ],
           "audio": "legendado",
+          "audio_type": "legendado",
           "source": "animefire",
-          "verified_at": "2026-11-30T10:21:25Z"
+          "verified_at": "2026-11-30T10:48:37.539Z"
         }
       ],
       "sources": [
@@ -436,12 +441,17 @@
           "url": "https://akumast.net/i/nEJQDL3CyUNGQ7NMhZ8r1ACRwU6rAjjPyQsH4jzX_SH0Cs8UuIfNhwK_4tucCLs5j2ypLFQYdmPIygFYIeGQgjW3Jg3WW_jdR5hFULINE2tvJBoGD_puCb-vusFEMvq_HReX1A4154ZYhkmakSZe5Fcs21E/h.jpg",
           "headers": {
             "Referer": "https://animefire.one/",
-            "Origin": "https://animefire.one/"
+            "Origin": "https://animefire.one"
           },
-          "quality": "480p",
+          "quality": "720p",
+          "qualities": [
+            "480p",
+            "720p"
+          ],
           "audio": "legendado",
+          "audio_type": "legendado",
           "source": "animefire",
-          "verified_at": "2026-11-30T10:21:25Z"
+          "verified_at": "2026-11-30T10:48:39.866Z"
         }
       ],
       "sources": [
@@ -469,7 +479,26 @@
       "thumbnail": "https://animesdigital.org/wp-content/uploads/2024/07/fairy-tail-100-years-quest.jpeg",
       "url": "https://animefire.one/episode/YlJwnS30jn9",
       "audio": "Legendado",
-      "players": [],
+      "players": [
+        {
+          "label": "Player 1",
+          "type": "hls",
+          "url": "https://akumast.net/i/CyUk6PJNer9Nt2BjOR85yNYyzZYBKycIR2NoF_fOLJBoku87oEjvyhoFNpe8wIIbtv3TYXore4J17c2_rVBpLTeB9uGUz6YW38tp-4gdSBgxM-rJH2gp-kR7OE2HywMarNsYDVNlttu0xX5o6PZonJRdxvQ/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one"
+          },
+          "quality": "720p",
+          "qualities": [
+            "480p",
+            "720p"
+          ],
+          "audio": "legendado",
+          "audio_type": "legendado",
+          "source": "animefire",
+          "verified_at": "2026-11-30T10:48:41.882Z"
+        }
+      ],
       "sources": [
         {
           "provider": "animefire",
@@ -482,9 +511,9 @@
           "source_item": "tv-direct:fairy-tail-100-years-quest"
         }
       ],
-      "state": "pending",
-      "player_state": "pending",
-      "players_valid": 0
+      "state": "resolved",
+      "player_state": "resolved",
+      "players_valid": 1
     },
     {
       "id": "ep-498837b0c3e903b0b2815422",
@@ -495,7 +524,26 @@
       "thumbnail": "https://animesdigital.org/wp-content/uploads/2024/07/fairy-tail-100-years-quest.jpeg",
       "url": "https://animefire.one/episode/GCXNsfcNrV0",
       "audio": "Legendado",
-      "players": [],
+      "players": [
+        {
+          "label": "Player 1",
+          "type": "hls",
+          "url": "https://akumast.net/i/9vyV_ncAC6u3OYR8Iz_kGKziz75u85TXrIzrYCevYA6Pjdsuy3hRwYLlo-rnwHIParqd6lfbEVU-8yYP3bJB0mLz4O42djOcZkHvsPlnv7hyDrsVdh9O7np8YzIHgvhWL9qqcw0xLXqmXQIk6F5Qf0nRYRw/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one"
+          },
+          "quality": "720p",
+          "qualities": [
+            "480p",
+            "720p"
+          ],
+          "audio": "legendado",
+          "audio_type": "legendado",
+          "source": "animefire",
+          "verified_at": "2026-11-30T10:48:43.891Z"
+        }
+      ],
       "sources": [
         {
           "provider": "animefire",
@@ -508,9 +556,9 @@
           "source_item": "tv-direct:fairy-tail-100-years-quest"
         }
       ],
-      "state": "pending",
-      "player_state": "pending",
-      "players_valid": 0
+      "state": "resolved",
+      "player_state": "resolved",
+      "players_valid": 1
     },
     {
       "id": "ep-f5a46bf4e7f94690f1e9ad02",
@@ -521,7 +569,26 @@
       "thumbnail": "https://animesdigital.org/wp-content/uploads/2024/07/fairy-tail-100-years-quest.jpeg",
       "url": "https://animefire.one/episode/jhVQoTmSvZL",
       "audio": "Legendado",
-      "players": [],
+      "players": [
+        {
+          "label": "Player 1",
+          "type": "hls",
+          "url": "https://akumast.net/i/PQntgo1waRn4NCayZycd7HdClsEyS9mhOzvrgQtQ0bzgUokr0zCi_35xqPz-X4pxK-19wI5_bXcTBf14Zh_Hw_cPBaJPvF-v756uKSBftLEXeFtABaSI4qSUTH3n8mASn9pvUsc83bYwWPCtbqL37zpACl4/h.jpg",
+          "headers": {
+            "Referer": "https://animefire.one/",
+            "Origin": "https://animefire.one"
+          },
+          "quality": "720p",
+          "qualities": [
+            "480p",
+            "720p"
+          ],
+          "audio": "legendado",
+          "audio_type": "legendado",
+          "source": "animefire",
+          "verified_at": "2026-11-30T10:48:47.677Z"
+        }
+      ],
       "sources": [
         {
           "provider": "animefire",
@@ -534,9 +601,9 @@
           "source_item": "tv-direct:fairy-tail-100-years-quest"
         }
       ],
-      "state": "pending",
-      "player_state": "pending",
-      "players_valid": 0
+      "state": "resolved",
+      "player_state": "resolved",
+      "players_valid": 1
     },
     {
       "id": "ep-45ced75604d8fbc4a0e52398",
@@ -554,12 +621,17 @@
           "url": "https://akumast.net/i/TlCnseS5IE1_lHH_8H_0wSBLfI9j9tFvBNx9xSqvv1no-LdkyHvdEuvzh4KfA4j0TI734KiwyK_OmfocGZfGi3KPVcQPHGvjz9hPzVzu2PeKHqEiU3qMKnAB4MemiKFOy7ZNBzbQu5zgRYhb6JACNxDbEkQ/h.jpg",
           "headers": {
             "Referer": "https://animefire.one/",
-            "Origin": "https://animefire.one/"
+            "Origin": "https://animefire.one"
           },
-          "quality": "480p",
+          "quality": "720p",
+          "qualities": [
+            "480p",
+            "720p"
+          ],
           "audio": "legendado",
+          "audio_type": "legendado",
           "source": "animefire",
-          "verified_at": "2026-11-30T10:21:25Z"
+          "verified_at": "2026-11-30T10:48:49.881Z"
         }
       ],
       "sources": [
