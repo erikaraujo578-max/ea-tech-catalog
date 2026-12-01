@@ -25,7 +25,7 @@
     "https://image.tmdb.org/t/p/original/cRama3S1CMYXFu1LmUkMMPoC99O.jpg"
   ],
   "cover_fallback": false,
-  "updated_at": "2026-12-01T08:46:25.377Z",
+  "updated_at": "2026-12-01T08:48:44.214Z",
   "episodes": [
     {
       "id": "ep-0b3d0730a5b0ea3a818e3ddc",
@@ -354,10 +354,23 @@
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/es3fdI3KRary119MWLeKPjh4QJE.jpg",
       "audio": "Legendado",
-      "players": [],
-      "state": "pending",
-      "player_state": "pending",
-      "players_valid": 0
+      "players": [
+        {
+          "label": "Player 1",
+          "type": "hls",
+          "url": "https://akumast.net/i/9VVT2724V4hpaZK2rhOd1AQJ5fervVyPYp4FfYv-oI3A8N0x_n3wIs3jRbq10CWZl01ivn-PAsl-aQ58Ig/h.jpg",
+          "quality": "360p",
+          "qualities": [
+            "360p"
+          ],
+          "audio": "legendado",
+          "audio_type": "legendado",
+          "verified_at": "2026-12-01T08:46:56.045Z"
+        }
+      ],
+      "state": "resolved",
+      "player_state": "resolved",
+      "players_valid": 1
     },
     {
       "id": "ep-208d41098438bb71d782ce29",
@@ -367,10 +380,23 @@
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/owQKPmiFUspYin4qFKJH5zfDVGn.jpg",
       "audio": "Legendado",
-      "players": [],
-      "state": "pending",
-      "player_state": "pending",
-      "players_valid": 0
+      "players": [
+        {
+          "label": "Player 1",
+          "type": "hls",
+          "url": "https://akumast.net/i/gNdGtEFoGFm0MIBQi_rwX-xnBYxa9MSEtRBDmpHAyBXlnhGXyOxQhtCEKUmLhVZ8KF9GplJO7xkbqq_lZQ/h.jpg",
+          "quality": "360p",
+          "qualities": [
+            "360p"
+          ],
+          "audio": "legendado",
+          "audio_type": "legendado",
+          "verified_at": "2026-12-01T08:47:04.986Z"
+        }
+      ],
+      "state": "resolved",
+      "player_state": "resolved",
+      "players_valid": 1
     },
     {
       "id": "ep-759e04ce19454efd2be1bf1a",
@@ -380,10 +406,23 @@
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/q6DsSzOQ3ZDhIiTDL79VqwKdtBD.jpg",
       "audio": "Legendado",
-      "players": [],
-      "state": "pending",
-      "player_state": "pending",
-      "players_valid": 0
+      "players": [
+        {
+          "label": "Player 1",
+          "type": "hls",
+          "url": "https://akumast.net/i/-zlwVMSqlRtAF0cg9XwwqhgJfdM9efInfEzaAtA8jW8rIZzmdHPupebgsxd8w-0d9W-snE3wgrqUJGHV9QpRbw/h.jpg",
+          "quality": "480p",
+          "qualities": [
+            "480p"
+          ],
+          "audio": "legendado",
+          "audio_type": "legendado",
+          "verified_at": "2026-12-01T08:47:15.070Z"
+        }
+      ],
+      "state": "resolved",
+      "player_state": "resolved",
+      "players_valid": 1
     },
     {
       "id": "ep-0fc6f92282c24229c8fc8149",
@@ -393,10 +432,23 @@
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/yNedB0LVVIgHSBrOApSKKk5HRSj.jpg",
       "audio": "Legendado",
-      "players": [],
-      "state": "pending",
-      "player_state": "pending",
-      "players_valid": 0
+      "players": [
+        {
+          "label": "Player 1",
+          "type": "hls",
+          "url": "https://akumast.net/i/zGXiPQJo9jIcAgGVxk4YLjfY2oy3bIvCWuSsiQY9Uuo-CfpwO22inXl_FBPhoDEwMMxLtOxBahHedw6Z4fav5g/h.jpg",
+          "quality": "480p",
+          "qualities": [
+            "480p"
+          ],
+          "audio": "legendado",
+          "audio_type": "legendado",
+          "verified_at": "2026-12-01T08:47:25.320Z"
+        }
+      ],
+      "state": "resolved",
+      "player_state": "resolved",
+      "players_valid": 1
     },
     {
       "id": "ep-01fd510a8793937cfba6f0f7",
@@ -406,10 +458,23 @@
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/iuVApoMTbC91pFE4gFUIEaTh4SE.jpg",
       "audio": "Legendado",
-      "players": [],
-      "state": "pending",
-      "player_state": "pending",
-      "players_valid": 0
+      "players": [
+        {
+          "label": "Player 1",
+          "type": "hls",
+          "url": "https://akumast.net/i/EJE6gtgEL8NZYty19m6_smHV-xf8qSN1O2rmKpwu5PQ79qT3Usne0a4k4G5LIpwDuuBsbEfuwTvORvR6Lvok-A/h.jpg",
+          "quality": "480p",
+          "qualities": [
+            "480p"
+          ],
+          "audio": "legendado",
+          "audio_type": "legendado",
+          "verified_at": "2026-12-01T08:47:34.341Z"
+        }
+      ],
+      "state": "resolved",
+      "player_state": "resolved",
+      "players_valid": 1
     },
     {
       "id": "ep-ffef7341288a080aff74fbef",
@@ -419,10 +484,23 @@
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/hLyR7zHECa9XpWIgNvJDQSm7VUr.jpg",
       "audio": "Legendado",
-      "players": [],
-      "state": "pending",
-      "player_state": "pending",
-      "players_valid": 0
+      "players": [
+        {
+          "label": "Player 1",
+          "type": "hls",
+          "url": "https://akumast.net/i/8qRPYdJKzYGGe2rpc5thzPX6YoExnPcooXHArUO7Corm6O4akdIdiC1jG7Ud0hbTkrhQBPu8N4w13QWK88KQjQ/h.jpg",
+          "quality": "480p",
+          "qualities": [
+            "480p"
+          ],
+          "audio": "legendado",
+          "audio_type": "legendado",
+          "verified_at": "2026-12-01T08:47:40.118Z"
+        }
+      ],
+      "state": "resolved",
+      "player_state": "resolved",
+      "players_valid": 1
     },
     {
       "id": "ep-81179617386255bb82eb4539",
@@ -432,10 +510,23 @@
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/7QPPdQCzfMxgKzfAWjVBYGkk2zw.jpg",
       "audio": "Legendado",
-      "players": [],
-      "state": "pending",
-      "player_state": "pending",
-      "players_valid": 0
+      "players": [
+        {
+          "label": "Player 1",
+          "type": "hls",
+          "url": "https://akumast.net/i/_eQUVtpUTLxRelt64vjT8fU-xtIl3iBdaAUoOdYjqydCGxZ44mU_dx83GjjRPHjTFWebinYla0A8e45u4aZcGw/h.jpg",
+          "quality": "480p",
+          "qualities": [
+            "480p"
+          ],
+          "audio": "legendado",
+          "audio_type": "legendado",
+          "verified_at": "2026-12-01T08:47:46.441Z"
+        }
+      ],
+      "state": "resolved",
+      "player_state": "resolved",
+      "players_valid": 1
     },
     {
       "id": "ep-1b7eb9013e692168f360b8a4",
@@ -445,10 +536,23 @@
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/3UzWVF5bA0U9u41dBsw0i1eOFYA.jpg",
       "audio": "Legendado",
-      "players": [],
-      "state": "pending",
-      "player_state": "pending",
-      "players_valid": 0
+      "players": [
+        {
+          "label": "Player 1",
+          "type": "hls",
+          "url": "https://akumast.net/i/rRiytRqVR6Qu5qWtZdZC09XnGYrP0YwRtUwBr6z5gWibI6An0vqDxZuQHR7em1cN5sLTigi4svLfwOBuDCZWqQ/h.jpg",
+          "quality": "480p",
+          "qualities": [
+            "480p"
+          ],
+          "audio": "legendado",
+          "audio_type": "legendado",
+          "verified_at": "2026-12-01T08:47:52.133Z"
+        }
+      ],
+      "state": "resolved",
+      "player_state": "resolved",
+      "players_valid": 1
     },
     {
       "id": "ep-1048261ea8b1df3b8fd8e1fc",
@@ -458,10 +562,23 @@
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/o63WdjWdNXeaqYkU6mNM8jNVYci.jpg",
       "audio": "Legendado",
-      "players": [],
-      "state": "pending",
-      "player_state": "pending",
-      "players_valid": 0
+      "players": [
+        {
+          "label": "Player 1",
+          "type": "hls",
+          "url": "https://akumast.net/i/zU_9k7aOZwKfhGsbeU3x4P6i0fOx6ADZWC_4wwKscx60AMft9wcGPUrYxKvEThTvLyJBk6x-yKGvd3Tq1LLx7w/h.jpg",
+          "quality": "480p",
+          "qualities": [
+            "480p"
+          ],
+          "audio": "legendado",
+          "audio_type": "legendado",
+          "verified_at": "2026-12-01T08:48:02.457Z"
+        }
+      ],
+      "state": "resolved",
+      "player_state": "resolved",
+      "players_valid": 1
     },
     {
       "id": "ep-92a5fe05e9625c56f58bc21e",
@@ -471,10 +588,23 @@
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/uGBAFYdK4X1ZJvoCh2zQit6RrZA.jpg",
       "audio": "Legendado",
-      "players": [],
-      "state": "pending",
-      "player_state": "pending",
-      "players_valid": 0
+      "players": [
+        {
+          "label": "Player 1",
+          "type": "hls",
+          "url": "https://akumast.net/i/qALZ0rFi-NZUcc1Lcm5n1ZK-OMavGvGyB8XVirWsgk0-p2p0N0mwQMOFl5OTgbXBiX8mNbdjMSr-xXLtFB0ZRQ/h.jpg",
+          "quality": "480p",
+          "qualities": [
+            "480p"
+          ],
+          "audio": "legendado",
+          "audio_type": "legendado",
+          "verified_at": "2026-12-01T08:48:11.439Z"
+        }
+      ],
+      "state": "resolved",
+      "player_state": "resolved",
+      "players_valid": 1
     },
     {
       "id": "ep-84ce3d6863c8752d32345e9a",
@@ -484,10 +614,23 @@
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/bGdOpdMH4H08jkNKtTU5iv2f1Vw.jpg",
       "audio": "Legendado",
-      "players": [],
-      "state": "pending",
-      "player_state": "pending",
-      "players_valid": 0
+      "players": [
+        {
+          "label": "Player 1",
+          "type": "hls",
+          "url": "https://akumast.net/i/gmwl8Goa0y0zoo2ZBGNcVPng-XkA45XDMQqPp0tNJ46F366MkeYooth6-o2OiTIzihzIFN4u9MenWaqSyq8IzA/h.jpg",
+          "quality": "480p",
+          "qualities": [
+            "480p"
+          ],
+          "audio": "legendado",
+          "audio_type": "legendado",
+          "verified_at": "2026-12-01T08:48:16.154Z"
+        }
+      ],
+      "state": "resolved",
+      "player_state": "resolved",
+      "players_valid": 1
     },
     {
       "id": "ep-1ce1a42385db0c07469dbf9f",
@@ -497,10 +640,23 @@
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/4UKkQHjmCyKr3AAxBETFpD6ueGl.jpg",
       "audio": "Legendado",
-      "players": [],
-      "state": "pending",
-      "player_state": "pending",
-      "players_valid": 0
+      "players": [
+        {
+          "label": "Player 1",
+          "type": "hls",
+          "url": "https://akumast.net/i/AzCTQy6QxLc1xoFumGGmVn7eJ1dL-JTOUKdJQIpcHKC7OTDpQLtWgXshWZFrzV0ThTjXs5DLy0Ry7OpNvSlLryI/h.jpg",
+          "quality": "480p",
+          "qualities": [
+            "480p"
+          ],
+          "audio": "legendado",
+          "audio_type": "legendado",
+          "verified_at": "2026-12-01T08:48:26.181Z"
+        }
+      ],
+      "state": "resolved",
+      "player_state": "resolved",
+      "players_valid": 1
     },
     {
       "id": "ep-3baa52f7d0f121c123679ae6",
@@ -510,10 +666,23 @@
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/a5t4yRqEX4DpaZnu8n0w6trK0e1.jpg",
       "audio": "Legendado",
-      "players": [],
-      "state": "pending",
-      "player_state": "pending",
-      "players_valid": 0
+      "players": [
+        {
+          "label": "Player 1",
+          "type": "hls",
+          "url": "https://akumast.net/i/t7fyunFm2ZQwjpP9_6TIiHxSWSPvcCAEQAyrZ5OF-1u8bEWiBKqA7xd90y5ZOC4ze9g9aXlip0gLtFxgEN7IfTs/h.jpg",
+          "quality": "480p",
+          "qualities": [
+            "480p"
+          ],
+          "audio": "legendado",
+          "audio_type": "legendado",
+          "verified_at": "2026-12-01T08:48:35.440Z"
+        }
+      ],
+      "state": "resolved",
+      "player_state": "resolved",
+      "players_valid": 1
     },
     {
       "id": "ep-2a484d514b0dfce0dcc758dd",
@@ -523,10 +692,23 @@
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/qMjnj9mfDsTsDtMVvZKum5kS24G.jpg",
       "audio": "Legendado",
-      "players": [],
-      "state": "pending",
-      "player_state": "pending",
-      "players_valid": 0
+      "players": [
+        {
+          "label": "Player 1",
+          "type": "hls",
+          "url": "https://akumast.net/i/vnYBYI_2p5mAiGoaf5JWMdwU6vC7tsEMiZ5WQXZYaPdabirKbkQr7BEOKjfThJbjn2QnexCj8zROoK9UXDS1YdA/h.jpg",
+          "quality": "480p",
+          "qualities": [
+            "480p"
+          ],
+          "audio": "legendado",
+          "audio_type": "legendado",
+          "verified_at": "2026-12-01T08:48:44.213Z"
+        }
+      ],
+      "state": "resolved",
+      "player_state": "resolved",
+      "players_valid": 1
     }
   ],
   "chapters": []
