@@ -18,14 +18,16 @@
   "year": 2026,
   "status": "ongoing",
   "audio": "Legendado",
-  "audio_modes": [],
+  "audio_modes": [
+    "legendado"
+  ],
   "cover": "https://image.tmdb.org/t/p/original/hNNba8tLjCgRGcTSKcB1E0kpBhG.jpg",
   "covers": [
     "https://animesdigital.org/wp-content/uploads/2026/10/assistir-dark-machine-the-animation-todos-os-episodios-online-animes-online.jpg",
     "https://image.tmdb.org/t/p/original/hNNba8tLjCgRGcTSKcB1E0kpBhG.jpg"
   ],
   "cover_fallback": false,
-  "updated_at": "2026-12-01T21:38:49.676Z",
+  "updated_at": "2026-12-01T21:39:18.007Z",
   "episodes": [
     {
       "id": "ep-b76e779880b02940c1fdc7ac",
@@ -133,11 +135,28 @@
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/lA49diYrhbmKdQXTfo8e3WsoaDT.jpg",
       "audio": "Legendado",
-      "audio_modes": [],
-      "players": [],
-      "state": "pending",
-      "player_state": "pending",
-      "players_valid": 0
+      "audio_modes": [
+        "legendado"
+      ],
+      "players": [
+        {
+          "label": "Legendado · 1080p",
+          "type": "hls",
+          "url": "https://akumast.net/i/xPTk37hY5s1qhZwbExOj9fjvnmh4e8Y-Er_H3fziD6N-Z92X5mBdhwt-jHLC-KFEi6aUuqtx89xz9yrHnHDomBXz1s_bMVbtI0u0BuwPXHRj_w/h.jpg",
+          "quality": "1080p",
+          "qualities": [
+            "480p",
+            "720p",
+            "1080p"
+          ],
+          "audio": "legendado",
+          "audio_type": "legendado",
+          "verified_at": "2026-12-01T21:39:18.007Z"
+        }
+      ],
+      "state": "resolved",
+      "player_state": "resolved",
+      "players_valid": 1
     }
   ],
   "chapters": []
