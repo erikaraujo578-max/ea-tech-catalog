@@ -16180,20 +16180,6 @@
       "audio": "Legendado",
       "players": [
         {
-          "label": "Player 2",
-          "type": "hls",
-          "url": "https://akumast.net/i/N6QsuspIxxGYO9X3GBsYcjowjhKi8KZ3G-BruFW379HqFfmqfa0zW85oUOknhIjAbuvqzjls02mdQjoZQS-WAF3WnxO0gZLfYyCcn4g9Mr6t3t8/h.jpg",
-          "quality": "1080p",
-          "qualities": [
-            "480p",
-            "720p",
-            "1080p"
-          ],
-          "audio": "legendado",
-          "audio_type": "legendado",
-          "verified_at": "2026-12-01T09:31:53.598Z"
-        },
-        {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/HVtB8EY3aevOmyJU5DtcPQrQnVMdSwUXPenokWFhTqmYcrzXZ1YgjclkBEih5XX_RRF7TdAidnnQI_WTCo0Nd_JpxSJ9lxKY0vAT8NWaUOnqhQ/h.jpg",
@@ -16206,6 +16192,20 @@
           "audio": "dublado",
           "audio_type": "dublado",
           "verified_at": "2026-12-01T09:31:52.569Z"
+        },
+        {
+          "label": "Player 2",
+          "type": "hls",
+          "url": "https://akumast.net/i/N6QsuspIxxGYO9X3GBsYcjowjhKi8KZ3G-BruFW379HqFfmqfa0zW85oUOknhIjAbuvqzjls02mdQjoZQS-WAF3WnxO0gZLfYyCcn4g9Mr6t3t8/h.jpg",
+          "quality": "1080p",
+          "qualities": [
+            "480p",
+            "720p",
+            "1080p"
+          ],
+          "audio": "legendado",
+          "audio_type": "legendado",
+          "verified_at": "2026-12-01T09:31:53.598Z"
         }
       ],
       "state": "resolved",

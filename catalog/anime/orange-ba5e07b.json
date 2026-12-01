@@ -247,6 +247,18 @@
       "audio": "Dublado & Legendado",
       "players": [
         {
+          "label": "Player 1",
+          "type": "hls",
+          "url": "https://akumast.net/i/hvFrIXo9HhqQ7WNOiyEip69ppPQodcNsg9DnYDYBXG75R7MV3mA4EAisYxjdf7wAgApAQf3RD1wUE-DxaQ/h.jpg",
+          "quality": "360p",
+          "qualities": [
+            "360p"
+          ],
+          "audio": "dublado",
+          "audio_type": "dublado",
+          "verified_at": "2026-11-30T11:13:43.179Z"
+        },
+        {
           "label": "Player 2",
           "type": "hls",
           "url": "https://akumast.net/i/5wVxECAxHVehp0CLAAMOjhVbuokJa3jaVuG6CDnO5dM_WzwPuWQCR1oOjCWiBr3mxR4U4ko_aYYwIfQilmI2wX2k/h.jpg",
@@ -258,18 +270,6 @@
           "audio": "legendado",
           "audio_type": "legendado",
           "verified_at": "2026-11-30T11:13:46.199Z"
-        },
-        {
-          "label": "Player 1",
-          "type": "hls",
-          "url": "https://akumast.net/i/hvFrIXo9HhqQ7WNOiyEip69ppPQodcNsg9DnYDYBXG75R7MV3mA4EAisYxjdf7wAgApAQf3RD1wUE-DxaQ/h.jpg",
-          "quality": "360p",
-          "qualities": [
-            "360p"
-          ],
-          "audio": "dublado",
-          "audio_type": "dublado",
-          "verified_at": "2026-11-30T11:13:43.179Z"
         }
       ],
       "state": "resolved",
@@ -325,18 +325,6 @@
       "audio": "Dublado & Legendado",
       "players": [
         {
-          "label": "Player 2",
-          "type": "hls",
-          "url": "https://akumast.net/i/AEP3aOBHBp4C7jOqnp8T0ycV2pfzlgQIQ0cwClsIteFF58ApjuzQHZDKPxidNmvM4hhm-rgt1au-zn4Agw/h.jpg",
-          "quality": "360p",
-          "qualities": [
-            "360p"
-          ],
-          "audio": "legendado",
-          "audio_type": "legendado",
-          "verified_at": "2026-11-30T11:13:54.851Z"
-        },
-        {
           "label": "Player 1",
           "type": "hls",
           "url": "https://akumast.net/i/7zVZQds0t78hgF1o2j2b003gVJYuhg8BmWXFqNrmXc9SKUoAYOELzxyJDlUVrFfNh6FbowgWBH82ypgleQ/h.jpg",
@@ -347,6 +335,18 @@
           "audio": "dublado",
           "audio_type": "dublado",
           "verified_at": "2026-11-30T11:13:53.114Z"
+        },
+        {
+          "label": "Player 2",
+          "type": "hls",
+          "url": "https://akumast.net/i/AEP3aOBHBp4C7jOqnp8T0ycV2pfzlgQIQ0cwClsIteFF58ApjuzQHZDKPxidNmvM4hhm-rgt1au-zn4Agw/h.jpg",
+          "quality": "360p",
+          "qualities": [
+            "360p"
+          ],
+          "audio": "legendado",
+          "audio_type": "legendado",
+          "verified_at": "2026-11-30T11:13:54.851Z"
         }
       ],
       "state": "resolved",
