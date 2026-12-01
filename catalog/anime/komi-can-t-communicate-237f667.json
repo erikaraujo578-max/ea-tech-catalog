@@ -25,7 +25,7 @@
     "https://image.tmdb.org/t/p/original/xGciZiSIEmkqgcv4ouWmkhmXmPH.jpg"
   ],
   "cover_fallback": false,
-  "updated_at": "2026-12-01T08:21:27.905Z",
+  "updated_at": "2026-12-01T08:21:51.496Z",
   "episodes": [
     {
       "id": "ep-555b20d370bbeb9d13674b55",
@@ -819,10 +819,39 @@
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/tqEI9img7H2hR1uREp9PUnmnpYi.jpg",
       "audio": "Dublado & Legendado",
-      "players": [],
-      "state": "pending",
-      "player_state": "pending",
-      "players_valid": 0
+      "players": [
+        {
+          "label": "Player 1",
+          "type": "hls",
+          "url": "https://akumast.net/i/WBFzNkf2M4ou9mQGx6h9PH5P_ZsMdco7b0M0HX1NXqloJE10h7whlV4W6ynJ7kL7qs9oo3K5PhCVopawFGwwbEXouiumLn-_JZxLL_NQoiIvoth1b_p8Zg0tw8qyzVFktmNtdld_TMnCkFPS-qrMmWlw4QUiCf2o6Etv05yiATESds2P_C3oUL5WU9F2wpbhYf4Cul-e2LQqAZS3A2t4cutV6lx3qQL2l5c9y3o05c-P7JA7mX3da54VpARAGX-JLqhGBDomRhTO3DxgWfSalP0bebaF-vgcNalaLVfcIZgHpvhvBQ/h.jpg",
+          "quality": "1080p",
+          "qualities": [
+            "480p",
+            "720p",
+            "1080p"
+          ],
+          "audio": "dublado",
+          "audio_type": "dublado",
+          "verified_at": "2026-12-01T08:21:50.454Z"
+        },
+        {
+          "label": "Player 2",
+          "type": "hls",
+          "url": "https://akumast.net/i/LqvFw_uYveL0vGgFN06Zif9eFoOnP3ffjCFOIGkxyn_LX41uF_Dyvp6nKgxcMl3-F5j_BKyz_gagA3ycxq3xXr_t28io9F5M96t8tT1IBoMxMaYWbRu5Pk8QqTBIkIFqnRgAhdjaV-ipho1-omYkVGDOZY4GDyXzyK10VvWM0UqVbzDcOGXUI7eH8Y_bOVW2N-wX9KVe23iKejwde3DX9kARjEEuJv59LItQB5sNLqsjtg/h.jpg",
+          "quality": "1080p",
+          "qualities": [
+            "480p",
+            "720p",
+            "1080p"
+          ],
+          "audio": "legendado",
+          "audio_type": "legendado",
+          "verified_at": "2026-12-01T08:21:51.496Z"
+        }
+      ],
+      "state": "resolved",
+      "player_state": "resolved",
+      "players_valid": 2
     }
   ],
   "chapters": []

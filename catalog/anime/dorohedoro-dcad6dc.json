@@ -4,7 +4,9 @@
   "slug": "dorohedoro-dcad6dc",
   "title": "Dorohedoro",
   "original_title": "",
-  "alt_titles": [],
+  "alt_titles": [
+    "Dorohedoro"
+  ],
   "synopsis": "Hole: um distrito escuro, decrépito e desordenado onde o forte caça o fraco e a morte é uma ocorrência comum. Um reino sem lei ou ética, é um campo de testes para os usuários de magia. Ocupando os mais altos níveis de sua sociedade, os usuários de magia tratam os habitantes de Hole como nada mais além de insetos. Assassinados, mutilados e submetidos a experimentos sem arrependimento, os impotentes moradores de Hole se amontoam diariamente nos salões do hospital de Hole. Com livre acesso e com pouco desafio à sua autoridade, os usuários de magia parecem indomáveis - exceto para alguns. Kaiman, mais réptil que o homem, é um desses indivíduos. Ele os persegue em busca de respostas com apenas um par de baionetas e sua imunidade à magia. Amaldiçoado por sua aparência e atormentado por pesadelos, os usuários de magia são a única pista para restaurar sua vida ao normal. Sendo seu maior obstáculo o estômago, sua companheira Nikaidou, que dirige o restaurante Hungry Bug, é o sua maior aliada.",
   "genres": [
     "Ação",
@@ -12,104 +14,240 @@
     "Comédia",
     "Fantasia",
     "Seinen",
-    "Terror"
+    "Terror",
+    "Ficção científica",
+    "Mistério"
   ],
   "year": 2020,
-  "status": "",
-  "audio": "",
-  "cover": "https://animesdigital.org/wp-content/uploads/2023/06/Dorohedoro-categoria.jpg",
+  "status": "completed",
+  "audio": "Dublado & Legendado",
+  "cover": "https://image.tmdb.org/t/p/original/pfHfIPzYmmtOlCsvxrkAFCjyyD8.jpg",
   "covers": [
-    "https://animesdigital.org/wp-content/uploads/2023/06/Dorohedoro-categoria.jpg"
+    "https://animesdigital.org/wp-content/uploads/2023/06/Dorohedoro-categoria.jpg",
+    "https://image.tmdb.org/t/p/original/pfHfIPzYmmtOlCsvxrkAFCjyyD8.jpg"
   ],
   "cover_fallback": false,
-  "updated_at": "2026-11-30T12:22:35.118Z",
+  "updated_at": "2026-12-01T08:26:23.314Z",
   "episodes": [
     {
       "id": "ep-af5905a70fb6f5bf325cd5bd",
       "number": 1,
       "season": 1,
-      "title": "Episódio 01",
+      "title": "CAIMAN",
       "kind": "episode",
       "thumbnail": "https://animesdigital.org/wp-content/uploads/2023/06/Dorohedoro-categoria.jpg",
-      "audio": "",
-      "players": [],
-      "state": "embed_only",
-      "player_state": "embed_only",
-      "players_valid": 0
+      "audio": "Dublado & Legendado",
+      "players": [
+        {
+          "label": "Player 1",
+          "type": "hls",
+          "url": "https://akumast.net/i/s7Kbz4xHKRWYJN-TD0mpjJW00tegUkvgfvRm16qG7A9nk_3MDnRZQP3EDlz4kcXGxTtBcDeTgCQ6_Z0a/h.jpg",
+          "quality": "480p",
+          "qualities": [
+            "480p"
+          ],
+          "audio": "dublado",
+          "audio_type": "dublado",
+          "verified_at": "2026-12-01T08:25:14.789Z"
+        },
+        {
+          "label": "Player 2",
+          "type": "hls",
+          "url": "https://akumast.net/i/oLK1mvKdlVx1B1YEZpei9ZR9l7NMbJBmLNmfSp97UWkSO9f0UD_96bI_U6-5ATufwpKwoSrKeCDeDg24C5sFoQ8NQZuQhDhyeVMclbvgNzlH5A/h.jpg",
+          "quality": "1080p",
+          "qualities": [
+            "480p",
+            "720p",
+            "1080p"
+          ],
+          "audio": "legendado",
+          "audio_type": "legendado",
+          "verified_at": "2026-12-01T08:25:15.812Z"
+        }
+      ],
+      "state": "resolved",
+      "player_state": "resolved",
+      "players_valid": 5
     },
     {
       "id": "ep-294f50e9e5bc63c79a9f59c4",
       "number": 2,
       "season": 1,
-      "title": "Episódio 02",
+      "title": "DENTRO DO SACO DE LIXO",
       "kind": "episode",
       "thumbnail": "https://animesdigital.org/wp-content/uploads/2023/06/Dorohedoro-categoria.jpg",
-      "audio": "",
-      "players": [],
-      "state": "embed_only",
-      "player_state": "embed_only",
-      "players_valid": 0
+      "audio": "Dublado & Legendado",
+      "players": [
+        {
+          "label": "Player 1",
+          "type": "hls",
+          "url": "https://akumast.net/i/UUzzeTiWpFMKRCtt6ZrNZSc6V0XREf9ldlYqaRPGCDU8VKvp4ezyjtyjmSyvi2QK2u-wU4k5UvPrCKWl/h.jpg",
+          "quality": "480p",
+          "qualities": [
+            "480p"
+          ],
+          "audio": "dublado",
+          "audio_type": "dublado",
+          "verified_at": "2026-12-01T08:25:30.289Z"
+        },
+        {
+          "label": "Player 2",
+          "type": "hls",
+          "url": "https://akumast.net/i/j6NklqJD4KIE-Ije6Wre4UyxMyKua9sTkiGM72O3tc-FgsWDc11J6GAjNvfAYLHPTDiH4wj_coUMBzHRw2y7mqzD/h.jpg",
+          "quality": "720p",
+          "qualities": [
+            "360p",
+            "720p"
+          ],
+          "audio": "legendado",
+          "audio_type": "legendado",
+          "verified_at": "2026-12-01T08:25:31.348Z"
+        }
+      ],
+      "state": "resolved",
+      "player_state": "resolved",
+      "players_valid": 5
     },
     {
       "id": "ep-848fad4207c8a31d12fb4370",
       "number": 3,
       "season": 1,
-      "title": "Episódio 03",
+      "title": "BATALHA DA MORTE NA PRAÇA DA LOJA DE DEPARTAMENTOS",
       "kind": "episode",
       "thumbnail": "https://animesdigital.org/wp-content/uploads/2023/06/Dorohedoro-categoria.jpg",
-      "audio": "",
-      "players": [],
-      "state": "embed_only",
-      "player_state": "embed_only",
-      "players_valid": 0
+      "audio": "Dublado & Legendado",
+      "players": [
+        {
+          "label": "Player 1",
+          "type": "hls",
+          "url": "https://akumast.net/i/8Ex5-mwl9AEV4crbN0nwYZzZml-OS5NGL0zUGRoD8PRHnFhrmI20XCdoNNgOffAwst8djidnq3K4CI_Z/h.jpg",
+          "quality": "480p",
+          "qualities": [
+            "480p"
+          ],
+          "audio": "dublado",
+          "audio_type": "dublado",
+          "verified_at": "2026-12-01T08:25:46.156Z"
+        },
+        {
+          "label": "Player 2",
+          "type": "hls",
+          "url": "https://akumast.net/i/wlQWQrsunq3dpQS0ZNliBvyTy-vpt2HXoq7e4dCedLF7jii2PRfNHJ3lRMsmw8Yv4vLxCjw2TZ7T6Umz84-oDO9K/h.jpg",
+          "quality": "720p",
+          "qualities": [
+            "360p",
+            "720p"
+          ],
+          "audio": "legendado",
+          "audio_type": "legendado",
+          "verified_at": "2026-12-01T08:25:47.370Z"
+        }
+      ],
+      "state": "resolved",
+      "player_state": "resolved",
+      "players_valid": 5
     },
     {
       "id": "ep-4ac708168b0cdf7265f1f229",
       "number": 4,
       "season": 1,
-      "title": "Episódio 04",
+      "title": "PATO ASSADO COM FEITICEIRO",
       "kind": "episode",
       "thumbnail": "https://animesdigital.org/wp-content/uploads/2023/06/Dorohedoro-categoria.jpg",
-      "audio": "",
-      "players": [],
-      "state": "embed_only",
-      "player_state": "embed_only",
-      "players_valid": 0
+      "audio": "Dublado & Legendado",
+      "players": [
+        {
+          "label": "Player 1",
+          "type": "hls",
+          "url": "https://akumast.net/i/HyH2oY9zP3PxNFIuqu_0mvJ8P6GwnHucRJYVjrQGKvCiYnzX6LcoLd-eN0cwEex11FrrnWU4iaBY7Fqb/h.jpg",
+          "quality": "480p",
+          "qualities": [
+            "480p"
+          ],
+          "audio": "dublado",
+          "audio_type": "dublado",
+          "verified_at": "2026-12-01T08:26:01.112Z"
+        },
+        {
+          "label": "Player 2",
+          "type": "hls",
+          "url": "https://akumast.net/i/uUjqBh6XapLAYxBuICKuv61q07COZ-dtwEXAjo3R-iFjidxmPZX9UY9lRLtTQOzwEt2NersEoJ-mAhtzfrR7gTH7SdXiGm4ORhLk6gWeREYKigo/h.jpg",
+          "quality": "1080p",
+          "qualities": [
+            "480p",
+            "720p",
+            "1080p"
+          ],
+          "audio": "legendado",
+          "audio_type": "legendado",
+          "verified_at": "2026-12-01T08:26:02.277Z"
+        }
+      ],
+      "state": "resolved",
+      "player_state": "resolved",
+      "players_valid": 5
     },
     {
       "id": "ep-a0514d50d44519e457718891",
       "number": 5,
       "season": 1,
-      "title": "Episódio 05",
+      "title": "CAIMAN NA TERRA DA FANTASIA",
       "kind": "episode",
       "thumbnail": "https://animesdigital.org/wp-content/uploads/2023/06/Dorohedoro-categoria.jpg",
-      "audio": "",
-      "players": [],
-      "state": "embed_only",
-      "player_state": "embed_only",
-      "players_valid": 0
+      "audio": "Dublado & Legendado",
+      "players": [
+        {
+          "label": "Player 1",
+          "type": "hls",
+          "url": "https://akumast.net/i/6qnjnDLjM_rcLNruYerMzZnixKpprOp0bp2SBFSs3mD6v30sjI6WMQBCCCqGkq5yCBjUcRDOwEiSBvfQ/h.jpg",
+          "quality": "480p",
+          "qualities": [
+            "480p"
+          ],
+          "audio": "dublado",
+          "audio_type": "dublado",
+          "verified_at": "2026-12-01T08:26:15.867Z"
+        },
+        {
+          "label": "Player 2",
+          "type": "hls",
+          "url": "https://akumast.net/i/tZ-6g0x_rCKafbNmykv56-joLD4OrJ6FWqOAMVegfZkjunw3viyuxvz61LMe5zLvX4G2_QAk5B-smjL8LezotixOOOGozfrDL8arGsrNVg_V-rU/h.jpg",
+          "quality": "1080p",
+          "qualities": [
+            "480p",
+            "720p",
+            "1080p"
+          ],
+          "audio": "legendado",
+          "audio_type": "legendado",
+          "verified_at": "2026-12-01T08:26:16.868Z"
+        }
+      ],
+      "state": "resolved",
+      "player_state": "resolved",
+      "players_valid": 5
     },
     {
       "id": "ep-2cfeb8e6a268bacb12368ab3",
       "number": 6,
       "season": 1,
-      "title": "Episódio 06",
+      "title": "UMA MONTANHA DE COGUMELOS DA ESTAÇÃO",
       "kind": "episode",
       "thumbnail": "https://animesdigital.org/wp-content/uploads/2023/06/Dorohedoro-categoria.jpg",
-      "audio": "",
+      "audio": "Dublado & Legendado",
       "players": [],
-      "state": "embed_only",
-      "player_state": "embed_only",
-      "players_valid": 0
+      "state": "resolved",
+      "player_state": "resolved",
+      "players_valid": 2
     },
     {
       "id": "ep-e840fd8c94b51250be6c75f5",
       "number": 7,
       "season": 1,
-      "title": "Episódio 07",
+      "title": "ELIMINATÓRIAS DOS ASTROS",
       "kind": "episode",
       "thumbnail": "https://animesdigital.org/wp-content/uploads/2023/06/Dorohedoro-categoria.jpg",
-      "audio": "",
+      "audio": "Dublado & Legendado",
       "players": [],
       "state": "embed_only",
       "player_state": "embed_only",
@@ -119,10 +257,10 @@
       "id": "ep-c156207c93324a4544f46721",
       "number": 8,
       "season": 1,
-      "title": "Episódio 08",
+      "title": "UM BOM DIA PARA UM ADEUS",
       "kind": "episode",
       "thumbnail": "https://animesdigital.org/wp-content/uploads/2023/06/Dorohedoro-categoria.jpg",
-      "audio": "",
+      "audio": "Dublado & Legendado",
       "players": [],
       "state": "embed_only",
       "player_state": "embed_only",
@@ -132,10 +270,10 @@
       "id": "ep-c198fae5edf9a854ca764d5f",
       "number": 9,
       "season": 1,
-      "title": "Episódio 09",
+      "title": "OH, HANAKEMURI",
       "kind": "episode",
       "thumbnail": "https://animesdigital.org/wp-content/uploads/2023/06/Dorohedoro-categoria.jpg",
-      "audio": "",
+      "audio": "Dublado & Legendado",
       "players": [],
       "state": "embed_only",
       "player_state": "embed_only",
@@ -145,10 +283,10 @@
       "id": "ep-bc82a001ee343850ccb53335",
       "number": 10,
       "season": 1,
-      "title": "Episódio 10",
+      "title": "CAIMAN SOLITÁRIO",
       "kind": "episode",
       "thumbnail": "https://animesdigital.org/wp-content/uploads/2023/06/Dorohedoro-categoria.jpg",
-      "audio": "",
+      "audio": "Dublado & Legendado",
       "players": [],
       "state": "embed_only",
       "player_state": "embed_only",
@@ -158,10 +296,10 @@
       "id": "ep-27f467272e598622f9434b6a",
       "number": 11,
       "season": 1,
-      "title": "Episódio 11",
+      "title": "O CHEFE",
       "kind": "episode",
       "thumbnail": "https://animesdigital.org/wp-content/uploads/2023/06/Dorohedoro-categoria.jpg",
-      "audio": "",
+      "audio": "Dublado & Legendado",
       "players": [],
       "state": "embed_only",
       "player_state": "embed_only",
@@ -171,10 +309,10 @@
       "id": "ep-9268e88016eff7b6a4e3138d",
       "number": 12,
       "season": 1,
-      "title": "Episódio 12",
+      "title": "LEMBRANÇAS DO TEMPO DE ESCOLA",
       "kind": "episode",
       "thumbnail": "https://animesdigital.org/wp-content/uploads/2023/06/Dorohedoro-categoria.jpg",
-      "audio": "",
+      "audio": "Dublado & Legendado",
       "players": [],
       "state": "embed_only",
       "player_state": "embed_only",
@@ -256,6 +394,149 @@
       "players": [],
       "state": "embed_only",
       "player_state": "embed_only",
+      "players_valid": 0
+    },
+    {
+      "id": "ep-90a1469e7009f1a9fae1bc18",
+      "number": 1,
+      "season": 2,
+      "title": "USEMOS NOSSOS RECURSOS COM CAUTELA / HORROR! DANÇA DA CHACINA DA MANSÃO SANGRENTA",
+      "kind": "episode",
+      "thumbnail": "https://image.tmdb.org/t/p/original/ysD7HHOAXLTFo03Et2vR19yTQrX.jpg",
+      "audio": "Legendado",
+      "players": [],
+      "state": "pending",
+      "player_state": "pending",
+      "players_valid": 0
+    },
+    {
+      "id": "ep-125245edb6b891328b3e9b22",
+      "number": 2,
+      "season": 2,
+      "title": "RELAÇÕES MARITAIS / ESTAÇÃO MASTEMA / TRAGÉDIA DOS OLHOS CRUZADOS",
+      "kind": "episode",
+      "thumbnail": "https://image.tmdb.org/t/p/original/muZxudOVE7XsprnnA9GKZgaVJt4.jpg",
+      "audio": "Legendado",
+      "players": [],
+      "state": "pending",
+      "player_state": "pending",
+      "players_valid": 0
+    },
+    {
+      "id": "ep-1798cbf99f1b50e489d0ca52",
+      "number": 3,
+      "season": 2,
+      "title": "LAR, DOCE LAR / JUVENTUDE RADIANTE / MEMÓRIAS DÃO VOLTAS E VOLTAS / DE VOLTA AO LAR",
+      "kind": "episode",
+      "thumbnail": "https://image.tmdb.org/t/p/original/c3c3GKFsIX1FqJtEgiyRNPrnGWe.jpg",
+      "audio": "Legendado",
+      "players": [],
+      "state": "pending",
+      "player_state": "pending",
+      "players_valid": 0
+    },
+    {
+      "id": "ep-b3d1e87531e81e3ef6e49381",
+      "number": 4,
+      "season": 2,
+      "title": "NEM TUDO QUE RELUZ É OURO / AÇOUGUEIRO FOFO / PORTA PARA O PASSADO",
+      "kind": "episode",
+      "thumbnail": "https://image.tmdb.org/t/p/original/bcftptnXKFPR5f43Y7KqnDnLdlc.jpg",
+      "audio": "Legendado",
+      "players": [],
+      "state": "pending",
+      "player_state": "pending",
+      "players_valid": 0
+    },
+    {
+      "id": "ep-771af32647633621d9abbe75",
+      "number": 5,
+      "season": 2,
+      "title": "ENCONTRO NA CHUVA / COMPANHEIROS DE VIAGEM / NOITE FINAL A DOIS",
+      "kind": "episode",
+      "thumbnail": "https://image.tmdb.org/t/p/original/hA2cLZaeDjqZZN6CaiZy6rpS7ye.jpg",
+      "audio": "Legendado",
+      "players": [],
+      "state": "pending",
+      "player_state": "pending",
+      "players_valid": 0
+    },
+    {
+      "id": "ep-532135276a01b202d8c61dcf",
+      "number": 6,
+      "season": 2,
+      "title": "ADEUS, CAIMAN / MEMÓRIAS BORBULHAM",
+      "kind": "episode",
+      "thumbnail": "https://image.tmdb.org/t/p/original/cvDgchGV4dApKqFkCOgPjAUbFvu.jpg",
+      "audio": "Legendado",
+      "players": [],
+      "state": "pending",
+      "player_state": "pending",
+      "players_valid": 0
+    },
+    {
+      "id": "ep-8853f13d73affdec80be96e4",
+      "number": 7,
+      "season": 2,
+      "title": "MEU PLANO SECRETO / EXPEDIÇÃO DOS OLHOS CRUZADOS / REENCONTRO DEFORMADO",
+      "kind": "episode",
+      "thumbnail": "https://image.tmdb.org/t/p/original/padNBeZIzDE0fmGVTPClnzKLD1D.jpg",
+      "audio": "Legendado",
+      "players": [],
+      "state": "pending",
+      "player_state": "pending",
+      "players_valid": 0
+    },
+    {
+      "id": "ep-34677d654a9a46870341e0b7",
+      "number": 8,
+      "season": 2,
+      "title": "CHOQUE DE CAOS / CAIXA PRETA / SALA 501",
+      "kind": "episode",
+      "thumbnail": "https://image.tmdb.org/t/p/original/5FlYqCkeO60xvHsz42jQKPMBJSw.jpg",
+      "audio": "Legendado",
+      "players": [],
+      "state": "pending",
+      "player_state": "pending",
+      "players_valid": 0
+    },
+    {
+      "id": "ep-d52d02d431f75508a18de51f",
+      "number": 9,
+      "season": 2,
+      "title": "RODA PUNK | OLHOS CRUZADOS NAS NOTÍCIAS",
+      "kind": "episode",
+      "thumbnail": "https://image.tmdb.org/t/p/original/czhNUbqaMX2eMcOzWED9JfKay7R.jpg",
+      "audio": "Legendado",
+      "players": [],
+      "state": "pending",
+      "player_state": "pending",
+      "players_valid": 0
+    },
+    {
+      "id": "ep-c5af300f19a306e6993483ab",
+      "number": 10,
+      "season": 2,
+      "title": "BABACA SORTUDO | MAGIA AVANÇADA",
+      "kind": "episode",
+      "thumbnail": "https://image.tmdb.org/t/p/original/21YUQl4hmEwedOWYcvDTrVPZAsw.jpg",
+      "audio": "Legendado",
+      "players": [],
+      "state": "pending",
+      "player_state": "pending",
+      "players_valid": 0
+    },
+    {
+      "id": "ep-7f1ac355831a8ee9f50c7f99",
+      "number": 11,
+      "season": 2,
+      "title": "BALADA DA DESTRUIÇÃO ALEGRE | PERGUNTAS E RESPOSTAS URGENTES",
+      "kind": "episode",
+      "thumbnail": "https://image.tmdb.org/t/p/original/e2NSVyOfpBAM7RqnZZql7Sld9OO.jpg",
+      "audio": "Legendado",
+      "players": [],
+      "state": "pending",
+      "player_state": "pending",
       "players_valid": 0
     }
   ],
