@@ -1,9 +1,9 @@
 {
   "schema_version": 3,
   "type": "anime",
-  "slug": "shuiro-no-kamen-9017559",
-  "title": "Shuiro no Kamen",
-  "original_title": "",
+  "slug": "the-vermilion-mask-9017559",
+  "title": "The Vermilion Mask",
+  "original_title": "Shuiro no Kamen",
   "alt_titles": [
     "The Vermilion Mask",
     "Shuiro no Kamen"
@@ -18,58 +18,111 @@
     "Sobrenatural"
   ],
   "year": 2026,
-  "status": "",
-  "audio": "",
-  "audio_modes": [],
-  "cover": "https://animesdigital.org/wp-content/uploads/2026/10/assistir-shuiro-no-kamen-todos-os-episodios-online-animes-online.jpg",
+  "status": "ongoing",
+  "audio": "Legendado",
+  "audio_modes": [
+    "legendado"
+  ],
+  "cover": "https://image.tmdb.org/t/p/original/jIQ8cnTs7sCMzEfBviyyD4eXMiY.jpg",
   "covers": [
     "https://animesdigital.org/wp-content/uploads/2026/10/assistir-shuiro-no-kamen-todos-os-episodios-online-animes-online.jpg",
     "https://image.tmdb.org/t/p/original/jIQ8cnTs7sCMzEfBviyyD4eXMiY.jpg"
   ],
   "cover_fallback": false,
-  "updated_at": "2026-12-01T10:02:44.951Z",
+  "updated_at": "2026-12-01T14:41:04.499Z",
   "episodes": [
     {
       "id": "ep-57f815788492bb59ce93f5f6",
       "number": 1,
       "season": 1,
-      "title": "Episódio 01",
+      "title": "Pelle, o Artesão de Máscaras",
       "kind": "episode",
       "thumbnail": "https://animesdigital.org/wp-content/uploads/2026/10/assistir-shuiro-no-kamen-todos-os-episodios-online-animes-online.jpg",
-      "audio": "",
-      "audio_modes": [],
-      "players": [],
-      "state": "pending",
-      "player_state": "pending",
-      "players_valid": 0
+      "audio": "Legendado",
+      "audio_modes": [
+        "legendado"
+      ],
+      "players": [
+        {
+          "label": "Legendado · 1080p",
+          "type": "hls",
+          "url": "https://akumast.net/i/l3Se--mldvXbT6Avzyn9zyqZbPZHHrQZWcV83GkPt_Qo9h8F7vVcQvWAaxEoRybMTVcFN_ivl6r7L1a1nL3cv_QCCei30p6PPsk88hMPBhW3jwg/h.jpg",
+          "quality": "1080p",
+          "qualities": [
+            "480p",
+            "720p",
+            "1080p"
+          ],
+          "audio": "legendado",
+          "audio_type": "legendado",
+          "verified_at": "2026-12-01T14:40:48.477Z"
+        }
+      ],
+      "state": "resolved",
+      "player_state": "resolved",
+      "players_valid": 1
     },
     {
       "id": "ep-354cd0ec804fe9da53a8ca9b",
       "number": 2,
       "season": 1,
-      "title": "Episódio 02",
+      "title": "A Máscara do Deus Guerreiro",
       "kind": "episode",
       "thumbnail": "https://animesdigital.org/wp-content/uploads/2026/10/assistir-shuiro-no-kamen-todos-os-episodios-online-animes-online.jpg",
-      "audio": "",
-      "audio_modes": [],
-      "players": [],
-      "state": "pending",
-      "player_state": "pending",
-      "players_valid": 0
+      "audio": "Legendado",
+      "audio_modes": [
+        "legendado"
+      ],
+      "players": [
+        {
+          "label": "Legendado · 1080p",
+          "type": "hls",
+          "url": "https://akumast.net/i/qWIFPorcDNZ6r_4jsB9I5QxNBlEfDPoXaiXbf30uP-aPPaefkRJnE_xMZcn6Hfg8K4X4Ev0vhuXvg7VjZ4jyEVYqXcrCF2w1PvHS_Ua_5RcIzP0/h.jpg",
+          "quality": "1080p",
+          "qualities": [
+            "480p",
+            "720p",
+            "1080p"
+          ],
+          "audio": "legendado",
+          "audio_type": "legendado",
+          "verified_at": "2026-12-01T14:40:54.367Z"
+        }
+      ],
+      "state": "resolved",
+      "player_state": "resolved",
+      "players_valid": 1
     },
     {
       "id": "ep-c5aceba01d5dc8bca4dcaa48",
       "number": 3,
       "season": 1,
-      "title": "Episódio 03",
+      "title": "A Máscara da Fumaça",
       "kind": "episode",
       "thumbnail": "https://animesdigital.org/wp-content/uploads/2026/10/assistir-shuiro-no-kamen-todos-os-episodios-online-animes-online.jpg",
-      "audio": "",
-      "audio_modes": [],
-      "players": [],
-      "state": "pending",
-      "player_state": "pending",
-      "players_valid": 0
+      "audio": "Legendado",
+      "audio_modes": [
+        "legendado"
+      ],
+      "players": [
+        {
+          "label": "Legendado · 1080p",
+          "type": "hls",
+          "url": "https://akumast.net/i/a5AeQtMO3xiyBBV37KjJ35tZbzCoiJ_smK5nqzmY2Xpe0fjkJi8QIFucFi7lGiBXV_hIKqICgSH2SwPp6RSLUKyznl5sDTEls8Oxo5pHQf76QZk/h.jpg",
+          "quality": "1080p",
+          "qualities": [
+            "480p",
+            "720p",
+            "1080p"
+          ],
+          "audio": "legendado",
+          "audio_type": "legendado",
+          "verified_at": "2026-12-01T14:41:04.499Z"
+        }
+      ],
+      "state": "resolved",
+      "player_state": "resolved",
+      "players_valid": 1
     },
     {
       "id": "ep-868a7da0a98c6387bede7acd",
