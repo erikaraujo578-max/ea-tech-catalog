@@ -46,3 +46,14 @@ Versão atual: **2.5.9** (código 29).
 
 Cada release informa o código da versão e o SHA-256 do APK. O aplicativo descarta qualquer arquivo cujo hash não confira.
 
+
+## Playlists M3U para reprodutores externos
+
+As playlists M3U são geradas automaticamente durante cada publicação do catálogo, sem alterar o esquema JSON v3 consumido pelos APKs.
+
+- Playlist completa: https://raw.githubusercontent.com/erikaraujo578-max/ea-tech-catalog/main/playlists/EA-Reader-Animes.m3u
+- Dublados: https://raw.githubusercontent.com/erikaraujo578-max/ea-tech-catalog/main/playlists/Dublados.m3u
+- Legendados: https://raw.githubusercontent.com/erikaraujo578-max/ea-tech-catalog/main/playlists/Legendados.m3u
+- Manifesto e contagens: https://raw.githubusercontent.com/erikaraujo578-max/ea-tech-catalog/main/playlists/manifest.json
+
+Também são exportadas listas por qualidade e por anime dentro de `playlists/`. Apenas streams diretos HLS/MP4 com URL HTTPS são incluídos; embeds e episódios sem player ficam de fora. As URLs de mídia são de origem externa e podem expirar; a próxima publicação renova a lista a partir do catálogo atualizado.

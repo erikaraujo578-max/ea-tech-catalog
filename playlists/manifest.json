@@ -1,0 +1,831 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-12-01T12:14:27.155Z",
+  "source_schema": 3,
+  "stats": {
+    "anime": 1419,
+    "episodes": 33800,
+    "entries": 6643,
+    "dublado": 1854,
+    "legendado": 4789,
+    "invalid": 0,
+    "duplicate": 0
+  },
+  "playlists": [
+    {
+      "file": "playlists/EA-Reader-Animes.m3u",
+      "entries": 6643,
+      "bytes": 3238533
+    },
+    {
+      "file": "playlists/Legendados.m3u",
+      "entries": 4789,
+      "bytes": 2284433
+    },
+    {
+      "file": "playlists/Qualidade-480p.m3u",
+      "entries": 2293,
+      "bytes": 1013200
+    },
+    {
+      "file": "playlists/Por-Anime/07-ghost.m3u",
+      "entries": 25,
+      "bytes": 10660
+    },
+    {
+      "file": "playlists/Dublados.m3u",
+      "entries": 1854,
+      "bytes": 954108
+    },
+    {
+      "file": "playlists/Qualidade-1080p.m3u",
+      "entries": 1402,
+      "bytes": 811308
+    },
+    {
+      "file": "playlists/Por-Anime/100-coisas-para-fazer-antes-de-virar-zumbi.m3u",
+      "entries": 24,
+      "bytes": 16950
+    },
+    {
+      "file": "playlists/Qualidade-720p.m3u",
+      "entries": 1488,
+      "bytes": 820601
+    },
+    {
+      "file": "playlists/Por-Anime/91-days.m3u",
+      "entries": 12,
+      "bytes": 4766
+    },
+    {
+      "file": "playlists/Qualidade-360p.m3u",
+      "entries": 1460,
+      "bytes": 593448
+    },
+    {
+      "file": "playlists/Por-Anime/a-returner-s-magic-should-be-special.m3u",
+      "entries": 20,
+      "bytes": 11338
+    },
+    {
+      "file": "playlists/Por-Anime/a-sign-of-affection.m3u",
+      "entries": 12,
+      "bytes": 5607
+    },
+    {
+      "file": "playlists/Por-Anime/aggretsuko.m3u",
+      "entries": 40,
+      "bytes": 15555
+    },
+    {
+      "file": "playlists/Por-Anime/ani-ni-tsukeru-kusuri-wa-nai.m3u",
+      "entries": 48,
+      "bytes": 24628
+    },
+    {
+      "file": "playlists/Por-Anime/animegataris.m3u",
+      "entries": 12,
+      "bytes": 4822
+    },
+    {
+      "file": "playlists/Por-Anime/arjuna-a-deusa-do-tempo.m3u",
+      "entries": 24,
+      "bytes": 10088
+    },
+    {
+      "file": "playlists/Por-Anime/as-a-reincarnated-aristocrat-i-ll-use-my-appraisal-skill-to-rise-in-the-.m3u",
+      "entries": 1,
+      "bytes": 625
+    },
+    {
+      "file": "playlists/Por-Anime/assassination-classroom.m3u",
+      "entries": 45,
+      "bytes": 19983
+    },
+    {
+      "file": "playlists/Por-Anime/barca-de-palavras.m3u",
+      "entries": 11,
+      "bytes": 4287
+    },
+    {
+      "file": "playlists/Por-Anime/battle-game-in-5-seconds.m3u",
+      "entries": 24,
+      "bytes": 12622
+    },
+    {
+      "file": "playlists/Por-Anime/bem-vindo-ao-consultorio-de-irabu.m3u",
+      "entries": 11,
+      "bytes": 4829
+    },
+    {
+      "file": "playlists/Por-Anime/black-clover-dublado.m3u",
+      "entries": 213,
+      "bytes": 101862
+    },
+    {
+      "file": "playlists/Por-Anime/bleach-dublado.m3u",
+      "entries": 827,
+      "bytes": 341116
+    },
+    {
+      "file": "playlists/Por-Anime/blue-drop.m3u",
+      "entries": 13,
+      "bytes": 4999
+    },
+    {
+      "file": "playlists/Por-Anime/chillin-in-my-30s-after-getting-fired-from-the-demon-king-s-army.m3u",
+      "entries": 12,
+      "bytes": 9039
+    },
+    {
+      "file": "playlists/Por-Anime/choujuushin-gravion.m3u",
+      "entries": 13,
+      "bytes": 5417
+    },
+    {
+      "file": "playlists/Por-Anime/clannad.m3u",
+      "entries": 44,
+      "bytes": 17820
+    },
+    {
+      "file": "playlists/Por-Anime/delico-s-nursery.m3u",
+      "entries": 13,
+      "bytes": 6155
+    },
+    {
+      "file": "playlists/Por-Anime/diarios-de-uma-apotecaria.m3u",
+      "entries": 75,
+      "bytes": 39073
+    },
+    {
+      "file": "playlists/Por-Anime/divergence-eve.m3u",
+      "entries": 13,
+      "bytes": 5552
+    },
+    {
+      "file": "playlists/Por-Anime/doce-reencarnacao.m3u",
+      "entries": 12,
+      "bytes": 6234
+    },
+    {
+      "file": "playlists/Por-Anime/don-t-hurt-me-my-healer.m3u",
+      "entries": 12,
+      "bytes": 7312
+    },
+    {
+      "file": "playlists/Por-Anime/dorohedoro.m3u",
+      "entries": 32,
+      "bytes": 14394
+    },
+    {
+      "file": "playlists/Por-Anime/dororo.m3u",
+      "entries": 24,
+      "bytes": 12216
+    },
+    {
+      "file": "playlists/Por-Anime/dragon-ball-super-beerus-todos-episodios-online-fhd.m3u",
+      "entries": 11,
+      "bytes": 8228
+    },
+    {
+      "file": "playlists/Por-Anime/dragon-ball-super-beerus.m3u",
+      "entries": 11,
+      "bytes": 5281
+    },
+    {
+      "file": "playlists/Por-Anime/dragon-ball-z-kai.m3u",
+      "entries": 4,
+      "bytes": 2030
+    },
+    {
+      "file": "playlists/Por-Anime/dragonaut-the-resonance.m3u",
+      "entries": 25,
+      "bytes": 11291
+    },
+    {
+      "file": "playlists/Por-Anime/erased.m3u",
+      "entries": 12,
+      "bytes": 4649
+    },
+    {
+      "file": "playlists/Por-Anime/eren-the-southpaw.m3u",
+      "entries": 13,
+      "bytes": 6460
+    },
+    {
+      "file": "playlists/Por-Anime/fairy-tail-100-years-quest.m3u",
+      "entries": 14,
+      "bytes": 8269
+    },
+    {
+      "file": "playlists/Por-Anime/fate-stay-night.m3u",
+      "entries": 27,
+      "bytes": 10684
+    },
+    {
+      "file": "playlists/Por-Anime/from-far-away.m3u",
+      "entries": 1,
+      "bytes": 408
+    },
+    {
+      "file": "playlists/Por-Anime/full-clearing-another-world-under-a-goddess-with-zero-believers.m3u",
+      "entries": 8,
+      "bytes": 4867
+    },
+    {
+      "file": "playlists/Por-Anime/fullmetal-alchemist-o-conquistador-de-shamballa.m3u",
+      "entries": 1,
+      "bytes": 527
+    },
+    {
+      "file": "playlists/Por-Anime/gensou-sangokushi-tengen-reishinki.m3u",
+      "entries": 12,
+      "bytes": 6402
+    },
+    {
+      "file": "playlists/Por-Anime/ginga-hyouryuu-vifam.m3u",
+      "entries": 46,
+      "bytes": 18577
+    },
+    {
+      "file": "playlists/Por-Anime/golden-time.m3u",
+      "entries": 14,
+      "bytes": 5998
+    },
+    {
+      "file": "playlists/Por-Anime/haiyore-nyaruko-san.m3u",
+      "entries": 48,
+      "bytes": 23734
+    },
+    {
+      "file": "playlists/Por-Anime/hakata-mentai-pirikarako-chan.m3u",
+      "entries": 12,
+      "bytes": 5191
+    },
+    {
+      "file": "playlists/Por-Anime/hakone.m3u",
+      "entries": 13,
+      "bytes": 5169
+    },
+    {
+      "file": "playlists/Por-Anime/hell-mode-o-gamer-hardcore-domina-outro-mundo-com-um-balanceamento-lixo.m3u",
+      "entries": 25,
+      "bytes": 18613
+    },
+    {
+      "file": "playlists/Por-Anime/hello-i-am-a-witch-and-my-crush-wants-me-to-make-a-love-potion.m3u",
+      "entries": 1,
+      "bytes": 567
+    },
+    {
+      "file": "playlists/Por-Anime/hotel-inhumans.m3u",
+      "entries": 1,
+      "bytes": 427
+    },
+    {
+      "file": "playlists/Por-Anime/hyouka.m3u",
+      "entries": 22,
+      "bytes": 8776
+    },
+    {
+      "file": "playlists/Por-Anime/i-left-my-a-rank-party-to-help-my-former-students-reach-the-dungeon-dept.m3u",
+      "entries": 24,
+      "bytes": 19637
+    },
+    {
+      "file": "playlists/Por-Anime/i-m-a-noble-on-the-brink-of-ruin-so-i-might-as-well-try-mastering-magic.m3u",
+      "entries": 12,
+      "bytes": 9619
+    },
+    {
+      "file": "playlists/Por-Anime/i-ve-been-killing-slimes-for-300-years-and-maxed-out-my-level.m3u",
+      "entries": 36,
+      "bytes": 28852
+    },
+    {
+      "file": "playlists/Por-Anime/infinite-dendrogram.m3u",
+      "entries": 4,
+      "bytes": 1672
+    },
+    {
+      "file": "playlists/Por-Anime/initial-d.m3u",
+      "entries": 69,
+      "bytes": 27164
+    },
+    {
+      "file": "playlists/Por-Anime/inuyasha.m3u",
+      "entries": 349,
+      "bytes": 141751
+    },
+    {
+      "file": "playlists/Por-Anime/is-the-order-a-rabbit.m3u",
+      "entries": 34,
+      "bytes": 17929
+    },
+    {
+      "file": "playlists/Por-Anime/isekai-cheat-magician.m3u",
+      "entries": 5,
+      "bytes": 2121
+    },
+    {
+      "file": "playlists/Por-Anime/isekai-izakaya-japanese-food-from-another-world.m3u",
+      "entries": 24,
+      "bytes": 12268
+    },
+    {
+      "file": "playlists/Por-Anime/ishura.m3u",
+      "entries": 24,
+      "bytes": 10316
+    },
+    {
+      "file": "playlists/Por-Anime/jojo-s-bizarre-adventure.m3u",
+      "entries": 277,
+      "bytes": 158867
+    },
+    {
+      "file": "playlists/Por-Anime/junji-ito-historias-macabras-do-japao.m3u",
+      "entries": 24,
+      "bytes": 14803
+    },
+    {
+      "file": "playlists/Por-Anime/kaibutsu-oujo.m3u",
+      "entries": 25,
+      "bytes": 9615
+    },
+    {
+      "file": "playlists/Por-Anime/kamisama-hajimemashita.m3u",
+      "entries": 27,
+      "bytes": 12754
+    },
+    {
+      "file": "playlists/Por-Anime/komi-can-t-communicate.m3u",
+      "entries": 36,
+      "bytes": 21160
+    },
+    {
+      "file": "playlists/Por-Anime/kotoura-san.m3u",
+      "entries": 11,
+      "bytes": 4372
+    },
+    {
+      "file": "playlists/Por-Anime/let-this-grieving-soul-retire.m3u",
+      "entries": 24,
+      "bytes": 14121
+    },
+    {
+      "file": "playlists/Por-Anime/love-chunibyo-other-delusions.m3u",
+      "entries": 22,
+      "bytes": 10598
+    },
+    {
+      "file": "playlists/Por-Anime/magi.m3u",
+      "entries": 16,
+      "bytes": 5792
+    },
+    {
+      "file": "playlists/Por-Anime/magic-repo-man-dumped-by-my-party-i-ll-cash-in-with-a-cute-support-fairy.m3u",
+      "entries": 9,
+      "bytes": 5669
+    },
+    {
+      "file": "playlists/Por-Anime/majin-tantei-nougami-neuro.m3u",
+      "entries": 20,
+      "bytes": 8441
+    },
+    {
+      "file": "playlists/Por-Anime/makeine-too-many-losing-heroines.m3u",
+      "entries": 12,
+      "bytes": 7146
+    },
+    {
+      "file": "playlists/Por-Anime/martial-master.m3u",
+      "entries": 21,
+      "bytes": 8060
+    },
+    {
+      "file": "playlists/Por-Anime/minha-amiga-nokotan-e-um-cervo.m3u",
+      "entries": 18,
+      "bytes": 9442
+    },
+    {
+      "file": "playlists/Por-Anime/minha-habilidade-unica-me-deixa-invencivel-no-nivel-1.m3u",
+      "entries": 24,
+      "bytes": 17073
+    },
+    {
+      "file": "playlists/Por-Anime/muteki-kanban-musume.m3u",
+      "entries": 12,
+      "bytes": 5989
+    },
+    {
+      "file": "playlists/Por-Anime/my-awkward-senpai.m3u",
+      "entries": 12,
+      "bytes": 6078
+    },
+    {
+      "file": "playlists/Por-Anime/natsu-e-no-tunnel-sayonara-no-deguchi.m3u",
+      "entries": 1,
+      "bytes": 566
+    },
+    {
+      "file": "playlists/Por-Anime/nobunaga-no-shinobi.m3u",
+      "entries": 72,
+      "bytes": 31600
+    },
+    {
+      "file": "playlists/Por-Anime/o-incidente-de-darwin.m3u",
+      "entries": 18,
+      "bytes": 7796
+    },
+    {
+      "file": "playlists/Por-Anime/o-reino-das-sete-magilaminas.m3u",
+      "entries": 15,
+      "bytes": 7902
+    },
+    {
+      "file": "playlists/Por-Anime/o-tempo-com-voce.m3u",
+      "entries": 2,
+      "bytes": 877
+    },
+    {
+      "file": "playlists/Por-Anime/o-verao-em-que-hikaru-morreu.m3u",
+      "entries": 11,
+      "bytes": 5350
+    },
+    {
+      "file": "playlists/Por-Anime/obey-me.m3u",
+      "entries": 12,
+      "bytes": 5278
+    },
+    {
+      "file": "playlists/Por-Anime/one-outs.m3u",
+      "entries": 25,
+      "bytes": 9086
+    },
+    {
+      "file": "playlists/Por-Anime/one-piece-dublado.m3u",
+      "entries": 1623,
+      "bytes": 811813
+    },
+    {
+      "file": "playlists/Por-Anime/one-piece-z.m3u",
+      "entries": 2,
+      "bytes": 807
+    },
+    {
+      "file": "playlists/Por-Anime/orange.m3u",
+      "entries": 19,
+      "bytes": 7542
+    },
+    {
+      "file": "playlists/Por-Anime/our-last-crusade-or-the-rise-of-a-new-world.m3u",
+      "entries": 36,
+      "bytes": 25864
+    },
+    {
+      "file": "playlists/Por-Anime/overgeared.m3u",
+      "entries": 20,
+      "bytes": 8476
+    },
+    {
+      "file": "playlists/Por-Anime/peach-boy-riverside.m3u",
+      "entries": 12,
+      "bytes": 5983
+    },
+    {
+      "file": "playlists/Por-Anime/phantom-requiem-for-the-phantom.m3u",
+      "entries": 26,
+      "bytes": 11180
+    },
+    {
+      "file": "playlists/Por-Anime/puraore-pride-of-orange.m3u",
+      "entries": 12,
+      "bytes": 5734
+    },
+    {
+      "file": "playlists/Por-Anime/rail-romanesque.m3u",
+      "entries": 12,
+      "bytes": 5463
+    },
+    {
+      "file": "playlists/Por-Anime/re-main.m3u",
+      "entries": 24,
+      "bytes": 10886
+    },
+    {
+      "file": "playlists/Por-Anime/re-zero-comecando-uma-vida-em-outro-mundo.m3u",
+      "entries": 130,
+      "bytes": 73521
+    },
+    {
+      "file": "playlists/Por-Anime/reborn-as-a-space-mercenary-i-woke-up-piloting-the-strongest-starship.m3u",
+      "entries": 17,
+      "bytes": 10046
+    },
+    {
+      "file": "playlists/Por-Anime/reborn-to-master-the-blade-from-hero-king-to-extraordinary-squire.m3u",
+      "entries": 12,
+      "bytes": 9820
+    },
+    {
+      "file": "playlists/Por-Anime/reborn.m3u",
+      "entries": 178,
+      "bytes": 68415
+    },
+    {
+      "file": "playlists/Por-Anime/rec.m3u",
+      "entries": 6,
+      "bytes": 2176
+    },
+    {
+      "file": "playlists/Por-Anime/recommendations-from-iwamoto-senpai.m3u",
+      "entries": 12,
+      "bytes": 6479
+    },
+    {
+      "file": "playlists/Por-Anime/reincarnated-as-a-sword.m3u",
+      "entries": 21,
+      "bytes": 11156
+    },
+    {
+      "file": "playlists/Por-Anime/revisions.m3u",
+      "entries": 24,
+      "bytes": 9000
+    },
+    {
+      "file": "playlists/Por-Anime/sailor-moon-crystal.m3u",
+      "entries": 20,
+      "bytes": 8403
+    },
+    {
+      "file": "playlists/Por-Anime/saint-beast-kouin-jojishi-tenshi-tan.m3u",
+      "entries": 13,
+      "bytes": 6446
+    },
+    {
+      "file": "playlists/Por-Anime/saiunkoku-monogatari.m3u",
+      "entries": 78,
+      "bytes": 35841
+    },
+    {
+      "file": "playlists/Por-Anime/sakurako-san-no-ashimoto-ni-wa-shitai-ga-umatteiru.m3u",
+      "entries": 12,
+      "bytes": 6337
+    },
+    {
+      "file": "playlists/Por-Anime/sasameki-koto.m3u",
+      "entries": 12,
+      "bytes": 4689
+    },
+    {
+      "file": "playlists/Por-Anime/saving-80-000-gold-in-another-world-for-my-retirement.m3u",
+      "entries": 24,
+      "bytes": 17365
+    },
+    {
+      "file": "playlists/Por-Anime/senkou-no-night-raid.m3u",
+      "entries": 13,
+      "bytes": 5439
+    },
+    {
+      "file": "playlists/Por-Anime/seto-no-hanayome.m3u",
+      "entries": 26,
+      "bytes": 10469
+    },
+    {
+      "file": "playlists/Por-Anime/shinmai-renkinjutsushi-no-tenpo-keiei.m3u",
+      "entries": 12,
+      "bytes": 7653
+    },
+    {
+      "file": "playlists/Por-Anime/sleepy-princess-in-the-demon-castle.m3u",
+      "entries": 12,
+      "bytes": 6341
+    },
+    {
+      "file": "playlists/Por-Anime/smoking-behind-the-supermarket-with-you.m3u",
+      "entries": 15,
+      "bytes": 9033
+    },
+    {
+      "file": "playlists/Por-Anime/so-what-s-wrong-with-getting-reborn-as-a-goblin.m3u",
+      "entries": 1,
+      "bytes": 520
+    },
+    {
+      "file": "playlists/Por-Anime/sound-euphonium.m3u",
+      "entries": 39,
+      "bytes": 16525
+    },
+    {
+      "file": "playlists/Por-Anime/space-dandy.m3u",
+      "entries": 13,
+      "bytes": 5639
+    },
+    {
+      "file": "playlists/Por-Anime/stratos-4.m3u",
+      "entries": 26,
+      "bytes": 10061
+    },
+    {
+      "file": "playlists/Por-Anime/super-campeoes.m3u",
+      "entries": 46,
+      "bytes": 18639
+    },
+    {
+      "file": "playlists/Por-Anime/super-robot-wars-the-original-generation-the-divine-wars.m3u",
+      "entries": 26,
+      "bytes": 14062
+    },
+    {
+      "file": "playlists/Por-Anime/suppose-a-kid-from-the-last-dungeon-boonies-moved-to-a-starter-town.m3u",
+      "entries": 24,
+      "bytes": 21817
+    },
+    {
+      "file": "playlists/Por-Anime/sword-art-online-ordinal-scale.m3u",
+      "entries": 2,
+      "bytes": 1003
+    },
+    {
+      "file": "playlists/Por-Anime/tank-chair.m3u",
+      "entries": 2,
+      "bytes": 802
+    },
+    {
+      "file": "playlists/Por-Anime/tearmoon-empire.m3u",
+      "entries": 12,
+      "bytes": 9506
+    },
+    {
+      "file": "playlists/Por-Anime/that-time-i-got-reincarnated-as-a-slime.m3u",
+      "entries": 145,
+      "bytes": 86535
+    },
+    {
+      "file": "playlists/Por-Anime/the-8th-son-are-you-kidding-me.m3u",
+      "entries": 8,
+      "bytes": 4025
+    },
+    {
+      "file": "playlists/Por-Anime/the-dark-history-of-the-reincarnated-villainess.m3u",
+      "entries": 12,
+      "bytes": 7843
+    },
+    {
+      "file": "playlists/Por-Anime/the-drops-of-god.m3u",
+      "entries": 24,
+      "bytes": 11182
+    },
+    {
+      "file": "playlists/Por-Anime/the-dungeon-of-black-company.m3u",
+      "entries": 24,
+      "bytes": 13551
+    },
+    {
+      "file": "playlists/Por-Anime/the-eminence-in-shadow.m3u",
+      "entries": 32,
+      "bytes": 19008
+    },
+    {
+      "file": "playlists/Por-Anime/the-exiled-heavy-knight-knows-how-to-game-the-system.m3u",
+      "entries": 22,
+      "bytes": 13548
+    },
+    {
+      "file": "playlists/Por-Anime/the-family-circumstances-of-the-irregular-witch.m3u",
+      "entries": 12,
+      "bytes": 9437
+    },
+    {
+      "file": "playlists/Por-Anime/the-food-diary-of-miss-maid.m3u",
+      "entries": 12,
+      "bytes": 7006
+    },
+    {
+      "file": "playlists/Por-Anime/the-god-of-high-school.m3u",
+      "entries": 13,
+      "bytes": 7237
+    },
+    {
+      "file": "playlists/Por-Anime/the-laid-off-cheat-granting-mage-enjoys-a-second-lease-on-life.m3u",
+      "entries": 8,
+      "bytes": 5746
+    },
+    {
+      "file": "playlists/Por-Anime/the-legend-of-stars.m3u",
+      "entries": 19,
+      "bytes": 8683
+    },
+    {
+      "file": "playlists/Por-Anime/the-little-lies-we-all-tell.m3u",
+      "entries": 11,
+      "bytes": 6163
+    },
+    {
+      "file": "playlists/Por-Anime/the-most-notorious-talker-runs-the-world-s-greatest-clan.m3u",
+      "entries": 12,
+      "bytes": 9243
+    },
+    {
+      "file": "playlists/Por-Anime/the-shiunji-family-children.m3u",
+      "entries": 13,
+      "bytes": 6468
+    },
+    {
+      "file": "playlists/Por-Anime/the-yakuza-s-guide-to-babysitting.m3u",
+      "entries": 12,
+      "bytes": 7193
+    },
+    {
+      "file": "playlists/Por-Anime/tokko.m3u",
+      "entries": 13,
+      "bytes": 5067
+    },
+    {
+      "file": "playlists/Por-Anime/tokyo-majin-gakuen-kenpucho-tou.m3u",
+      "entries": 26,
+      "bytes": 12256
+    },
+    {
+      "file": "playlists/Por-Anime/tokyo-revengers.m3u",
+      "entries": 91,
+      "bytes": 43382
+    },
+    {
+      "file": "playlists/Por-Anime/tomb-raider-king-dublado.m3u",
+      "entries": 14,
+      "bytes": 6588
+    },
+    {
+      "file": "playlists/Por-Anime/tonari-no-seki-kun.m3u",
+      "entries": 21,
+      "bytes": 8198
+    },
+    {
+      "file": "playlists/Por-Anime/ultraviolet-code-044.m3u",
+      "entries": 12,
+      "bytes": 4880
+    },
+    {
+      "file": "playlists/Por-Anime/ulysses-jeanne-d-arc-and-the-alchemist-knight.m3u",
+      "entries": 12,
+      "bytes": 5982
+    },
+    {
+      "file": "playlists/Por-Anime/umi-monogatari-anata-ga-ite-kureta-koto.m3u",
+      "entries": 12,
+      "bytes": 6213
+    },
+    {
+      "file": "playlists/Por-Anime/urasekai-picnic.m3u",
+      "entries": 12,
+      "bytes": 5483
+    },
+    {
+      "file": "playlists/Por-Anime/vandread.m3u",
+      "entries": 26,
+      "bytes": 9713
+    },
+    {
+      "file": "playlists/Por-Anime/villainess-level-99-i-may-be-the-hidden-boss-but-i-m-not-the-demon-lord.m3u",
+      "entries": 12,
+      "bytes": 9711
+    },
+    {
+      "file": "playlists/Por-Anime/vlad-love.m3u",
+      "entries": 12,
+      "bytes": 4811
+    },
+    {
+      "file": "playlists/Por-Anime/we-rent-tsukumogami.m3u",
+      "entries": 12,
+      "bytes": 4851
+    },
+    {
+      "file": "playlists/Por-Anime/witchy-precure.m3u",
+      "entries": 57,
+      "bytes": 27453
+    },
+    {
+      "file": "playlists/Por-Anime/wo-de-ni-tian-shen-qi.m3u",
+      "entries": 16,
+      "bytes": 6456
+    },
+    {
+      "file": "playlists/Por-Anime/yatagarasu-the-raven-does-not-choose-its-master.m3u",
+      "entries": 20,
+      "bytes": 11917
+    },
+    {
+      "file": "playlists/Por-Anime/yatogame-chan-kansatsu-nikki.m3u",
+      "entries": 10,
+      "bytes": 4433
+    },
+    {
+      "file": "playlists/Por-Anime/yume-tsukai.m3u",
+      "entries": 12,
+      "bytes": 4699
+    }
+  ]
+}

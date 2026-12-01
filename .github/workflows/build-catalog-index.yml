@@ -1,4 +1,4 @@
-name: Validate EA TECH catalog v3
+name: Validate EA TECH catalog v3 and M3U
 on:
   workflow_dispatch:
 permissions:
@@ -13,20 +13,20 @@ jobs:
           node-version: 22
       - name: Rebuild catalog index
         run: node scripts/build-catalog-index.js
-      - name: Validate catalog v3 contract
+      - name: Build external player playlists
+        run: node scripts/build-m3u.js
+      - name: Validate catalog v3 contract and M3U
         run: |
           node - <<'NODE'
           const fs = require('fs');
           const idx = JSON.parse(fs.readFileSync('catalog-index.json', 'utf8'));
           const manifest = JSON.parse(fs.readFileSync('manifest.json', 'utf8'));
-          if (idx.schema_version !== 3) throw new Error('catalog-index schema_version must be 3');
-          if (manifest.schema_version !== 3) throw new Error('manifest schema_version must be 3');
+          const m3u = JSON.parse(fs.readFileSync('playlists/manifest.json', 'utf8'));
+          if (idx.schema_version !== 3 || manifest.schema_version !== 3) throw new Error('catalog v3 schema mismatch');
           if (!Array.isArray(idx.items)) throw new Error('items must be an array');
           for (const item of idx.items) {
-            if (!item.catalog_path.startsWith('catalog/anime/') && !item.catalog_path.startsWith('catalog/manga/')) {
-              throw new Error('Invalid catalog path: ' + item.catalog_path);
-            }
-            if (!/^https?:\/\//i.test(item.cover || '')) throw new Error('Missing fallback/cover: ' + item.title);
+            if (!item.catalog_path.startsWith('catalog/anime/') && !item.catalog_path.startsWith('catalog/manga/')) throw new Error('Invalid catalog path: ' + item.catalog_path);
+            if (!/^https?:\/\//i.test(item.cover || '')) throw new Error('Missing cover: ' + item.title);
             const file = JSON.parse(fs.readFileSync(item.catalog_path, 'utf8'));
             if (file.schema_version !== 3) throw new Error('Bad title schema: ' + item.title);
             if (item.type === 'anime') {
@@ -34,16 +34,16 @@ jobs:
               for (const episode of file.episodes) {
                 if (!Array.isArray(episode.players)) throw new Error('Episode players must be an array: ' + item.title);
                 for (const player of episode.players) {
-                  if (!/^https?:\/\//i.test(player.url || '')) throw new Error('Invalid player URL: ' + item.title);
-                  if (!['hls', 'mp4', 'embed'].includes(String(player.type || '').toLowerCase())) {
-                    throw new Error('Unsupported player type: ' + player.type);
-                  }
+                  if (!/^https?:\/\//i.test(player.url || '') || !['hls', 'mp4', 'embed'].includes(String(player.type || '').toLowerCase())) throw new Error('Invalid player: ' + item.title);
                 }
               }
             }
-            if (item.type === 'manga' && !Array.isArray(file.chapters)) {
-              throw new Error('Manga chapters must be an array: ' + item.title);
-            }
+            if (item.type === 'manga' && !Array.isArray(file.chapters)) throw new Error('Manga chapters missing: ' + item.title);
           }
-          console.log('EA TECH catalog v3 valid:', idx.total, 'titles');
+          if (!m3u.stats.entries || !m3u.playlists.some(x => x.file === 'playlists/EA-Reader-Animes.m3u')) throw new Error('M3U playlist missing or empty');
+          for (const p of m3u.playlists) {
+            const body = fs.readFileSync(p.file, 'utf8');
+            if (!body.startsWith('#EXTM3U\n') || !body.includes('#EXTINF:')) throw new Error('Invalid M3U: ' + p.file);
+          }
+          console.log('EA TECH catalog v3 valid:', idx.total, 'titles; M3U entries:', m3u.stats.entries);
           NODE
