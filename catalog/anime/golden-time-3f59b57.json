@@ -24,7 +24,7 @@
     "https://image.tmdb.org/t/p/original/8HfxpBAOTNbWRemKwaLKNRjzaiy.jpg"
   ],
   "cover_fallback": false,
-  "updated_at": "2026-12-01T01:30:55.042Z",
+  "updated_at": "2026-12-01T01:32:34.834Z",
   "episodes": [
     {
       "id": "ep-19026b1550568b806ce3e596",
@@ -206,8 +206,8 @@
       "thumbnail": "https://animesdigital.org/wp-content/uploads/2021/10/assistir-golden-time-todos-os-episodios-online-animesdigital.jpg",
       "audio": "",
       "players": [],
-      "state": "pending",
-      "player_state": "pending",
+      "state": "unavailable",
+      "player_state": "unavailable",
       "players_valid": 0
     },
     {
@@ -219,8 +219,8 @@
       "thumbnail": "https://animesdigital.org/wp-content/uploads/2021/10/assistir-golden-time-todos-os-episodios-online-animesdigital.jpg",
       "audio": "",
       "players": [],
-      "state": "pending",
-      "player_state": "pending",
+      "state": "unavailable",
+      "player_state": "unavailable",
       "players_valid": 0
     },
     {
@@ -232,8 +232,8 @@
       "thumbnail": "https://animesdigital.org/wp-content/uploads/2021/10/assistir-golden-time-todos-os-episodios-online-animesdigital.jpg",
       "audio": "",
       "players": [],
-      "state": "pending",
-      "player_state": "pending",
+      "state": "unavailable",
+      "player_state": "unavailable",
       "players_valid": 0
     },
     {
@@ -244,10 +244,23 @@
       "kind": "episode",
       "thumbnail": "https://animesdigital.org/wp-content/uploads/2021/10/assistir-golden-time-todos-os-episodios-online-animesdigital.jpg",
       "audio": "",
-      "players": [],
-      "state": "pending",
-      "player_state": "pending",
-      "players_valid": 0
+      "players": [
+        {
+          "label": "Player 1",
+          "type": "hls",
+          "url": "https://akumast.net/i/VWV5j9VSE6KYLY4xtScgywcMGEhC6A0-PqzyWH4632ieSgnXgKS4ES2WED-aBkqPTMR2V3w8q04ULP-4CA/h.jpg",
+          "quality": "360p",
+          "qualities": [
+            "360p"
+          ],
+          "audio": "legendado",
+          "audio_type": "legendado",
+          "verified_at": "2026-12-01T01:31:32.916Z"
+        }
+      ],
+      "state": "resolved",
+      "player_state": "resolved",
+      "players_valid": 1
     },
     {
       "id": "ep-cb784c28269ed0e565a06191",
@@ -257,10 +270,23 @@
       "kind": "episode",
       "thumbnail": "https://animesdigital.org/wp-content/uploads/2021/10/assistir-golden-time-todos-os-episodios-online-animesdigital.jpg",
       "audio": "",
-      "players": [],
-      "state": "pending",
-      "player_state": "pending",
-      "players_valid": 0
+      "players": [
+        {
+          "label": "Player 1",
+          "type": "hls",
+          "url": "https://akumast.net/i/CUIMaJht9C1SdvOzthgLV8oyWriZzsZmjAKQ73Yr_FrV-1s56I3W0z4hawR5MARDPeIRpHLwAhNbmGOftA/h.jpg",
+          "quality": "360p",
+          "qualities": [
+            "360p"
+          ],
+          "audio": "legendado",
+          "audio_type": "legendado",
+          "verified_at": "2026-12-01T01:31:36.725Z"
+        }
+      ],
+      "state": "resolved",
+      "player_state": "resolved",
+      "players_valid": 1
     },
     {
       "id": "ep-41849bbcdf4af5d848f94463",
@@ -270,10 +296,24 @@
       "kind": "episode",
       "thumbnail": "https://animesdigital.org/wp-content/uploads/2021/10/assistir-golden-time-todos-os-episodios-online-animesdigital.jpg",
       "audio": "",
-      "players": [],
-      "state": "pending",
-      "player_state": "pending",
-      "players_valid": 0
+      "players": [
+        {
+          "label": "Player 1",
+          "type": "hls",
+          "url": "https://akumast.net/i/T-HwXrGKrljvuljekTzukIc9xTtQ_oxRrW0GFIbdxWA5g4pTY7tyrkqOEMaa9-mtfLQy7IxKY4yz8Em-0l5E2SVr/h.jpg",
+          "quality": "480p",
+          "qualities": [
+            "360p",
+            "480p"
+          ],
+          "audio": "legendado",
+          "audio_type": "legendado",
+          "verified_at": "2026-12-01T01:31:41.165Z"
+        }
+      ],
+      "state": "resolved",
+      "player_state": "resolved",
+      "players_valid": 1
     },
     {
       "id": "ep-050c0aee700966d982e454d8",
@@ -283,10 +323,24 @@
       "kind": "episode",
       "thumbnail": "https://animesdigital.org/wp-content/uploads/2021/10/assistir-golden-time-todos-os-episodios-online-animesdigital.jpg",
       "audio": "",
-      "players": [],
-      "state": "pending",
-      "player_state": "pending",
-      "players_valid": 0
+      "players": [
+        {
+          "label": "Player 1",
+          "type": "hls",
+          "url": "https://akumast.net/i/VVyfQpX8RbLOplhS2sGIUSd_U6Y7KgrZhLWgTD0gVURqdp6HGOTVGMHI9wq3pSkqKIP4Fp5z_iUQcc8vCksksJgi/h.jpg",
+          "quality": "480p",
+          "qualities": [
+            "360p",
+            "480p"
+          ],
+          "audio": "legendado",
+          "audio_type": "legendado",
+          "verified_at": "2026-12-01T01:31:45.644Z"
+        }
+      ],
+      "state": "resolved",
+      "player_state": "resolved",
+      "players_valid": 1
     },
     {
       "id": "ep-28f29bc3856093e6807c7723",
@@ -297,8 +351,8 @@
       "thumbnail": "https://animesdigital.org/wp-content/uploads/2021/10/assistir-golden-time-todos-os-episodios-online-animesdigital.jpg",
       "audio": "",
       "players": [],
-      "state": "pending",
-      "player_state": "pending",
+      "state": "unavailable",
+      "player_state": "unavailable",
       "players_valid": 0
     },
     {
@@ -309,10 +363,23 @@
       "kind": "episode",
       "thumbnail": "https://animesdigital.org/wp-content/uploads/2021/10/assistir-golden-time-todos-os-episodios-online-animesdigital.jpg",
       "audio": "",
-      "players": [],
-      "state": "pending",
-      "player_state": "pending",
-      "players_valid": 0
+      "players": [
+        {
+          "label": "Player 1",
+          "type": "hls",
+          "url": "https://akumast.net/i/x_R4dH7FxMqufEdkLptqWOJamM4WrSPyEmqEBlRPCZ1jp4LJNU1vF0glJheugsVagGvTkFKxyk8G78ncJA/h.jpg",
+          "quality": "360p",
+          "qualities": [
+            "360p"
+          ],
+          "audio": "legendado",
+          "audio_type": "legendado",
+          "verified_at": "2026-12-01T01:31:58.708Z"
+        }
+      ],
+      "state": "resolved",
+      "player_state": "resolved",
+      "players_valid": 1
     },
     {
       "id": "ep-b9a5e2b958ebe2520e95a9f5",
@@ -323,8 +390,8 @@
       "thumbnail": "https://animesdigital.org/wp-content/uploads/2021/10/assistir-golden-time-todos-os-episodios-online-animesdigital.jpg",
       "audio": "",
       "players": [],
-      "state": "pending",
-      "player_state": "pending",
+      "state": "unavailable",
+      "player_state": "unavailable",
       "players_valid": 0
     },
     {
@@ -335,10 +402,23 @@
       "kind": "episode",
       "thumbnail": "https://animesdigital.org/wp-content/uploads/2021/10/assistir-golden-time-todos-os-episodios-online-animesdigital.jpg",
       "audio": "",
-      "players": [],
-      "state": "pending",
-      "player_state": "pending",
-      "players_valid": 0
+      "players": [
+        {
+          "label": "Player 1",
+          "type": "hls",
+          "url": "https://akumast.net/i/5rNIQxl7ezZI9P2me70Khv6Ko8axW8kNgSoDJBDiXXLQbWB1hhvbPAqYnZoJlUVMZ9VGxIySDGe3ZhN0gA/h.jpg",
+          "quality": "360p",
+          "qualities": [
+            "360p"
+          ],
+          "audio": "legendado",
+          "audio_type": "legendado",
+          "verified_at": "2026-12-01T01:32:09.026Z"
+        }
+      ],
+      "state": "resolved",
+      "player_state": "resolved",
+      "players_valid": 1
     },
     {
       "id": "ep-86162c9e19734966767eb04a",
@@ -348,10 +428,23 @@
       "kind": "episode",
       "thumbnail": "https://animesdigital.org/wp-content/uploads/2021/10/assistir-golden-time-todos-os-episodios-online-animesdigital.jpg",
       "audio": "",
-      "players": [],
-      "state": "pending",
-      "player_state": "pending",
-      "players_valid": 0
+      "players": [
+        {
+          "label": "Player 1",
+          "type": "hls",
+          "url": "https://akumast.net/i/PsDiSYPURmE57A7DrIwdJd8m6kbTAKLFk1UiKBjbWlQtHDBlYQKEBNV7Q_v4tbaA5ibeywgmO7_wD70EpQ/h.jpg",
+          "quality": "360p",
+          "qualities": [
+            "360p"
+          ],
+          "audio": "legendado",
+          "audio_type": "legendado",
+          "verified_at": "2026-12-01T01:32:14.823Z"
+        }
+      ],
+      "state": "resolved",
+      "player_state": "resolved",
+      "players_valid": 1
     },
     {
       "id": "ep-1ebce97da0a8e66b89229bd7",
@@ -361,10 +454,23 @@
       "kind": "episode",
       "thumbnail": "https://animesdigital.org/wp-content/uploads/2021/10/assistir-golden-time-todos-os-episodios-online-animesdigital.jpg",
       "audio": "",
-      "players": [],
-      "state": "pending",
-      "player_state": "pending",
-      "players_valid": 0
+      "players": [
+        {
+          "label": "Player 1",
+          "type": "hls",
+          "url": "https://akumast.net/i/6zwChefal0fJyDC-9ErTDYWfnzqZbSS6KCx_TJklyFYeXjVrTq82qowxzDuYDgap4AuK_Nd2_O_8lv7qVw/h.jpg",
+          "quality": "360p",
+          "qualities": [
+            "360p"
+          ],
+          "audio": "legendado",
+          "audio_type": "legendado",
+          "verified_at": "2026-12-01T01:32:20.777Z"
+        }
+      ],
+      "state": "resolved",
+      "player_state": "resolved",
+      "players_valid": 1
     },
     {
       "id": "ep-1f855ee60bb979a830e37857",
@@ -375,8 +481,8 @@
       "thumbnail": "https://animesdigital.org/wp-content/uploads/2021/10/assistir-golden-time-todos-os-episodios-online-animesdigital.jpg",
       "audio": "",
       "players": [],
-      "state": "pending",
-      "player_state": "pending",
+      "state": "unavailable",
+      "player_state": "unavailable",
       "players_valid": 0
     },
     {
@@ -388,8 +494,8 @@
       "thumbnail": "https://animesdigital.org/wp-content/uploads/2021/10/assistir-golden-time-todos-os-episodios-online-animesdigital.jpg",
       "audio": "",
       "players": [],
-      "state": "pending",
-      "player_state": "pending",
+      "state": "unavailable",
+      "player_state": "unavailable",
       "players_valid": 0
     },
     {
@@ -400,10 +506,23 @@
       "kind": "episode",
       "thumbnail": "https://animesdigital.org/wp-content/uploads/2021/10/assistir-golden-time-todos-os-episodios-online-animesdigital.jpg",
       "audio": "",
-      "players": [],
-      "state": "pending",
-      "player_state": "pending",
-      "players_valid": 0
+      "players": [
+        {
+          "label": "Player 1",
+          "type": "hls",
+          "url": "https://akumast.net/i/6kVXN5oDPQh8pK8i9jnEVZZBdX2YNuB5tG2CZAs1hYIAXL9MEyMhj7PoTLzvFxuL84qGisPk6mCp-Bj4WA/h.jpg",
+          "quality": "360p",
+          "qualities": [
+            "360p"
+          ],
+          "audio": "legendado",
+          "audio_type": "legendado",
+          "verified_at": "2026-12-01T01:32:34.834Z"
+        }
+      ],
+      "state": "resolved",
+      "player_state": "resolved",
+      "players_valid": 1
     }
   ],
   "chapters": []
