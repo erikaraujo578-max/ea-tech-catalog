@@ -31,10 +31,10 @@ Os servidores de vídeo aparecem como Player 1, Player 2 e assim por diante. Lin
 | EA Reader TV | `br.com.ea.reader` | tag `ea-reader-v*` e arquivo `EA-ReaderTV-*.apk` |
 | EA Anime Mobile | `br.com.ea.reader.mobile` | tag `ea-anime-v*` e arquivo `EA-AnimeMobile-*.apk` |
 
-Versão atual: **2.5.9** (código 29).
+Versão atual: **2.5.10** (código 30).
 
-- [EA Reader TV 2.5.9](https://github.com/erikaraujo578-max/ea-tech-catalog/releases/tag/ea-reader-v29)
-- [EA Anime Mobile 2.5.9](https://github.com/erikaraujo578-max/ea-tech-catalog/releases/tag/ea-anime-v29)
+- [EA Reader TV 2.5.10](https://github.com/erikaraujo578-max/ea-tech-catalog/releases/tag/ea-reader-v30)
+- [EA Anime Mobile 2.5.10](https://github.com/erikaraujo578-max/ea-tech-catalog/releases/tag/ea-anime-v30)
 
 ## O que não fica aqui
 
