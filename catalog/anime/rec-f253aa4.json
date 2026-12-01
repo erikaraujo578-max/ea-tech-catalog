@@ -21,7 +21,7 @@
     "https://image.tmdb.org/t/p/original/eoNfmHW656JCIdfxKuW3MyG20u7.jpg"
   ],
   "cover_fallback": false,
-  "updated_at": "2026-12-01T09:16:54.151Z",
+  "updated_at": "2026-12-01T09:19:59.198Z",
   "episodes": [
     {
       "id": "ep-fcbb222c86b0b476723ed902",
@@ -31,10 +31,23 @@
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/t8V8GGxVLvxCVh5TOGyWXpI9Rrz.jpg",
       "audio": "Legendado",
-      "players": [],
-      "state": "pending",
-      "player_state": "pending",
-      "players_valid": 0
+      "players": [
+        {
+          "label": "Player 1",
+          "type": "hls",
+          "url": "https://akumast.net/i/RVa2uNU8lko6HT1N1Kf0gcQELi2JoSUv8TW5M_ZvsK7fJy2EtieosbsVBc0gnyy9L-pieWzfPxc9EvFdAQ/h.jpg",
+          "quality": "360p",
+          "qualities": [
+            "360p"
+          ],
+          "audio": "legendado",
+          "audio_type": "legendado",
+          "verified_at": "2026-12-01T09:19:59.198Z"
+        }
+      ],
+      "state": "resolved",
+      "player_state": "resolved",
+      "players_valid": 1
     },
     {
       "id": "ep-3101375935911d9b9e27e604",
