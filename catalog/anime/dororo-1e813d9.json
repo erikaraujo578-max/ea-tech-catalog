@@ -26,7 +26,7 @@
     "https://image.tmdb.org/t/p/original/3uoUWjZnpoKIBzk2VxU2eXO8oDu.jpg"
   ],
   "cover_fallback": false,
-  "updated_at": "2026-12-01T06:46:19.791Z",
+  "updated_at": "2026-12-01T06:46:41.028Z",
   "episodes": [
     {
       "id": "ep-b0584a20c2a6102cde428fbe",
@@ -680,10 +680,25 @@
       "kind": "episode",
       "thumbnail": "https://animesdigital.org/wp-content/uploads/2021/10/assistir-dororo-todos-os-episodios-online-animesdigital-212x300.jpg",
       "audio": "",
-      "players": [],
-      "state": "pending",
-      "player_state": "pending",
-      "players_valid": 0
+      "players": [
+        {
+          "label": "Player 1",
+          "type": "hls",
+          "url": "https://akumast.net/i/SR3FWNt0bWL0MFNYmn8YeR0lNNpIiX_OmGZpfFv6JQHNMcJvoyJxe3VJ-ZsPm0FwzMntPEeVfATgphzEZQSdlPiQU2F0VPLFQtyvoxMa3NJGrzeroyeSZQjE3z7XT-GQO90IPH98sbo2zUq6X3k0qA/h.jpg",
+          "quality": "1080p",
+          "qualities": [
+            "480p",
+            "720p",
+            "1080p"
+          ],
+          "audio": "legendado",
+          "audio_type": "legendado",
+          "verified_at": "2026-12-01T06:46:41.027Z"
+        }
+      ],
+      "state": "resolved",
+      "player_state": "resolved",
+      "players_valid": 1
     }
   ],
   "chapters": []
