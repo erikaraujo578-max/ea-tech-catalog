@@ -20,6 +20,10 @@
   "year": 2019,
   "status": "completed",
   "audio": "Dublado & Legendado",
+  "audio_modes": [
+    "dublado",
+    "legendado"
+  ],
   "cover": "https://image.tmdb.org/t/p/original/tdBhe9LVIBKMgfGYJSkY2dVqfaz.jpg",
   "covers": [
     "https://image.tmdb.org/t/p/original/tdBhe9LVIBKMgfGYJSkY2dVqfaz.jpg"
@@ -35,9 +39,13 @@
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/tdBhe9LVIBKMgfGYJSkY2dVqfaz.jpg",
       "audio": "Dublado & Legendado",
+      "audio_modes": [
+        "dublado",
+        "legendado"
+      ],
       "players": [
         {
-          "label": "Player 1",
+          "label": "Dublado · 720p",
           "type": "hls",
           "url": "https://akumast.net/i/L7rfsbI6w9VKxIdppPkFeFqlhPF7fNHz5TorZ_0BF7ZMymvkJXBtvrcbyq7FkXtub7hphxnIG3GIr6xxEfpoSE6xSbFhJ7ilb4p3FPwZhxKeGnFGnWFoBVdhhLB9REHyQcoXtjug62M/h.jpg",
           "quality": "720p",
@@ -50,7 +58,7 @@
           "verified_at": "2026-12-01T07:40:48.613Z"
         },
         {
-          "label": "Player 2",
+          "label": "Legendado · 720p",
           "type": "hls",
           "url": "https://akumast.net/i/tsMmtFKwDSqEPKZcZZwvb1aNhgGks7qeac6RZDZOwWtsG6cmtZKB3SDWzU2CzHu_ybo3OPoD6NxtnVgBufUPfAmxj8QCxMglQJz0Cltado_BIMwQ2vmJSw/h.jpg",
           "quality": "720p",

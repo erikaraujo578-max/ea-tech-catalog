@@ -20,6 +20,10 @@
   "year": 2012,
   "status": "completed",
   "audio": "Dublado & Legendado",
+  "audio_modes": [
+    "dublado",
+    "legendado"
+  ],
   "cover": "https://image.tmdb.org/t/p/original/ng9s8fqDninKiOQrY6BLHHfn1y.jpg",
   "covers": [
     "https://image.tmdb.org/t/p/original/ng9s8fqDninKiOQrY6BLHHfn1y.jpg"
@@ -35,9 +39,13 @@
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/ng9s8fqDninKiOQrY6BLHHfn1y.jpg",
       "audio": "Dublado & Legendado",
+      "audio_modes": [
+        "dublado",
+        "legendado"
+      ],
       "players": [
         {
-          "label": "Player 1",
+          "label": "Dublado · 480p",
           "type": "hls",
           "url": "https://akumast.net/i/v0zIboucxu9jIaEq-0JWWzlhicdaiqAAwlS3R5dkWfz3k-bv6Tdu8vt1o2CPA-QLHxrDm5zCNwNvY6PC290M6hhG/h.jpg",
           "quality": "480p",
@@ -49,7 +57,7 @@
           "verified_at": "2026-12-01T08:56:24.305Z"
         },
         {
-          "label": "Player 2",
+          "label": "Legendado · 720p",
           "type": "hls",
           "url": "https://akumast.net/i/kz8r5zcsttbSRxyviXqADR7dL85OsIih28SlyUFeth3Lzcdlqnq1PWLHmbOt4jhZTtOs_rxr0iKmmdv-8KnP9LJD0F_TKqBA7qUJM96ZEPiZbrQvHhoMAm26_u9lcbWq-aI/h.jpg",
           "quality": "720p",

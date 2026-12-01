@@ -19,6 +19,10 @@
   "year": 2006,
   "status": "completed",
   "audio": "Dublado & Legendado",
+  "audio_modes": [
+    "dublado",
+    "legendado"
+  ],
   "cover": "https://image.tmdb.org/t/p/original/6WUhhBm00PbQBBuhhh29W7Ze1Tg.jpg",
   "covers": [
     "https://image.tmdb.org/t/p/original/6WUhhBm00PbQBBuhhh29W7Ze1Tg.jpg"
@@ -34,9 +38,13 @@
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/kxcgpq4eQ5rhe4W2VbkSTL0f7nE.jpg",
       "audio": "Dublado & Legendado",
+      "audio_modes": [
+        "dublado",
+        "legendado"
+      ],
       "players": [
         {
-          "label": "Player 1",
+          "label": "Dublado · 720p",
           "type": "hls",
           "url": "https://akumast.net/i/HFNUCLeSVxj3DTLM_SszjjDl9CznTbFF7PdKSz2cRkHdElHw3bGoEn6cnioNsyGJM2MJqh4W8OVM8byv3G41J-ub539i1Lg/h.jpg",
           "quality": "720p",
@@ -50,7 +58,7 @@
           "verified_at": "2026-11-29T23:38:09.728Z"
         },
         {
-          "label": "Player 2",
+          "label": "Legendado · 480p",
           "type": "hls",
           "url": "https://akumast.net/i/fO3qWYrbpg3W7j5IWbgiVHqh_nGokdPQLXgmjC3RTLmb-TfVqLq-bQv3QhDuWTsTVS5ACPxvKJYN/h.jpg",
           "quality": "480p",
@@ -73,10 +81,13 @@
       "title": "Noite fatídica",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/xeoH1Kr89Gku8gyoqjQ9WjnWlaN.jpg",
-      "audio": "Dublado & Legendado",
+      "audio": "Legendado",
+      "audio_modes": [
+        "legendado"
+      ],
       "players": [
         {
-          "label": "Player 1",
+          "label": "Legendado · 480p",
           "type": "hls",
           "url": "https://akumast.net/i/4-HpdUOIx1U8FU-ILr43zotGXKfndDdVnRgCgaGmW1Po5tRttYqEuay5NyElgX17K6R6jI-oIuZT/h.jpg",
           "quality": "480p",
@@ -99,10 +110,13 @@
       "title": "Ato de Abertura",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/3EPrDuIeaiEtA0rMKcBJUu5tao0.jpg",
-      "audio": "Dublado & Legendado",
+      "audio": "Legendado",
+      "audio_modes": [
+        "legendado"
+      ],
       "players": [
         {
-          "label": "Player 1",
+          "label": "Legendado · 480p",
           "type": "hls",
           "url": "https://akumast.net/i/pZeHt9JYIutdFweMosMNskDR1opaX1Tb27Qj7LlYpm-KM3GZZpOZzr9OIXc-kdljqD1avxTXK-jr/h.jpg",
           "quality": "480p",
@@ -125,10 +139,13 @@
       "title": "O inimigo mais forte",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/zOUjSNJOcwJ80pxguBO3VJGiEoN.jpg",
-      "audio": "Dublado & Legendado",
+      "audio": "Legendado",
+      "audio_modes": [
+        "legendado"
+      ],
       "players": [
         {
-          "label": "Player 1",
+          "label": "Legendado · 480p",
           "type": "hls",
           "url": "https://akumast.net/i/2sAorHe9EwrOg3QXkRkLlgJZtxE2yRQNvqCA3IqSavLtwx0PEYRDMCQFwANPSmS7YXeUpXPVZrMy/h.jpg",
           "quality": "480p",
@@ -151,10 +168,13 @@
       "title": "Dois Magos (1)",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/nEhGpWZfUsyr4rXZd4pdbwMeHIg.jpg",
-      "audio": "Dublado & Legendado",
+      "audio": "Legendado",
+      "audio_modes": [
+        "legendado"
+      ],
       "players": [
         {
-          "label": "Player 1",
+          "label": "Legendado · 480p",
           "type": "hls",
           "url": "https://akumast.net/i/AN1w2D9zY7k2ixLlMWFGNSQfOFtmuIhsyx8vInqrJ0-1P9bHJ9jmGS_NFSrCH3jI1lAaqCWqBjC0/h.jpg",
           "quality": "480p",
@@ -177,10 +197,13 @@
       "title": "Dois Magos (2)",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/v5i6agmYFcVGACSeAPThkmbn54M.jpg",
-      "audio": "Dublado & Legendado",
+      "audio": "Legendado",
+      "audio_modes": [
+        "legendado"
+      ],
       "players": [
         {
-          "label": "Player 1",
+          "label": "Legendado · 480p",
           "type": "hls",
           "url": "https://akumast.net/i/Cklqcky_Fhd5My_ycVMg7Z9f1jO2XQ4kis8fpzzlygMm9piwoWM0Ds3YENn1K20t3JJLSLyFlMaV/h.jpg",
           "quality": "480p",
@@ -203,10 +226,13 @@
       "title": "Ato desprezível",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/2LfpktQVkYeebZt0iuisBCCsJUL.jpg",
-      "audio": "Dublado & Legendado",
+      "audio": "Legendado",
+      "audio_modes": [
+        "legendado"
+      ],
       "players": [
         {
-          "label": "Player 1",
+          "label": "Legendado · 480p",
           "type": "hls",
           "url": "https://akumast.net/i/gHKDrZfknAFa_cgZpqXHHPVZaeeRenCnNRKo1zKfGMq6JkKWvlLHBBOPPikKpoDc8SFsV9ORvpSe/h.jpg",
           "quality": "480p",
@@ -229,10 +255,13 @@
       "title": "Melodia Discordante",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/k8W65rId0TnSnQ9FdzL04KlNlum.jpg",
-      "audio": "Dublado & Legendado",
+      "audio": "Legendado",
+      "audio_modes": [
+        "legendado"
+      ],
       "players": [
         {
-          "label": "Player 1",
+          "label": "Legendado · 480p",
           "type": "hls",
           "url": "https://akumast.net/i/IEMq93zHnYSjavzIZF3SzA8_9vhC2uqfATkBYUeIHqhsLUoixjLH5ZhiIwS6-DreTT3_WMJ_q8hg/h.jpg",
           "quality": "480p",
@@ -255,10 +284,13 @@
       "title": "Elegância ao luar",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/gnNCX3iOdsK8KT4DE3CWUftdYWu.jpg",
-      "audio": "Dublado & Legendado",
+      "audio": "Legendado",
+      "audio_modes": [
+        "legendado"
+      ],
       "players": [
         {
-          "label": "Player 1",
+          "label": "Legendado · 480p",
           "type": "hls",
           "url": "https://akumast.net/i/oUrrIYLLzAG99t7ZI5L_JIHl9GWy3iSF1eAKBn6n-dBypL-25PbHISJ4XB6XvzRtJbVScoMKPuA9/h.jpg",
           "quality": "480p",
@@ -281,10 +313,13 @@
       "title": "O Interlúdio Calmo",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/u3Ndn3aGhiuOKSpvTRIEODPsZIv.jpg",
-      "audio": "Dublado & Legendado",
+      "audio": "Legendado",
+      "audio_modes": [
+        "legendado"
+      ],
       "players": [
         {
-          "label": "Player 1",
+          "label": "Legendado · 480p",
           "type": "hls",
           "url": "https://akumast.net/i/K41vuxCZjVGlBjwEZ1MRSQxWsEHe_6q4PVkAsEUoAK-D2AGBRdr4EDPLExfI5w76n5S7TBySXUuJsw/h.jpg",
           "quality": "480p",
@@ -307,10 +342,13 @@
       "title": "Templo do Sangue",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/joJkHTVnQHLEQ2nSiBZtPaOlq9H.jpg",
-      "audio": "Dublado & Legendado",
+      "audio": "Legendado",
+      "audio_modes": [
+        "legendado"
+      ],
       "players": [
         {
-          "label": "Player 1",
+          "label": "Legendado · 480p",
           "type": "hls",
           "url": "https://akumast.net/i/3dM2hkURawnInLU1TnJXumYgfnBbuAssFFLHf_ijC5FNnzLtcUGu3QGxxRhicpjEWlkVX6g2-brpGg/h.jpg",
           "quality": "480p",
@@ -333,10 +371,13 @@
       "title": "Dividindo o céu",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/5vaU384MCGmD5rvcuiDDdogWVCe.jpg",
-      "audio": "Dublado & Legendado",
+      "audio": "Legendado",
+      "audio_modes": [
+        "legendado"
+      ],
       "players": [
         {
-          "label": "Player 1",
+          "label": "Legendado · 480p",
           "type": "hls",
           "url": "https://akumast.net/i/OjQJNHm4y6aMDGimAqi9L2kNlAaKVb7QrscB7X8jWO3IrOKRCFQMWGYYY3YYlnsh0Lsv7vujRd53rQ/h.jpg",
           "quality": "480p",
@@ -359,10 +400,13 @@
       "title": "Castelo de Inverno",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/t8T6Dt4HKozTd68aKOWJtSLbnWa.jpg",
-      "audio": "Dublado & Legendado",
+      "audio": "Legendado",
+      "audio_modes": [
+        "legendado"
+      ],
       "players": [
         {
-          "label": "Player 1",
+          "label": "Legendado · 480p",
           "type": "hls",
           "url": "https://akumast.net/i/q_wIBpEAIbRIkQAf2eCOysrHr6iCUvZXocMq-R9VYp0nhLpKUxixKrUK7LJSjAJzFnGLey2DD5zbDg/h.jpg",
           "quality": "480p",
@@ -386,9 +430,13 @@
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/9Q8whEl3j9wIByoB59A2pNcmWxw.jpg",
       "audio": "Dublado & Legendado",
+      "audio_modes": [
+        "dublado",
+        "legendado"
+      ],
       "players": [
         {
-          "label": "Player 1",
+          "label": "Dublado · 720p",
           "type": "hls",
           "url": "https://akumast.net/i/eu3uj11r5dwi479gdZD81dNuOwBcWKwVMbyXkejUwE0aFsvw5wf6TtKUWKahVftE-cFWaTMzGKgJxMEYX6ed_yGKEVJIAqGX/h.jpg",
           "quality": "720p",
@@ -402,7 +450,7 @@
           "verified_at": "2026-11-29T23:39:24.798Z"
         },
         {
-          "label": "Player 2",
+          "label": "Legendado · 480p",
           "type": "hls",
           "url": "https://akumast.net/i/6jyAztoyZDxspwfMBgzwfMuaRxW1__tSthnBaCyUozNl3_kU6Pnb2LYy6diGGeTn3TlCAg-S3T82nA/h.jpg",
           "quality": "480p",
@@ -425,10 +473,13 @@
       "title": "As Doze Provações",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/gqJVfLWUFIut5kacyl7758jFkys.jpg",
-      "audio": "Dublado & Legendado",
+      "audio": "Legendado",
+      "audio_modes": [
+        "legendado"
+      ],
       "players": [
         {
-          "label": "Player 1",
+          "label": "Legendado · 480p",
           "type": "hls",
           "url": "https://akumast.net/i/U34nZC3GZ74bIjhXd2W2Vi3WYQMEaa_dqxvwJoy-jbfA5gfwsHoP2igjgcUPS0TzenmROHlKr5D3Pw/h.jpg",
           "quality": "480p",
@@ -451,10 +502,13 @@
       "title": "A Espada da Vitória Prometida",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/bwLQ1MH1zWuznXXQgx72LBAJlC2.jpg",
-      "audio": "Dublado & Legendado",
+      "audio": "Legendado",
+      "audio_modes": [
+        "legendado"
+      ],
       "players": [
         {
-          "label": "Player 1",
+          "label": "Legendado · 480p",
           "type": "hls",
           "url": "https://akumast.net/i/KoUjAzGJvOCMjRpaUXJYBfQAP6uA-_tgypA6BgYhxdJbRfs1hfscMoLaDxPeq_1iAWoIdnCy25RpNw/h.jpg",
           "quality": "480p",
@@ -477,10 +531,13 @@
       "title": "Marca da Bruxa",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/zDQDB6MImYINbc2shyH5ZliFIvz.jpg",
-      "audio": "Dublado & Legendado",
+      "audio": "Legendado",
+      "audio_modes": [
+        "legendado"
+      ],
       "players": [
         {
-          "label": "Player 1",
+          "label": "Legendado · 480p",
           "type": "hls",
           "url": "https://akumast.net/i/Ozb8gdthNDYZWDU0dDrUb-Pzsv-h3QIutl2sM0eID_NBwTidregwcBcC7PnBWrO_P0YvoqcqtwaCRg/h.jpg",
           "quality": "480p",
@@ -503,10 +560,13 @@
       "title": "Batalha Decisiva",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/a2hJ6Vw4UaJA3RdYUHvtPKkbn3B.jpg",
-      "audio": "Dublado & Legendado",
+      "audio": "Legendado",
+      "audio_modes": [
+        "legendado"
+      ],
       "players": [
         {
-          "label": "Player 1",
+          "label": "Legendado · 480p",
           "type": "hls",
           "url": "https://akumast.net/i/sLi7lBz3qkflfM0AtigIquSVcN2f2h1P5saPuJaegTDxcC9TiDhkPxkqli3-BxFkivSZUG3kFvnmfA/h.jpg",
           "quality": "480p",
@@ -529,10 +589,13 @@
       "title": "O Rei Dourado",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/9qlgzxArtdWeVE0xYj9kX9EX6jI.jpg",
-      "audio": "Dublado & Legendado",
+      "audio": "Legendado",
+      "audio_modes": [
+        "legendado"
+      ],
       "players": [
         {
-          "label": "Player 1",
+          "label": "Legendado · 480p",
           "type": "hls",
           "url": "https://akumast.net/i/xi_OfsLl2v_uR0010-YnGH6CYWq94bDOkLBHwPjWVJAaQCrrvRjnGtAqFUObi4gbe7YvC-Q82hxFog/h.jpg",
           "quality": "480p",
@@ -555,10 +618,13 @@
       "title": "Traço distante de um sonho",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/uwkslIXKNikZr5jAfW6DCKkbHaq.jpg",
-      "audio": "Dublado & Legendado",
+      "audio": "Legendado",
+      "audio_modes": [
+        "legendado"
+      ],
       "players": [
         {
-          "label": "Player 1",
+          "label": "Legendado · 480p",
           "type": "hls",
           "url": "https://akumast.net/i/Ro42muUEdokcLHQg5YBMNjmQKTk7i9HYCxBOfYkzBEJKrWuSXczJ8QnjdidYq6bLmI4VRQmwC03a9A/h.jpg",
           "quality": "480p",
@@ -581,10 +647,13 @@
       "title": "A estrela da criação que dividiu o céu e a terra",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/r57DYE0isSQepaN26r7Obteg3LX.jpg",
-      "audio": "Dublado & Legendado",
+      "audio": "Legendado",
+      "audio_modes": [
+        "legendado"
+      ],
       "players": [
         {
-          "label": "Player 1",
+          "label": "Legendado · 480p",
           "type": "hls",
           "url": "https://akumast.net/i/NtcSCL1wxC4hcv3fJd9cgifGqw89hD4z5R85kGas4FLSnA2Fk_oDRhCNdFfgCViDea7hOFGPZPMIeg/h.jpg",
           "quality": "480p",
@@ -607,10 +676,13 @@
       "title": "Resultado de um desejo",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/bDDkxdBulgOoES0jnC1Xpa0ROHa.jpg",
-      "audio": "Dublado & Legendado",
+      "audio": "Legendado",
+      "audio_modes": [
+        "legendado"
+      ],
       "players": [
         {
-          "label": "Player 1",
+          "label": "Legendado · 480p",
           "type": "hls",
           "url": "https://akumast.net/i/icFTFfIwVMlmwzMt7fpkyk0Scd51PuAyIYv1jorGQkkcHV_uGEIJsVQxszzpf210ll9YGrK7-EmzfQ/h.jpg",
           "quality": "480p",
@@ -633,10 +705,13 @@
       "title": "O Santo Graal",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/77RgXyHiCrbz0neYvimipB4W8NW.jpg",
-      "audio": "Dublado & Legendado",
+      "audio": "Legendado",
+      "audio_modes": [
+        "legendado"
+      ],
       "players": [
         {
-          "label": "Player 1",
+          "label": "Legendado · 480p",
           "type": "hls",
           "url": "https://akumast.net/i/aRXHjX5ssQHcuXIASOQ3GlcEA_K6jdlYu9oER8sRuQ6iq_HiAPa1Jf2OmAgE4CZ2HZD7kKQYKDrmRg/h.jpg",
           "quality": "480p",
@@ -660,9 +735,13 @@
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/r7Xd951xUMeIZw2qLHLargvz6SX.jpg",
       "audio": "Dublado & Legendado",
+      "audio_modes": [
+        "dublado",
+        "legendado"
+      ],
       "players": [
         {
-          "label": "Player 1",
+          "label": "Dublado · 720p",
           "type": "hls",
           "url": "https://akumast.net/i/b-hBDMmi44kIxe9Caxlakohw86KQhBik7-sY7gN1_14CFOkP8WMwqR2BI-BpCjTShAyd337wC3M5xauiqBBwaekU75TV9qT_/h.jpg",
           "quality": "720p",
@@ -676,7 +755,7 @@
           "verified_at": "2026-11-29T23:40:24.902Z"
         },
         {
-          "label": "Player 2",
+          "label": "Legendado · 480p",
           "type": "hls",
           "url": "https://akumast.net/i/w3hy24b-R719L2JcFw-8uEVJmTItHRHYr5y18qYMQ-C_1ssSXeSTEQQGBjSgOh9qp-5PwIr7YIAxXw/h.jpg",
           "quality": "480p",

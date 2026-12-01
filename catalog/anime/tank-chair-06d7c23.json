@@ -16,6 +16,10 @@
   "year": 2026,
   "status": "ongoing",
   "audio": "Dublado & Legendado",
+  "audio_modes": [
+    "dublado",
+    "legendado"
+  ],
   "cover": "https://image.tmdb.org/t/p/original/d4aAFoLt57BvnRUgdVqj9QDgp7X.jpg",
   "covers": [
     "https://image.tmdb.org/t/p/original/d4aAFoLt57BvnRUgdVqj9QDgp7X.jpg",
@@ -32,6 +36,7 @@
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/l0LGZr4AtEcgSSuYjWffaTRTxHd.jpg",
       "audio": "Dublado & Legendado",
+      "audio_modes": [],
       "players": [],
       "state": "pending",
       "player_state": "pending",
@@ -45,6 +50,7 @@
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/z1MlUsItKb9H8NhHZhZDWZuFp55.jpg",
       "audio": "Dublado & Legendado",
+      "audio_modes": [],
       "players": [],
       "state": "pending",
       "player_state": "pending",
@@ -58,6 +64,7 @@
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/qIectDCcNKD7siRXJsGVh61FwPG.jpg",
       "audio": "Dublado & Legendado",
+      "audio_modes": [],
       "players": [],
       "state": "pending",
       "player_state": "pending",
@@ -71,6 +78,7 @@
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/jCE58aiYayl3qxJWfXl5tJmM7hJ.jpg",
       "audio": "Dublado & Legendado",
+      "audio_modes": [],
       "players": [],
       "state": "pending",
       "player_state": "pending",
@@ -84,6 +92,7 @@
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/pZelbvgLBt7tLiaDDynP7syJE1K.jpg",
       "audio": "Dublado & Legendado",
+      "audio_modes": [],
       "players": [],
       "state": "pending",
       "player_state": "pending",
@@ -97,6 +106,7 @@
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/cGWohiEtcf75NvVLqFYhk84mwcp.jpg",
       "audio": "Dublado & Legendado",
+      "audio_modes": [],
       "players": [],
       "state": "pending",
       "player_state": "pending",
@@ -110,6 +120,7 @@
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/u5IfP757PLJmsWo7PGZ2NJnI4N9.jpg",
       "audio": "Dublado & Legendado",
+      "audio_modes": [],
       "players": [],
       "state": "pending",
       "player_state": "pending",
@@ -123,6 +134,7 @@
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/oK4me7xaeCv20b9Q4msGvTf1ePa.jpg",
       "audio": "Dublado & Legendado",
+      "audio_modes": [],
       "players": [],
       "state": "pending",
       "player_state": "pending",
@@ -136,9 +148,13 @@
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/dZo1t4umoJvSnTwOQqjEAE295Gw.jpg",
       "audio": "Dublado & Legendado",
+      "audio_modes": [
+        "dublado",
+        "legendado"
+      ],
       "players": [
         {
-          "label": "Player 1",
+          "label": "Dublado · 1080p",
           "type": "hls",
           "url": "https://akumast.net/i/ySFi7mPPHYqN0RbOVHMLUrV388RbJH0Fyd56TQVr_ZKRSP6KMjK870DuMlVqkhJfv1W4Q63dMzVI3gj_tXCd-oTU-dyxEzBAk1XYIhK087SCqg/h.jpg",
           "quality": "1080p",
@@ -152,7 +168,7 @@
           "verified_at": "2026-11-30T22:56:51.317Z"
         },
         {
-          "label": "Player 2",
+          "label": "Legendado · 1080p",
           "type": "hls",
           "url": "https://akumast.net/i/dydMuJ4p9Jp895Ol09Zons6xRRckw_B5MeQViX1NxmgjcAgXZ5W44ckgRLkcL6UNHgsqUt3TzDYjJoLjsW_dSZ8Spd2csPbK-uMFT-KenFzH2g/h.jpg",
           "quality": "1080p",

@@ -19,6 +19,9 @@
   "year": 2005,
   "status": "completed",
   "audio": "Legendado",
+  "audio_modes": [
+    "legendado"
+  ],
   "cover": "https://image.tmdb.org/t/p/original/zLZxHwQhBnmelmHGtU3CcSQPRqZ.jpg",
   "covers": [
     "https://image.tmdb.org/t/p/original/zLZxHwQhBnmelmHGtU3CcSQPRqZ.jpg"
@@ -34,9 +37,12 @@
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/zLZxHwQhBnmelmHGtU3CcSQPRqZ.jpg",
       "audio": "Legendado",
+      "audio_modes": [
+        "legendado"
+      ],
       "players": [
         {
-          "label": "Player 1",
+          "label": "Legendado · 480p",
           "type": "hls",
           "url": "https://akumast.net/i/hPNlS83FyzYVaek8qNqGnFaMGSpG_swZ1253m8SvzwM1iOGJQhx2T0e8oUgBRkNl_DMXeAvs_HLFcVZQgpPuGECnLG7f5zH6ZFyTsL5vwroQ9ClbGfZmiQ/h.jpg",
           "quality": "480p",

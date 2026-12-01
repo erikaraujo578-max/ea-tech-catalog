@@ -19,6 +19,9 @@
   "year": 2022,
   "status": "completed",
   "audio": "Legendado",
+  "audio_modes": [
+    "legendado"
+  ],
   "cover": "https://image.tmdb.org/t/p/original/AjOWenuybgPJkAUJ3pzdKQzVOxo.jpg",
   "covers": [
     "https://image.tmdb.org/t/p/original/AjOWenuybgPJkAUJ3pzdKQzVOxo.jpg"
@@ -34,9 +37,12 @@
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/AjOWenuybgPJkAUJ3pzdKQzVOxo.jpg",
       "audio": "Legendado",
+      "audio_modes": [
+        "legendado"
+      ],
       "players": [
         {
-          "label": "Player 1",
+          "label": "Legendado · 720p",
           "type": "hls",
           "url": "https://akumast.net/i/oja3v3f4_bwvuT0n-cfruMW2LK04CEY24vcib3z1JrGWIWMGGfd6_Bg5sddZwiwUP5Ov-GFWQQQEk1sYiLo_gIo9OQh706qyWU7ckYaNGR6UwJOpvmFHZETJArnOdoQEPMT_i_sSYlvpJ4uwL7aROGTjjgqvfGVp85oy7h8WeSfnAQ2qEVERtT4cUb4/h.jpg",
           "quality": "720p",
