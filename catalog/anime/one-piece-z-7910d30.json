@@ -1,0 +1,71 @@
+{
+  "schema_version": 3,
+  "type": "anime",
+  "slug": "one-piece-z-7910d30",
+  "title": "One Piece: Z",
+  "original_title": "ONE PIECE FILM: Z",
+  "alt_titles": [
+    "One Piece: Z",
+    "ONE PIECE FILM: Z"
+  ],
+  "synopsis": "Luffy e a turma salvam um almirante da Marinha desiludido que só tem um objetivo: matar todos os piratas do mundo, inclusive os Chapéus de Palha.",
+  "genres": [
+    "Ação",
+    "Aventura",
+    "Comédia",
+    "Drama",
+    "Fantasia",
+    "Shounen"
+  ],
+  "year": 2012,
+  "status": "completed",
+  "audio": "Dublado & Legendado",
+  "cover": "https://image.tmdb.org/t/p/original/ng9s8fqDninKiOQrY6BLHHfn1y.jpg",
+  "covers": [
+    "https://image.tmdb.org/t/p/original/ng9s8fqDninKiOQrY6BLHHfn1y.jpg"
+  ],
+  "cover_fallback": false,
+  "updated_at": "2026-12-01T08:56:25.250Z",
+  "episodes": [
+    {
+      "id": "ep-9227bde15a9c9849631dd574",
+      "number": 1,
+      "season": 1,
+      "title": "Episódio 01",
+      "kind": "episode",
+      "thumbnail": "https://image.tmdb.org/t/p/original/ng9s8fqDninKiOQrY6BLHHfn1y.jpg",
+      "audio": "Dublado & Legendado",
+      "players": [
+        {
+          "label": "Player 1",
+          "type": "hls",
+          "url": "https://akumast.net/i/v0zIboucxu9jIaEq-0JWWzlhicdaiqAAwlS3R5dkWfz3k-bv6Tdu8vt1o2CPA-QLHxrDm5zCNwNvY6PC290M6hhG/h.jpg",
+          "quality": "480p",
+          "qualities": [
+            "480p"
+          ],
+          "audio": "dublado",
+          "audio_type": "dublado",
+          "verified_at": "2026-12-01T08:56:24.305Z"
+        },
+        {
+          "label": "Player 2",
+          "type": "hls",
+          "url": "https://akumast.net/i/kz8r5zcsttbSRxyviXqADR7dL85OsIih28SlyUFeth3Lzcdlqnq1PWLHmbOt4jhZTtOs_rxr0iKmmdv-8KnP9LJD0F_TKqBA7qUJM96ZEPiZbrQvHhoMAm26_u9lcbWq-aI/h.jpg",
+          "quality": "720p",
+          "qualities": [
+            "480p",
+            "720p"
+          ],
+          "audio": "legendado",
+          "audio_type": "legendado",
+          "verified_at": "2026-12-01T08:56:25.250Z"
+        }
+      ],
+      "state": "resolved",
+      "player_state": "resolved",
+      "players_valid": 2
+    }
+  ],
+  "chapters": []
+}
