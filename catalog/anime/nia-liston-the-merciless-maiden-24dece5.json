@@ -17,14 +17,16 @@
   "year": 2026,
   "status": "ongoing",
   "audio": "Legendado",
-  "audio_modes": [],
+  "audio_modes": [
+    "legendado"
+  ],
   "cover": "https://image.tmdb.org/t/p/original/vsEJaex0keh3dmBC9sVymiKfSwA.jpg",
   "covers": [
     "https://image.tmdb.org/t/p/original/vsEJaex0keh3dmBC9sVymiKfSwA.jpg",
     "https://animesdigital.org/wp-content/uploads/2026/10/assistir-kyouran-reijou-nia-liston-todos-os-episodios-online-animes-online.jpg"
   ],
   "cover_fallback": false,
-  "updated_at": "2026-12-01T10:02:44.720Z",
+  "updated_at": "2026-12-01T14:19:52.485Z",
   "episodes": [
     {
       "id": "ep-1abefff3a54f5a58a1006391",
@@ -36,8 +38,8 @@
       "audio": "Legendado",
       "audio_modes": [],
       "players": [],
-      "state": "pending",
-      "player_state": "pending",
+      "state": "embed_only",
+      "player_state": "embed_only",
       "players_valid": 0
     },
     {
@@ -50,8 +52,8 @@
       "audio": "Legendado",
       "audio_modes": [],
       "players": [],
-      "state": "pending",
-      "player_state": "pending",
+      "state": "embed_only",
+      "player_state": "embed_only",
       "players_valid": 0
     },
     {
@@ -64,8 +66,8 @@
       "audio": "Legendado",
       "audio_modes": [],
       "players": [],
-      "state": "pending",
-      "player_state": "pending",
+      "state": "embed_only",
+      "player_state": "embed_only",
       "players_valid": 0
     },
     {
@@ -78,8 +80,8 @@
       "audio": "Legendado",
       "audio_modes": [],
       "players": [],
-      "state": "pending",
-      "player_state": "pending",
+      "state": "embed_only",
+      "player_state": "embed_only",
       "players_valid": 0
     },
     {
@@ -92,8 +94,8 @@
       "audio": "Legendado",
       "audio_modes": [],
       "players": [],
-      "state": "pending",
-      "player_state": "pending",
+      "state": "embed_only",
+      "player_state": "embed_only",
       "players_valid": 0
     },
     {
@@ -106,8 +108,8 @@
       "audio": "Legendado",
       "audio_modes": [],
       "players": [],
-      "state": "pending",
-      "player_state": "pending",
+      "state": "embed_only",
+      "player_state": "embed_only",
       "players_valid": 0
     },
     {
@@ -120,8 +122,8 @@
       "audio": "Legendado",
       "audio_modes": [],
       "players": [],
-      "state": "pending",
-      "player_state": "pending",
+      "state": "embed_only",
+      "player_state": "embed_only",
       "players_valid": 0
     },
     {
@@ -134,9 +136,40 @@
       "audio": "Legendado",
       "audio_modes": [],
       "players": [],
-      "state": "pending",
-      "player_state": "pending",
+      "state": "embed_only",
+      "player_state": "embed_only",
       "players_valid": 0
+    },
+    {
+      "id": "ep-3e0a8e905bc0ee565120cbca",
+      "number": 9,
+      "season": 1,
+      "title": "As inquietas férias de verão",
+      "kind": "episode",
+      "thumbnail": "https://image.tmdb.org/t/p/original/lC8Rt1LSrqevadLPsITYX7aECgR.jpg",
+      "audio": "Legendado",
+      "audio_modes": [
+        "legendado"
+      ],
+      "players": [
+        {
+          "label": "Legendado · 1080p",
+          "type": "hls",
+          "url": "https://akumast.net/i/IWtnu1e9hkIkhZXixRdsxi1nt5bThPNC8gwVykU2yrNbZeHLV4FRJ5DbDbJYv-R7iiXLF3fY0R68c63M2MKfgqf-1J-ZxBcAbvSpDuBGAz-gFw/h.jpg",
+          "quality": "1080p",
+          "qualities": [
+            "480p",
+            "720p",
+            "1080p"
+          ],
+          "audio": "legendado",
+          "audio_type": "legendado",
+          "verified_at": "2026-12-01T14:19:52.484Z"
+        }
+      ],
+      "state": "resolved",
+      "player_state": "resolved",
+      "players_valid": 1
     }
   ],
   "chapters": []
