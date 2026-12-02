@@ -1,26 +1,26 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-02T21:16:50.976Z",
+  "generated_at": "2026-12-02T21:21:51.940Z",
   "source_schema": 3,
   "stats": {
-    "anime": 1590,
-    "episodes": 37616,
-    "entries": 7095,
+    "anime": 1592,
+    "episodes": 37656,
+    "entries": 7100,
     "dublado": 1965,
-    "legendado": 5130,
+    "legendado": 5135,
     "invalid": 0,
     "duplicate": 0
   },
   "playlists": [
     {
       "file": "playlists/EA-Reader-Animes.m3u",
-      "entries": 7095,
-      "bytes": 3466125
+      "entries": 7100,
+      "bytes": 3468763
     },
     {
       "file": "playlists/Legendados.m3u",
-      "entries": 5130,
-      "bytes": 2454932
+      "entries": 5135,
+      "bytes": 2457570
     },
     {
       "file": "playlists/Qualidade-480p.m3u",
@@ -49,8 +49,8 @@
     },
     {
       "file": "playlists/Qualidade-720p.m3u",
-      "entries": 1668,
-      "bytes": 918596
+      "entries": 1673,
+      "bytes": 921234
     },
     {
       "file": "playlists/Por-Anime/91-days.m3u",
@@ -746,6 +746,11 @@
       "file": "playlists/Por-Anime/spice-and-wolf.m3u",
       "entries": 48,
       "bytes": 23404
+    },
+    {
+      "file": "playlists/Por-Anime/star-detective-precure.m3u",
+      "entries": 5,
+      "bytes": 2646
     },
     {
       "file": "playlists/Por-Anime/stratos-4.m3u",
