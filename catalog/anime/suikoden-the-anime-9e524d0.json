@@ -19,13 +19,15 @@
   "year": 2026,
   "status": "ongoing",
   "audio": "Legendado",
-  "audio_modes": [],
+  "audio_modes": [
+    "legendado"
+  ],
   "cover": "https://image.tmdb.org/t/p/original/wxBOOumDhgoW3d2t0DuFg2cLhFy.jpg",
   "covers": [
     "https://image.tmdb.org/t/p/original/wxBOOumDhgoW3d2t0DuFg2cLhFy.jpg"
   ],
   "cover_fallback": false,
-  "updated_at": "2026-12-01T14:34:08.448Z",
+  "updated_at": "2026-12-02T12:41:41.288Z",
   "episodes": [
     {
       "id": "ep-bd170667858bfc237349ff7f",
@@ -138,6 +140,37 @@
       "state": "pending",
       "player_state": "pending",
       "players_valid": 0
+    },
+    {
+      "id": "ep-27e92a4f2f31a27a100a82fb",
+      "number": 9,
+      "season": 1,
+      "title": "Dois Rios (2)",
+      "kind": "episode",
+      "thumbnail": "https://image.tmdb.org/t/p/original/oRpRlcv7gpPpwIXWNcY0yHiwfNi.jpg",
+      "audio": "Legendado",
+      "audio_modes": [
+        "legendado"
+      ],
+      "players": [
+        {
+          "label": "Legendado · 1080p",
+          "type": "hls",
+          "url": "https://akumast.net/i/JUme5oZtnmJApkQrPdzSnSCi5aspl1ko9Xo2Qo5dgTS9tp6VHrPEzn506iGKlPZbC5fc5MANCCgOqbGYrGYquhqWGqerzP-wx6yZzxmiwGKoeg/h.jpg",
+          "quality": "1080p",
+          "qualities": [
+            "480p",
+            "720p",
+            "1080p"
+          ],
+          "audio": "legendado",
+          "audio_type": "legendado",
+          "verified_at": "2026-12-02T12:41:41.287Z"
+        }
+      ],
+      "state": "resolved",
+      "player_state": "resolved",
+      "players_valid": 1
     }
   ],
   "chapters": []
