@@ -4,226 +4,571 @@
   "slug": "dragon-ball-daima-5930c32",
   "title": "Dragon Ball Daima",
   "original_title": "",
-  "alt_titles": [],
+  "alt_titles": [
+    "Dragon Ball Daima"
+  ],
   "synopsis": "Dragon Ball Daima Devido ao ataque de um conspiração, Goku e seus amigos foram transformados em crianças. Em busca de encontrar uma forma de voltar ao normal, o grupo parte em uma aventura cheia de ação e mistério, explorando um mundo desconhecido e novo.",
   "genres": [
     "Ação",
     "Aventura",
-    "Fantasia"
+    "Fantasia",
+    "Comédia",
+    "Ficção científica",
+    "Shounen"
   ],
   "year": 2024,
-  "status": "",
-  "audio": "Dublado",
-  "audio_modes": [],
-  "cover": "https://animesdigital.org/wp-content/uploads/2024/10/Dragon-Ball-DaimaEp.jpg",
+  "status": "completed",
+  "audio": "Dublado & Legendado",
+  "audio_modes": [
+    "dublado",
+    "legendado"
+  ],
+  "cover": "https://image.tmdb.org/t/p/original/qlLJvJO8rsltmnWWbKgT13hP90I.jpg",
   "covers": [
     "https://animesdigital.org/wp-content/uploads/2025/04/Dragon-Ball-Daima-dublado.jpg",
-    "https://animesdigital.org/wp-content/uploads/2024/10/Dragon-Ball-DaimaEp.jpg"
+    "https://animesdigital.org/wp-content/uploads/2024/10/Dragon-Ball-DaimaEp.jpg",
+    "https://image.tmdb.org/t/p/original/qlLJvJO8rsltmnWWbKgT13hP90I.jpg"
   ],
   "cover_fallback": false,
-  "updated_at": "2026-11-29T21:41:44.310Z",
+  "updated_at": "2026-12-02T03:14:21.470Z",
   "episodes": [
     {
       "id": "ep-4d567cd0803b9a918732b137",
       "number": 1,
       "season": 1,
-      "title": "Episódio 01",
+      "title": "Conspiração",
       "kind": "episode",
       "thumbnail": "https://animesdigital.org/wp-content/uploads/2025/04/Dragon-Ball-Daima-dublado.jpg",
-      "audio": "Dublado",
-      "audio_modes": [],
-      "players": [],
-      "state": "pending",
-      "player_state": "pending",
-      "players_valid": 0
+      "audio": "Dublado & Legendado",
+      "audio_modes": [
+        "dublado",
+        "legendado"
+      ],
+      "players": [
+        {
+          "label": "Dublado · 720p",
+          "type": "hls",
+          "url": "https://akumast.net/i/9ABHj0cOGKrtokqX6B9KZ6hJf_HnwhUUg4l63GfanIR7qbN9R2UlUObthly_s8zm6tULWB8S_J42wi-VeeeXoVfUhg/h.jpg",
+          "quality": "720p",
+          "qualities": [
+            "360p",
+            "720p"
+          ],
+          "audio": "dublado",
+          "audio_type": "dublado",
+          "verified_at": "2026-12-02T03:12:24.293Z"
+        },
+        {
+          "label": "Legendado · 720p",
+          "type": "hls",
+          "url": "https://akumast.net/i/rjXtQu-GCfDQi1I0opGQARkhy5ivWlfIvehxyVJk3gU3GBye1u2sruX_2YUa3I8yy9vj1UWAu_vigCwuiML3sZvunKsOH-eIi2qFNQbqSFdJOBW3HpC3Zp_TFxxgJ01p3955vA/h.jpg",
+          "quality": "720p",
+          "qualities": [
+            "480p",
+            "720p"
+          ],
+          "audio": "legendado",
+          "audio_type": "legendado",
+          "verified_at": "2026-12-02T03:12:25.278Z"
+        }
+      ],
+      "state": "resolved",
+      "player_state": "resolved",
+      "players_valid": 2
     },
     {
       "id": "ep-76c1764793c4cb049b43bf5a",
       "number": 2,
       "season": 1,
-      "title": "Episódio 02",
+      "title": "Glorio",
       "kind": "episode",
       "thumbnail": "https://animesdigital.org/wp-content/uploads/2025/04/Dragon-Ball-Daima-dublado.jpg",
-      "audio": "Dublado",
-      "audio_modes": [],
-      "players": [],
-      "state": "pending",
-      "player_state": "pending",
-      "players_valid": 0
+      "audio": "Dublado & Legendado",
+      "audio_modes": [
+        "dublado",
+        "legendado"
+      ],
+      "players": [
+        {
+          "label": "Dublado · 720p",
+          "type": "hls",
+          "url": "https://akumast.net/i/TTemHzgNypTQQJ1-lUb7tbE03uyyTrO8JxR9qOkNyIN-7nZcEIJdmqCKVkeQ_SmUAj1rJDkcO4iFtl0i8uQi-RyfRQ/h.jpg",
+          "quality": "720p",
+          "qualities": [
+            "360p",
+            "720p"
+          ],
+          "audio": "dublado",
+          "audio_type": "dublado",
+          "verified_at": "2026-12-02T03:12:32.477Z"
+        },
+        {
+          "label": "Legendado · 720p",
+          "type": "hls",
+          "url": "https://akumast.net/i/WP1PW1GQumTaLa4gPNC5C3z8xBA4jd_xo1eD70PFRF4N5fF6MO-hb0BETpwePaa8ZeihsEGd4_lmdXo2mX-AN9aeslRrmEjfcR_lj83MCSEb2UGA9KzkijQcKRLt_iUfdkxAxQ/h.jpg",
+          "quality": "720p",
+          "qualities": [
+            "480p",
+            "720p"
+          ],
+          "audio": "legendado",
+          "audio_type": "legendado",
+          "verified_at": "2026-12-02T03:12:33.309Z"
+        }
+      ],
+      "state": "resolved",
+      "player_state": "resolved",
+      "players_valid": 2
     },
     {
       "id": "ep-969db4222eb96472de79649d",
       "number": 3,
       "season": 1,
-      "title": "Episódio 03",
+      "title": "Daima",
       "kind": "episode",
       "thumbnail": "https://animesdigital.org/wp-content/uploads/2025/04/Dragon-Ball-Daima-dublado.jpg",
-      "audio": "Dublado",
-      "audio_modes": [],
-      "players": [],
-      "state": "pending",
-      "player_state": "pending",
-      "players_valid": 0
+      "audio": "Dublado & Legendado",
+      "audio_modes": [
+        "dublado",
+        "legendado"
+      ],
+      "players": [
+        {
+          "label": "Dublado · 720p",
+          "type": "hls",
+          "url": "https://akumast.net/i/duKewfserVROqgyepno136gn-2lg9qB1ZsinH8BNovT_dfw5LbmxnH8KHvwBlx2NTgmNDtaxOkHUU6j-gmoovflabw/h.jpg",
+          "quality": "720p",
+          "qualities": [
+            "360p",
+            "720p"
+          ],
+          "audio": "dublado",
+          "audio_type": "dublado",
+          "verified_at": "2026-12-02T03:12:41.309Z"
+        },
+        {
+          "label": "Legendado · 720p",
+          "type": "hls",
+          "url": "https://akumast.net/i/8aAGIyBN_YExbvW22gNkLueNwCkzwXfsdP8vgGDgp9xWbmq5GIVWItuWWm6FiMQHW7QsCqvQ5QI-NDNhfxnN-DFbFCrY_Jan9bTNAOPqalbCfZZFDuaDKaAIHwYIVj8EHEXT3Q/h.jpg",
+          "quality": "720p",
+          "qualities": [
+            "480p",
+            "720p"
+          ],
+          "audio": "legendado",
+          "audio_type": "legendado",
+          "verified_at": "2026-12-02T03:12:43.309Z"
+        }
+      ],
+      "state": "resolved",
+      "player_state": "resolved",
+      "players_valid": 2
     },
     {
       "id": "ep-0a70d985f873cb00d861492f",
       "number": 4,
       "season": 1,
-      "title": "Episódio 04",
+      "title": "Tagarela",
       "kind": "episode",
       "thumbnail": "https://animesdigital.org/wp-content/uploads/2025/04/Dragon-Ball-Daima-dublado.jpg",
-      "audio": "Dublado",
-      "audio_modes": [],
-      "players": [],
-      "state": "pending",
-      "player_state": "pending",
-      "players_valid": 0
+      "audio": "Dublado & Legendado",
+      "audio_modes": [
+        "dublado",
+        "legendado"
+      ],
+      "players": [
+        {
+          "label": "Dublado · 720p",
+          "type": "hls",
+          "url": "https://akumast.net/i/OUzN9v1Wy9tkwLWYIIbx6QYJERL4jbGGLZIjwfM9NJQXZh6gTPeOfqEAfgtu6oprt_cYQkNechbuwDydKnYoOOp4lA/h.jpg",
+          "quality": "720p",
+          "qualities": [
+            "360p",
+            "720p"
+          ],
+          "audio": "dublado",
+          "audio_type": "dublado",
+          "verified_at": "2026-12-02T03:12:52.286Z"
+        },
+        {
+          "label": "Legendado · 720p",
+          "type": "hls",
+          "url": "https://akumast.net/i/EGQf8OKqrxyC1PpXJYv9nETHpF5saL0k-YjAjsaFMv1h9vnc6WOXa4vhKBusO0NySV4lMuMGHkSSjvCp7wVwlSUByjDWtqiucX0A-zqAbuva4wpfmyRaDR54JZ_hAGYrsBt6Yw/h.jpg",
+          "quality": "720p",
+          "qualities": [
+            "480p",
+            "720p"
+          ],
+          "audio": "legendado",
+          "audio_type": "legendado",
+          "verified_at": "2026-12-02T03:12:53.288Z"
+        }
+      ],
+      "state": "resolved",
+      "player_state": "resolved",
+      "players_valid": 2
     },
     {
       "id": "ep-1d156d157adfa760d5d7f816",
       "number": 5,
       "season": 1,
-      "title": "Episódio 05",
+      "title": "Panzy",
       "kind": "episode",
       "thumbnail": "https://animesdigital.org/wp-content/uploads/2025/04/Dragon-Ball-Daima-dublado.jpg",
-      "audio": "Dublado",
-      "audio_modes": [],
-      "players": [],
-      "state": "pending",
-      "player_state": "pending",
-      "players_valid": 0
+      "audio": "Dublado & Legendado",
+      "audio_modes": [
+        "dublado",
+        "legendado"
+      ],
+      "players": [
+        {
+          "label": "Dublado · 720p",
+          "type": "hls",
+          "url": "https://akumast.net/i/tLG7r6zyXPJo2Z1HEAYYrcb9p6JxWC56QAeHIX37tJnJzXD5K-9PI9rJ6gN_LGmt4neAmpGgNvmmMVeLTvbupVkL3Q/h.jpg",
+          "quality": "720p",
+          "qualities": [
+            "360p",
+            "720p"
+          ],
+          "audio": "dublado",
+          "audio_type": "dublado",
+          "verified_at": "2026-12-02T03:13:02.314Z"
+        },
+        {
+          "label": "Legendado · 720p",
+          "type": "hls",
+          "url": "https://akumast.net/i/oFTkGUPJK23Pcje_W3U_6f6dTffKeZ3ay0GhO19tB3VTOVGz2xUF1Q0xLMN7QmP1xXRblHaU5vRn8lM29iJJytuALZFCi7TfTzmiifbehl3aG9tUQUulGc6G7pg7dVOERubVEA/h.jpg",
+          "quality": "720p",
+          "qualities": [
+            "480p",
+            "720p"
+          ],
+          "audio": "legendado",
+          "audio_type": "legendado",
+          "verified_at": "2026-12-02T03:13:04.038Z"
+        }
+      ],
+      "state": "resolved",
+      "player_state": "resolved",
+      "players_valid": 2
     },
     {
       "id": "ep-e9d595db603af74975b6fd3e",
       "number": 6,
       "season": 1,
-      "title": "Episódio 06",
+      "title": "Raio",
       "kind": "episode",
       "thumbnail": "https://animesdigital.org/wp-content/uploads/2025/04/Dragon-Ball-Daima-dublado.jpg",
-      "audio": "Dublado",
-      "audio_modes": [],
-      "players": [],
-      "state": "pending",
-      "player_state": "pending",
-      "players_valid": 0
+      "audio": "Dublado & Legendado",
+      "audio_modes": [
+        "dublado",
+        "legendado"
+      ],
+      "players": [
+        {
+          "label": "Dublado · 720p",
+          "type": "hls",
+          "url": "https://akumast.net/i/PrUfvILZ-8XHA4gsxqF6PYJ1p9DbaBjs8O8zOjrPO28aLtq_e3Vq8KqRDI47-ZhkzoQPY2NPjLh4JDPcf8_SnHZZ-w/h.jpg",
+          "quality": "720p",
+          "qualities": [
+            "360p",
+            "720p"
+          ],
+          "audio": "dublado",
+          "audio_type": "dublado",
+          "verified_at": "2026-12-02T03:13:14.044Z"
+        },
+        {
+          "label": "Legendado · 720p",
+          "type": "hls",
+          "url": "https://akumast.net/i/X8IvV-PLHlOnA4-qdaKQnUFKc2zxaE-Oy_gByU34Mdahihx4T48RG_mkyqmuF4IZgwKV_y6L1fM2EwUdKzxQU9e-fGga_pH85Z3oyyvui6gkMa9zig70_U4fyF6DjbINPI9ZzXcaWKVedKP6s_VPGgjI/h.jpg",
+          "quality": "720p",
+          "qualities": [
+            "480p",
+            "720p"
+          ],
+          "audio": "legendado",
+          "audio_type": "legendado",
+          "verified_at": "2026-12-02T03:13:15.044Z"
+        }
+      ],
+      "state": "resolved",
+      "player_state": "resolved",
+      "players_valid": 2
     },
     {
       "id": "ep-9c06e97d658a19d9940ac549",
       "number": 7,
       "season": 1,
-      "title": "Episódio 07",
+      "title": "Colar",
       "kind": "episode",
       "thumbnail": "https://animesdigital.org/wp-content/uploads/2025/04/Dragon-Ball-Daima-dublado.jpg",
-      "audio": "Dublado",
-      "audio_modes": [],
-      "players": [],
-      "state": "pending",
-      "player_state": "pending",
-      "players_valid": 0
+      "audio": "Dublado & Legendado",
+      "audio_modes": [
+        "dublado",
+        "legendado"
+      ],
+      "players": [
+        {
+          "label": "Dublado · 720p",
+          "type": "hls",
+          "url": "https://akumast.net/i/mwDYovaYGXbvDFWUJeAaNJEoQcFpd7lH96Nt2ba0cqqY8HDOcsA5_hp746zGVTUr8KkCYWKsH-ME5291HvfFUk4jcA/h.jpg",
+          "quality": "720p",
+          "qualities": [
+            "360p",
+            "720p"
+          ],
+          "audio": "dublado",
+          "audio_type": "dublado",
+          "verified_at": "2026-12-02T03:13:25.197Z"
+        },
+        {
+          "label": "Legendado · 720p",
+          "type": "hls",
+          "url": "https://akumast.net/i/idPTYu7sGPySWBAVaf0kflq1skApAFcQEdofcY7JpCvTTFe6W1MnzCuLPym7eOa8A33l9s_bdHVkHXTtDDqdA8XxDai4YFX22mHYXiy7e4PTkzVKwbVpw7u7Z1SuGRgYliaZnpzkiVHj6bHNvb_a_F0K/h.jpg",
+          "quality": "720p",
+          "qualities": [
+            "480p",
+            "720p"
+          ],
+          "audio": "legendado",
+          "audio_type": "legendado",
+          "verified_at": "2026-12-02T03:13:26.398Z"
+        }
+      ],
+      "state": "resolved",
+      "player_state": "resolved",
+      "players_valid": 2
     },
     {
       "id": "ep-0e8f08b3d989f0ee77f5cc41",
       "number": 8,
       "season": 1,
-      "title": "Episódio 08",
+      "title": "Tamagami",
       "kind": "episode",
       "thumbnail": "https://animesdigital.org/wp-content/uploads/2025/04/Dragon-Ball-Daima-dublado.jpg",
-      "audio": "Dublado",
-      "audio_modes": [],
-      "players": [],
-      "state": "pending",
-      "player_state": "pending",
-      "players_valid": 0
+      "audio": "Dublado & Legendado",
+      "audio_modes": [
+        "dublado",
+        "legendado"
+      ],
+      "players": [
+        {
+          "label": "Dublado · 720p",
+          "type": "hls",
+          "url": "https://akumast.net/i/4k0o67OzmiUHTtxgtnTjrc0nqC9JJVsgPSyBi1g0Oe9ea19lJvTOCONBaxArPzSi_7rLAAVDINk-C-8VZSXyXq1v6A/h.jpg",
+          "quality": "720p",
+          "qualities": [
+            "360p",
+            "720p"
+          ],
+          "audio": "dublado",
+          "audio_type": "dublado",
+          "verified_at": "2026-12-02T03:13:31.156Z"
+        },
+        {
+          "label": "Legendado · 720p",
+          "type": "hls",
+          "url": "https://akumast.net/i/M0vV-LwFd7-SfHqxsras2Y2jnQ85mjULp8rNocyYya-x8MPSCOMIycNbt9CAavxB-I7q2v9_XXKSTkHCbMguHte5blDLA_tsSY3XcSOSuagiDNOkDmOjEfA4tJgWEyNdH-MmOt5KJezWHbcX0fU9qCy6/h.jpg",
+          "quality": "720p",
+          "qualities": [
+            "480p",
+            "720p"
+          ],
+          "audio": "legendado",
+          "audio_type": "legendado",
+          "verified_at": "2026-12-02T03:13:31.694Z"
+        }
+      ],
+      "state": "resolved",
+      "player_state": "resolved",
+      "players_valid": 2
     },
     {
       "id": "ep-d408cf22cef1eeac2ee037a8",
       "number": 9,
       "season": 1,
-      "title": "Episódio 09",
+      "title": "Ladrões",
       "kind": "episode",
       "thumbnail": "https://animesdigital.org/wp-content/uploads/2025/04/Dragon-Ball-Daima-dublado.jpg",
-      "audio": "Dublado",
-      "audio_modes": [],
-      "players": [],
-      "state": "pending",
-      "player_state": "pending",
-      "players_valid": 0
+      "audio": "Legendado",
+      "audio_modes": [
+        "legendado"
+      ],
+      "players": [
+        {
+          "label": "Legendado · 720p",
+          "type": "hls",
+          "url": "https://akumast.net/i/iSBIlXUmOyplOXdTWf0AHY3TJWfxONomKIFry-5tQKPHdpWquR5zEbYygB55qQP640NIY9MH68F9mK1jmeF-pUYM75bc-yYHc39-2pqaJ8YlloX_Bc2iB_o_krf1Ym-hAbj1LcQyGxBstXc8RDTmi-9-/h.jpg",
+          "quality": "720p",
+          "qualities": [
+            "480p",
+            "720p"
+          ],
+          "audio": "legendado",
+          "audio_type": "legendado",
+          "verified_at": "2026-12-02T03:13:40.688Z"
+        }
+      ],
+      "state": "resolved",
+      "player_state": "resolved",
+      "players_valid": 1
     },
     {
       "id": "ep-f1f2fe40beacb72d42523c89",
       "number": 10,
       "season": 1,
-      "title": "Episódio 10",
+      "title": "Oceano",
       "kind": "episode",
       "thumbnail": "https://animesdigital.org/wp-content/uploads/2025/04/Dragon-Ball-Daima-dublado.jpg",
-      "audio": "Dublado",
-      "audio_modes": [],
-      "players": [],
-      "state": "pending",
-      "player_state": "pending",
-      "players_valid": 0
+      "audio": "Legendado",
+      "audio_modes": [
+        "legendado"
+      ],
+      "players": [
+        {
+          "label": "Legendado · 720p",
+          "type": "hls",
+          "url": "https://akumast.net/i/gSB1Ob4YuV9stJmtXM0p_zcOTS6HLiHd43PjHNbjmHjyRR_aSkWKFoUavd1EUMonf1w4Z8TNSjhYASzGVPBCfXyTSmfCbh5p1pz20cOJMHWBG7QjY77UpHl1owISq3IDKD8m3UPAygYC93-ISpCCMFTmSDs/h.jpg",
+          "quality": "720p",
+          "qualities": [
+            "480p",
+            "720p"
+          ],
+          "audio": "legendado",
+          "audio_type": "legendado",
+          "verified_at": "2026-12-02T03:13:49.471Z"
+        }
+      ],
+      "state": "resolved",
+      "player_state": "resolved",
+      "players_valid": 1
     },
     {
       "id": "ep-b93ebff30a0f69296ed03641",
       "number": 11,
       "season": 1,
-      "title": "Episódio 11",
+      "title": "Lenda",
       "kind": "episode",
       "thumbnail": "https://animesdigital.org/wp-content/uploads/2025/04/Dragon-Ball-Daima-dublado.jpg",
-      "audio": "Dublado",
-      "audio_modes": [],
-      "players": [],
-      "state": "pending",
-      "player_state": "pending",
-      "players_valid": 0
+      "audio": "Legendado",
+      "audio_modes": [
+        "legendado"
+      ],
+      "players": [
+        {
+          "label": "Legendado · 720p",
+          "type": "hls",
+          "url": "https://akumast.net/i/kuXTr7d1xNKQyhVDYdYWu3nb7hLfoA-b7idMxqDnwUNwz-Yo_S_46yNrv1tzAr25retzGiz1iAQDukLsO_ib6Yxp7vE-3lCFv02KFL9x8fFq8YkFNlBGuVOyjvizne5VTZCps_EYNV1syVW19ysyjFhXGDc/h.jpg",
+          "quality": "720p",
+          "qualities": [
+            "480p",
+            "720p"
+          ],
+          "audio": "legendado",
+          "audio_type": "legendado",
+          "verified_at": "2026-12-02T03:13:58.417Z"
+        }
+      ],
+      "state": "resolved",
+      "player_state": "resolved",
+      "players_valid": 1
     },
     {
       "id": "ep-b3ea06c570d54d64b4d78730",
       "number": 12,
       "season": 1,
-      "title": "Episódio 12",
+      "title": "A Verdadeira Força",
       "kind": "episode",
       "thumbnail": "https://animesdigital.org/wp-content/uploads/2025/04/Dragon-Ball-Daima-dublado.jpg",
-      "audio": "Dublado",
-      "audio_modes": [],
-      "players": [],
-      "state": "pending",
-      "player_state": "pending",
-      "players_valid": 0
+      "audio": "Legendado",
+      "audio_modes": [
+        "legendado"
+      ],
+      "players": [
+        {
+          "label": "Legendado · 720p",
+          "type": "hls",
+          "url": "https://akumast.net/i/1KvegCaLTidQIE3fshFAKVJN-OJF9M_wJRAqY0R6EVYJIWFhuRZnetBfKs2exCx83BCYRByDNms4zKY5aY7gDmGpjZXqtPglSQMYPvrvaAfEi6uxG1iYXqX2u25OQuQ7PlIqK50r4_P1nX71blmEh2sXdPg/h.jpg",
+          "quality": "720p",
+          "qualities": [
+            "480p",
+            "720p"
+          ],
+          "audio": "legendado",
+          "audio_type": "legendado",
+          "verified_at": "2026-12-02T03:14:07.168Z"
+        }
+      ],
+      "state": "resolved",
+      "player_state": "resolved",
+      "players_valid": 1
     },
     {
       "id": "ep-3b02fbad76c7a3af23a23399",
       "number": 13,
       "season": 1,
-      "title": "Episódio 13",
+      "title": "Surpresa",
       "kind": "episode",
       "thumbnail": "https://animesdigital.org/wp-content/uploads/2025/04/Dragon-Ball-Daima-dublado.jpg",
-      "audio": "Dublado",
-      "audio_modes": [],
-      "players": [],
-      "state": "pending",
-      "player_state": "pending",
-      "players_valid": 0
+      "audio": "Legendado",
+      "audio_modes": [
+        "legendado"
+      ],
+      "players": [
+        {
+          "label": "Legendado · 720p",
+          "type": "hls",
+          "url": "https://akumast.net/i/e5Z9DJ1mP9RXFFkVx1e1YjALHyiLOvWnj9roX6pCoS7NmFzJMrgOGRVzu6XNQTPA22T5d9waJTMCiWXp04j-UgPRrX7JX8OOYjhedzcxfynsUf_FEDoFy43ZjAsye7FapFMj0SEf8bR3f_dHmOJuQRg36BA/h.jpg",
+          "quality": "720p",
+          "qualities": [
+            "480p",
+            "720p"
+          ],
+          "audio": "legendado",
+          "audio_type": "legendado",
+          "verified_at": "2026-12-02T03:14:13.516Z"
+        }
+      ],
+      "state": "resolved",
+      "player_state": "resolved",
+      "players_valid": 1
     },
     {
       "id": "ep-ef9d75ed3a63b2391a8c4288",
       "number": 14,
       "season": 1,
-      "title": "Episódio 14",
+      "title": "Tabu",
       "kind": "episode",
       "thumbnail": "https://animesdigital.org/wp-content/uploads/2025/04/Dragon-Ball-Daima-dublado.jpg",
-      "audio": "Dublado",
-      "audio_modes": [],
-      "players": [],
-      "state": "pending",
-      "player_state": "pending",
-      "players_valid": 0
+      "audio": "Legendado",
+      "audio_modes": [
+        "legendado"
+      ],
+      "players": [
+        {
+          "label": "Legendado · 720p",
+          "type": "hls",
+          "url": "https://akumast.net/i/UtOIOdvvyCRCxQo_kmR81hKqtX3uyLMrqvNNYMwVetjpJecRghbW6HznTyyEJ8jzJbgE2OjGIZIjRvF7a5ORBjw1AB67Ur28aRDyIKxZVuAN8hTDDW6QJHETOFaoeU8hcIp_VO0wSyp6XilKnYnSMcGRWHc/h.jpg",
+          "quality": "720p",
+          "qualities": [
+            "480p",
+            "720p"
+          ],
+          "audio": "legendado",
+          "audio_type": "legendado",
+          "verified_at": "2026-12-02T03:14:21.470Z"
+        }
+      ],
+      "state": "resolved",
+      "player_state": "resolved",
+      "players_valid": 1
     },
     {
       "id": "ep-781bef8abc097f1e41ce9d97",
       "number": 15,
       "season": 1,
-      "title": "Episódio 15",
+      "title": "Terceiro Olho",
       "kind": "episode",
       "thumbnail": "https://animesdigital.org/wp-content/uploads/2025/04/Dragon-Ball-Daima-dublado.jpg",
       "audio": "Dublado",
@@ -237,7 +582,7 @@
       "id": "ep-95b3147d1a62db37f28b04bf",
       "number": 16,
       "season": 1,
-      "title": "Episódio 16",
+      "title": "Degesu",
       "kind": "episode",
       "thumbnail": "https://animesdigital.org/wp-content/uploads/2025/04/Dragon-Ball-Daima-dublado.jpg",
       "audio": "Dublado",
@@ -251,7 +596,7 @@
       "id": "ep-1303bcdcf557123d77cd5fd9",
       "number": 17,
       "season": 1,
-      "title": "Episódio 17",
+      "title": "Gomah",
       "kind": "episode",
       "thumbnail": "https://animesdigital.org/wp-content/uploads/2025/04/Dragon-Ball-Daima-dublado.jpg",
       "audio": "Dublado",
@@ -265,7 +610,7 @@
       "id": "ep-5fae302d032bfb8e0f50a89c",
       "number": 18,
       "season": 1,
-      "title": "Episódio 18",
+      "title": "Despertar",
       "kind": "episode",
       "thumbnail": "https://animesdigital.org/wp-content/uploads/2025/04/Dragon-Ball-Daima-dublado.jpg",
       "audio": "Dublado",
@@ -279,7 +624,7 @@
       "id": "ep-e1ba2a5c92d7b2942f816288",
       "number": 19,
       "season": 1,
-      "title": "Episódio 19",
+      "title": "Traição",
       "kind": "episode",
       "thumbnail": "https://animesdigital.org/wp-content/uploads/2025/04/Dragon-Ball-Daima-dublado.jpg",
       "audio": "Dublado",
@@ -293,7 +638,7 @@
       "id": "ep-b7f2d95338671dcb52338c51",
       "number": 20,
       "season": 1,
-      "title": "Episódio 20",
+      "title": "Máximo",
       "kind": "episode",
       "thumbnail": "https://animesdigital.org/wp-content/uploads/2025/04/Dragon-Ball-Daima-dublado.jpg",
       "audio": "Dublado",
