@@ -1,31 +1,31 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-02T20:36:47.255Z",
+  "generated_at": "2026-12-02T20:41:47.745Z",
   "source_schema": 3,
   "stats": {
     "anime": 1588,
-    "episodes": 37591,
-    "entries": 7021,
-    "dublado": 1941,
-    "legendado": 5080,
+    "episodes": 37603,
+    "entries": 7050,
+    "dublado": 1949,
+    "legendado": 5101,
     "invalid": 0,
     "duplicate": 0
   },
   "playlists": [
     {
       "file": "playlists/EA-Reader-Animes.m3u",
-      "entries": 7021,
-      "bytes": 3428025
+      "entries": 7050,
+      "bytes": 3444639
     },
     {
       "file": "playlists/Legendados.m3u",
-      "entries": 5080,
-      "bytes": 2429200
+      "entries": 5101,
+      "bytes": 2441544
     },
     {
       "file": "playlists/Qualidade-480p.m3u",
-      "entries": 2362,
-      "bytes": 1046580
+      "entries": 2368,
+      "bytes": 1049448
     },
     {
       "file": "playlists/Por-Anime/07-ghost.m3u",
@@ -34,8 +34,8 @@
     },
     {
       "file": "playlists/Dublados.m3u",
-      "entries": 1941,
-      "bytes": 998833
+      "entries": 1949,
+      "bytes": 1003103
     },
     {
       "file": "playlists/Qualidade-1080p.m3u",
@@ -49,8 +49,8 @@
     },
     {
       "file": "playlists/Qualidade-720p.m3u",
-      "entries": 1635,
-      "bytes": 899498
+      "entries": 1654,
+      "bytes": 911344
     },
     {
       "file": "playlists/Por-Anime/91-days.m3u",
@@ -59,8 +59,8 @@
     },
     {
       "file": "playlists/Qualidade-360p.m3u",
-      "entries": 1549,
-      "bytes": 630185
+      "entries": 1553,
+      "bytes": 632085
     },
     {
       "file": "playlists/Por-Anime/a-certain-magical-index.m3u",
@@ -473,6 +473,11 @@
       "bytes": 17073
     },
     {
+      "file": "playlists/Por-Anime/minha-historia-de-amor-com-yamada-kun-nivel-999.m3u",
+      "entries": 13,
+      "bytes": 8544
+    },
+    {
       "file": "playlists/Por-Anime/miss-kobayashi-s-dragon-maid.m3u",
       "entries": 26,
       "bytes": 16576
@@ -726,6 +731,11 @@
       "file": "playlists/Por-Anime/space-dandy.m3u",
       "entries": 13,
       "bytes": 5639
+    },
+    {
+      "file": "playlists/Por-Anime/spice-and-wolf.m3u",
+      "entries": 16,
+      "bytes": 8086
     },
     {
       "file": "playlists/Por-Anime/stratos-4.m3u",
