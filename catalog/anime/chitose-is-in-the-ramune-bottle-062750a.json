@@ -18,13 +18,15 @@
   "year": 2025,
   "status": "ongoing",
   "audio": "Legendado",
-  "audio_modes": [],
-  "cover": "https://image.tmdb.org/t/p/original/4BE1aoCu5mCG3ZJ7alNDQkB3oK4.jpg",
+  "audio_modes": [
+    "legendado"
+  ],
+  "cover": "https://image.tmdb.org/t/p/original/7tpcFkOpLcWkJU6mV5ooJyHA3DR.jpg",
   "covers": [
-    "https://image.tmdb.org/t/p/original/4BE1aoCu5mCG3ZJ7alNDQkB3oK4.jpg"
+    "https://image.tmdb.org/t/p/original/7tpcFkOpLcWkJU6mV5ooJyHA3DR.jpg"
   ],
   "cover_fallback": false,
-  "updated_at": "2026-12-01T15:03:03.115Z",
+  "updated_at": "2026-12-02T14:01:39.441Z",
   "episodes": [
     {
       "id": "ep-53b705231306c19e73b4c01d",
@@ -305,6 +307,37 @@
       "state": "pending",
       "player_state": "pending",
       "players_valid": 0
+    },
+    {
+      "id": "ep-85e42b5b2a4f9d8c5c25ddd7",
+      "number": 21,
+      "season": 1,
+      "title": "Acendendo um fogo em seu coração",
+      "kind": "episode",
+      "thumbnail": "https://image.tmdb.org/t/p/original/9n956rGFPVHVvFYYU4t5moO68sT.jpg",
+      "audio": "Legendado",
+      "audio_modes": [
+        "legendado"
+      ],
+      "players": [
+        {
+          "label": "Legendado · 1080p",
+          "type": "hls",
+          "url": "https://akumast.net/i/CEPcVJe3GAbOItonDAiAfxwOSeBEWIPVSe1yh9h2whNO7-LeJhzgPCE4FIqRW4vLSbLbyV2nboTDq7JTrHmnqbprATjKOQxZh9IM2npvlx7RwQ/h.jpg",
+          "quality": "1080p",
+          "qualities": [
+            "480p",
+            "720p",
+            "1080p"
+          ],
+          "audio": "legendado",
+          "audio_type": "legendado",
+          "verified_at": "2026-12-02T14:01:39.440Z"
+        }
+      ],
+      "state": "resolved",
+      "player_state": "resolved",
+      "players_valid": 1
     }
   ],
   "chapters": []
