@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-02T16:06:26.670Z",
+  "generated_at": "2026-12-02T16:11:27.425Z",
   "source_schema": 3,
   "stats": {
-    "anime": 1572,
-    "episodes": 37230,
-    "entries": 7000,
-    "dublado": 1923,
+    "anime": 1573,
+    "episodes": 37304,
+    "entries": 7011,
+    "dublado": 1934,
     "legendado": 5077,
     "invalid": 0,
     "duplicate": 0
@@ -14,8 +14,8 @@
   "playlists": [
     {
       "file": "playlists/EA-Reader-Animes.m3u",
-      "entries": 7000,
-      "bytes": 3419297
+      "entries": 7011,
+      "bytes": 3423888
     },
     {
       "file": "playlists/Legendados.m3u",
@@ -34,8 +34,8 @@
     },
     {
       "file": "playlists/Dublados.m3u",
-      "entries": 1923,
-      "bytes": 991327
+      "entries": 1934,
+      "bytes": 995918
     },
     {
       "file": "playlists/Qualidade-1080p.m3u",
@@ -59,8 +59,13 @@
     },
     {
       "file": "playlists/Qualidade-360p.m3u",
-      "entries": 1528,
-      "bytes": 621457
+      "entries": 1539,
+      "bytes": 626048
+    },
+    {
+      "file": "playlists/Por-Anime/a-certain-magical-index.m3u",
+      "entries": 11,
+      "bytes": 4599
     },
     {
       "file": "playlists/Por-Anime/a-returner-s-magic-should-be-special.m3u",
