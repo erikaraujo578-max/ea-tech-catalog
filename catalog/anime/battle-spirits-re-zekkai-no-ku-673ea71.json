@@ -19,14 +19,16 @@
   "year": 2026,
   "status": "ongoing",
   "audio": "Legendado",
-  "audio_modes": [],
+  "audio_modes": [
+    "legendado"
+  ],
   "cover": "https://image.tmdb.org/t/p/original/6jjfwGwjaLIGKstXq2XITgbddAX.jpg",
   "covers": [
     "https://image.tmdb.org/t/p/original/6jjfwGwjaLIGKstXq2XITgbddAX.jpg",
     "https://animesdigital.org/wp-content/uploads/2026/10/assistir-battle-spirits-re-zekkai-no-kuu-todos-os-episodios-online-animes-online.jpg"
   ],
   "cover_fallback": false,
-  "updated_at": "2026-12-01T14:47:13.039Z",
+  "updated_at": "2026-12-02T12:59:27.552Z",
   "episodes": [
     {
       "id": "ep-52f5627ee97b5bcf7a75ec76",
@@ -38,9 +40,9 @@
       "audio": "Legendado",
       "audio_modes": [],
       "players": [],
-      "state": "embed_only",
-      "player_state": "embed_only",
-      "players_valid": 0
+      "state": "resolved",
+      "player_state": "resolved",
+      "players_valid": 2
     },
     {
       "id": "ep-077f2c6951ddfd16e4ce2fe5",
@@ -52,9 +54,9 @@
       "audio": "Legendado",
       "audio_modes": [],
       "players": [],
-      "state": "embed_only",
-      "player_state": "embed_only",
-      "players_valid": 0
+      "state": "resolved",
+      "player_state": "resolved",
+      "players_valid": 2
     },
     {
       "id": "ep-975009adfd56f40e4b1b3207",
@@ -66,9 +68,9 @@
       "audio": "Legendado",
       "audio_modes": [],
       "players": [],
-      "state": "embed_only",
-      "player_state": "embed_only",
-      "players_valid": 0
+      "state": "resolved",
+      "player_state": "resolved",
+      "players_valid": 2
     },
     {
       "id": "ep-175b31f7f29b32927f15988c",
@@ -80,9 +82,9 @@
       "audio": "Legendado",
       "audio_modes": [],
       "players": [],
-      "state": "embed_only",
-      "player_state": "embed_only",
-      "players_valid": 0
+      "state": "resolved",
+      "player_state": "resolved",
+      "players_valid": 2
     },
     {
       "id": "ep-d086aede7526b79fac5742a7",
@@ -94,9 +96,9 @@
       "audio": "Legendado",
       "audio_modes": [],
       "players": [],
-      "state": "embed_only",
-      "player_state": "embed_only",
-      "players_valid": 0
+      "state": "resolved",
+      "player_state": "resolved",
+      "players_valid": 2
     },
     {
       "id": "ep-c270c7813b3bf99d9f36bf5e",
@@ -108,9 +110,9 @@
       "audio": "Legendado",
       "audio_modes": [],
       "players": [],
-      "state": "embed_only",
-      "player_state": "embed_only",
-      "players_valid": 0
+      "state": "resolved",
+      "player_state": "resolved",
+      "players_valid": 2
     },
     {
       "id": "ep-5197e322d1766232ca2c7270",
@@ -122,9 +124,9 @@
       "audio": "Legendado",
       "audio_modes": [],
       "players": [],
-      "state": "embed_only",
-      "player_state": "embed_only",
-      "players_valid": 0
+      "state": "resolved",
+      "player_state": "resolved",
+      "players_valid": 2
     },
     {
       "id": "ep-fc7f4170c4e06a883fccd4f3",
@@ -136,9 +138,40 @@
       "audio": "Legendado",
       "audio_modes": [],
       "players": [],
-      "state": "embed_only",
-      "player_state": "embed_only",
-      "players_valid": 0
+      "state": "resolved",
+      "player_state": "resolved",
+      "players_valid": 2
+    },
+    {
+      "id": "ep-ed426ba30201af3068857ea2",
+      "number": 9,
+      "season": 1,
+      "title": "A Espada da Perdição",
+      "kind": "episode",
+      "thumbnail": "https://image.tmdb.org/t/p/original/1R2AJ72q8spmZNtjyASXqG26bMQ.jpg",
+      "audio": "Legendado",
+      "audio_modes": [
+        "legendado"
+      ],
+      "players": [
+        {
+          "label": "Legendado · 1080p",
+          "type": "hls",
+          "url": "https://akumast.net/i/d9NoE98HVjvMyWXetQ9qlcm6E171Fizi6hOe6R2rM0kJhNVzUnSstssT9pisbF46iFuupzoLKFY2se3SVqV6uW6eal2n1dyQQbIKR_aNpvDJWA/h.jpg",
+          "quality": "1080p",
+          "qualities": [
+            "480p",
+            "720p",
+            "1080p"
+          ],
+          "audio": "legendado",
+          "audio_type": "legendado",
+          "verified_at": "2026-12-02T12:59:27.549Z"
+        }
+      ],
+      "state": "resolved",
+      "player_state": "resolved",
+      "players_valid": 1
     }
   ],
   "chapters": []
