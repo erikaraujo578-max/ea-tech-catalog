@@ -28,7 +28,7 @@
     "https://image.tmdb.org/t/p/original/rncb111IIBmIIO9I9ENW0Xc8mca.jpg"
   ],
   "cover_fallback": false,
-  "updated_at": "2026-12-02T08:44:54.906Z",
+  "updated_at": "2026-12-02T08:45:47.182Z",
   "episodes": [
     {
       "id": "ep-fae0f5e1dd6f37721766737a",
@@ -178,7 +178,7 @@
           ],
           "audio": "legendado",
           "audio_type": "legendado",
-          "verified_at": "2026-12-02T07:14:23.804Z"
+          "verified_at": "2026-12-02T08:45:19.940Z"
         }
       ],
       "state": "resolved",
@@ -209,7 +209,7 @@
           ],
           "audio": "legendado",
           "audio_type": "legendado",
-          "verified_at": "2026-12-02T07:14:32.550Z"
+          "verified_at": "2026-12-02T08:45:25.205Z"
         }
       ],
       "state": "resolved",
@@ -240,7 +240,7 @@
           ],
           "audio": "legendado",
           "audio_type": "legendado",
-          "verified_at": "2026-12-02T07:14:40.674Z"
+          "verified_at": "2026-12-02T08:45:32.949Z"
         }
       ],
       "state": "resolved",
@@ -271,7 +271,7 @@
           ],
           "audio": "legendado",
           "audio_type": "legendado",
-          "verified_at": "2026-12-02T07:14:47.799Z"
+          "verified_at": "2026-12-02T08:45:40.953Z"
         }
       ],
       "state": "resolved",
@@ -286,11 +286,28 @@
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/g0HRAXfuaxtusTEDfzT1CsUFHV2.jpg",
       "audio": "Legendado",
-      "audio_modes": [],
-      "players": [],
-      "state": "pending",
-      "player_state": "pending",
-      "players_valid": 0
+      "audio_modes": [
+        "legendado"
+      ],
+      "players": [
+        {
+          "label": "Legendado · 1080p",
+          "type": "hls",
+          "url": "https://akumast.net/i/En5POAfMdYw3Xv7qX3rFFi_c2Vx0bUiSnx2kCfkS94iKVAtEvSLkvBNHAx8oq1xLF2klOEKFwYgSH5PBLp5gqRTf5vJAQ7QXIXDU3OXp41M7KQ/h.jpg",
+          "quality": "1080p",
+          "qualities": [
+            "480p",
+            "720p",
+            "1080p"
+          ],
+          "audio": "legendado",
+          "audio_type": "legendado",
+          "verified_at": "2026-12-02T08:45:47.182Z"
+        }
+      ],
+      "state": "resolved",
+      "player_state": "resolved",
+      "players_valid": 1
     }
   ],
   "chapters": []
