@@ -18,14 +18,16 @@
   "year": 2026,
   "status": "ongoing",
   "audio": "Legendado",
-  "audio_modes": [],
+  "audio_modes": [
+    "legendado"
+  ],
   "cover": "https://image.tmdb.org/t/p/original/buSXWw9d5xYYOBc2qTK5I92jULI.jpg",
   "covers": [
     "https://image.tmdb.org/t/p/original/buSXWw9d5xYYOBc2qTK5I92jULI.jpg",
     "https://animesdigital.org/wp-content/uploads/2026/10/assistir-magic-knight-rayearth-2026-todos-os-episodios-online-animes-online.jpg"
   ],
   "cover_fallback": false,
-  "updated_at": "2026-12-02T14:01:26.221Z",
+  "updated_at": "2026-12-03T14:29:57.311Z",
   "episodes": [
     {
       "id": "ep-06e462694c4390b2acd6cfac",
@@ -138,6 +140,37 @@
       "state": "pending",
       "player_state": "pending",
       "players_valid": 0
+    },
+    {
+      "id": "ep-a9c546e7f702b8704b446068",
+      "number": 9,
+      "season": 1,
+      "title": "Episódio 09",
+      "kind": "episode",
+      "thumbnail": "https://image.tmdb.org/t/p/original/ks3nk4qH7wpw3gvhDdCkBMgBNR.jpg",
+      "audio": "Legendado",
+      "audio_modes": [
+        "legendado"
+      ],
+      "players": [
+        {
+          "label": "Legendado · 1080p",
+          "type": "hls",
+          "url": "https://akumast.net/i/-g5JsFG-v20Vc94N5EGqP4klU1dm8-XGLWapwaZJTjkFB_ovqlaxd4ONb7ymWWNxRlz1kS6UUhHNvoViNPG5ke_kzJbb4omKay4PyttRYVasgw/h.jpg",
+          "quality": "1080p",
+          "qualities": [
+            "480p",
+            "720p",
+            "1080p"
+          ],
+          "audio": "legendado",
+          "audio_type": "legendado",
+          "verified_at": "2026-12-03T14:29:57.309Z"
+        }
+      ],
+      "state": "resolved",
+      "player_state": "resolved",
+      "players_valid": 1
     }
   ],
   "chapters": []
