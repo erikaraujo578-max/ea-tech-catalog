@@ -28,7 +28,7 @@
     "https://image.tmdb.org/t/p/original/q1Nm4it71GroM8cQ41nIJmH8M1D.jpg"
   ],
   "cover_fallback": false,
-  "updated_at": "2026-12-03T03:22:12.473Z",
+  "updated_at": "2026-12-03T03:25:22.073Z",
   "episodes": [
     {
       "id": "ep-0f97e63765727fb0976793a5",
@@ -248,11 +248,39 @@
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/ejjc88RetY9MMWMeB7CsNPSEEv3.jpg",
       "audio": "Dublado & Legendado",
-      "audio_modes": [],
-      "players": [],
-      "state": "pending",
-      "player_state": "pending",
-      "players_valid": 0
+      "audio_modes": [
+        "dublado",
+        "legendado"
+      ],
+      "players": [
+        {
+          "label": "Dublado · 360p",
+          "type": "hls",
+          "url": "https://akumast.net/i/oY_O3pwhvj6ZQ7DUb6CDbCXNyK4dedLu4eZitamUXyA_mBeKY23PcY9eImpgo9BMQR3q9DB5R9xnjaswJg/h.jpg",
+          "quality": "360p",
+          "qualities": [
+            "360p"
+          ],
+          "audio": "dublado",
+          "audio_type": "dublado",
+          "verified_at": "2026-12-03T03:22:37.249Z"
+        },
+        {
+          "label": "Legendado · 360p",
+          "type": "hls",
+          "url": "https://akumast.net/i/Av52dxc3Y686ryh0w7VZQqOUQQiBvdMEX4_jvBhnzzNOkVt3F5tQlAZFzPRMid59i6uighnJXm8rEG71Mw/h.jpg",
+          "quality": "360p",
+          "qualities": [
+            "360p"
+          ],
+          "audio": "legendado",
+          "audio_type": "legendado",
+          "verified_at": "2026-12-03T03:22:38.157Z"
+        }
+      ],
+      "state": "resolved",
+      "player_state": "resolved",
+      "players_valid": 2
     },
     {
       "id": "ep-638c22be931ce4ef98f0247e",
@@ -262,11 +290,39 @@
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/5lND5x5CBHAFxi5qxz40GRAHX2o.jpg",
       "audio": "Dublado & Legendado",
-      "audio_modes": [],
-      "players": [],
-      "state": "pending",
-      "player_state": "pending",
-      "players_valid": 0
+      "audio_modes": [
+        "dublado",
+        "legendado"
+      ],
+      "players": [
+        {
+          "label": "Dublado · 360p",
+          "type": "hls",
+          "url": "https://akumast.net/i/vRzfxsoAsD_VHTFXDRmfS4r-pY-PNc3D4mR8l7pOD9fHn9fwybxe-qCwPAWW-8z6rb9yH5OcdoO0EJL7Sg/h.jpg",
+          "quality": "360p",
+          "qualities": [
+            "360p"
+          ],
+          "audio": "dublado",
+          "audio_type": "dublado",
+          "verified_at": "2026-12-03T03:22:43.265Z"
+        },
+        {
+          "label": "Legendado · 360p",
+          "type": "hls",
+          "url": "https://akumast.net/i/oKg-n7vAa01Gao93o-U6sAfsibJ_AbKOEq0w3XMIo0ZoyqbKmP4Y2W9LQf8hlvMoElqWRV8XVf3jExexFQ/h.jpg",
+          "quality": "360p",
+          "qualities": [
+            "360p"
+          ],
+          "audio": "legendado",
+          "audio_type": "legendado",
+          "verified_at": "2026-12-03T03:22:44.352Z"
+        }
+      ],
+      "state": "resolved",
+      "player_state": "resolved",
+      "players_valid": 2
     },
     {
       "id": "ep-c10adb1177bf1bd756ce1884",
@@ -276,11 +332,39 @@
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/sPZ5OvIy8wo6IR3PePNanze1mu6.jpg",
       "audio": "Dublado & Legendado",
-      "audio_modes": [],
-      "players": [],
-      "state": "pending",
-      "player_state": "pending",
-      "players_valid": 0
+      "audio_modes": [
+        "dublado",
+        "legendado"
+      ],
+      "players": [
+        {
+          "label": "Dublado · 360p",
+          "type": "hls",
+          "url": "https://akumast.net/i/_TjZjFtejY9tZeJuCENM-slWKgXRYLf9cdGEVbYS49uDUGX1gygaPE1xJFVZtl3X90tEGBoJXOlJxRmlag/h.jpg",
+          "quality": "360p",
+          "qualities": [
+            "360p"
+          ],
+          "audio": "dublado",
+          "audio_type": "dublado",
+          "verified_at": "2026-12-03T03:22:52.349Z"
+        },
+        {
+          "label": "Legendado · 360p",
+          "type": "hls",
+          "url": "https://akumast.net/i/1iNUZcFhqjrSIekZ3iJG3pm-l-9ZtSWf3m_BcuaO-7qYBJcgGyW64r1cNsXF3mGhvKKsHUWHTITWRF1rjg/h.jpg",
+          "quality": "360p",
+          "qualities": [
+            "360p"
+          ],
+          "audio": "legendado",
+          "audio_type": "legendado",
+          "verified_at": "2026-12-03T03:22:53.936Z"
+        }
+      ],
+      "state": "resolved",
+      "player_state": "resolved",
+      "players_valid": 2
     },
     {
       "id": "ep-d7a9d359e751b998aca4c459",
@@ -290,11 +374,39 @@
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/ophObhUojn7Y00Ltkv2bqfxa466.jpg",
       "audio": "Dublado & Legendado",
-      "audio_modes": [],
-      "players": [],
-      "state": "pending",
-      "player_state": "pending",
-      "players_valid": 0
+      "audio_modes": [
+        "dublado",
+        "legendado"
+      ],
+      "players": [
+        {
+          "label": "Dublado · 360p",
+          "type": "hls",
+          "url": "https://akumast.net/i/UZ_NzGUzaHgmWf9HaJ64spJDPtZpZA_VebEddJgXi1b_D-kNdsiaenJc64FeEKv8EtootpswsuZQFWAdDw/h.jpg",
+          "quality": "360p",
+          "qualities": [
+            "360p"
+          ],
+          "audio": "dublado",
+          "audio_type": "dublado",
+          "verified_at": "2026-12-03T03:23:02.535Z"
+        },
+        {
+          "label": "Legendado · 360p",
+          "type": "hls",
+          "url": "https://akumast.net/i/6x0Cq5iRAhpVtmcLLSSxPKH7rWv0ZqOdxlm8kGogZXVP2wCQLTsQcdzq1rHxA7k0W7duHeNQHBFq7p5aJg/h.jpg",
+          "quality": "360p",
+          "qualities": [
+            "360p"
+          ],
+          "audio": "legendado",
+          "audio_type": "legendado",
+          "verified_at": "2026-12-03T03:23:03.485Z"
+        }
+      ],
+      "state": "resolved",
+      "player_state": "resolved",
+      "players_valid": 2
     },
     {
       "id": "ep-c6faa1550647342bb3104de1",
@@ -304,11 +416,39 @@
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/v3cyeBTQCezHgNxbvcxawp2MrOe.jpg",
       "audio": "Dublado & Legendado",
-      "audio_modes": [],
-      "players": [],
-      "state": "pending",
-      "player_state": "pending",
-      "players_valid": 0
+      "audio_modes": [
+        "dublado",
+        "legendado"
+      ],
+      "players": [
+        {
+          "label": "Dublado · 360p",
+          "type": "hls",
+          "url": "https://akumast.net/i/YoqWJOKeP4jB6WQULs_O71lH61xwMM5UWWetGK5nWM0o3hUGzwI617UnwJv1MCAYSMTolXOyOR_9Q4ckHQ/h.jpg",
+          "quality": "360p",
+          "qualities": [
+            "360p"
+          ],
+          "audio": "dublado",
+          "audio_type": "dublado",
+          "verified_at": "2026-12-03T03:23:10.552Z"
+        },
+        {
+          "label": "Legendado · 360p",
+          "type": "hls",
+          "url": "https://akumast.net/i/Syd03rJ5Z-MewXUQ7DZfqygK7kDZHXxKvJZu1yA75Ay1t5S1FgPb8JsT1jczKt3Ytfr1GFyppuB36gD_hg/h.jpg",
+          "quality": "360p",
+          "qualities": [
+            "360p"
+          ],
+          "audio": "legendado",
+          "audio_type": "legendado",
+          "verified_at": "2026-12-03T03:23:11.518Z"
+        }
+      ],
+      "state": "resolved",
+      "player_state": "resolved",
+      "players_valid": 2
     },
     {
       "id": "ep-15dae075c9f6a754bc094bd7",
@@ -318,11 +458,39 @@
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/j2P3RqMJ55EFq6paGeUrBtUK4VB.jpg",
       "audio": "Dublado & Legendado",
-      "audio_modes": [],
-      "players": [],
-      "state": "pending",
-      "player_state": "pending",
-      "players_valid": 0
+      "audio_modes": [
+        "dublado",
+        "legendado"
+      ],
+      "players": [
+        {
+          "label": "Dublado · 360p",
+          "type": "hls",
+          "url": "https://akumast.net/i/-AyAHJylaEr3mMUeQlGubnvP9oPrKZ9RCAhmvwmHKu4DvWAx-i6dfOmEa5ebVU1W3sKrnhPFgTRTBp1Z3A/h.jpg",
+          "quality": "360p",
+          "qualities": [
+            "360p"
+          ],
+          "audio": "dublado",
+          "audio_type": "dublado",
+          "verified_at": "2026-12-03T03:23:19.595Z"
+        },
+        {
+          "label": "Legendado · 360p",
+          "type": "hls",
+          "url": "https://akumast.net/i/5t3Ee46Gr90L-TcbTgYHftBCcDjiq1whuxTSzLEPZkGdvGvBhmZNTl6d6rEDjFRnVXBKsWbfYut48IIPXw/h.jpg",
+          "quality": "360p",
+          "qualities": [
+            "360p"
+          ],
+          "audio": "legendado",
+          "audio_type": "legendado",
+          "verified_at": "2026-12-03T03:23:20.987Z"
+        }
+      ],
+      "state": "resolved",
+      "player_state": "resolved",
+      "players_valid": 2
     },
     {
       "id": "ep-ce1ffb4821a6f1d8a028f36e",
@@ -331,12 +499,27 @@
       "title": "Pai e filho",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/mNaoUhhKfkOZTaJWOfGXzetspSH.jpg",
-      "audio": "Dublado & Legendado",
-      "audio_modes": [],
-      "players": [],
-      "state": "pending",
-      "player_state": "pending",
-      "players_valid": 0
+      "audio": "Legendado",
+      "audio_modes": [
+        "legendado"
+      ],
+      "players": [
+        {
+          "label": "Legendado · 360p",
+          "type": "hls",
+          "url": "https://akumast.net/i/mGP28dJ_N1OVR3de-Ti7yhazqmCOchANsWiqXZn4w6hCmn4GKasdIKrMbq3LucNmiC3lRlDulMfaCEsrbg/h.jpg",
+          "quality": "360p",
+          "qualities": [
+            "360p"
+          ],
+          "audio": "legendado",
+          "audio_type": "legendado",
+          "verified_at": "2026-12-03T03:23:45.216Z"
+        }
+      ],
+      "state": "resolved",
+      "player_state": "resolved",
+      "players_valid": 1
     },
     {
       "id": "ep-34b44e395e19b4a42dc2f5e8",
@@ -346,11 +529,26 @@
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/8eGSHBqJwdDZYfnE0pUOaUe8Ggz.jpg",
       "audio": "Dublado",
-      "audio_modes": [],
-      "players": [],
-      "state": "pending",
-      "player_state": "pending",
-      "players_valid": 0
+      "audio_modes": [
+        "dublado"
+      ],
+      "players": [
+        {
+          "label": "Dublado · 480p",
+          "type": "hls",
+          "url": "https://akumast.net/i/x8FsYsf5VKYIO_wGCtpdZDoa25uK_hNzKGMCMvS1dG5vR-7U3uPcpf0OeCrrR5SwbJE5ZFGvEst9YfGpSYNgWRcL41eQHI8E7iw/h.jpg",
+          "quality": "480p",
+          "qualities": [
+            "480p"
+          ],
+          "audio": "dublado",
+          "audio_type": "dublado",
+          "verified_at": "2026-12-03T03:23:49.887Z"
+        }
+      ],
+      "state": "resolved",
+      "player_state": "resolved",
+      "players_valid": 1
     },
     {
       "id": "ep-3f2d1a11ed4dcdc404cb5177",
@@ -360,11 +558,26 @@
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/bGuYwftM5lp7ch3nJvfp6TOangk.jpg",
       "audio": "Dublado",
-      "audio_modes": [],
-      "players": [],
-      "state": "pending",
-      "player_state": "pending",
-      "players_valid": 0
+      "audio_modes": [
+        "dublado"
+      ],
+      "players": [
+        {
+          "label": "Dublado · 480p",
+          "type": "hls",
+          "url": "https://akumast.net/i/VUxqa6Ml5fVdXGAacRrdE-M-KZ8pFQ53QONP1g0yQCFWYz-3MscdBomUrQCV6vGz11ptHHdegjDnqHrmR-uaFESOsoshRyQMa-o/h.jpg",
+          "quality": "480p",
+          "qualities": [
+            "480p"
+          ],
+          "audio": "dublado",
+          "audio_type": "dublado",
+          "verified_at": "2026-12-03T03:23:58.923Z"
+        }
+      ],
+      "state": "resolved",
+      "player_state": "resolved",
+      "players_valid": 1
     },
     {
       "id": "ep-463cc996ec3ca975d6b6f15e",
@@ -374,11 +587,26 @@
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/s5az4gqNK7gHlIjCPiCUjFWSvjh.jpg",
       "audio": "Dublado",
-      "audio_modes": [],
-      "players": [],
-      "state": "pending",
-      "player_state": "pending",
-      "players_valid": 0
+      "audio_modes": [
+        "dublado"
+      ],
+      "players": [
+        {
+          "label": "Dublado · 480p",
+          "type": "hls",
+          "url": "https://akumast.net/i/AR7hadgrN3xsPTOLpIOzToMg_IHcsYUVOTMzpbDHrfaXamP7ajUfCfyHADdr1YI2MlGfRlf7y88bi433zAWVaExpK_iHSHB15qk/h.jpg",
+          "quality": "480p",
+          "qualities": [
+            "480p"
+          ],
+          "audio": "dublado",
+          "audio_type": "dublado",
+          "verified_at": "2026-12-03T03:24:03.147Z"
+        }
+      ],
+      "state": "resolved",
+      "player_state": "resolved",
+      "players_valid": 1
     },
     {
       "id": "ep-1f5c2e2d495201979ee70d57",
@@ -388,11 +616,26 @@
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/wODwUGbU2VEQ3Y7uczC3whHAdOZ.jpg",
       "audio": "Dublado",
-      "audio_modes": [],
-      "players": [],
-      "state": "pending",
-      "player_state": "pending",
-      "players_valid": 0
+      "audio_modes": [
+        "dublado"
+      ],
+      "players": [
+        {
+          "label": "Dublado · 480p",
+          "type": "hls",
+          "url": "https://akumast.net/i/mLxwrHZQ62jcoXlkmxCEn5GhXgYpm9bUlHndVUi2KK5XVUU-87a6AmarDJRzC7ghVShx4qrMIUbd43ECMJqY0RN0o95L3J_r8Iw/h.jpg",
+          "quality": "480p",
+          "qualities": [
+            "480p"
+          ],
+          "audio": "dublado",
+          "audio_type": "dublado",
+          "verified_at": "2026-12-03T03:24:13.356Z"
+        }
+      ],
+      "state": "resolved",
+      "player_state": "resolved",
+      "players_valid": 1
     },
     {
       "id": "ep-71d6a17b9a19341e865c0eb9",
@@ -402,11 +645,26 @@
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/sKyxqVR2UVis0mpmF09yPU7jcuI.jpg",
       "audio": "Dublado",
-      "audio_modes": [],
-      "players": [],
-      "state": "pending",
-      "player_state": "pending",
-      "players_valid": 0
+      "audio_modes": [
+        "dublado"
+      ],
+      "players": [
+        {
+          "label": "Dublado · 480p",
+          "type": "hls",
+          "url": "https://akumast.net/i/zCPnXyJ1OgfJSuAEPXs22pEZp9kEL7C-nN4KdDH2IR_OrNtR7GtA8PK7u5j54dYKhxwz85dcYAy81mEaIULjzwGCUbfcCyYUpNc/h.jpg",
+          "quality": "480p",
+          "qualities": [
+            "480p"
+          ],
+          "audio": "dublado",
+          "audio_type": "dublado",
+          "verified_at": "2026-12-03T03:24:20.034Z"
+        }
+      ],
+      "state": "resolved",
+      "player_state": "resolved",
+      "players_valid": 1
     },
     {
       "id": "ep-4624ecd8d60174b56d6f02a8",
@@ -416,11 +674,26 @@
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/bN49nDXhwILNuJyyWHi1ZyF7jT0.jpg",
       "audio": "Dublado",
-      "audio_modes": [],
-      "players": [],
-      "state": "pending",
-      "player_state": "pending",
-      "players_valid": 0
+      "audio_modes": [
+        "dublado"
+      ],
+      "players": [
+        {
+          "label": "Dublado · 480p",
+          "type": "hls",
+          "url": "https://akumast.net/i/5Zlu0XvwGlWiNoXGlYg1h6u9jvRcjB6hnQGdFYjAHExgqKX1nzVd6OM4JyTKBUAMF5Hcc1feGPeTCywGm-PYaqmlN9cfOncDnSs/h.jpg",
+          "quality": "480p",
+          "qualities": [
+            "480p"
+          ],
+          "audio": "dublado",
+          "audio_type": "dublado",
+          "verified_at": "2026-12-03T03:24:27.570Z"
+        }
+      ],
+      "state": "resolved",
+      "player_state": "resolved",
+      "players_valid": 1
     },
     {
       "id": "ep-f324259c9011170e12877f4b",
@@ -430,11 +703,26 @@
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/mrmWsstoxohJm3fEnUB3iuJS6DN.jpg",
       "audio": "Dublado",
-      "audio_modes": [],
-      "players": [],
-      "state": "pending",
-      "player_state": "pending",
-      "players_valid": 0
+      "audio_modes": [
+        "dublado"
+      ],
+      "players": [
+        {
+          "label": "Dublado · 480p",
+          "type": "hls",
+          "url": "https://akumast.net/i/o595VeDkmrqZbtpOaMvYb4yPQ6nWqUTUb8r1jRAbxwThDUXzsAit5n1hdeELurzYw_iDsUIMfPhzas92OEU9EEFUt9dVOZwJPn8/h.jpg",
+          "quality": "480p",
+          "qualities": [
+            "480p"
+          ],
+          "audio": "dublado",
+          "audio_type": "dublado",
+          "verified_at": "2026-12-03T03:24:36.019Z"
+        }
+      ],
+      "state": "resolved",
+      "player_state": "resolved",
+      "players_valid": 1
     },
     {
       "id": "ep-a1b1945bf61ff2522028aab2",
@@ -444,11 +732,26 @@
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/ltidECvVl2VJRDEtpgbTu9h0VpU.jpg",
       "audio": "Dublado",
-      "audio_modes": [],
-      "players": [],
-      "state": "pending",
-      "player_state": "pending",
-      "players_valid": 0
+      "audio_modes": [
+        "dublado"
+      ],
+      "players": [
+        {
+          "label": "Dublado · 480p",
+          "type": "hls",
+          "url": "https://akumast.net/i/9fT5GAWYOYcAu4fZLOvYx5Ppn-B9XsiT5HtXuCYeqTem339XgItLYyRFtKyNdzIUH7Rpf8SBcI7Lj8QuNWURL7GlA5n5G_kW-uw/h.jpg",
+          "quality": "480p",
+          "qualities": [
+            "480p"
+          ],
+          "audio": "dublado",
+          "audio_type": "dublado",
+          "verified_at": "2026-12-03T03:24:48.199Z"
+        }
+      ],
+      "state": "resolved",
+      "player_state": "resolved",
+      "players_valid": 1
     },
     {
       "id": "ep-f0972384f1d6c0a7ac236d43",
@@ -458,11 +761,26 @@
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/cnR6RcxF4GE3ZmDHwEEghgdOz4a.jpg",
       "audio": "Dublado",
-      "audio_modes": [],
-      "players": [],
-      "state": "pending",
-      "player_state": "pending",
-      "players_valid": 0
+      "audio_modes": [
+        "dublado"
+      ],
+      "players": [
+        {
+          "label": "Dublado · 480p",
+          "type": "hls",
+          "url": "https://akumast.net/i/q7e-o4tqExQ0_olSO-whhHBNaD4cafUzlNu5RHAl0XnTJ1SVAuqh8v_4jBvlIYX4iNnxo-yuT8tDnFjXDM0ZTJbencDPFIU1fFA/h.jpg",
+          "quality": "480p",
+          "qualities": [
+            "480p"
+          ],
+          "audio": "dublado",
+          "audio_type": "dublado",
+          "verified_at": "2026-12-03T03:24:56.115Z"
+        }
+      ],
+      "state": "resolved",
+      "player_state": "resolved",
+      "players_valid": 1
     },
     {
       "id": "ep-85486d19e4a63c780f93121e",
@@ -472,11 +790,26 @@
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/qNGab174Cb5TX2f6xpWls4WSjoG.jpg",
       "audio": "Dublado",
-      "audio_modes": [],
-      "players": [],
-      "state": "pending",
-      "player_state": "pending",
-      "players_valid": 0
+      "audio_modes": [
+        "dublado"
+      ],
+      "players": [
+        {
+          "label": "Dublado · 480p",
+          "type": "hls",
+          "url": "https://akumast.net/i/V-61PFdOcl8c6S-fZtmoGucnqG6GktzMVeztdl9tvAoRKfJ2qemwZ--3avvpYGNeGCa8wSvJXbhU4aMCz5XV-XWbSqtXLA66fAlk/h.jpg",
+          "quality": "480p",
+          "qualities": [
+            "480p"
+          ],
+          "audio": "dublado",
+          "audio_type": "dublado",
+          "verified_at": "2026-12-03T03:25:05.328Z"
+        }
+      ],
+      "state": "resolved",
+      "player_state": "resolved",
+      "players_valid": 1
     },
     {
       "id": "ep-c7a23809e2940e2441093352",
@@ -486,11 +819,26 @@
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/r46ZZCcKumbhKXPUeQn2zS0tVV8.jpg",
       "audio": "Dublado",
-      "audio_modes": [],
-      "players": [],
-      "state": "pending",
-      "player_state": "pending",
-      "players_valid": 0
+      "audio_modes": [
+        "dublado"
+      ],
+      "players": [
+        {
+          "label": "Dublado · 480p",
+          "type": "hls",
+          "url": "https://akumast.net/i/uwmAM4Y_1cTwLgMj_fhD-MJ0lyqJZ3-C8OI7bbg4IpqOpEkTREoeKVLR-j3ZQyX1MsCYq22wPvEo4o1FLgDvXvE5XLMXhb2gJ7h7/h.jpg",
+          "quality": "480p",
+          "qualities": [
+            "480p"
+          ],
+          "audio": "dublado",
+          "audio_type": "dublado",
+          "verified_at": "2026-12-03T03:25:13.108Z"
+        }
+      ],
+      "state": "resolved",
+      "player_state": "resolved",
+      "players_valid": 1
     },
     {
       "id": "ep-421c1062572da6e409b7086a",
@@ -500,11 +848,26 @@
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/nxIEEzjSJCyNvIhlEFzbIYxny63.jpg",
       "audio": "Dublado",
-      "audio_modes": [],
-      "players": [],
-      "state": "pending",
-      "player_state": "pending",
-      "players_valid": 0
+      "audio_modes": [
+        "dublado"
+      ],
+      "players": [
+        {
+          "label": "Dublado · 480p",
+          "type": "hls",
+          "url": "https://akumast.net/i/HCn_dD0ikGEA46mEKbylPLxQn-1kis9HvE6czkX6No6XvhLlwVUmOl0SQvL5faSK2Y2t4ygOI4O9_uP6wJkH_tIUO3MfOjcZ_MG1/h.jpg",
+          "quality": "480p",
+          "qualities": [
+            "480p"
+          ],
+          "audio": "dublado",
+          "audio_type": "dublado",
+          "verified_at": "2026-12-03T03:25:22.072Z"
+        }
+      ],
+      "state": "resolved",
+      "player_state": "resolved",
+      "players_valid": 1
     }
   ],
   "chapters": []
