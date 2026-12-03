@@ -1,26 +1,26 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-03T00:32:09.825Z",
+  "generated_at": "2026-12-03T00:37:10.216Z",
   "source_schema": 3,
   "stats": {
     "anime": 1596,
-    "episodes": 37746,
-    "entries": 7160,
+    "episodes": 37796,
+    "entries": 7168,
     "dublado": 1977,
-    "legendado": 5183,
+    "legendado": 5191,
     "invalid": 0,
     "duplicate": 0
   },
   "playlists": [
     {
       "file": "playlists/EA-Reader-Animes.m3u",
-      "entries": 7160,
-      "bytes": 3504787
+      "entries": 7168,
+      "bytes": 3508255
     },
     {
       "file": "playlists/Legendados.m3u",
-      "entries": 5183,
-      "bytes": 2484877
+      "entries": 5191,
+      "bytes": 2488345
     },
     {
       "file": "playlists/Qualidade-480p.m3u",
@@ -59,8 +59,8 @@
     },
     {
       "file": "playlists/Qualidade-360p.m3u",
-      "entries": 1564,
-      "bytes": 637169
+      "entries": 1572,
+      "bytes": 640637
     },
     {
       "file": "playlists/Por-Anime/a-certain-magical-index.m3u",
@@ -291,6 +291,11 @@
       "file": "playlists/Por-Anime/ginga-hyouryuu-vifam.m3u",
       "entries": 46,
       "bytes": 18577
+    },
+    {
+      "file": "playlists/Por-Anime/golden-kamuy.m3u",
+      "entries": 8,
+      "bytes": 3476
     },
     {
       "file": "playlists/Por-Anime/golden-time.m3u",
