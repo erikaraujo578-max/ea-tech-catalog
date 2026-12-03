@@ -28,7 +28,7 @@
     "https://image.tmdb.org/t/p/original/p0efjxffhc09M3A3bvqDVss5aIa.jpg"
   ],
   "cover_fallback": false,
-  "updated_at": "2026-12-03T08:17:37.791Z",
+  "updated_at": "2026-12-03T08:18:55.815Z",
   "episodes": [
     {
       "id": "ep-c6261aa3f1e7daa4f6acc6c7",
@@ -484,7 +484,7 @@
           ],
           "audio": "legendado",
           "audio_type": "legendado",
-          "verified_at": "2026-12-02T09:12:00.436Z"
+          "verified_at": "2026-12-03T08:18:04.460Z"
         }
       ],
       "state": "resolved",
@@ -515,7 +515,7 @@
           ],
           "audio": "legendado",
           "audio_type": "legendado",
-          "verified_at": "2026-12-02T09:12:05.319Z"
+          "verified_at": "2026-12-03T08:18:13.497Z"
         }
       ],
       "state": "resolved",
@@ -546,7 +546,7 @@
           ],
           "audio": "legendado",
           "audio_type": "legendado",
-          "verified_at": "2026-12-02T09:12:11.449Z"
+          "verified_at": "2026-12-03T08:18:21.443Z"
         }
       ],
       "state": "resolved",
@@ -577,7 +577,7 @@
           ],
           "audio": "legendado",
           "audio_type": "legendado",
-          "verified_at": "2026-12-02T09:12:18.425Z"
+          "verified_at": "2026-12-03T08:18:27.994Z"
         }
       ],
       "state": "resolved",
@@ -608,7 +608,7 @@
           ],
           "audio": "legendado",
           "audio_type": "legendado",
-          "verified_at": "2026-12-02T09:12:24.482Z"
+          "verified_at": "2026-12-03T08:18:34.586Z"
         }
       ],
       "state": "resolved",
@@ -639,7 +639,7 @@
           ],
           "audio": "legendado",
           "audio_type": "legendado",
-          "verified_at": "2026-12-02T09:12:30.456Z"
+          "verified_at": "2026-12-03T08:18:43.766Z"
         }
       ],
       "state": "resolved",
@@ -670,7 +670,7 @@
           ],
           "audio": "legendado",
           "audio_type": "legendado",
-          "verified_at": "2026-12-02T09:12:36.373Z"
+          "verified_at": "2026-12-03T08:18:50.516Z"
         }
       ],
       "state": "resolved",
@@ -685,11 +685,28 @@
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/p0efjxffhc09M3A3bvqDVss5aIa.jpg",
       "audio": "Legendado",
-      "audio_modes": [],
-      "players": [],
-      "state": "pending",
-      "player_state": "pending",
-      "players_valid": 0
+      "audio_modes": [
+        "legendado"
+      ],
+      "players": [
+        {
+          "label": "Legendado · 1080p",
+          "type": "hls",
+          "url": "https://akumast.net/i/eypds6TQB6W8Q81gH9GlJ1koTHE3fVXYCd3uHE1fmVYG5HeyFLGyeb13xujtDI-rhdBpSrpoAKFGjdzdBAzwaRT8LS59YLJDzazn0MmhWxbYJg/h.jpg",
+          "quality": "1080p",
+          "qualities": [
+            "480p",
+            "720p",
+            "1080p"
+          ],
+          "audio": "legendado",
+          "audio_type": "legendado",
+          "verified_at": "2026-12-03T08:18:55.813Z"
+        }
+      ],
+      "state": "resolved",
+      "player_state": "resolved",
+      "players_valid": 1
     }
   ],
   "chapters": []
