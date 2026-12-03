@@ -1,26 +1,26 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-03T03:17:26.027Z",
+  "generated_at": "2026-12-03T03:22:26.350Z",
   "source_schema": 3,
   "stats": {
-    "anime": 1608,
-    "episodes": 38023,
-    "entries": 7391,
-    "dublado": 2029,
-    "legendado": 5362,
+    "anime": 1609,
+    "episodes": 38047,
+    "entries": 7401,
+    "dublado": 2034,
+    "legendado": 5367,
     "invalid": 0,
     "duplicate": 0
   },
   "playlists": [
     {
       "file": "playlists/EA-Reader-Animes.m3u",
-      "entries": 7391,
-      "bytes": 3606771
+      "entries": 7401,
+      "bytes": 3610517
     },
     {
       "file": "playlists/Legendados.m3u",
-      "entries": 5362,
-      "bytes": 2563429
+      "entries": 5367,
+      "bytes": 2565312
     },
     {
       "file": "playlists/Qualidade-480p.m3u",
@@ -34,8 +34,8 @@
     },
     {
       "file": "playlists/Dublados.m3u",
-      "entries": 2029,
-      "bytes": 1043350
+      "entries": 2034,
+      "bytes": 1045213
     },
     {
       "file": "playlists/Qualidade-1080p.m3u",
@@ -59,8 +59,8 @@
     },
     {
       "file": "playlists/Qualidade-360p.m3u",
-      "entries": 1589,
-      "bytes": 647472
+      "entries": 1599,
+      "bytes": 651218
     },
     {
       "file": "playlists/Por-Anime/a-certain-magical-index.m3u",
@@ -436,6 +436,11 @@
       "file": "playlists/Por-Anime/kamisama-hajimemashita.m3u",
       "entries": 27,
       "bytes": 12754
+    },
+    {
+      "file": "playlists/Por-Anime/kengan-ashura.m3u",
+      "entries": 10,
+      "bytes": 3754
     },
     {
       "file": "playlists/Por-Anime/komi-can-t-communicate.m3u",
