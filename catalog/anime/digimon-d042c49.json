@@ -35,7 +35,7 @@
     "https://image.tmdb.org/t/p/original/AbT9t6OXlGEiR2a6DjV5O3r4wws.jpg"
   ],
   "cover_fallback": false,
-  "updated_at": "2026-12-03T02:52:09.085Z",
+  "updated_at": "2026-12-03T02:57:07.174Z",
   "episodes": [
     {
       "id": "ep-28ad1343989610994988a06f",
@@ -1110,12 +1110,40 @@
       "title": "Castelo Mágico de Myotismon",
       "kind": "episode",
       "thumbnail": "https://animesdigital.org/wp-content/uploads/2021/10/assistir-digimon-adventure-dublado-todos-os-episodios-online-animesdigital.jpg",
-      "audio": "Dublado",
-      "audio_modes": [],
-      "players": [],
+      "audio": "Dublado & Legendado",
+      "audio_modes": [
+        "dublado",
+        "legendado"
+      ],
+      "players": [
+        {
+          "label": "Dublado · 480p",
+          "type": "hls",
+          "url": "https://akumast.net/i/LifSLnkLQuwNgGL5-Vc-t3yRFR-D3_vhNKbOXWZOGbiv7xRgJpr6rBM_CpVqMIiwd3SO_f8rtwfvzDD5AP71lNHqRM0/h.jpg",
+          "quality": "480p",
+          "qualities": [
+            "480p"
+          ],
+          "audio": "dublado",
+          "audio_type": "dublado",
+          "verified_at": "2026-12-03T02:52:40.365Z"
+        },
+        {
+          "label": "Legendado · 480p",
+          "type": "hls",
+          "url": "https://akumast.net/i/CCsG_rGP3pe4mCQqhNK7yFH-VEn0mIJ0Csnhl-CRBvVWCCzbIeBGMWurEiFLhU_Jgek35ce9wv9MZvIu/h.jpg",
+          "quality": "480p",
+          "qualities": [
+            "480p"
+          ],
+          "audio": "legendado",
+          "audio_type": "legendado",
+          "verified_at": "2026-12-03T02:52:41.050Z"
+        }
+      ],
       "state": "resolved",
       "player_state": "resolved",
-      "players_valid": 3
+      "players_valid": 9
     },
     {
       "id": "ep-13a6acb480b40eb49f6d6865",
@@ -1124,12 +1152,40 @@
       "title": "Voltando para o Japão",
       "kind": "episode",
       "thumbnail": "https://animesdigital.org/wp-content/uploads/2021/10/assistir-digimon-adventure-dublado-todos-os-episodios-online-animesdigital.jpg",
-      "audio": "Dublado",
-      "audio_modes": [],
-      "players": [],
+      "audio": "Dublado & Legendado",
+      "audio_modes": [
+        "dublado",
+        "legendado"
+      ],
+      "players": [
+        {
+          "label": "Dublado · 480p",
+          "type": "hls",
+          "url": "https://akumast.net/i/cxQLkHEm4YepybbcG8y5ub6VbvIeXZRK15Zs0yAfvkx0eS_krVzxUZWy4Fk5IG58Zv3D3TtjcnyfO3g5jVVyteeblV8/h.jpg",
+          "quality": "480p",
+          "qualities": [
+            "480p"
+          ],
+          "audio": "dublado",
+          "audio_type": "dublado",
+          "verified_at": "2026-12-03T02:52:59.445Z"
+        },
+        {
+          "label": "Legendado · 480p",
+          "type": "hls",
+          "url": "https://akumast.net/i/a30xj8fQ_UVNZA2QrEG5HAWEZgAhTYi1XJ4BFywSH-RdcLReH7GSrYN2ibaWtex--Pi1eA1mQOApKtQj/h.jpg",
+          "quality": "480p",
+          "qualities": [
+            "480p"
+          ],
+          "audio": "legendado",
+          "audio_type": "legendado",
+          "verified_at": "2026-12-03T02:53:01.031Z"
+        }
+      ],
       "state": "resolved",
       "player_state": "resolved",
-      "players_valid": 3
+      "players_valid": 9
     },
     {
       "id": "ep-2c3a3b5fe1522867fe9139d0",
@@ -1138,12 +1194,40 @@
       "title": "A Primeira Batalha no Japão",
       "kind": "episode",
       "thumbnail": "https://animesdigital.org/wp-content/uploads/2021/10/assistir-digimon-adventure-dublado-todos-os-episodios-online-animesdigital.jpg",
-      "audio": "Dublado",
-      "audio_modes": [],
-      "players": [],
+      "audio": "Dublado & Legendado",
+      "audio_modes": [
+        "dublado",
+        "legendado"
+      ],
+      "players": [
+        {
+          "label": "Dublado · 480p",
+          "type": "hls",
+          "url": "https://akumast.net/i/uGZDCxi6anxMLmU-GV1e3-QpvSzsTGodbYPzRCorcTY-OCk-lwd1u95sXVJRVFXGm542HjJaTMTH9uTi6YMyEIWej8k/h.jpg",
+          "quality": "480p",
+          "qualities": [
+            "480p"
+          ],
+          "audio": "dublado",
+          "audio_type": "dublado",
+          "verified_at": "2026-12-03T02:53:15.380Z"
+        },
+        {
+          "label": "Legendado · 480p",
+          "type": "hls",
+          "url": "https://akumast.net/i/g6SHY8PNqt9rtkEsywZ3hHPwYFAyX6fTJKVs7SoflchLsSALyfxYX_hQNZVa_jsTdZ7XW8TdeBaCo77m/h.jpg",
+          "quality": "480p",
+          "qualities": [
+            "480p"
+          ],
+          "audio": "legendado",
+          "audio_type": "legendado",
+          "verified_at": "2026-12-03T02:53:16.182Z"
+        }
+      ],
       "state": "resolved",
       "player_state": "resolved",
-      "players_valid": 3
+      "players_valid": 9
     },
     {
       "id": "ep-aa969752f8abdc1575eea072",
@@ -1152,12 +1236,40 @@
       "title": "Longa Viagem para Casa",
       "kind": "episode",
       "thumbnail": "https://animesdigital.org/wp-content/uploads/2021/10/assistir-digimon-adventure-dublado-todos-os-episodios-online-animesdigital.jpg",
-      "audio": "Dublado",
-      "audio_modes": [],
-      "players": [],
+      "audio": "Dublado & Legendado",
+      "audio_modes": [
+        "dublado",
+        "legendado"
+      ],
+      "players": [
+        {
+          "label": "Dublado · 480p",
+          "type": "hls",
+          "url": "https://akumast.net/i/0SodWyuluTYnEtYv3oj_IUaWIwSXOHNpqPvqED-wsgv2yxNnE5GipXOPUSLsT1FnlIglwxVKfkWQ4tSLQjcd_HA-H5E/h.jpg",
+          "quality": "480p",
+          "qualities": [
+            "480p"
+          ],
+          "audio": "dublado",
+          "audio_type": "dublado",
+          "verified_at": "2026-12-03T02:53:35.203Z"
+        },
+        {
+          "label": "Legendado · 480p",
+          "type": "hls",
+          "url": "https://akumast.net/i/wFCpoasEd25nXV949w0S0xn1yRb5paw8QkOHzWhhfJxzao2PfvsSSlVgipAHEtFXDgQx6rTb1lpj2xn3/h.jpg",
+          "quality": "480p",
+          "qualities": [
+            "480p"
+          ],
+          "audio": "legendado",
+          "audio_type": "legendado",
+          "verified_at": "2026-12-03T02:53:36.482Z"
+        }
+      ],
       "state": "resolved",
       "player_state": "resolved",
-      "players_valid": 3
+      "players_valid": 9
     },
     {
       "id": "ep-50084fa4a111fc586fdf0665",
@@ -1166,12 +1278,40 @@
       "title": "O Monstro Violento",
       "kind": "episode",
       "thumbnail": "https://animesdigital.org/wp-content/uploads/2021/10/assistir-digimon-adventure-dublado-todos-os-episodios-online-animesdigital.jpg",
-      "audio": "Dublado",
-      "audio_modes": [],
-      "players": [],
+      "audio": "Dublado & Legendado",
+      "audio_modes": [
+        "dublado",
+        "legendado"
+      ],
+      "players": [
+        {
+          "label": "Dublado · 480p",
+          "type": "hls",
+          "url": "https://akumast.net/i/1STV-Fb6B4gpvIQ_plAIPawNTs-Z7LGjf7RVY7oiYOgRVp1USJhGUCKOzXcQE7-sSyBZQ1lCMl2SmC17zlBVt7MtC-Y/h.jpg",
+          "quality": "480p",
+          "qualities": [
+            "480p"
+          ],
+          "audio": "dublado",
+          "audio_type": "dublado",
+          "verified_at": "2026-12-03T02:53:53.281Z"
+        },
+        {
+          "label": "Legendado · 480p",
+          "type": "hls",
+          "url": "https://akumast.net/i/eHffJG5rWFwSITJFyPmNyMsk7h_XQOV9KNz1UuXZZVWWP4AHo81--GbiVWO9lfKLnEJRTAwkWFkK1Smb/h.jpg",
+          "quality": "480p",
+          "qualities": [
+            "480p"
+          ],
+          "audio": "legendado",
+          "audio_type": "legendado",
+          "verified_at": "2026-12-03T02:53:54.486Z"
+        }
+      ],
       "state": "resolved",
       "player_state": "resolved",
-      "players_valid": 3
+      "players_valid": 9
     },
     {
       "id": "ep-12fa8b8fba39c716f9b2bc5a",
@@ -1180,12 +1320,40 @@
       "title": "Batalha na Torre de Tóquio",
       "kind": "episode",
       "thumbnail": "https://animesdigital.org/wp-content/uploads/2021/10/assistir-digimon-adventure-dublado-todos-os-episodios-online-animesdigital.jpg",
-      "audio": "Dublado",
-      "audio_modes": [],
-      "players": [],
+      "audio": "Dublado & Legendado",
+      "audio_modes": [
+        "dublado",
+        "legendado"
+      ],
+      "players": [
+        {
+          "label": "Dublado · 480p",
+          "type": "hls",
+          "url": "https://akumast.net/i/D_E9frQiOWD3knbiVL4PkcXZVLcIM6pKLcT6QcXhq6htShPoqxKoYQPQPjXtk4WWUYZYbBNC6xkBBQCk-Jm8FocmE98/h.jpg",
+          "quality": "480p",
+          "qualities": [
+            "480p"
+          ],
+          "audio": "dublado",
+          "audio_type": "dublado",
+          "verified_at": "2026-12-03T02:54:07.803Z"
+        },
+        {
+          "label": "Legendado · 480p",
+          "type": "hls",
+          "url": "https://akumast.net/i/ML0A1M5gRlEOoTHa_aB59EiJyUv0ZTMgOrKtmOHuoZ12lHVJzC0zdohQHTiUY1LipuZ45wLDqTznxeKV/h.jpg",
+          "quality": "480p",
+          "qualities": [
+            "480p"
+          ],
+          "audio": "legendado",
+          "audio_type": "legendado",
+          "verified_at": "2026-12-03T02:54:08.750Z"
+        }
+      ],
       "state": "resolved",
       "player_state": "resolved",
-      "players_valid": 3
+      "players_valid": 9
     },
     {
       "id": "ep-fbfa4ae9614474d709f104ef",
@@ -1194,12 +1362,40 @@
       "title": "s na Cidade dos Jovens",
       "kind": "episode",
       "thumbnail": "https://animesdigital.org/wp-content/uploads/2021/10/assistir-digimon-adventure-dublado-todos-os-episodios-online-animesdigital.jpg",
-      "audio": "Dublado",
-      "audio_modes": [],
-      "players": [],
+      "audio": "Dublado & Legendado",
+      "audio_modes": [
+        "dublado",
+        "legendado"
+      ],
+      "players": [
+        {
+          "label": "Dublado · 480p",
+          "type": "hls",
+          "url": "https://akumast.net/i/QMzv_SZpLFseI517ZGqEiuF0GV4ItDB0_F1Po7-4Wnbij83-tZhwsxNedU30BtAhNbKpUhKT3JeGuY38aV1MN1fDEvw/h.jpg",
+          "quality": "480p",
+          "qualities": [
+            "480p"
+          ],
+          "audio": "dublado",
+          "audio_type": "dublado",
+          "verified_at": "2026-12-03T02:54:28.726Z"
+        },
+        {
+          "label": "Legendado · 480p",
+          "type": "hls",
+          "url": "https://akumast.net/i/8NjhFwmC6DYL-b425rCtEAKm8GFOjyyZkoRNDtrxlw6mR54MumKkCm7eua3P3-s2jxR49v9QZ9v13Qs1/h.jpg",
+          "quality": "480p",
+          "qualities": [
+            "480p"
+          ],
+          "audio": "legendado",
+          "audio_type": "legendado",
+          "verified_at": "2026-12-03T02:54:29.762Z"
+        }
+      ],
       "state": "resolved",
       "player_state": "resolved",
-      "players_valid": 3
+      "players_valid": 9
     },
     {
       "id": "ep-53b19c0ccab8509067fd647b",
@@ -1208,12 +1404,40 @@
       "title": "O Destino Misterioso de Tailmon",
       "kind": "episode",
       "thumbnail": "https://animesdigital.org/wp-content/uploads/2021/10/assistir-digimon-adventure-dublado-todos-os-episodios-online-animesdigital.jpg",
-      "audio": "Dublado",
-      "audio_modes": [],
-      "players": [],
+      "audio": "Dublado & Legendado",
+      "audio_modes": [
+        "dublado",
+        "legendado"
+      ],
+      "players": [
+        {
+          "label": "Dublado · 480p",
+          "type": "hls",
+          "url": "https://akumast.net/i/aGSdaYdX1QA5kCH2C7iJ59yLaM-d_M_Zi3wX77Ci-N-F_oBzifIFF0e0AnEv7-aOrw0IaJiLdww7vQp4k8GaHh0ALgI/h.jpg",
+          "quality": "480p",
+          "qualities": [
+            "480p"
+          ],
+          "audio": "dublado",
+          "audio_type": "dublado",
+          "verified_at": "2026-12-03T02:54:50.047Z"
+        },
+        {
+          "label": "Legendado · 480p",
+          "type": "hls",
+          "url": "https://akumast.net/i/WCLG8oEjG_WZDKOHM1OPvKfvFW-gQ7aKeHz07oECvvErIBGkyfIy_g3-XnjpbsuNAe7dpb5uo_riiMpE/h.jpg",
+          "quality": "480p",
+          "qualities": [
+            "480p"
+          ],
+          "audio": "legendado",
+          "audio_type": "legendado",
+          "verified_at": "2026-12-03T02:54:51.080Z"
+        }
+      ],
       "state": "resolved",
       "player_state": "resolved",
-      "players_valid": 3
+      "players_valid": 9
     },
     {
       "id": "ep-66af6f24f876f839785ae73b",
@@ -1222,12 +1446,40 @@
       "title": "Palmon Digivolve para Lilimon",
       "kind": "episode",
       "thumbnail": "https://animesdigital.org/wp-content/uploads/2021/10/assistir-digimon-adventure-dublado-todos-os-episodios-online-animesdigital.jpg",
-      "audio": "Dublado",
-      "audio_modes": [],
-      "players": [],
+      "audio": "Dublado & Legendado",
+      "audio_modes": [
+        "dublado",
+        "legendado"
+      ],
+      "players": [
+        {
+          "label": "Dublado · 480p",
+          "type": "hls",
+          "url": "https://akumast.net/i/41MF2etoI-HbOSsm40Y6_vnysxIoaRlAs2jQDQ2NS0vsQ9Ikqzdi-8oM5YcBCkmMJMKOVgwrwrKmQ7uUBRJeKYBG-uI/h.jpg",
+          "quality": "480p",
+          "qualities": [
+            "480p"
+          ],
+          "audio": "dublado",
+          "audio_type": "dublado",
+          "verified_at": "2026-12-03T02:55:11.518Z"
+        },
+        {
+          "label": "Legendado · 480p",
+          "type": "hls",
+          "url": "https://akumast.net/i/2epq8Rc7gjNa2FXMa51qfb3aX6iFyE4s_pjG7VQYYI35S7qIuel_hUj-TK88UQ0f9Zyd_BMMItwoLhmi/h.jpg",
+          "quality": "480p",
+          "qualities": [
+            "480p"
+          ],
+          "audio": "legendado",
+          "audio_type": "legendado",
+          "verified_at": "2026-12-03T02:55:12.519Z"
+        }
+      ],
       "state": "resolved",
       "player_state": "resolved",
-      "players_valid": 3
+      "players_valid": 9
     },
     {
       "id": "ep-d43d8a3c55605c1374052a39",
@@ -1236,12 +1488,40 @@
       "title": "A Super Digitransformação de Gomamon",
       "kind": "episode",
       "thumbnail": "https://animesdigital.org/wp-content/uploads/2021/10/assistir-digimon-adventure-dublado-todos-os-episodios-online-animesdigital.jpg",
-      "audio": "Dublado",
-      "audio_modes": [],
-      "players": [],
+      "audio": "Dublado & Legendado",
+      "audio_modes": [
+        "dublado",
+        "legendado"
+      ],
+      "players": [
+        {
+          "label": "Dublado · 480p",
+          "type": "hls",
+          "url": "https://akumast.net/i/hpQoydvOgfU---IUfZrQkX03q8ViXSNfqhcgGvMsIvQ1xu4prspQVODxZ5z4Z1DslXK4x8G7W5WPWWlICX9EjDrCQsg/h.jpg",
+          "quality": "480p",
+          "qualities": [
+            "480p"
+          ],
+          "audio": "dublado",
+          "audio_type": "dublado",
+          "verified_at": "2026-12-03T02:55:36.661Z"
+        },
+        {
+          "label": "Legendado · 480p",
+          "type": "hls",
+          "url": "https://akumast.net/i/_9Sc1P2igNHjk0iLAN8kS2S7V6Amn5dAyxFbu6VCM9GUkrKMBsELZjkK9RdteO4Xpa_yRqGBgJiSLCcN/h.jpg",
+          "quality": "480p",
+          "qualities": [
+            "480p"
+          ],
+          "audio": "legendado",
+          "audio_type": "legendado",
+          "verified_at": "2026-12-03T02:55:38.266Z"
+        }
+      ],
       "state": "resolved",
       "player_state": "resolved",
-      "players_valid": 3
+      "players_valid": 9
     },
     {
       "id": "ep-cb520fca8a0e1d70345618ff",
@@ -1250,12 +1530,40 @@
       "title": "A Super Digitransformação de Tailmon",
       "kind": "episode",
       "thumbnail": "https://animesdigital.org/wp-content/uploads/2021/10/assistir-digimon-adventure-dublado-todos-os-episodios-online-animesdigital.jpg",
-      "audio": "Dublado",
-      "audio_modes": [],
-      "players": [],
+      "audio": "Dublado & Legendado",
+      "audio_modes": [
+        "dublado",
+        "legendado"
+      ],
+      "players": [
+        {
+          "label": "Dublado · 480p",
+          "type": "hls",
+          "url": "https://akumast.net/i/reT7DMBP3KlpK192BY_zqzDRRXo34SJekOyto0ZsidDI-JZpH-NihYaEOCyuWz-XkRnqJ1Fos2dyXxUDs4gNYTDx2KE/h.jpg",
+          "quality": "480p",
+          "qualities": [
+            "480p"
+          ],
+          "audio": "dublado",
+          "audio_type": "dublado",
+          "verified_at": "2026-12-03T02:56:00.286Z"
+        },
+        {
+          "label": "Legendado · 480p",
+          "type": "hls",
+          "url": "https://akumast.net/i/hH8AYikQKu8NrvcnxzdR61wtLXgoDXVn-JNw0j4SxvE2ydVFvBkg1GLR2OjQBEb4gvXvDUmlXT90gYa6/h.jpg",
+          "quality": "480p",
+          "qualities": [
+            "480p"
+          ],
+          "audio": "legendado",
+          "audio_type": "legendado",
+          "verified_at": "2026-12-03T02:56:01.431Z"
+        }
+      ],
       "state": "resolved",
       "player_state": "resolved",
-      "players_valid": 3
+      "players_valid": 9
     },
     {
       "id": "ep-3e3af4468be94a1e2423e850",
@@ -1264,12 +1572,40 @@
       "title": "Venon Myotismon a Besta",
       "kind": "episode",
       "thumbnail": "https://animesdigital.org/wp-content/uploads/2021/10/assistir-digimon-adventure-dublado-todos-os-episodios-online-animesdigital.jpg",
-      "audio": "Dublado",
-      "audio_modes": [],
-      "players": [],
+      "audio": "Dublado & Legendado",
+      "audio_modes": [
+        "dublado",
+        "legendado"
+      ],
+      "players": [
+        {
+          "label": "Dublado · 480p",
+          "type": "hls",
+          "url": "https://akumast.net/i/QQijpY0LOOmF1LqexoM7253lVUQHr2NHwvNaVClKEKUMoZm0j57clL7_Rjzaykq-L74U6q4XvUmy6VcbRXtpK6IUJBc/h.jpg",
+          "quality": "480p",
+          "qualities": [
+            "480p"
+          ],
+          "audio": "dublado",
+          "audio_type": "dublado",
+          "verified_at": "2026-12-03T02:56:23.347Z"
+        },
+        {
+          "label": "Legendado · 480p",
+          "type": "hls",
+          "url": "https://akumast.net/i/7gCKtPTKRNUvjh-9D69-sbVOUGHHy9rXvjCztXVomYa-zqTJPTu1xn7eaoiaPQOagLFwLf-FBwFRRaH1/h.jpg",
+          "quality": "480p",
+          "qualities": [
+            "480p"
+          ],
+          "audio": "legendado",
+          "audio_type": "legendado",
+          "verified_at": "2026-12-03T02:56:24.626Z"
+        }
+      ],
       "state": "resolved",
       "player_state": "resolved",
-      "players_valid": 3
+      "players_valid": 9
     },
     {
       "id": "ep-626ef67a837bf38c2dacfd6b",
@@ -1278,12 +1614,40 @@
       "title": "Dois Mundos Unidos",
       "kind": "episode",
       "thumbnail": "https://animesdigital.org/wp-content/uploads/2021/10/assistir-digimon-adventure-dublado-todos-os-episodios-online-animesdigital.jpg",
-      "audio": "Dublado",
-      "audio_modes": [],
-      "players": [],
+      "audio": "Dublado & Legendado",
+      "audio_modes": [
+        "dublado",
+        "legendado"
+      ],
+      "players": [
+        {
+          "label": "Dublado · 480p",
+          "type": "hls",
+          "url": "https://akumast.net/i/GDPCBwiYA1frA7LK5jH0kfktMz10warJYdQEoBZWx0zUvFqBeT3DBQ__MfvECZS3fSTUvyGoXTaO2C5ZqtsFfj2hvfY/h.jpg",
+          "quality": "480p",
+          "qualities": [
+            "480p"
+          ],
+          "audio": "dublado",
+          "audio_type": "dublado",
+          "verified_at": "2026-12-03T02:56:42.798Z"
+        },
+        {
+          "label": "Legendado · 480p",
+          "type": "hls",
+          "url": "https://akumast.net/i/VAA7YLopWWIJUTInV957Qh2bnkixEstGFiex7gpOisJPQjYqymMT74mVLL1pufw4y_gE3gKoJU8g9y1C/h.jpg",
+          "quality": "480p",
+          "qualities": [
+            "480p"
+          ],
+          "audio": "legendado",
+          "audio_type": "legendado",
+          "verified_at": "2026-12-03T02:56:44.089Z"
+        }
+      ],
       "state": "resolved",
       "player_state": "resolved",
-      "players_valid": 3
+      "players_valid": 9
     },
     {
       "id": "ep-78b222313ed37798ae22a819",
@@ -1292,12 +1656,40 @@
       "title": "Mestres das Trevas versus DigiEscolhidos",
       "kind": "episode",
       "thumbnail": "https://animesdigital.org/wp-content/uploads/2021/10/assistir-digimon-adventure-dublado-todos-os-episodios-online-animesdigital.jpg",
-      "audio": "Dublado",
-      "audio_modes": [],
-      "players": [],
+      "audio": "Dublado & Legendado",
+      "audio_modes": [
+        "dublado",
+        "legendado"
+      ],
+      "players": [
+        {
+          "label": "Dublado · 480p",
+          "type": "hls",
+          "url": "https://akumast.net/i/dTsouuM8TdkrX4a-tNiVaDqB_xaRnL_tJMX_qST06BuSEWCu9XPqCNnWVqvAYBSnLV4UzqT8tdAwCMwOYNtQVDRs8PA/h.jpg",
+          "quality": "480p",
+          "qualities": [
+            "480p"
+          ],
+          "audio": "dublado",
+          "audio_type": "dublado",
+          "verified_at": "2026-12-03T02:57:06.206Z"
+        },
+        {
+          "label": "Legendado · 480p",
+          "type": "hls",
+          "url": "https://akumast.net/i/xk0phBTMT1_xWfskkrSKJFz32Kq65Ew--vOjtQAoOx0HDYwxvAfNT5uqy4r2shssFgbCrJjTZ-OXG5Vi/h.jpg",
+          "quality": "480p",
+          "qualities": [
+            "480p"
+          ],
+          "audio": "legendado",
+          "audio_type": "legendado",
+          "verified_at": "2026-12-03T02:57:07.172Z"
+        }
+      ],
       "state": "resolved",
       "player_state": "resolved",
-      "players_valid": 3
+      "players_valid": 9
     },
     {
       "id": "ep-92b986ba5d4d792d54c01ce4",
