@@ -18,14 +18,16 @@
   "year": 2026,
   "status": "ongoing",
   "audio": "Legendado",
-  "audio_modes": [],
+  "audio_modes": [
+    "legendado"
+  ],
   "cover": "https://image.tmdb.org/t/p/original/deXU3vulNCrUHp4EGPbI91hWBDF.jpg",
   "covers": [
     "https://image.tmdb.org/t/p/original/deXU3vulNCrUHp4EGPbI91hWBDF.jpg",
     "https://animesdigital.org/wp-content/uploads/2026/10/assistir-fx-senshi-kurumi-chan-todos-os-episodios-online-animes-online.jpg"
   ],
   "cover_fallback": false,
-  "updated_at": "2026-12-02T14:57:14.868Z",
+  "updated_at": "2026-12-03T15:01:11.847Z",
   "episodes": [
     {
       "id": "ep-6da8f6cdb168e4b59c5e20c6",
@@ -39,7 +41,7 @@
       "players": [],
       "state": "resolved",
       "player_state": "resolved",
-      "players_valid": 2
+      "players_valid": 3
     },
     {
       "id": "ep-ac99563996ccef14c77a85cb",
@@ -53,7 +55,7 @@
       "players": [],
       "state": "resolved",
       "player_state": "resolved",
-      "players_valid": 2
+      "players_valid": 3
     },
     {
       "id": "ep-ae6c17e9a8909b09837f9e5f",
@@ -67,7 +69,7 @@
       "players": [],
       "state": "resolved",
       "player_state": "resolved",
-      "players_valid": 2
+      "players_valid": 3
     },
     {
       "id": "ep-c991339ebdbf33e50458bd09",
@@ -81,7 +83,7 @@
       "players": [],
       "state": "resolved",
       "player_state": "resolved",
-      "players_valid": 2
+      "players_valid": 3
     },
     {
       "id": "ep-47c935a87a4c80c736341f15",
@@ -95,7 +97,7 @@
       "players": [],
       "state": "resolved",
       "player_state": "resolved",
-      "players_valid": 2
+      "players_valid": 3
     },
     {
       "id": "ep-0f8a07af624b1df34295b2a9",
@@ -109,7 +111,7 @@
       "players": [],
       "state": "resolved",
       "player_state": "resolved",
-      "players_valid": 2
+      "players_valid": 3
     },
     {
       "id": "ep-3679346252eddc3fb3fb4127",
@@ -123,7 +125,7 @@
       "players": [],
       "state": "resolved",
       "player_state": "resolved",
-      "players_valid": 2
+      "players_valid": 3
     },
     {
       "id": "ep-b025eff8875179644b0d3cfb",
@@ -137,7 +139,7 @@
       "players": [],
       "state": "resolved",
       "player_state": "resolved",
-      "players_valid": 2
+      "players_valid": 3
     },
     {
       "id": "ep-04a27611d78ed0ec6d04978a",
@@ -151,7 +153,38 @@
       "players": [],
       "state": "resolved",
       "player_state": "resolved",
-      "players_valid": 2
+      "players_valid": 3
+    },
+    {
+      "id": "ep-d292d9f04adafe4da6a80e88",
+      "number": 10,
+      "season": 1,
+      "title": "Este poderia ser o teto?",
+      "kind": "episode",
+      "thumbnail": "https://image.tmdb.org/t/p/original/871cfHY2GEqwSP4dkMLggCmlbQ4.jpg",
+      "audio": "Legendado",
+      "audio_modes": [
+        "legendado"
+      ],
+      "players": [
+        {
+          "label": "Legendado · 1080p",
+          "type": "hls",
+          "url": "https://akumast.net/i/a585TxrUkg0_hnKN7Cc572dVyJa7zBcVVtWKHfFwF-NiE2F2DI5PHjp9e5fNgIGcdXAeiIvQjn_IHyZPgozRT4tUN-AlQB1kYa9Ziq8Fx_uq-w/h.jpg",
+          "quality": "1080p",
+          "qualities": [
+            "480p",
+            "720p",
+            "1080p"
+          ],
+          "audio": "legendado",
+          "audio_type": "legendado",
+          "verified_at": "2026-12-03T15:01:11.845Z"
+        }
+      ],
+      "state": "resolved",
+      "player_state": "resolved",
+      "players_valid": 1
     }
   ],
   "chapters": []
