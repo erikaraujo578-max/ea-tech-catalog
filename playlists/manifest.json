@@ -1,31 +1,31 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-03T03:32:27.486Z",
+  "generated_at": "2026-12-03T03:37:28.184Z",
   "source_schema": 3,
   "stats": {
-    "anime": 1610,
-    "episodes": 38060,
-    "entries": 7442,
-    "dublado": 2052,
-    "legendado": 5390,
+    "anime": 1613,
+    "episodes": 38224,
+    "entries": 7475,
+    "dublado": 2059,
+    "legendado": 5416,
     "invalid": 0,
     "duplicate": 0
   },
   "playlists": [
     {
       "file": "playlists/EA-Reader-Animes.m3u",
-      "entries": 7442,
-      "bytes": 3629869
+      "entries": 7475,
+      "bytes": 3645237
     },
     {
       "file": "playlists/Legendados.m3u",
-      "entries": 5390,
-      "bytes": 2577785
+      "entries": 5416,
+      "bytes": 2590165
     },
     {
       "file": "playlists/Qualidade-480p.m3u",
-      "entries": 2544,
-      "bytes": 1125141
+      "entries": 2563,
+      "bytes": 1133385
     },
     {
       "file": "playlists/Por-Anime/07-ghost.m3u",
@@ -34,13 +34,13 @@
     },
     {
       "file": "playlists/Dublados.m3u",
-      "entries": 2052,
-      "bytes": 1052092
+      "entries": 2059,
+      "bytes": 1055080
     },
     {
       "file": "playlists/Qualidade-1080p.m3u",
-      "entries": 1519,
-      "bytes": 878173
+      "entries": 1521,
+      "bytes": 879075
     },
     {
       "file": "playlists/Por-Anime/100-coisas-para-fazer-antes-de-virar-zumbi.m3u",
@@ -49,8 +49,8 @@
     },
     {
       "file": "playlists/Qualidade-720p.m3u",
-      "entries": 1767,
-      "bytes": 970496
+      "entries": 1775,
+      "bytes": 974934
     },
     {
       "file": "playlists/Por-Anime/91-days.m3u",
@@ -59,8 +59,8 @@
     },
     {
       "file": "playlists/Qualidade-360p.m3u",
-      "entries": 1612,
-      "bytes": 656083
+      "entries": 1616,
+      "bytes": 657867
     },
     {
       "file": "playlists/Por-Anime/a-certain-magical-index.m3u",
@@ -299,8 +299,8 @@
     },
     {
       "file": "playlists/Por-Anime/gals-can-t-be-kind-to-otaku.m3u",
-      "entries": 4,
-      "bytes": 2260
+      "entries": 12,
+      "bytes": 6698
     },
     {
       "file": "playlists/Por-Anime/gensou-sangokushi-tengen-reishinki.m3u",
@@ -491,6 +491,11 @@
       "file": "playlists/Por-Anime/magical-girl-raising-project-restart.m3u",
       "entries": 1,
       "bytes": 493
+    },
+    {
+      "file": "playlists/Por-Anime/mahou-shoujo-ikusei-keikaku.m3u",
+      "entries": 9,
+      "bytes": 4109
     },
     {
       "file": "playlists/Por-Anime/majin-tantei-nougami-neuro.m3u",
@@ -993,6 +998,11 @@
       "bytes": 5982
     },
     {
+      "file": "playlists/Por-Anime/umayuru.m3u",
+      "entries": 2,
+      "bytes": 910
+    },
+    {
       "file": "playlists/Por-Anime/umi-monogatari-anata-ga-ite-kureta-koto.m3u",
       "entries": 12,
       "bytes": 6213
@@ -1046,6 +1056,11 @@
       "file": "playlists/Por-Anime/yume-tsukai.m3u",
       "entries": 12,
       "bytes": 4699
+    },
+    {
+      "file": "playlists/Por-Anime/zatch-bell.m3u",
+      "entries": 14,
+      "bytes": 5935
     }
   ]
 }
