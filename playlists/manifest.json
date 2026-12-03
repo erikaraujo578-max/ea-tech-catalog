@@ -1,26 +1,26 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-03T01:12:12.602Z",
+  "generated_at": "2026-12-03T01:17:13.018Z",
   "source_schema": 3,
   "stats": {
-    "anime": 1597,
-    "episodes": 37818,
-    "entries": 7221,
+    "anime": 1599,
+    "episodes": 37885,
+    "entries": 7222,
     "dublado": 1977,
-    "legendado": 5244,
+    "legendado": 5245,
     "invalid": 0,
     "duplicate": 0
   },
   "playlists": [
     {
       "file": "playlists/EA-Reader-Animes.m3u",
-      "entries": 7221,
-      "bytes": 3531695
+      "entries": 7222,
+      "bytes": 3532266
     },
     {
       "file": "playlists/Legendados.m3u",
-      "entries": 5244,
-      "bytes": 2511785
+      "entries": 5245,
+      "bytes": 2512356
     },
     {
       "file": "playlists/Qualidade-480p.m3u",
@@ -49,8 +49,8 @@
     },
     {
       "file": "playlists/Qualidade-720p.m3u",
-      "entries": 1747,
-      "bytes": 958598
+      "entries": 1748,
+      "bytes": 959169
     },
     {
       "file": "playlists/Por-Anime/91-days.m3u",
@@ -126,6 +126,11 @@
       "file": "playlists/Por-Anime/bem-vindo-ao-consultorio-de-irabu.m3u",
       "entries": 11,
       "bytes": 4829
+    },
+    {
+      "file": "playlists/Por-Anime/berserk-the-golden-age-arc-iii-the-advent.m3u",
+      "entries": 1,
+      "bytes": 579
     },
     {
       "file": "playlists/Por-Anime/beyblade-burst.m3u",
