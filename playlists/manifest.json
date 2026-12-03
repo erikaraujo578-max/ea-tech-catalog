@@ -1,26 +1,26 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-03T12:28:15.734Z",
+  "generated_at": "2026-12-03T12:33:15.925Z",
   "source_schema": 3,
   "stats": {
     "anime": 1646,
     "episodes": 39208,
-    "entries": 7665,
+    "entries": 7666,
     "dublado": 2104,
-    "legendado": 5561,
+    "legendado": 5562,
     "invalid": 0,
     "duplicate": 0
   },
   "playlists": [
     {
       "file": "playlists/EA-Reader-Animes.m3u",
-      "entries": 7665,
-      "bytes": 3726638
+      "entries": 7666,
+      "bytes": 3727055
     },
     {
       "file": "playlists/Legendados.m3u",
-      "entries": 5561,
-      "bytes": 2653315
+      "entries": 5562,
+      "bytes": 2653732
     },
     {
       "file": "playlists/Qualidade-480p.m3u",
@@ -39,8 +39,8 @@
     },
     {
       "file": "playlists/Qualidade-1080p.m3u",
-      "entries": 1524,
-      "bytes": 880480
+      "entries": 1525,
+      "bytes": 880897
     },
     {
       "file": "playlists/Por-Anime/100-coisas-para-fazer-antes-de-virar-zumbi.m3u",
@@ -736,6 +736,11 @@
       "file": "playlists/Por-Anime/sakurako-san-no-ashimoto-ni-wa-shitai-ga-umatteiru.m3u",
       "entries": 12,
       "bytes": 6337
+    },
+    {
+      "file": "playlists/Por-Anime/sasaki-and-peeps.m3u",
+      "entries": 1,
+      "bytes": 425
     },
     {
       "file": "playlists/Por-Anime/sasameki-koto.m3u",

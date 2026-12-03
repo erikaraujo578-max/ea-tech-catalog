@@ -20,14 +20,16 @@
   "year": 2024,
   "status": "ongoing",
   "audio": "Legendado",
-  "audio_modes": [],
+  "audio_modes": [
+    "legendado"
+  ],
   "cover": "https://image.tmdb.org/t/p/original/kVp4PsyB8V839mGQjkn6kevBwKV.jpg",
   "covers": [
     "https://image.tmdb.org/t/p/original/kVp4PsyB8V839mGQjkn6kevBwKV.jpg",
     "https://animesdigital.org/wp-content/uploads/2026/10/assistir-sasaki-to-pii-chan-season-2-todos-os-episodios-online-animes-online.jpg"
   ],
   "cover_fallback": false,
-  "updated_at": "2026-12-03T12:28:03.945Z",
+  "updated_at": "2026-12-03T12:29:06.927Z",
   "episodes": [
     {
       "id": "ep-684ff8b01832f852b7eca9bc",
@@ -195,7 +197,7 @@
       "players": [],
       "state": "resolved",
       "player_state": "resolved",
-      "players_valid": 2
+      "players_valid": 3
     },
     {
       "id": "ep-084bd699bf12fa7bc741cec4",
@@ -209,7 +211,7 @@
       "players": [],
       "state": "resolved",
       "player_state": "resolved",
-      "players_valid": 2
+      "players_valid": 3
     },
     {
       "id": "ep-a3e3190c780b33fe1ff3b03d",
@@ -223,7 +225,7 @@
       "players": [],
       "state": "resolved",
       "player_state": "resolved",
-      "players_valid": 2
+      "players_valid": 3
     },
     {
       "id": "ep-5f65886a6dc6f473839ec3de",
@@ -237,7 +239,7 @@
       "players": [],
       "state": "resolved",
       "player_state": "resolved",
-      "players_valid": 2
+      "players_valid": 3
     },
     {
       "id": "ep-90c9ed6044bf793238b60b7d",
@@ -251,7 +253,7 @@
       "players": [],
       "state": "resolved",
       "player_state": "resolved",
-      "players_valid": 2
+      "players_valid": 3
     },
     {
       "id": "ep-9db0dbd257d73f14510c8088",
@@ -265,7 +267,7 @@
       "players": [],
       "state": "resolved",
       "player_state": "resolved",
-      "players_valid": 2
+      "players_valid": 3
     },
     {
       "id": "ep-59b8315cfd8ebc3f5d0c5312",
@@ -279,7 +281,7 @@
       "players": [],
       "state": "resolved",
       "player_state": "resolved",
-      "players_valid": 2
+      "players_valid": 3
     },
     {
       "id": "ep-9db7aa3eec0adf199f881b1a",
@@ -293,7 +295,7 @@
       "players": [],
       "state": "resolved",
       "player_state": "resolved",
-      "players_valid": 2
+      "players_valid": 3
     },
     {
       "id": "ep-7d9f733e65d4344b602eac28",
@@ -307,7 +309,7 @@
       "players": [],
       "state": "resolved",
       "player_state": "resolved",
-      "players_valid": 2
+      "players_valid": 3
     },
     {
       "id": "ep-3e2907105e007679e918b916",
@@ -317,11 +319,28 @@
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/nYmW7x8MWtPpODO4Utft4WBYdNB.jpg",
       "audio": "Legendado",
-      "audio_modes": [],
-      "players": [],
-      "state": "pending",
-      "player_state": "pending",
-      "players_valid": 0
+      "audio_modes": [
+        "legendado"
+      ],
+      "players": [
+        {
+          "label": "Legendado · 1080p",
+          "type": "hls",
+          "url": "https://akumast.net/i/ZCUZn3KBRDaUDNsiGpG0bxVVH6WGWW75szQISem38gAAEBx7i27u0RaQl2yk7wQRTBZVYfLIlzcrzdoPpuRhbxfPw6wKmNmejoSHvLCLsvopkQ/h.jpg",
+          "quality": "1080p",
+          "qualities": [
+            "480p",
+            "720p",
+            "1080p"
+          ],
+          "audio": "legendado",
+          "audio_type": "legendado",
+          "verified_at": "2026-12-03T12:29:06.925Z"
+        }
+      ],
+      "state": "resolved",
+      "player_state": "resolved",
+      "players_valid": 1
     }
   ],
   "chapters": []
