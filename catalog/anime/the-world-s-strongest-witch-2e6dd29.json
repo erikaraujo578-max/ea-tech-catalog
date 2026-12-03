@@ -19,14 +19,16 @@
   "year": 2026,
   "status": "ongoing",
   "audio": "Legendado",
-  "audio_modes": [],
+  "audio_modes": [
+    "legendado"
+  ],
   "cover": "https://image.tmdb.org/t/p/original/hiwxtVeUTBlgm4xetpZRbwRK9ZH.jpg",
   "covers": [
     "https://image.tmdb.org/t/p/original/hiwxtVeUTBlgm4xetpZRbwRK9ZH.jpg",
     "https://animesdigital.org/wp-content/uploads/2026/10/assistir-sekai-saikyou-no-majo-hajimemashita-todos-os-episodios-online-animes-online.jpg"
   ],
   "cover_fallback": false,
-  "updated_at": "2026-12-02T12:45:40.692Z",
+  "updated_at": "2026-12-03T09:49:28.383Z",
   "episodes": [
     {
       "id": "ep-62c3bb37bbd125f344434d4a",
@@ -40,7 +42,7 @@
       "players": [],
       "state": "resolved",
       "player_state": "resolved",
-      "players_valid": 2
+      "players_valid": 3
     },
     {
       "id": "ep-8846bec2a512a3fabefbb9fa",
@@ -54,7 +56,7 @@
       "players": [],
       "state": "resolved",
       "player_state": "resolved",
-      "players_valid": 2
+      "players_valid": 3
     },
     {
       "id": "ep-294cdab1b6c8a17299b2a00f",
@@ -68,7 +70,7 @@
       "players": [],
       "state": "resolved",
       "player_state": "resolved",
-      "players_valid": 2
+      "players_valid": 3
     },
     {
       "id": "ep-423085c4be7ea94a0584b9f9",
@@ -82,7 +84,7 @@
       "players": [],
       "state": "resolved",
       "player_state": "resolved",
-      "players_valid": 2
+      "players_valid": 3
     },
     {
       "id": "ep-41dec5e000af259629257fc7",
@@ -96,7 +98,7 @@
       "players": [],
       "state": "resolved",
       "player_state": "resolved",
-      "players_valid": 2
+      "players_valid": 3
     },
     {
       "id": "ep-bffdc5c4df6986cb146c943c",
@@ -110,7 +112,7 @@
       "players": [],
       "state": "resolved",
       "player_state": "resolved",
-      "players_valid": 2
+      "players_valid": 3
     },
     {
       "id": "ep-5df0559e923644d449eebe77",
@@ -124,7 +126,7 @@
       "players": [],
       "state": "resolved",
       "player_state": "resolved",
-      "players_valid": 2
+      "players_valid": 3
     },
     {
       "id": "ep-1c488aaabebe14894d834c4c",
@@ -138,7 +140,38 @@
       "players": [],
       "state": "resolved",
       "player_state": "resolved",
-      "players_valid": 2
+      "players_valid": 3
+    },
+    {
+      "id": "ep-525eb511ea6cab55a97c7c36",
+      "number": 9,
+      "season": 1,
+      "title": "Episódio 09",
+      "kind": "episode",
+      "thumbnail": "https://image.tmdb.org/t/p/original/muId2PBnGtxTqqvquawwwr9XVCG.jpg",
+      "audio": "Legendado",
+      "audio_modes": [
+        "legendado"
+      ],
+      "players": [
+        {
+          "label": "Legendado · 1080p",
+          "type": "hls",
+          "url": "https://akumast.net/i/Fm0tI4LJrnfYfZPb7JV0-x2eL3uNYFlhtElYZEd8jmD1xu3SVKtKSsEsbEgHhEumMfk6HPIyISzuEzBaKVUe9rNta9HKK2A_o4eBv_AZHCj1pA/h.jpg",
+          "quality": "1080p",
+          "qualities": [
+            "480p",
+            "720p",
+            "1080p"
+          ],
+          "audio": "legendado",
+          "audio_type": "legendado",
+          "verified_at": "2026-12-03T09:49:28.381Z"
+        }
+      ],
+      "state": "resolved",
+      "player_state": "resolved",
+      "players_valid": 1
     }
   ],
   "chapters": []
