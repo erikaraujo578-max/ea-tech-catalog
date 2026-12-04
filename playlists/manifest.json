@@ -1,26 +1,26 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-04T07:05:04.236Z",
+  "generated_at": "2026-12-04T07:10:04.960Z",
   "source_schema": 3,
   "stats": {
-    "anime": 1727,
-    "episodes": 40703,
-    "entries": 7856,
-    "dublado": 2140,
-    "legendado": 5716,
+    "anime": 1730,
+    "episodes": 40739,
+    "entries": 7858,
+    "dublado": 2141,
+    "legendado": 5717,
     "invalid": 0,
     "duplicate": 0
   },
   "playlists": [
     {
       "file": "playlists/EA-Reader-Animes.m3u",
-      "entries": 7856,
-      "bytes": 3818594
+      "entries": 7858,
+      "bytes": 3819412
     },
     {
       "file": "playlists/Legendados.m3u",
-      "entries": 5716,
-      "bytes": 2729527
+      "entries": 5717,
+      "bytes": 2729938
     },
     {
       "file": "playlists/Qualidade-480p.m3u",
@@ -34,13 +34,13 @@
     },
     {
       "file": "playlists/Dublados.m3u",
-      "entries": 2140,
-      "bytes": 1089075
+      "entries": 2141,
+      "bytes": 1089482
     },
     {
       "file": "playlists/Qualidade-1080p.m3u",
-      "entries": 1569,
-      "bytes": 904593
+      "entries": 1571,
+      "bytes": 905411
     },
     {
       "file": "playlists/Por-Anime/100-coisas-para-fazer-antes-de-virar-zumbi.m3u",
@@ -706,6 +706,11 @@
       "file": "playlists/Por-Anime/parallel-world-pharmacy.m3u",
       "entries": 12,
       "bytes": 6552
+    },
+    {
+      "file": "playlists/Por-Anime/parede-de-gelo.m3u",
+      "entries": 2,
+      "bytes": 826
     },
     {
       "file": "playlists/Por-Anime/peach-boy-riverside.m3u",
