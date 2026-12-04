@@ -1,26 +1,26 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-04T00:19:24.612Z",
+  "generated_at": "2026-12-04T00:24:25.218Z",
   "source_schema": 3,
   "stats": {
-    "anime": 1702,
-    "episodes": 40096,
-    "entries": 7781,
+    "anime": 1706,
+    "episodes": 40158,
+    "entries": 7789,
     "dublado": 2115,
-    "legendado": 5666,
+    "legendado": 5674,
     "invalid": 0,
     "duplicate": 0
   },
   "playlists": [
     {
       "file": "playlists/EA-Reader-Animes.m3u",
-      "entries": 7781,
-      "bytes": 3780670
+      "entries": 7789,
+      "bytes": 3783726
     },
     {
       "file": "playlists/Legendados.m3u",
-      "entries": 5666,
-      "bytes": 2704871
+      "entries": 5674,
+      "bytes": 2707927
     },
     {
       "file": "playlists/Qualidade-480p.m3u",
@@ -59,8 +59,8 @@
     },
     {
       "file": "playlists/Qualidade-360p.m3u",
-      "entries": 1648,
-      "bytes": 669402
+      "entries": 1656,
+      "bytes": 672458
     },
     {
       "file": "playlists/Por-Anime/a-certain-magical-index.m3u",
@@ -481,6 +481,11 @@
       "file": "playlists/Por-Anime/junji-ito-historias-macabras-do-japao.m3u",
       "entries": 24,
       "bytes": 14803
+    },
+    {
+      "file": "playlists/Por-Anime/just-because.m3u",
+      "entries": 8,
+      "bytes": 3064
     },
     {
       "file": "playlists/Por-Anime/kaibutsu-oujo.m3u",
