@@ -18,15 +18,17 @@
   ],
   "year": 2023,
   "status": "ongoing",
-  "audio": "Dublado & Legendado",
-  "audio_modes": [],
+  "audio": "Legendado",
+  "audio_modes": [
+    "legendado"
+  ],
   "cover": "https://image.tmdb.org/t/p/original/xBlJYF8ROyYppm6RbZ1Ga8nERWs.jpg",
   "covers": [
     "https://image.tmdb.org/t/p/original/xBlJYF8ROyYppm6RbZ1Ga8nERWs.jpg",
     "https://animesdigital.org/wp-content/uploads/2023/01/assistir-hyouken-no-majutsushi-ga-sekai-wo-suberu-todos-os-episodios-online-animes-online.jpg"
   ],
   "cover_fallback": false,
-  "updated_at": "2026-12-03T09:03:16.685Z",
+  "updated_at": "2026-12-04T06:34:00.469Z",
   "episodes": [
     {
       "id": "ep-ca5c6230a35d7ff0a6537865",
@@ -40,7 +42,7 @@
       "players": [],
       "state": "resolved",
       "player_state": "resolved",
-      "players_valid": 4
+      "players_valid": 5
     },
     {
       "id": "ep-fa5fccfe7f416aaad477ccca",
@@ -54,7 +56,7 @@
       "players": [],
       "state": "resolved",
       "player_state": "resolved",
-      "players_valid": 4
+      "players_valid": 5
     },
     {
       "id": "ep-74c3ae3ed376cc20bff66181",
@@ -68,7 +70,7 @@
       "players": [],
       "state": "resolved",
       "player_state": "resolved",
-      "players_valid": 4
+      "players_valid": 5
     },
     {
       "id": "ep-2da138c13403ceaf76e0f5da",
@@ -82,7 +84,7 @@
       "players": [],
       "state": "resolved",
       "player_state": "resolved",
-      "players_valid": 4
+      "players_valid": 5
     },
     {
       "id": "ep-362b9f22260bf46878864f18",
@@ -96,7 +98,7 @@
       "players": [],
       "state": "resolved",
       "player_state": "resolved",
-      "players_valid": 4
+      "players_valid": 5
     },
     {
       "id": "ep-2b1177b38b6a1958730b15df",
@@ -110,7 +112,7 @@
       "players": [],
       "state": "resolved",
       "player_state": "resolved",
-      "players_valid": 4
+      "players_valid": 5
     },
     {
       "id": "ep-4c2567cf1585cac1b42eca4c",
@@ -124,7 +126,7 @@
       "players": [],
       "state": "resolved",
       "player_state": "resolved",
-      "players_valid": 4
+      "players_valid": 5
     },
     {
       "id": "ep-fa53262559e60e171237fa42",
@@ -138,7 +140,7 @@
       "players": [],
       "state": "resolved",
       "player_state": "resolved",
-      "players_valid": 4
+      "players_valid": 5
     },
     {
       "id": "ep-575602b7bd788ade2b94d50a",
@@ -152,7 +154,7 @@
       "players": [],
       "state": "resolved",
       "player_state": "resolved",
-      "players_valid": 4
+      "players_valid": 5
     },
     {
       "id": "ep-45790fce784daea2d94f18c9",
@@ -166,7 +168,7 @@
       "players": [],
       "state": "resolved",
       "player_state": "resolved",
-      "players_valid": 4
+      "players_valid": 5
     },
     {
       "id": "ep-814780a203c3e9a9c049d794",
@@ -180,7 +182,7 @@
       "players": [],
       "state": "resolved",
       "player_state": "resolved",
-      "players_valid": 4
+      "players_valid": 5
     },
     {
       "id": "ep-968125da57ddcb05ac07c6ea",
@@ -194,7 +196,7 @@
       "players": [],
       "state": "resolved",
       "player_state": "resolved",
-      "players_valid": 4
+      "players_valid": 5
     },
     {
       "id": "ep-bf48cea247a0b233401988f8",
@@ -273,7 +275,7 @@
       "title": "O menino que é o feiticeiro mais forte do mundo enfrenta as provações que se aproximam",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/r9WAGT36PEj65mHuiEzU9OOwl1b.jpg",
-      "audio": "Legendado",
+      "audio": "Dublado & Legendado",
       "audio_modes": [],
       "players": [],
       "state": "pending",
@@ -307,6 +309,37 @@
       "state": "pending",
       "player_state": "pending",
       "players_valid": 0
+    },
+    {
+      "id": "ep-fcd7bc38e0cbb9a2deeacb3f",
+      "number": 9,
+      "season": 2,
+      "title": "A garota que é a feiticeira mais forte do mundo acompanha a princesa!",
+      "kind": "episode",
+      "thumbnail": "https://image.tmdb.org/t/p/original/duxxrUiYtKgAJaUeJJNy5jjcQ2j.jpg",
+      "audio": "Legendado",
+      "audio_modes": [
+        "legendado"
+      ],
+      "players": [
+        {
+          "label": "Legendado · 1080p",
+          "type": "hls",
+          "url": "https://akumast.net/i/9KUb-nHYOGFT_fz7BXrHoKo1aF-FYeK-1fuuiKwksljF9OPlccHSrxft6U2y_S0QyvtFnNOk08klkswPZx87tpMqoTAvf0LGflU-5hfESYb4pQ/h.jpg",
+          "quality": "1080p",
+          "qualities": [
+            "480p",
+            "720p",
+            "1080p"
+          ],
+          "audio": "legendado",
+          "audio_type": "legendado",
+          "verified_at": "2026-12-04T06:34:00.467Z"
+        }
+      ],
+      "state": "resolved",
+      "player_state": "resolved",
+      "players_valid": 1
     }
   ],
   "chapters": []
