@@ -2,11 +2,14 @@
   "schema_version": 3,
   "type": "anime",
   "slug": "the-quintessential-quintuplets-5fab02b",
-  "title": "The Quintessential Quintuplets",
+  "title": "The Quintessential Quintuplets ∽",
   "original_title": "Go-toubun no Hanayome",
   "alt_titles": [
     "The Quintessential Quintuplets",
-    "Go-toubun no Hanayome"
+    "Go-toubun no Hanayome",
+    "The Quintessential Quintuplets ∽",
+    "The Quintessential Quintuplets Specials",
+    "Go-toubun no Hanayome∽"
   ],
   "synopsis": "Futaro Uesugi, um estudante do segundo ano do colegial que vem de uma família pobre, recebe uma irrecusável proposta para trabalhar como tutor... e descobre que suas pupilas são suas colegas de classe! E pra piorar, são gêmeas quíntuplas... Todas lindíssimas, mas com péssimas notas e um ódio mortal pelos estudos! Sua primeira missão será ganhar a confiança das garotas?! Todo dia é dia de festa nesta comédia romântica 500% adorável envolvendo as irmãs gêmeas da casa das Irmãs Nakano!",
   "genres": [
@@ -19,28 +22,48 @@
   ],
   "year": 2019,
   "status": "completed",
-  "audio": "Dublado & Legendado",
-  "audio_modes": [],
-  "cover": "https://image.tmdb.org/t/p/original/7mfulOBLzLd4LhYvhP7NHB8HEWI.jpg",
+  "audio": "Legendado",
+  "audio_modes": [
+    "legendado"
+  ],
+  "cover": "https://image.tmdb.org/t/p/original/w7n51itDzBkd6AplrCJ92LtB1zm.jpg",
   "covers": [
-    "https://image.tmdb.org/t/p/original/7mfulOBLzLd4LhYvhP7NHB8HEWI.jpg"
+    "https://image.tmdb.org/t/p/original/7mfulOBLzLd4LhYvhP7NHB8HEWI.jpg",
+    "https://image.tmdb.org/t/p/original/w7n51itDzBkd6AplrCJ92LtB1zm.jpg"
   ],
   "cover_fallback": false,
-  "updated_at": "2026-11-29T22:07:48.642Z",
+  "updated_at": "2026-12-04T20:51:42.665Z",
   "episodes": [
     {
       "id": "ep-175799b65a3bd65a5d9f9e4a",
       "number": 1,
       "season": 1,
-      "title": "Cinco partes iguais de noiva",
+      "title": "Episódio 01",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/6z4XJLIX0ugBD2vjTmSBr2JbUhO.jpg",
-      "audio": "Dublado & Legendado",
-      "audio_modes": [],
-      "players": [],
-      "state": "pending",
-      "player_state": "pending",
-      "players_valid": 0
+      "audio": "Legendado",
+      "audio_modes": [
+        "legendado"
+      ],
+      "players": [
+        {
+          "label": "Legendado · 1080p",
+          "type": "hls",
+          "url": "https://akumast.net/i/QZlzprPFNSd4LjsEZJjWT1lWwfuOuvwzCpMf5ZRGcJioAjdgd3z3MvsptAPbr3HFlaNQz6Yhl-wb0dZuUdfczDEsG6hnnJFI0PrzWt_5C9GHqZBla7ibQK4Vsey0gBu3HmF_7NFdBidBb16ns2xVjbGJIzB-uMX9rV-r-onfcxUxs23RLZkA5gRDbDK5_ELKYKprKKiZURNlY8J6aFa7gBARnFuERU3OaWmAQ5--A3-51MB0Mg/h.jpg",
+          "quality": "1080p",
+          "qualities": [
+            "480p",
+            "720p",
+            "1080p"
+          ],
+          "audio": "legendado",
+          "audio_type": "legendado",
+          "verified_at": "2026-12-04T20:51:42.661Z"
+        }
+      ],
+      "state": "resolved",
+      "player_state": "resolved",
+      "players_valid": 1
     },
     {
       "id": "ep-0cf98f8753c504d2eda62916",
