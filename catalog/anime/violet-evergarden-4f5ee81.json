@@ -27,7 +27,7 @@
     "https://image.tmdb.org/t/p/original/61EwFPqc0r1uJo6la49J55F8bQ8.jpg"
   ],
   "cover_fallback": false,
-  "updated_at": "2026-12-04T01:49:14.212Z",
+  "updated_at": "2026-12-04T01:52:29.740Z",
   "episodes": [
     {
       "id": "ep-75660c6d69108a6637d0c5d5",
@@ -81,11 +81,40 @@
       "kind": "episode",
       "thumbnail": "https://animesdigital.org/wp-content/uploads/2021/10/violet-e-cover.jpg",
       "audio": "Dublado & Legendado",
-      "audio_modes": [],
-      "players": [],
-      "state": "pending",
-      "player_state": "pending",
-      "players_valid": 0
+      "audio_modes": [
+        "dublado",
+        "legendado"
+      ],
+      "players": [
+        {
+          "label": "Dublado · 360p",
+          "type": "hls",
+          "url": "https://akumast.net/i/V9DpSowO4YbIHvqT9J6qsYtaCbeQMeN05CrRHtQuT5wFTJIOAfSsgITKpBNMd1puI3OEuEJ8iziVk4dIHj4/h.jpg",
+          "quality": "360p",
+          "qualities": [
+            "360p"
+          ],
+          "audio": "dublado",
+          "audio_type": "dublado",
+          "verified_at": "2026-12-04T01:49:42.945Z"
+        },
+        {
+          "label": "Legendado · 720p",
+          "type": "hls",
+          "url": "https://akumast.net/i/RWxuBXNB8YKuE4uU74e1JkU6n8WsvZmBElMu7tNpKR_MEsloEAAF-RqKqZoJrtQKsVaguLed8nIR2axReeQpAxP60w/h.jpg",
+          "quality": "720p",
+          "qualities": [
+            "360p",
+            "720p"
+          ],
+          "audio": "legendado",
+          "audio_type": "legendado",
+          "verified_at": "2026-12-04T01:49:43.895Z"
+        }
+      ],
+      "state": "resolved",
+      "player_state": "resolved",
+      "players_valid": 2
     },
     {
       "id": "ep-754b884781f4c879355d0505",
@@ -95,11 +124,39 @@
       "kind": "episode",
       "thumbnail": "https://animesdigital.org/wp-content/uploads/2021/10/violet-e-cover.jpg",
       "audio": "Dublado & Legendado",
-      "audio_modes": [],
-      "players": [],
-      "state": "pending",
-      "player_state": "pending",
-      "players_valid": 0
+      "audio_modes": [
+        "dublado",
+        "legendado"
+      ],
+      "players": [
+        {
+          "label": "Dublado · 360p",
+          "type": "hls",
+          "url": "https://akumast.net/i/cfxq2oOLRDdbzevm2JFGTJE2NG5r3SdJqVIoFoXZQMRUNpiOilnIdERml5_pxiZjc-6HG4tnpIaFn2fAv7M/h.jpg",
+          "quality": "360p",
+          "qualities": [
+            "360p"
+          ],
+          "audio": "dublado",
+          "audio_type": "dublado",
+          "verified_at": "2026-12-04T01:49:49.908Z"
+        },
+        {
+          "label": "Legendado · 360p",
+          "type": "hls",
+          "url": "https://akumast.net/i/KqdfBoquZ5bVWl3tKlpZAtstF_yXDkwLIuCAzxWAEb3ffMcGg2nayGEWn7XDmt47qmRUQklEp8HsLqvxR3E/h.jpg",
+          "quality": "360p",
+          "qualities": [
+            "360p"
+          ],
+          "audio": "legendado",
+          "audio_type": "legendado",
+          "verified_at": "2026-12-04T01:49:50.912Z"
+        }
+      ],
+      "state": "resolved",
+      "player_state": "resolved",
+      "players_valid": 2
     },
     {
       "id": "ep-28d168e967187ab07ebe94ec",
@@ -109,11 +166,41 @@
       "kind": "episode",
       "thumbnail": "https://animesdigital.org/wp-content/uploads/2021/10/violet-e-cover.jpg",
       "audio": "Dublado & Legendado",
-      "audio_modes": [],
-      "players": [],
-      "state": "pending",
-      "player_state": "pending",
-      "players_valid": 0
+      "audio_modes": [
+        "dublado",
+        "legendado"
+      ],
+      "players": [
+        {
+          "label": "Dublado · 360p",
+          "type": "hls",
+          "url": "https://akumast.net/i/qRTOujsMlXbNCvkqgRniemPRgJWvJWP5nRNmIl6Gop_xl45N1f8JMGJExOs0GIbV5ck5IIvIuIFtATXQHms/h.jpg",
+          "quality": "360p",
+          "qualities": [
+            "360p"
+          ],
+          "audio": "dublado",
+          "audio_type": "dublado",
+          "verified_at": "2026-12-04T01:49:57.272Z"
+        },
+        {
+          "label": "Legendado · 1080p",
+          "type": "hls",
+          "url": "https://akumast.net/i/4yIKjcpfHfg38KSeh9OJCPq8I1FlO5nlEpLVafZ_seNoJ-41xYiaSuUoGJj6JKVrDd2SGSLSgxaueC0RLar2F6YBOaqncJJbv-Y26oSz6L4ir0k/h.jpg",
+          "quality": "1080p",
+          "qualities": [
+            "480p",
+            "720p",
+            "1080p"
+          ],
+          "audio": "legendado",
+          "audio_type": "legendado",
+          "verified_at": "2026-12-04T01:49:58.350Z"
+        }
+      ],
+      "state": "resolved",
+      "player_state": "resolved",
+      "players_valid": 2
     },
     {
       "id": "ep-67d9ca826cd95bc63468d2fe",
@@ -123,11 +210,41 @@
       "kind": "episode",
       "thumbnail": "https://animesdigital.org/wp-content/uploads/2021/10/violet-e-cover.jpg",
       "audio": "Dublado & Legendado",
-      "audio_modes": [],
-      "players": [],
-      "state": "pending",
-      "player_state": "pending",
-      "players_valid": 0
+      "audio_modes": [
+        "dublado",
+        "legendado"
+      ],
+      "players": [
+        {
+          "label": "Dublado · 360p",
+          "type": "hls",
+          "url": "https://akumast.net/i/Z8pOEs_ASdX586IgEVigWdLPyOywohqyr2BDI_y7majmnEAtnrZCGcc22QTQLHrfpkpDO1ChZs5E6isZR14/h.jpg",
+          "quality": "360p",
+          "qualities": [
+            "360p"
+          ],
+          "audio": "dublado",
+          "audio_type": "dublado",
+          "verified_at": "2026-12-04T01:50:04.058Z"
+        },
+        {
+          "label": "Legendado · 1080p",
+          "type": "hls",
+          "url": "https://akumast.net/i/BwX2qxWUDdSoKAE6HxkedIJNif0ebvtT90y3OYbGK4jfmFAq6sEAK3hbgu75lMpO_4RC7IfqRqwYItsxygNpPC9EWF--SIH30RnxIVsmeSyKMQ/h.jpg",
+          "quality": "1080p",
+          "qualities": [
+            "480p",
+            "720p",
+            "1080p"
+          ],
+          "audio": "legendado",
+          "audio_type": "legendado",
+          "verified_at": "2026-12-04T01:50:05.042Z"
+        }
+      ],
+      "state": "resolved",
+      "player_state": "resolved",
+      "players_valid": 2
     },
     {
       "id": "ep-39f5455b6b03fb980b144784",
@@ -137,11 +254,41 @@
       "kind": "episode",
       "thumbnail": "https://animesdigital.org/wp-content/uploads/2021/10/violet-e-cover.jpg",
       "audio": "Dublado & Legendado",
-      "audio_modes": [],
-      "players": [],
-      "state": "pending",
-      "player_state": "pending",
-      "players_valid": 0
+      "audio_modes": [
+        "dublado",
+        "legendado"
+      ],
+      "players": [
+        {
+          "label": "Dublado · 360p",
+          "type": "hls",
+          "url": "https://akumast.net/i/Pp3oYUVoaKGBiNE-I34e4Rlzre0mK4RbbwP2BpLO58oFnFVLkSFaAwADmEVuYl_oAB49r5tcFbgaorwrko4/h.jpg",
+          "quality": "360p",
+          "qualities": [
+            "360p"
+          ],
+          "audio": "dublado",
+          "audio_type": "dublado",
+          "verified_at": "2026-12-04T01:50:10.596Z"
+        },
+        {
+          "label": "Legendado · 1080p",
+          "type": "hls",
+          "url": "https://akumast.net/i/VxvnpeatAJmOdgpO0_4azW7jmeXtFi-ijpD1cNtOy1CSqKD67Mwpz48Q2fVDCWlHX69cg7YGyVS_d2Tz-E85XQnPyOkBR2uRH0bCZ2NMtUVVuA/h.jpg",
+          "quality": "1080p",
+          "qualities": [
+            "480p",
+            "720p",
+            "1080p"
+          ],
+          "audio": "legendado",
+          "audio_type": "legendado",
+          "verified_at": "2026-12-04T01:50:11.494Z"
+        }
+      ],
+      "state": "resolved",
+      "player_state": "resolved",
+      "players_valid": 2
     },
     {
       "id": "ep-9da25a00c4de86734e95ae02",
@@ -151,11 +298,39 @@
       "kind": "episode",
       "thumbnail": "https://animesdigital.org/wp-content/uploads/2021/10/violet-e-cover.jpg",
       "audio": "Dublado & Legendado",
-      "audio_modes": [],
-      "players": [],
-      "state": "pending",
-      "player_state": "pending",
-      "players_valid": 0
+      "audio_modes": [
+        "dublado",
+        "legendado"
+      ],
+      "players": [
+        {
+          "label": "Dublado · 360p",
+          "type": "hls",
+          "url": "https://akumast.net/i/Amyr8RAJijs77F5btbxW9gK7lT3xfC50LSRTk4WjzM-XzJCi_zBHga1tjtXyfTpQ0rRoBS1IGQL-bP8NGCg/h.jpg",
+          "quality": "360p",
+          "qualities": [
+            "360p"
+          ],
+          "audio": "dublado",
+          "audio_type": "dublado",
+          "verified_at": "2026-12-04T01:50:19.395Z"
+        },
+        {
+          "label": "Legendado · 360p",
+          "type": "hls",
+          "url": "https://akumast.net/i/CDK2d4TR25D7nbdxuLNLvds6m5CGSgvgrcFRF1GC5wapSOOjkSOQpGyc6AmxdXn8JLT1jArri4hk2PlaGJg/h.jpg",
+          "quality": "360p",
+          "qualities": [
+            "360p"
+          ],
+          "audio": "legendado",
+          "audio_type": "legendado",
+          "verified_at": "2026-12-04T01:50:20.372Z"
+        }
+      ],
+      "state": "resolved",
+      "player_state": "resolved",
+      "players_valid": 2
     },
     {
       "id": "ep-34a201ccd56c3cda63d2a20b",
@@ -165,11 +340,39 @@
       "kind": "episode",
       "thumbnail": "https://animesdigital.org/wp-content/uploads/2021/10/violet-e-cover.jpg",
       "audio": "Dublado & Legendado",
-      "audio_modes": [],
-      "players": [],
-      "state": "pending",
-      "player_state": "pending",
-      "players_valid": 0
+      "audio_modes": [
+        "dublado",
+        "legendado"
+      ],
+      "players": [
+        {
+          "label": "Dublado · 360p",
+          "type": "hls",
+          "url": "https://akumast.net/i/q8VjlHoqvxf6D3RKdwTrC8GGGjgk0ayv2n-RmTuBt6COknuWW_lIGpD_lHUu8buJqEyhNIGjsIUgNPYCPsc/h.jpg",
+          "quality": "360p",
+          "qualities": [
+            "360p"
+          ],
+          "audio": "dublado",
+          "audio_type": "dublado",
+          "verified_at": "2026-12-04T01:50:28.368Z"
+        },
+        {
+          "label": "Legendado · 360p",
+          "type": "hls",
+          "url": "https://akumast.net/i/b0OLCL_57Te4pd7b3LbQgqolRumDENP5cn8IHnPd9ANKrDGZSMaJzsN6adEpuoygYVSjAWYpF0eD34Gu-gE/h.jpg",
+          "quality": "360p",
+          "qualities": [
+            "360p"
+          ],
+          "audio": "legendado",
+          "audio_type": "legendado",
+          "verified_at": "2026-12-04T01:50:29.139Z"
+        }
+      ],
+      "state": "resolved",
+      "player_state": "resolved",
+      "players_valid": 2
     },
     {
       "id": "ep-2f860217c6695ee5fa22137e",
@@ -179,11 +382,41 @@
       "kind": "episode",
       "thumbnail": "https://animesdigital.org/wp-content/uploads/2021/10/violet-e-cover.jpg",
       "audio": "Dublado & Legendado",
-      "audio_modes": [],
-      "players": [],
-      "state": "pending",
-      "player_state": "pending",
-      "players_valid": 0
+      "audio_modes": [
+        "dublado",
+        "legendado"
+      ],
+      "players": [
+        {
+          "label": "Dublado · 360p",
+          "type": "hls",
+          "url": "https://akumast.net/i/CAuLdXWvTap50XUTMyRxJ--GxZXJxoGe7KNUbdJLNRNXipNiUJRlKnx82kA7WIJj4Uq6La8_VFoKl4EBOuA/h.jpg",
+          "quality": "360p",
+          "qualities": [
+            "360p"
+          ],
+          "audio": "dublado",
+          "audio_type": "dublado",
+          "verified_at": "2026-12-04T01:50:35.418Z"
+        },
+        {
+          "label": "Legendado · 1080p",
+          "type": "hls",
+          "url": "https://akumast.net/i/KMCJpjHCn6BLxJhBSywgkk_jAMaCPu4icAYkC-NPG5KOB7VuHSQYKHD2OzMj1fBFFjP5m78KAES-S-C4cdWzC39_x8GW3vUkVE-0Y4O8GZSfHw/h.jpg",
+          "quality": "1080p",
+          "qualities": [
+            "480p",
+            "720p",
+            "1080p"
+          ],
+          "audio": "legendado",
+          "audio_type": "legendado",
+          "verified_at": "2026-12-04T01:50:36.181Z"
+        }
+      ],
+      "state": "resolved",
+      "player_state": "resolved",
+      "players_valid": 2
     },
     {
       "id": "ep-cb1b50dc354634526394aad6",
@@ -192,12 +425,27 @@
       "title": "Episódio 10",
       "kind": "episode",
       "thumbnail": "https://animesdigital.org/wp-content/uploads/2021/10/violet-e-cover.jpg",
-      "audio": "Dublado & Legendado",
-      "audio_modes": [],
-      "players": [],
-      "state": "pending",
-      "player_state": "pending",
-      "players_valid": 0
+      "audio": "Dublado",
+      "audio_modes": [
+        "dublado"
+      ],
+      "players": [
+        {
+          "label": "Dublado · 360p",
+          "type": "hls",
+          "url": "https://akumast.net/i/0TUwVwm7RhOvvZXGYBfn_4KBynHh17ChuMEopZzPG47y1yE5WOgEPwVsyM_VDEIDvr100bm9mi5Q50sAcfc/h.jpg",
+          "quality": "360p",
+          "qualities": [
+            "360p"
+          ],
+          "audio": "dublado",
+          "audio_type": "dublado",
+          "verified_at": "2026-12-04T01:50:52.451Z"
+        }
+      ],
+      "state": "resolved",
+      "player_state": "resolved",
+      "players_valid": 1
     },
     {
       "id": "ep-faa37c2a7ca0964f79ffc8ce",
@@ -207,11 +455,39 @@
       "kind": "episode",
       "thumbnail": "https://animesdigital.org/wp-content/uploads/2021/10/violet-e-cover.jpg",
       "audio": "Dublado & Legendado",
-      "audio_modes": [],
-      "players": [],
-      "state": "pending",
-      "player_state": "pending",
-      "players_valid": 0
+      "audio_modes": [
+        "dublado",
+        "legendado"
+      ],
+      "players": [
+        {
+          "label": "Dublado · 360p",
+          "type": "hls",
+          "url": "https://akumast.net/i/vhWDZX9OdFSvaUWLEkwma0bzyceZZgurUu2VOrH0n5sAhl4SI7IFHS3g5vn0nHh6V9eyxR1nfNNx4uFk2Bg/h.jpg",
+          "quality": "360p",
+          "qualities": [
+            "360p"
+          ],
+          "audio": "dublado",
+          "audio_type": "dublado",
+          "verified_at": "2026-12-04T01:51:02.455Z"
+        },
+        {
+          "label": "Legendado · 360p",
+          "type": "hls",
+          "url": "https://akumast.net/i/_uAN21jLVV0IomThKCSuQbrVqgouwGfRkd5y00Z1ecx2OfSaAZaNl0KuwCxSEU1x5qg4jRu58TRwN4CaQRw/h.jpg",
+          "quality": "360p",
+          "qualities": [
+            "360p"
+          ],
+          "audio": "legendado",
+          "audio_type": "legendado",
+          "verified_at": "2026-12-04T01:51:03.238Z"
+        }
+      ],
+      "state": "resolved",
+      "player_state": "resolved",
+      "players_valid": 2
     },
     {
       "id": "ep-2113083b0ee5249ae52fc901",
@@ -220,12 +496,27 @@
       "title": "Episódio 12",
       "kind": "episode",
       "thumbnail": "https://animesdigital.org/wp-content/uploads/2021/10/violet-e-cover.jpg",
-      "audio": "Dublado & Legendado",
-      "audio_modes": [],
-      "players": [],
-      "state": "pending",
-      "player_state": "pending",
-      "players_valid": 0
+      "audio": "Dublado",
+      "audio_modes": [
+        "dublado"
+      ],
+      "players": [
+        {
+          "label": "Dublado · 360p",
+          "type": "hls",
+          "url": "https://akumast.net/i/EQTkD6-GtlgeIeEPH7Rdx3NzTwRiUi8KYgk0V53YCZdc6qUfdSbwnWyNXvn4sBa_JN6LAf3d_mDgEO4qz0A/h.jpg",
+          "quality": "360p",
+          "qualities": [
+            "360p"
+          ],
+          "audio": "dublado",
+          "audio_type": "dublado",
+          "verified_at": "2026-12-04T01:51:22.494Z"
+        }
+      ],
+      "state": "resolved",
+      "player_state": "resolved",
+      "players_valid": 1
     },
     {
       "id": "ep-dc78c768ef1cb4365592ff9d",
@@ -234,12 +525,27 @@
       "title": "Episódio 13",
       "kind": "episode",
       "thumbnail": "https://animesdigital.org/wp-content/uploads/2021/10/violet-e-cover.jpg",
-      "audio": "Dublado & Legendado",
-      "audio_modes": [],
-      "players": [],
-      "state": "pending",
-      "player_state": "pending",
-      "players_valid": 0
+      "audio": "Dublado",
+      "audio_modes": [
+        "dublado"
+      ],
+      "players": [
+        {
+          "label": "Dublado · 360p",
+          "type": "hls",
+          "url": "https://akumast.net/i/gbaA8mDso8KoQyfTJe1fwYp9Uv6xqUIHET_pfGCvp6JQz5GpUybSHWyoIBViMv0r5DROdDGtY9Wx_7Cn4yw/h.jpg",
+          "quality": "360p",
+          "qualities": [
+            "360p"
+          ],
+          "audio": "dublado",
+          "audio_type": "dublado",
+          "verified_at": "2026-12-04T01:52:29.739Z"
+        }
+      ],
+      "state": "resolved",
+      "player_state": "resolved",
+      "players_valid": 1
     },
     {
       "id": "ep-99c0d00c40ac554770d27b87",
