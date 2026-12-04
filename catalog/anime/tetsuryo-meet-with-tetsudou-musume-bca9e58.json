@@ -16,13 +16,15 @@
   "year": 2026,
   "status": "ongoing",
   "audio": "Legendado",
-  "audio_modes": [],
+  "audio_modes": [
+    "legendado"
+  ],
   "cover": "https://image.tmdb.org/t/p/original/rvByMyqAdcziOnJQkQYa8ghNueF.jpg",
   "covers": [
     "https://image.tmdb.org/t/p/original/rvByMyqAdcziOnJQkQYa8ghNueF.jpg"
   ],
   "cover_fallback": false,
-  "updated_at": "2026-12-03T15:32:50.030Z",
+  "updated_at": "2026-12-04T15:53:58.888Z",
   "episodes": [
     {
       "id": "ep-e1edd731941883feedbceee5",
@@ -135,6 +137,37 @@
       "state": "pending",
       "player_state": "pending",
       "players_valid": 0
+    },
+    {
+      "id": "ep-851ac4e00efcc3ed713c0e47",
+      "number": 9,
+      "season": 1,
+      "title": "Está tudo bem que seja sempre só eu?",
+      "kind": "episode",
+      "thumbnail": "https://image.tmdb.org/t/p/original/6ROqHBZOS0orpNcQD417TVkufst.jpg",
+      "audio": "Legendado",
+      "audio_modes": [
+        "legendado"
+      ],
+      "players": [
+        {
+          "label": "Legendado · 1080p",
+          "type": "hls",
+          "url": "https://akumast.net/i/T1ING47LtL0-FWSVy1cqlJuaOOZYb2ZTiBXyy9Pm3JsiwuC_LgPKDN4u9axMOzyxu-iGLb8_bpZm8D6aqgaLt4RAGxFLsDp0wDpEeasXhddqOg/h.jpg",
+          "quality": "1080p",
+          "qualities": [
+            "480p",
+            "720p",
+            "1080p"
+          ],
+          "audio": "legendado",
+          "audio_type": "legendado",
+          "verified_at": "2026-12-04T15:53:58.885Z"
+        }
+      ],
+      "state": "resolved",
+      "player_state": "resolved",
+      "players_valid": 1
     }
   ],
   "chapters": []
