@@ -1,104 +1,251 @@
 {
   "schema_version": 3,
   "type": "anime",
-  "slug": "samurai-champloo-dublado-bc6e0f2",
-  "title": "Samurai Champloo Dublado",
+  "slug": "samurai-champloo-bc6e0f2",
+  "title": "Samurai Champloo",
   "original_title": "",
-  "alt_titles": [],
+  "alt_titles": [
+    "Samurai Champloo"
+  ],
   "synopsis": "Fuu, uma jovem de 15 anos, quer encontrar “o samurai com cheiro de girassóis” e tudo o que sabe a respeito dele, além disso, é que ele habita a outra extremidade do Japão e, no seu caminho, cruza com Mugen, um vagabundo de 20 anos, e Jin, um rônin de 20 anos, que deverão segui-la devido à uma aposta estupidamente perdida.",
   "genres": [
     "Aventura",
     "Comédia",
     "Samurai",
-    "Shounen"
+    "Shounen",
+    "Ação"
   ],
   "year": 2004,
-  "status": "",
-  "audio": "Dublado",
-  "audio_modes": [],
-  "cover": "https://animesdigital.org/wp-content/uploads/2024/08/assistir-samurai-champloo-dublado-dublado-todos-os-episodios-online-animes-online-213x300.jpg",
+  "status": "completed",
+  "audio": "Dublado & Legendado",
+  "audio_modes": [
+    "dublado",
+    "legendado"
+  ],
+  "cover": "https://image.tmdb.org/t/p/original/kTq8ULg2SIllfM7s2y70Zcpvdok.jpg",
   "covers": [
     "https://animesdigital.org/wp-content/uploads/2021/10/assistir-samurai-champloo-todos-os-episodios-online-animesdigital.jpg",
-    "https://animesdigital.org/wp-content/uploads/2024/08/assistir-samurai-champloo-dublado-dublado-todos-os-episodios-online-animes-online-213x300.jpg"
+    "https://animesdigital.org/wp-content/uploads/2024/08/assistir-samurai-champloo-dublado-dublado-todos-os-episodios-online-animes-online-213x300.jpg",
+    "https://image.tmdb.org/t/p/original/kTq8ULg2SIllfM7s2y70Zcpvdok.jpg"
   ],
   "cover_fallback": false,
-  "updated_at": "2026-12-04T22:03:49.734Z",
+  "updated_at": "2026-12-05T19:28:26.758Z",
   "episodes": [
     {
       "id": "ep-2a14faac01b34e9c203b4f3f",
       "number": 1,
       "season": 1,
-      "title": "Episódio 01",
+      "title": "Temperamentos Tempestuosos",
       "kind": "episode",
       "thumbnail": "https://animesdigital.org/wp-content/uploads/2021/10/assistir-samurai-champloo-todos-os-episodios-online-animesdigital.jpg",
-      "audio": "Dublado",
-      "audio_modes": [],
-      "players": [],
+      "audio": "Dublado & Legendado",
+      "audio_modes": [
+        "dublado",
+        "legendado"
+      ],
+      "players": [
+        {
+          "label": "Dublado · 360p",
+          "type": "hls",
+          "url": "https://akumast.net/i/dVd1NNxPeuHhHqxUG6vz-ZY7RqtU6Tw4pju5uX60jxr8JYYu1wEq4yg9AgB0hzTwZT4e2CoDGQ-geb54bg/h.jpg",
+          "quality": "360p",
+          "qualities": [
+            "360p"
+          ],
+          "audio": "dublado",
+          "audio_type": "dublado",
+          "verified_at": "2026-12-05T19:26:47.433Z"
+        },
+        {
+          "label": "Legendado · 360p",
+          "type": "hls",
+          "url": "https://akumast.net/i/wR3agVZhi-9ED0SU_N8bppVEtJoutDQvEa-VbDeq-oBIFAuBxC_cc2e-_wEL51lE2ZvhYEomAq3dRk54RQ/h.jpg",
+          "quality": "360p",
+          "qualities": [
+            "360p"
+          ],
+          "audio": "legendado",
+          "audio_type": "legendado",
+          "verified_at": "2026-12-05T19:26:48.328Z"
+        }
+      ],
       "state": "resolved",
       "player_state": "resolved",
-      "players_valid": 3
+      "players_valid": 9
     },
     {
       "id": "ep-0a9dd9bbad5067fed319e1d4",
       "number": 2,
       "season": 1,
-      "title": "Episódio 02",
+      "title": "Reprise do Olho Vermelho",
       "kind": "episode",
       "thumbnail": "https://animesdigital.org/wp-content/uploads/2021/10/assistir-samurai-champloo-todos-os-episodios-online-animesdigital.jpg",
-      "audio": "Dublado",
-      "audio_modes": [],
-      "players": [],
+      "audio": "Dublado & Legendado",
+      "audio_modes": [
+        "dublado",
+        "legendado"
+      ],
+      "players": [
+        {
+          "label": "Dublado · 360p",
+          "type": "hls",
+          "url": "https://akumast.net/i/4r-U8t1TqpKx4DXms_8QULCbYFcHAHmVIMrcNK2kQhzwIAnwKdJznKgjQ3-jJk9c33hMb9ge_ETN3MZzGw/h.jpg",
+          "quality": "360p",
+          "qualities": [
+            "360p"
+          ],
+          "audio": "dublado",
+          "audio_type": "dublado",
+          "verified_at": "2026-12-05T19:27:08.339Z"
+        },
+        {
+          "label": "Legendado · 360p",
+          "type": "hls",
+          "url": "https://akumast.net/i/H0eKE0t4WEo8fhL9c8ZgFg10DFmF_LRcpV594GbTwYk3Udy6Em2RIRCcgC_-tExPh1SSZhbWK_egDAEJ6w/h.jpg",
+          "quality": "360p",
+          "qualities": [
+            "360p"
+          ],
+          "audio": "legendado",
+          "audio_type": "legendado",
+          "verified_at": "2026-12-05T19:27:09.375Z"
+        }
+      ],
       "state": "resolved",
       "player_state": "resolved",
-      "players_valid": 3
+      "players_valid": 9
     },
     {
       "id": "ep-3975b30ed6b5905a7c90e29b",
       "number": 3,
       "season": 1,
-      "title": "Episódio 03",
+      "title": "Cachorros Para Aluguel (Parte 1)",
       "kind": "episode",
       "thumbnail": "https://animesdigital.org/wp-content/uploads/2021/10/assistir-samurai-champloo-todos-os-episodios-online-animesdigital.jpg",
-      "audio": "Dublado",
-      "audio_modes": [],
-      "players": [],
+      "audio": "Dublado & Legendado",
+      "audio_modes": [
+        "dublado",
+        "legendado"
+      ],
+      "players": [
+        {
+          "label": "Dublado · 360p",
+          "type": "hls",
+          "url": "https://akumast.net/i/9jXmm4TW1g0uI8J2MYkNFWmQ10Q8HwREjbb9YDtGWhOy4shQfEjIyHi7uXHwabBqaaZJzTDjPvu844GcHw/h.jpg",
+          "quality": "360p",
+          "qualities": [
+            "360p"
+          ],
+          "audio": "dublado",
+          "audio_type": "dublado",
+          "verified_at": "2026-12-05T19:27:30.394Z"
+        },
+        {
+          "label": "Legendado · 360p",
+          "type": "hls",
+          "url": "https://akumast.net/i/tX4OPLh8HQ8l6dLKb-Py_TyZ2IvtQxWpVy982UFPG1dwZ26NKKPkVGxMIkAo2TtUvid1obFexQjN5Y2igg/h.jpg",
+          "quality": "360p",
+          "qualities": [
+            "360p"
+          ],
+          "audio": "legendado",
+          "audio_type": "legendado",
+          "verified_at": "2026-12-05T19:27:31.359Z"
+        }
+      ],
       "state": "resolved",
       "player_state": "resolved",
-      "players_valid": 3
+      "players_valid": 9
     },
     {
       "id": "ep-287bb901a727fdfaab137ed1",
       "number": 4,
       "season": 1,
-      "title": "Episódio 04",
+      "title": "Cachorros Para Aluguel (Parte 2)",
       "kind": "episode",
       "thumbnail": "https://animesdigital.org/wp-content/uploads/2021/10/assistir-samurai-champloo-todos-os-episodios-online-animesdigital.jpg",
-      "audio": "Dublado",
-      "audio_modes": [],
-      "players": [],
+      "audio": "Dublado & Legendado",
+      "audio_modes": [
+        "dublado",
+        "legendado"
+      ],
+      "players": [
+        {
+          "label": "Dublado · 360p",
+          "type": "hls",
+          "url": "https://akumast.net/i/vF9IxAksHvlz_1Tpf_zQiePRye-23JCm4fgstnAQOQ3ia7RIla6oLGnIPP_DOKtiS-EM434xrH8LT0SITA/h.jpg",
+          "quality": "360p",
+          "qualities": [
+            "360p"
+          ],
+          "audio": "dublado",
+          "audio_type": "dublado",
+          "verified_at": "2026-12-05T19:27:54.235Z"
+        },
+        {
+          "label": "Legendado · 360p",
+          "type": "hls",
+          "url": "https://akumast.net/i/b94GjmNRPh1mwI83Rjlzq5hMN8O_rb6oe6wfFplU3yZhSy1l5XhUFeFratYZ9xy1uQSAehgsL3KGTRymNg/h.jpg",
+          "quality": "360p",
+          "qualities": [
+            "360p"
+          ],
+          "audio": "legendado",
+          "audio_type": "legendado",
+          "verified_at": "2026-12-05T19:27:55.220Z"
+        }
+      ],
       "state": "resolved",
       "player_state": "resolved",
-      "players_valid": 3
+      "players_valid": 9
     },
     {
       "id": "ep-cad4c293430f8f343d518a01",
       "number": 5,
       "season": 1,
-      "title": "Episódio 05",
+      "title": "Anarquia Artística",
       "kind": "episode",
       "thumbnail": "https://animesdigital.org/wp-content/uploads/2021/10/assistir-samurai-champloo-todos-os-episodios-online-animesdigital.jpg",
-      "audio": "Dublado",
-      "audio_modes": [],
-      "players": [],
+      "audio": "Dublado & Legendado",
+      "audio_modes": [
+        "dublado",
+        "legendado"
+      ],
+      "players": [
+        {
+          "label": "Dublado · 360p",
+          "type": "hls",
+          "url": "https://akumast.net/i/Zn2yzBiddw2XavjfcbXnIJqMCxaufGv63MuI_PScMSxTFmWtqml0e9LZXxhCzMU0QgtoKfexkHkjGNLkEQ/h.jpg",
+          "quality": "360p",
+          "qualities": [
+            "360p"
+          ],
+          "audio": "dublado",
+          "audio_type": "dublado",
+          "verified_at": "2026-12-05T19:28:14.397Z"
+        },
+        {
+          "label": "Legendado · 360p",
+          "type": "hls",
+          "url": "https://akumast.net/i/BTji6peGl0g2m1KBYZoY3wamDfijDeWIHUlEFWi6JCkTfwVyIerrjkhybbSp7YJ_YYj3Yh84S2tNBY0TdA/h.jpg",
+          "quality": "360p",
+          "qualities": [
+            "360p"
+          ],
+          "audio": "legendado",
+          "audio_type": "legendado",
+          "verified_at": "2026-12-05T19:28:15.366Z"
+        }
+      ],
       "state": "resolved",
       "player_state": "resolved",
-      "players_valid": 3
+      "players_valid": 9
     },
     {
       "id": "ep-e4c38f4f01fd02230e23de75",
       "number": 6,
       "season": 1,
-      "title": "Episódio 06",
+      "title": "Estranha Procura",
       "kind": "episode",
       "thumbnail": "https://animesdigital.org/wp-content/uploads/2021/10/assistir-samurai-champloo-todos-os-episodios-online-animesdigital.jpg",
       "audio": "Dublado",
@@ -106,13 +253,13 @@
       "players": [],
       "state": "resolved",
       "player_state": "resolved",
-      "players_valid": 3
+      "players_valid": 6
     },
     {
       "id": "ep-0011d2bff7cc5145d564f5a2",
       "number": 7,
       "season": 1,
-      "title": "Episódio 07",
+      "title": "Negócio Arriscado",
       "kind": "episode",
       "thumbnail": "https://animesdigital.org/wp-content/uploads/2021/10/assistir-samurai-champloo-todos-os-episodios-online-animesdigital.jpg",
       "audio": "Dublado",
@@ -126,7 +273,7 @@
       "id": "ep-a5f03551a7a3086587da3f4b",
       "number": 8,
       "season": 1,
-      "title": "Episódio 08",
+      "title": "A Arte de Kroroation",
       "kind": "episode",
       "thumbnail": "https://animesdigital.org/wp-content/uploads/2021/10/assistir-samurai-champloo-todos-os-episodios-online-animesdigital.jpg",
       "audio": "Dublado",
@@ -140,7 +287,7 @@
       "id": "ep-ae4d4a8a41bcfa492718bd03",
       "number": 9,
       "season": 1,
-      "title": "Samurai Champloo [LEGENDADO] Dublado Episódio 09",
+      "title": "Bandidos da Pesada",
       "kind": "episode",
       "thumbnail": "https://animesdigital.org/wp-content/uploads/2021/10/assistir-samurai-champloo-todos-os-episodios-online-animesdigital.jpg",
       "audio": "Dublado",
@@ -154,7 +301,7 @@
       "id": "ep-40979f2a5014aa8b83d598fd",
       "number": 10,
       "season": 1,
-      "title": "Episódio 10",
+      "title": "Loucura Letal",
       "kind": "episode",
       "thumbnail": "https://animesdigital.org/wp-content/uploads/2021/10/assistir-samurai-champloo-todos-os-episodios-online-animesdigital.jpg",
       "audio": "Dublado",
@@ -168,7 +315,7 @@
       "id": "ep-41e7a3e94cdeb705c553cdd7",
       "number": 11,
       "season": 1,
-      "title": "Episódio 11",
+      "title": "Apostas e Cavalheiros",
       "kind": "episode",
       "thumbnail": "https://animesdigital.org/wp-content/uploads/2021/10/assistir-samurai-champloo-todos-os-episodios-online-animesdigital.jpg",
       "audio": "Dublado",
@@ -182,7 +329,7 @@
       "id": "ep-0fcb3c287ca3d7db0b76c966",
       "number": 12,
       "season": 1,
-      "title": "Episódio 12",
+      "title": "O Diário da Desordem",
       "kind": "episode",
       "thumbnail": "https://animesdigital.org/wp-content/uploads/2021/10/assistir-samurai-champloo-todos-os-episodios-online-animesdigital.jpg",
       "audio": "Dublado",
@@ -196,7 +343,7 @@
       "id": "ep-2aa7e81eba81f7368761e994",
       "number": 13,
       "season": 1,
-      "title": "Episódio 13",
+      "title": "Patife Extraviado (Parte 1)",
       "kind": "episode",
       "thumbnail": "https://animesdigital.org/wp-content/uploads/2021/10/assistir-samurai-champloo-todos-os-episodios-online-animesdigital.jpg",
       "audio": "Dublado",
@@ -210,7 +357,7 @@
       "id": "ep-e71dd6b5e628791c01d8105d",
       "number": 14,
       "season": 1,
-      "title": "Episódio 14",
+      "title": "Patife Extraviado (Parte 2)",
       "kind": "episode",
       "thumbnail": "https://animesdigital.org/wp-content/uploads/2021/10/assistir-samurai-champloo-todos-os-episodios-online-animesdigital.jpg",
       "audio": "Dublado",
@@ -224,7 +371,7 @@
       "id": "ep-36adc9409709ba3746443cd6",
       "number": 15,
       "season": 1,
-      "title": "Episódio 15",
+      "title": "Trapaça Trapaceada",
       "kind": "episode",
       "thumbnail": "https://animesdigital.org/wp-content/uploads/2021/10/assistir-samurai-champloo-todos-os-episodios-online-animesdigital.jpg",
       "audio": "Dublado",
@@ -238,7 +385,7 @@
       "id": "ep-b2dfabd0bef7538f297279d6",
       "number": 16,
       "season": 1,
-      "title": "Episódio 16",
+      "title": "Canção Perdida (Parte 1)",
       "kind": "episode",
       "thumbnail": "https://animesdigital.org/wp-content/uploads/2021/10/assistir-samurai-champloo-todos-os-episodios-online-animesdigital.jpg",
       "audio": "Dublado",
@@ -252,7 +399,7 @@
       "id": "ep-684acd088c28a55f98ca72b8",
       "number": 17,
       "season": 1,
-      "title": "Episódio 17",
+      "title": "Canção Perdida (Parte 2)",
       "kind": "episode",
       "thumbnail": "https://animesdigital.org/wp-content/uploads/2021/10/assistir-samurai-champloo-todos-os-episodios-online-animesdigital.jpg",
       "audio": "Dublado",
@@ -266,7 +413,7 @@
       "id": "ep-98b1028c00d822af25b79022",
       "number": 18,
       "season": 1,
-      "title": "Episódio 18",
+      "title": "A Guerra das Palavras",
       "kind": "episode",
       "thumbnail": "https://animesdigital.org/wp-content/uploads/2021/10/assistir-samurai-champloo-todos-os-episodios-online-animesdigital.jpg",
       "audio": "Dublado",
@@ -280,7 +427,7 @@
       "id": "ep-7bc6399fb66b1ce1490b106d",
       "number": 19,
       "season": 1,
-      "title": "Episódio 19",
+      "title": "União Profana",
       "kind": "episode",
       "thumbnail": "https://animesdigital.org/wp-content/uploads/2021/10/assistir-samurai-champloo-todos-os-episodios-online-animesdigital.jpg",
       "audio": "Dublado",
@@ -294,7 +441,7 @@
       "id": "ep-ca9dc820ce93ef89d5472a72",
       "number": 20,
       "season": 1,
-      "title": "Episódio 20",
+      "title": "Elegia Uma Cilada (Parte 1)",
       "kind": "episode",
       "thumbnail": "https://animesdigital.org/wp-content/uploads/2021/10/assistir-samurai-champloo-todos-os-episodios-online-animesdigital.jpg",
       "audio": "Dublado",
@@ -308,7 +455,7 @@
       "id": "ep-b2556b6a16ce7832a691583f",
       "number": 21,
       "season": 1,
-      "title": "Episódio 21",
+      "title": "Elegia Uma Cilada (Parte 2)",
       "kind": "episode",
       "thumbnail": "https://animesdigital.org/wp-content/uploads/2021/10/assistir-samurai-champloo-todos-os-episodios-online-animesdigital.jpg",
       "audio": "Dublado",
@@ -322,7 +469,7 @@
       "id": "ep-97e7187672193a487072ac85",
       "number": 22,
       "season": 1,
-      "title": "Episódio 22",
+      "title": "Colisões Cósmicas",
       "kind": "episode",
       "thumbnail": "https://animesdigital.org/wp-content/uploads/2021/10/assistir-samurai-champloo-todos-os-episodios-online-animesdigital.jpg",
       "audio": "Dublado",
@@ -336,7 +483,7 @@
       "id": "ep-d096c107c2748335ab22ae8a",
       "number": 23,
       "season": 1,
-      "title": "Episódio 23",
+      "title": "Beisebol Blues",
       "kind": "episode",
       "thumbnail": "https://animesdigital.org/wp-content/uploads/2021/10/assistir-samurai-champloo-todos-os-episodios-online-animesdigital.jpg",
       "audio": "Dublado",
@@ -350,7 +497,7 @@
       "id": "ep-d1ad8c9413956ed2b7541a85",
       "number": 24,
       "season": 1,
-      "title": "Episódio 24",
+      "title": "Encontro Evanescente (Parte 1)",
       "kind": "episode",
       "thumbnail": "https://animesdigital.org/wp-content/uploads/2021/10/assistir-samurai-champloo-todos-os-episodios-online-animesdigital.jpg",
       "audio": "Dublado",
@@ -364,7 +511,7 @@
       "id": "ep-83a5490f8946d0368ea3d60b",
       "number": 25,
       "season": 1,
-      "title": "Episódio 25",
+      "title": "Encontro Evanescente (Parte 2)",
       "kind": "episode",
       "thumbnail": "https://animesdigital.org/wp-content/uploads/2021/10/assistir-samurai-champloo-todos-os-episodios-online-animesdigital.jpg",
       "audio": "Dublado",
@@ -378,7 +525,7 @@
       "id": "ep-da9c7e623fe06c30308f0e8b",
       "number": 26,
       "season": 1,
-      "title": "Episódio 26",
+      "title": "Encontro Evanescente (Parte 3)",
       "kind": "episode",
       "thumbnail": "https://animesdigital.org/wp-content/uploads/2021/10/assistir-samurai-champloo-todos-os-episodios-online-animesdigital.jpg",
       "audio": "Dublado",
