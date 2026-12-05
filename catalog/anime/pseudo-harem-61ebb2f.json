@@ -28,7 +28,7 @@
     "https://image.tmdb.org/t/p/original/3B6MvhEdbEU4Y4UHETYkUDRhu9x.jpg"
   ],
   "cover_fallback": false,
-  "updated_at": "2026-12-05T18:58:18.942Z",
+  "updated_at": "2026-12-05T18:59:09.943Z",
   "episodes": [
     {
       "id": "ep-a93f9b5fd1b5ccc2ed3f03d4",
@@ -307,12 +307,28 @@
       "title": "Aniversário",
       "kind": "episode",
       "thumbnail": "https://animesdigital.org/wp-content/uploads/2024/07/Giji-HaremEp.jpg",
-      "audio": "",
-      "audio_modes": [],
-      "players": [],
+      "audio": "Legendado",
+      "audio_modes": [
+        "legendado"
+      ],
+      "players": [
+        {
+          "label": "Legendado · 720p",
+          "type": "hls",
+          "url": "https://akumast.net/i/Bg-wUiLdTV3Qw4LvU9BNxogqpjxtscIDSLRYkZTInRRhIjK3SewC6B9wxdG5ISF73AS0xBK73mNbF2Ww9g5-hUfI3-eZdrwtb7th0uzBWylxJLVI8YyPvA/h.jpg",
+          "quality": "720p",
+          "qualities": [
+            "480p",
+            "720p"
+          ],
+          "audio": "legendado",
+          "audio_type": "legendado",
+          "verified_at": "2026-12-05T18:58:44.865Z"
+        }
+      ],
       "state": "resolved",
       "player_state": "resolved",
-      "players_valid": 2
+      "players_valid": 4
     },
     {
       "id": "ep-a0b850509b6f98f271943a07",
@@ -321,12 +337,28 @@
       "title": "Triângulo Amoroso?",
       "kind": "episode",
       "thumbnail": "https://animesdigital.org/wp-content/uploads/2024/07/Giji-HaremEp.jpg",
-      "audio": "",
-      "audio_modes": [],
-      "players": [],
-      "state": "embed_only",
-      "player_state": "embed_only",
-      "players_valid": 0
+      "audio": "Legendado",
+      "audio_modes": [
+        "legendado"
+      ],
+      "players": [
+        {
+          "label": "Legendado · 720p",
+          "type": "hls",
+          "url": "https://akumast.net/i/y2EURccXh40ji4uzQjQfciPRdZeohoU492C--K_PWvHp-7u9CpCjuHU9Q8FmmXVp22UiT4qqsx-tLv_Z8c21W21y9xZlJT3a-1F2Xomq4pZJng01XWbZ9Q/h.jpg",
+          "quality": "720p",
+          "qualities": [
+            "480p",
+            "720p"
+          ],
+          "audio": "legendado",
+          "audio_type": "legendado",
+          "verified_at": "2026-12-05T18:58:58.625Z"
+        }
+      ],
+      "state": "resolved",
+      "player_state": "resolved",
+      "players_valid": 4
     },
     {
       "id": "ep-cfabbdad5208b2505d0b4a47",
@@ -335,12 +367,28 @@
       "title": "O começo de uma história",
       "kind": "episode",
       "thumbnail": "https://animesdigital.org/wp-content/uploads/2024/07/Giji-HaremEp.jpg",
-      "audio": "",
-      "audio_modes": [],
-      "players": [],
-      "state": "embed_only",
-      "player_state": "embed_only",
-      "players_valid": 0
+      "audio": "Legendado",
+      "audio_modes": [
+        "legendado"
+      ],
+      "players": [
+        {
+          "label": "Legendado · 720p",
+          "type": "hls",
+          "url": "https://akumast.net/i/ik8XZ27IbSkBotRxrGKLrcKifxhluobmru6PBIJ1HozNF5HJcPBfvOCMP0OmiU6Cop2gNwOuxHHUJAqkEukuOIokrE1MLFWh-eCKsBZIXpnn0u5JPgNr0g/h.jpg",
+          "quality": "720p",
+          "qualities": [
+            "480p",
+            "720p"
+          ],
+          "audio": "legendado",
+          "audio_type": "legendado",
+          "verified_at": "2026-12-05T18:59:09.942Z"
+        }
+      ],
+      "state": "resolved",
+      "player_state": "resolved",
+      "players_valid": 4
     }
   ],
   "chapters": []
