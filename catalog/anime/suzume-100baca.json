@@ -1,0 +1,80 @@
+{
+  "schema_version": 3,
+  "type": "anime",
+  "slug": "suzume-100baca",
+  "title": "Suzume",
+  "original_title": "Suzume no Tojimari",
+  "alt_titles": [
+    "Suzume",
+    "Suzume no Tojimari"
+  ],
+  "synopsis": "Depois que Suzume abre sem querer uma porta do caos, ela une forças com um jovem para ajudar a evitar que mais calamidades caiam sobre o Japão.",
+  "genres": [
+    "Aventura",
+    "Drama",
+    "Fantasia",
+    "Mistério",
+    "Sobrenatural"
+  ],
+  "year": 2022,
+  "status": "completed",
+  "audio": "Dublado & Legendado",
+  "audio_modes": [
+    "dublado",
+    "legendado"
+  ],
+  "cover": "https://image.tmdb.org/t/p/original/QcS3MhdUiOEUOjY451FOFInZXF.jpg",
+  "covers": [
+    "https://image.tmdb.org/t/p/original/QcS3MhdUiOEUOjY451FOFInZXF.jpg"
+  ],
+  "cover_fallback": false,
+  "updated_at": "2026-12-05T16:20:25.813Z",
+  "episodes": [
+    {
+      "id": "ep-e005dff270b0bbcb6ee1b2d9",
+      "number": 1,
+      "season": 1,
+      "title": "Episódio 01",
+      "kind": "episode",
+      "thumbnail": "https://image.tmdb.org/t/p/original/QcS3MhdUiOEUOjY451FOFInZXF.jpg",
+      "audio": "Dublado & Legendado",
+      "audio_modes": [
+        "dublado",
+        "legendado"
+      ],
+      "players": [
+        {
+          "label": "Dublado · 1080p",
+          "type": "hls",
+          "url": "https://akumast.net/i/EzWDG7aJTY5p5QuHERN-dY-0X2V6bm8l8a2Cz_R28w7Om6DAAdRa5AF2rbyvzf7ee5ixqfPh50yBaQfpTsI3zz2tz9ct9gjN0qB2Q4rEHuJidGPTnC5I4-FHzMj_o_GJoiEJNgTfBaONLWxX6wqyBOx4pY5pwlWeuLt3jB3NP4PHysfsLDM2PwWFTpSOpGaVybZW98ZXqx9hpszdoujTp4CEd6qc7CrMYQ/h.jpg",
+          "quality": "1080p",
+          "qualities": [
+            "480p",
+            "720p",
+            "1080p"
+          ],
+          "audio": "dublado",
+          "audio_type": "dublado",
+          "verified_at": "2026-12-05T16:20:24.820Z"
+        },
+        {
+          "label": "Legendado · 720p",
+          "type": "hls",
+          "url": "https://akumast.net/i/vwmolQIa68KekB27nUUt5xtb7m5-Oyk-cBBx-mc9ZPfgfF5bDHWvbzLiHlFz27wf2PYlkb4K9lg5EZZ-E11TrzBDmeaK0QTO06YegfVvGDaEepeL5bahMIUKLPWx4TNhTiTC0knV/h.jpg",
+          "quality": "720p",
+          "qualities": [
+            "480p",
+            "720p"
+          ],
+          "audio": "legendado",
+          "audio_type": "legendado",
+          "verified_at": "2026-12-05T16:20:25.813Z"
+        }
+      ],
+      "state": "resolved",
+      "player_state": "resolved",
+      "players_valid": 2
+    }
+  ],
+  "chapters": []
+}
