@@ -30,7 +30,7 @@
     "https://image.tmdb.org/t/p/original/aEJVHbXaC94y6thJ3nA6lBBnHjs.jpg"
   ],
   "cover_fallback": false,
-  "updated_at": "2026-12-05T18:53:18.343Z",
+  "updated_at": "2026-12-05T18:55:17.182Z",
   "episodes": [
     {
       "id": "ep-776de3be591a4cf0f58c124d",
@@ -305,12 +305,43 @@
       "title": "Amigos",
       "kind": "episode",
       "thumbnail": "https://animesdigital.org/wp-content/uploads/2023/07/Horimiya-Piece-categoria.jpg",
-      "audio": "Dublado",
-      "audio_modes": [],
-      "players": [],
+      "audio": "Dublado & Legendado",
+      "audio_modes": [
+        "dublado",
+        "legendado"
+      ],
+      "players": [
+        {
+          "label": "Dublado · 1080p",
+          "type": "hls",
+          "url": "https://akumast.net/i/4tobZxDUbMopcYPUnkcbdrqgv0WVXTAZbjOUYPa_6RlVPHf6z0UEQN4hudQ5mzADqdzQ_HYhvj0HKp6419HbqGtBFatKoM22OCnK5UWTaqaXg4BQh9BruNXwJ8W3K0h0sO2Z1CREqRw_BMjBcpePdhqfV67t6ydJ0mcrC4E15GmkkW08Heug4CZU-gl7xrpE1qYhR80s2fG6yqsxrA/h.jpg",
+          "quality": "1080p",
+          "qualities": [
+            "480p",
+            "720p",
+            "1080p"
+          ],
+          "audio": "dublado",
+          "audio_type": "dublado",
+          "verified_at": "2026-12-05T18:53:47.092Z"
+        },
+        {
+          "label": "Legendado · 720p",
+          "type": "hls",
+          "url": "https://akumast.net/i/9as-ZeMkFs2zLbC3apSqnjhU3qz3lQvq5axBC_u29fBksMRmb3hmws0OmYX3-pbvwgdyLZfHybnxaHICPRhmnps4VQ97T4-yF9mnt0cJyoavR-WtWEnV9VWEzgWqUw/h.jpg",
+          "quality": "720p",
+          "qualities": [
+            "480p",
+            "720p"
+          ],
+          "audio": "legendado",
+          "audio_type": "legendado",
+          "verified_at": "2026-12-05T18:53:48.250Z"
+        }
+      ],
       "state": "resolved",
       "player_state": "resolved",
-      "players_valid": 2
+      "players_valid": 5
     },
     {
       "id": "ep-c6346b5ba6369ec93ea48cf0",
@@ -319,12 +350,42 @@
       "title": "Yanagi-kun",
       "kind": "episode",
       "thumbnail": "https://animesdigital.org/wp-content/uploads/2023/07/Horimiya-Piece-categoria.jpg",
-      "audio": "Dublado",
-      "audio_modes": [],
-      "players": [],
-      "state": "embed_only",
-      "player_state": "embed_only",
-      "players_valid": 0
+      "audio": "Dublado & Legendado",
+      "audio_modes": [
+        "dublado",
+        "legendado"
+      ],
+      "players": [
+        {
+          "label": "Dublado · 720p",
+          "type": "hls",
+          "url": "https://akumast.net/i/vwbEeBH7nGMUOmSi5DS-ooyTeg2PU7QNILF0lw-kfQjoz76UttB_9fclz4mLES1sPCJsSdDa4GhNEbwLVfVOtXBksMtKkSTwxPwae6T2cK1ctaJV2sVZWJzIJK4wSbaxjchxhZ1Ysr9Tqltf8OI/h.jpg",
+          "quality": "720p",
+          "qualities": [
+            "480p",
+            "720p"
+          ],
+          "audio": "dublado",
+          "audio_type": "dublado",
+          "verified_at": "2026-12-05T18:54:01.358Z"
+        },
+        {
+          "label": "Legendado · 720p",
+          "type": "hls",
+          "url": "https://akumast.net/i/7y4cTGU1GonOv-XWp0GVEqAHrB0XWCwGaSOf0_4Ld6MN9U7KwIhLbOi-ymuVDV8g4Xf4x3U3tsiVxrWSeRxZDvIL-LJGbq5f701Nd3SDUGXHZy8dPwcTVkgB6F1-Wg/h.jpg",
+          "quality": "720p",
+          "qualities": [
+            "480p",
+            "720p"
+          ],
+          "audio": "legendado",
+          "audio_type": "legendado",
+          "verified_at": "2026-12-05T18:54:02.552Z"
+        }
+      ],
+      "state": "resolved",
+      "player_state": "resolved",
+      "players_valid": 5
     },
     {
       "id": "ep-deefca52f30ca943222c1f64",
@@ -333,12 +394,43 @@
       "title": "Professor",
       "kind": "episode",
       "thumbnail": "https://animesdigital.org/wp-content/uploads/2023/07/Horimiya-Piece-categoria.jpg",
-      "audio": "Dublado",
-      "audio_modes": [],
-      "players": [],
-      "state": "embed_only",
-      "player_state": "embed_only",
-      "players_valid": 0
+      "audio": "Dublado & Legendado",
+      "audio_modes": [
+        "dublado",
+        "legendado"
+      ],
+      "players": [
+        {
+          "label": "Dublado · 1080p",
+          "type": "hls",
+          "url": "https://akumast.net/i/1zW9RE-ICQ2PT-ktzeoA8djaSugmU9KfM3Bt7yzdMYuyL5M4YEqDMeuZeaglwj3nG1pdsFLJRaObXT4OCN6ek9dM8xbb8lWHaAgH7G3I7tJdEEnF1aYre3IfDT3UE1dElrPz2moRfEhxYkxGkw2QkEH67Gowt-F8G4Wn8BFmvgJ2nSFkiT7Xjfj7NLYSYU1C7mrZQk4LsHOp2nko8w/h.jpg",
+          "quality": "1080p",
+          "qualities": [
+            "480p",
+            "720p",
+            "1080p"
+          ],
+          "audio": "dublado",
+          "audio_type": "dublado",
+          "verified_at": "2026-12-05T18:54:17.077Z"
+        },
+        {
+          "label": "Legendado · 720p",
+          "type": "hls",
+          "url": "https://akumast.net/i/ttNc7yOe-0uUS-SxyPZmlQNnydmYRNqY1D8tvteKlx3CSbLR09qvjcPpzf4t9hKmSbR5vXhaEjEqbmTPhApmlcOZxMk3CUHrEkk1d4A7qr-jvdLhBjbvtEIpVcKisA/h.jpg",
+          "quality": "720p",
+          "qualities": [
+            "480p",
+            "720p"
+          ],
+          "audio": "legendado",
+          "audio_type": "legendado",
+          "verified_at": "2026-12-05T18:54:18.084Z"
+        }
+      ],
+      "state": "resolved",
+      "player_state": "resolved",
+      "players_valid": 5
     },
     {
       "id": "ep-147ee49dff4f6f4358ca6d2e",
@@ -347,12 +439,43 @@
       "title": "Ciúmes",
       "kind": "episode",
       "thumbnail": "https://animesdigital.org/wp-content/uploads/2023/07/Horimiya-Piece-categoria.jpg",
-      "audio": "Dublado",
-      "audio_modes": [],
-      "players": [],
-      "state": "embed_only",
-      "player_state": "embed_only",
-      "players_valid": 0
+      "audio": "Dublado & Legendado",
+      "audio_modes": [
+        "dublado",
+        "legendado"
+      ],
+      "players": [
+        {
+          "label": "Dublado · 1080p",
+          "type": "hls",
+          "url": "https://akumast.net/i/MCdLfLvEkKe4DAcIa-LauV3toQKGWDRalEiVnp9iKR6NQhRJrmOvEAQ07dPgKfpzYVcsCidiQzuwKfWhOdvdbZfOy-5pJZ4ed0V8YggIjCcVgnHLPQg4QBrwSU16O2kqB6fwRYMRUKfxUaqCjW0-m0NKWWsQyLFb1gKpzLLs301oWjQdxUZdVnAxIXj_mv0ILD4zushzPKZAIGSTE_FMqQ/h.jpg",
+          "quality": "1080p",
+          "qualities": [
+            "480p",
+            "720p",
+            "1080p"
+          ],
+          "audio": "dublado",
+          "audio_type": "dublado",
+          "verified_at": "2026-12-05T18:54:32.109Z"
+        },
+        {
+          "label": "Legendado · 720p",
+          "type": "hls",
+          "url": "https://akumast.net/i/HkOYnQBVlm6QaTAWEv_KsQn1c2WjYhrGIYdG0BXyuZhQ_Kl-NVmBM-zgFjrBoo8FkJVwrNG05fBpaZNZ9ThrVJq8rlRBAHZRKV0T88iOauvqafjlXlu-jO5VFzpjFNCn/h.jpg",
+          "quality": "720p",
+          "qualities": [
+            "480p",
+            "720p"
+          ],
+          "audio": "legendado",
+          "audio_type": "legendado",
+          "verified_at": "2026-12-05T18:54:33.364Z"
+        }
+      ],
+      "state": "resolved",
+      "player_state": "resolved",
+      "players_valid": 5
     },
     {
       "id": "ep-c48a8edee37c9c7b4ca9f5d6",
@@ -361,12 +484,44 @@
       "title": "Chocolate",
       "kind": "episode",
       "thumbnail": "https://animesdigital.org/wp-content/uploads/2023/07/Horimiya-Piece-categoria.jpg",
-      "audio": "Dublado",
-      "audio_modes": [],
-      "players": [],
-      "state": "embed_only",
-      "player_state": "embed_only",
-      "players_valid": 0
+      "audio": "Dublado & Legendado",
+      "audio_modes": [
+        "dublado",
+        "legendado"
+      ],
+      "players": [
+        {
+          "label": "Dublado · 1080p",
+          "type": "hls",
+          "url": "https://akumast.net/i/y_JduZsil5jmJHUGX4OWaeOOfKr_f6V0Q8cwHo1gzzJTQV9mNpEMcuBqsJLcJS1D4ttGbRi6wld3spFd8EIRZqDZVLcCDQS_ZshuPLUUP9wFEqNMarfmmkiW3eLuWxV34J3CgxmH8J-GBa3l9lf4pUXqBNx5cEYlIolPm9O5LRNlhRlrfy-LbRnVkHlPX96nznnLyBlextKVlFyIH1kvYw/h.jpg",
+          "quality": "1080p",
+          "qualities": [
+            "480p",
+            "720p",
+            "1080p"
+          ],
+          "audio": "dublado",
+          "audio_type": "dublado",
+          "verified_at": "2026-12-05T18:54:45.206Z"
+        },
+        {
+          "label": "Legendado · 1080p",
+          "type": "hls",
+          "url": "https://akumast.net/i/YKcxQap64-wQo9gSKWXu3ZgEndJGQTmAFvVn99Z9LYzPK4iLZIFqmDlPHT_GPiWstlWtbuUFh2PsNeBwUVw_KAzZnrihcqWfT_nM-6XVHfel61U0ZkvUa8gvzw0qhlA5qOHqsWW4S7hDjUzmI3xozqYYhqdEkkB1YkNQk7KpS1B5CHLmlyBjZg/h.jpg",
+          "quality": "1080p",
+          "qualities": [
+            "480p",
+            "720p",
+            "1080p"
+          ],
+          "audio": "legendado",
+          "audio_type": "legendado",
+          "verified_at": "2026-12-05T18:54:46.368Z"
+        }
+      ],
+      "state": "resolved",
+      "player_state": "resolved",
+      "players_valid": 5
     },
     {
       "id": "ep-003390c7a5016ef22d821a80",
@@ -375,12 +530,43 @@
       "title": "A Casa da Hori",
       "kind": "episode",
       "thumbnail": "https://animesdigital.org/wp-content/uploads/2023/07/Horimiya-Piece-categoria.jpg",
-      "audio": "Dublado",
-      "audio_modes": [],
-      "players": [],
-      "state": "embed_only",
-      "player_state": "embed_only",
-      "players_valid": 0
+      "audio": "Dublado & Legendado",
+      "audio_modes": [
+        "dublado",
+        "legendado"
+      ],
+      "players": [
+        {
+          "label": "Dublado · 1080p",
+          "type": "hls",
+          "url": "https://akumast.net/i/yJZPTGyARQCjNFOgeAspELVvwoDmRBQEX9ZFtS8KfYFsdhbtl_V2B7YIz6ngUMu1E9osgmidGmJSkba5Cq2WlqVZv2Em7D_GsBy4Oe4noLIR24pr4AtqfUS9igi4QDeGWwcUVhhbHveTjOxDjXYSxkDBNhGxVefUHHBMChH5EhedSAlVlz7YrSVp3nzfEfxx3mRefR1YNvtaJ-PAZJ2xfw/h.jpg",
+          "quality": "1080p",
+          "qualities": [
+            "480p",
+            "720p",
+            "1080p"
+          ],
+          "audio": "dublado",
+          "audio_type": "dublado",
+          "verified_at": "2026-12-05T18:55:00.196Z"
+        },
+        {
+          "label": "Legendado · 720p",
+          "type": "hls",
+          "url": "https://akumast.net/i/_Bd237zbv93NpgS6ymIQNwA3q6PHr1Lv8XTPsJc9LZqTtIMb-jIXXTLqKFobFjkY4_PNoO8q7-2XcuAuJ_JILaWxh0kjWlPpwHhWVa_YhT8UWFnKw3y24x3zsvaq1rg_-b4YNg580zGL3-Jvx_o/h.jpg",
+          "quality": "720p",
+          "qualities": [
+            "480p",
+            "720p"
+          ],
+          "audio": "legendado",
+          "audio_type": "legendado",
+          "verified_at": "2026-12-05T18:55:01.677Z"
+        }
+      ],
+      "state": "resolved",
+      "player_state": "resolved",
+      "players_valid": 5
     },
     {
       "id": "ep-f23f30ca90bab59a0b0758c6",
@@ -389,12 +575,43 @@
       "title": "Graduação",
       "kind": "episode",
       "thumbnail": "https://animesdigital.org/wp-content/uploads/2023/07/Horimiya-Piece-categoria.jpg",
-      "audio": "Dublado",
-      "audio_modes": [],
-      "players": [],
-      "state": "embed_only",
-      "player_state": "embed_only",
-      "players_valid": 0
+      "audio": "Dublado & Legendado",
+      "audio_modes": [
+        "dublado",
+        "legendado"
+      ],
+      "players": [
+        {
+          "label": "Dublado · 1080p",
+          "type": "hls",
+          "url": "https://akumast.net/i/CjYqnTXINZH_65ZObQndXTK2Xz43oqqaCqiGUJGsP03Tg7280i15q8Tt5I9EhhRTczILCvIxfZfWLCI32h0CimWEv1Hoc8NWpVKbYrmIBT1TzqEYyvOeRKdjlalHgoc0WV_ow5JHCFO_uyGwKobTKjQ9b8DkEsMWOUAeOgSukYn8m4XeFof2Hp7M3jVWdQyUBKaq7WXWkSujuW7uxABwiA/h.jpg",
+          "quality": "1080p",
+          "qualities": [
+            "480p",
+            "720p",
+            "1080p"
+          ],
+          "audio": "dublado",
+          "audio_type": "dublado",
+          "verified_at": "2026-12-05T18:55:16.182Z"
+        },
+        {
+          "label": "Legendado · 720p",
+          "type": "hls",
+          "url": "https://akumast.net/i/zX1zDJLOMeVXXkho1yB53pRAxq8PjVj8R2whzTaS3HsqIN-raxlTdLsjft4B0W7qo8yUL7uBZT7XGvfVYmm83KOx9X8WPuU0DVPCFj5oHm8CGIkjq4yBDTIgfHpgM3flX8uuOqwX3Iy0SB_rbWI/h.jpg",
+          "quality": "720p",
+          "qualities": [
+            "480p",
+            "720p"
+          ],
+          "audio": "legendado",
+          "audio_type": "legendado",
+          "verified_at": "2026-12-05T18:55:17.182Z"
+        }
+      ],
+      "state": "resolved",
+      "player_state": "resolved",
+      "players_valid": 5
     }
   ],
   "chapters": []
