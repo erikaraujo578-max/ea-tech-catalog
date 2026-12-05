@@ -29,7 +29,7 @@
     "https://image.tmdb.org/t/p/original/kTq8ULg2SIllfM7s2y70Zcpvdok.jpg"
   ],
   "cover_fallback": false,
-  "updated_at": "2026-12-05T19:33:27.403Z",
+  "updated_at": "2026-12-05T19:38:15.470Z",
   "episodes": [
     {
       "id": "ep-2a14faac01b34e9c203b4f3f",
@@ -718,12 +718,42 @@
       "title": "Canção Perdida (Parte 2)",
       "kind": "episode",
       "thumbnail": "https://animesdigital.org/wp-content/uploads/2021/10/assistir-samurai-champloo-todos-os-episodios-online-animesdigital.jpg",
-      "audio": "Dublado",
-      "audio_modes": [],
-      "players": [],
+      "audio": "Dublado & Legendado",
+      "audio_modes": [
+        "dublado",
+        "legendado"
+      ],
+      "players": [
+        {
+          "label": "Dublado · 360p",
+          "type": "hls",
+          "url": "https://akumast.net/i/VEZPEYIzcaORG0ModtvrW7IsGaZpfig8KXfFG1qpCR1HYZbgFjoiLUDc9BmYLyRSOY2MSIha9KYowBMyQw/h.jpg",
+          "quality": "360p",
+          "qualities": [
+            "360p"
+          ],
+          "audio": "dublado",
+          "audio_type": "dublado",
+          "verified_at": "2026-12-05T19:34:21.282Z"
+        },
+        {
+          "label": "Legendado · 1080p",
+          "type": "hls",
+          "url": "https://akumast.net/i/jIy3JLBjRIPHGoSMTeVyEE7GIN7YTDKrWZP93d0cFd4qycnp-reYyfFvg2S27zIQVRbefrbzyG5P5CG2X5BNkzVRDYoDYvQccsn_3HKAUlyiOw/h.jpg",
+          "quality": "1080p",
+          "qualities": [
+            "480p",
+            "720p",
+            "1080p"
+          ],
+          "audio": "legendado",
+          "audio_type": "legendado",
+          "verified_at": "2026-12-05T19:34:22.100Z"
+        }
+      ],
       "state": "resolved",
       "player_state": "resolved",
-      "players_valid": 3
+      "players_valid": 9
     },
     {
       "id": "ep-98b1028c00d822af25b79022",
@@ -732,12 +762,42 @@
       "title": "A Guerra das Palavras",
       "kind": "episode",
       "thumbnail": "https://animesdigital.org/wp-content/uploads/2021/10/assistir-samurai-champloo-todos-os-episodios-online-animesdigital.jpg",
-      "audio": "Dublado",
-      "audio_modes": [],
-      "players": [],
+      "audio": "Dublado & Legendado",
+      "audio_modes": [
+        "dublado",
+        "legendado"
+      ],
+      "players": [
+        {
+          "label": "Dublado · 360p",
+          "type": "hls",
+          "url": "https://akumast.net/i/Z0Ya0IANmohdrziELpjpFOFB-ep6flgHnnuX-LuKdFa9ThIeNWmpzZKClqLRwb9lLwXb20sEpLaqzD3zyQ/h.jpg",
+          "quality": "360p",
+          "qualities": [
+            "360p"
+          ],
+          "audio": "dublado",
+          "audio_type": "dublado",
+          "verified_at": "2026-12-05T19:34:59.604Z"
+        },
+        {
+          "label": "Legendado · 1080p",
+          "type": "hls",
+          "url": "https://akumast.net/i/K3YW4x1RXMfHx3r8Uz_7ES2-oG20PxDLe3cTqj6xtoYiHfx8U3PtbPy1RD2csDLWaHL-WMG9wZbC_czkfEWfwCR_V5YfA-jGR7GcEYCDs4hBjQ/h.jpg",
+          "quality": "1080p",
+          "qualities": [
+            "480p",
+            "720p",
+            "1080p"
+          ],
+          "audio": "legendado",
+          "audio_type": "legendado",
+          "verified_at": "2026-12-05T19:35:00.403Z"
+        }
+      ],
       "state": "resolved",
       "player_state": "resolved",
-      "players_valid": 3
+      "players_valid": 9
     },
     {
       "id": "ep-7bc6399fb66b1ce1490b106d",
@@ -746,12 +806,42 @@
       "title": "União Profana",
       "kind": "episode",
       "thumbnail": "https://animesdigital.org/wp-content/uploads/2021/10/assistir-samurai-champloo-todos-os-episodios-online-animesdigital.jpg",
-      "audio": "Dublado",
-      "audio_modes": [],
-      "players": [],
+      "audio": "Dublado & Legendado",
+      "audio_modes": [
+        "dublado",
+        "legendado"
+      ],
+      "players": [
+        {
+          "label": "Dublado · 360p",
+          "type": "hls",
+          "url": "https://akumast.net/i/-bnjKwW-ii_FRUPUS5CWa2jFnrmXs-vsCIuCXPf2ph8UaYqtwIS2WshLKJywbDQ5dD5P_2AItNnEmTtBpA/h.jpg",
+          "quality": "360p",
+          "qualities": [
+            "360p"
+          ],
+          "audio": "dublado",
+          "audio_type": "dublado",
+          "verified_at": "2026-12-05T19:35:38.417Z"
+        },
+        {
+          "label": "Legendado · 1080p",
+          "type": "hls",
+          "url": "https://akumast.net/i/ucHBHH9gV6Ubgi2ZhxV6Ez-7UqgODLowuYaeCa6XyNecM-PfkUwOQ5xs7sTHYxw72Aetym6Uo5_MvoSteHyql3sXSVfte14RupeLFUYWIWYOWg/h.jpg",
+          "quality": "1080p",
+          "qualities": [
+            "480p",
+            "720p",
+            "1080p"
+          ],
+          "audio": "legendado",
+          "audio_type": "legendado",
+          "verified_at": "2026-12-05T19:35:39.188Z"
+        }
+      ],
       "state": "resolved",
       "player_state": "resolved",
-      "players_valid": 3
+      "players_valid": 9
     },
     {
       "id": "ep-ca9dc820ce93ef89d5472a72",
@@ -761,11 +851,26 @@
       "kind": "episode",
       "thumbnail": "https://animesdigital.org/wp-content/uploads/2021/10/assistir-samurai-champloo-todos-os-episodios-online-animesdigital.jpg",
       "audio": "Dublado",
-      "audio_modes": [],
-      "players": [],
+      "audio_modes": [
+        "dublado"
+      ],
+      "players": [
+        {
+          "label": "Dublado · 360p",
+          "type": "hls",
+          "url": "https://akumast.net/i/w3RE3zkjg7bXFootED-vfXGgYZlHlW8lEmUcPIfhnWyIt2s1zKnVLShiq_o9nVZuKJGOBsMuUZt2kjOd9A/h.jpg",
+          "quality": "360p",
+          "qualities": [
+            "360p"
+          ],
+          "audio": "dublado",
+          "audio_type": "dublado",
+          "verified_at": "2026-12-05T19:36:08.208Z"
+        }
+      ],
       "state": "resolved",
       "player_state": "resolved",
-      "players_valid": 3
+      "players_valid": 8
     },
     {
       "id": "ep-b2556b6a16ce7832a691583f",
@@ -775,11 +880,26 @@
       "kind": "episode",
       "thumbnail": "https://animesdigital.org/wp-content/uploads/2021/10/assistir-samurai-champloo-todos-os-episodios-online-animesdigital.jpg",
       "audio": "Dublado",
-      "audio_modes": [],
-      "players": [],
+      "audio_modes": [
+        "dublado"
+      ],
+      "players": [
+        {
+          "label": "Dublado · 360p",
+          "type": "hls",
+          "url": "https://akumast.net/i/sVPKsTnKKZ250DLXriYlVS7VDpNJELUZnCt7WxY7DZh4MjM97OT6rRLZCuiL85E8yMLS_uAj_hDJO0FPTg/h.jpg",
+          "quality": "360p",
+          "qualities": [
+            "360p"
+          ],
+          "audio": "dublado",
+          "audio_type": "dublado",
+          "verified_at": "2026-12-05T19:36:29.712Z"
+        }
+      ],
       "state": "resolved",
       "player_state": "resolved",
-      "players_valid": 3
+      "players_valid": 8
     },
     {
       "id": "ep-97e7187672193a487072ac85",
@@ -788,12 +908,40 @@
       "title": "Colisões Cósmicas",
       "kind": "episode",
       "thumbnail": "https://animesdigital.org/wp-content/uploads/2021/10/assistir-samurai-champloo-todos-os-episodios-online-animesdigital.jpg",
-      "audio": "Dublado",
-      "audio_modes": [],
-      "players": [],
+      "audio": "Dublado & Legendado",
+      "audio_modes": [
+        "dublado",
+        "legendado"
+      ],
+      "players": [
+        {
+          "label": "Dublado · 360p",
+          "type": "hls",
+          "url": "https://akumast.net/i/gROafS8Jw3gfN6ME3FimtyFWv79oQChNEZOIKk7pqTlm4rPJ1gs2qTtlvfzrzSWmaSvAGHG4O5BwYp7dHg/h.jpg",
+          "quality": "360p",
+          "qualities": [
+            "360p"
+          ],
+          "audio": "dublado",
+          "audio_type": "dublado",
+          "verified_at": "2026-12-05T19:36:51.487Z"
+        },
+        {
+          "label": "Legendado · 360p",
+          "type": "hls",
+          "url": "https://akumast.net/i/HCS0Z8sgBmeAZJeAQEnyBzvyomAnaRvtYGtun8JDx6nSxp2gAe2abNJNbuv4Gh1vYwkgG2UK4Ngn1j4pDQ/h.jpg",
+          "quality": "360p",
+          "qualities": [
+            "360p"
+          ],
+          "audio": "legendado",
+          "audio_type": "legendado",
+          "verified_at": "2026-12-05T19:36:52.791Z"
+        }
+      ],
       "state": "resolved",
       "player_state": "resolved",
-      "players_valid": 3
+      "players_valid": 9
     },
     {
       "id": "ep-d096c107c2748335ab22ae8a",
@@ -803,11 +951,26 @@
       "kind": "episode",
       "thumbnail": "https://animesdigital.org/wp-content/uploads/2021/10/assistir-samurai-champloo-todos-os-episodios-online-animesdigital.jpg",
       "audio": "Dublado",
-      "audio_modes": [],
-      "players": [],
+      "audio_modes": [
+        "dublado"
+      ],
+      "players": [
+        {
+          "label": "Dublado · 360p",
+          "type": "hls",
+          "url": "https://akumast.net/i/8cc9SpWA-VgyJjkZUvCJEphyfFD2YeL7t8on48R02N-wV8Vt2BG1eBE3-U9WXfKKm0plXtBLA7kEySdFSg/h.jpg",
+          "quality": "360p",
+          "qualities": [
+            "360p"
+          ],
+          "audio": "dublado",
+          "audio_type": "dublado",
+          "verified_at": "2026-12-05T19:37:12.263Z"
+        }
+      ],
       "state": "resolved",
       "player_state": "resolved",
-      "players_valid": 3
+      "players_valid": 8
     },
     {
       "id": "ep-d1ad8c9413956ed2b7541a85",
@@ -817,11 +980,26 @@
       "kind": "episode",
       "thumbnail": "https://animesdigital.org/wp-content/uploads/2021/10/assistir-samurai-champloo-todos-os-episodios-online-animesdigital.jpg",
       "audio": "Dublado",
-      "audio_modes": [],
-      "players": [],
+      "audio_modes": [
+        "dublado"
+      ],
+      "players": [
+        {
+          "label": "Dublado · 360p",
+          "type": "hls",
+          "url": "https://akumast.net/i/aVCaSSoMK0-lFetSPPHqWJrhNbo6BXaRzsMfa5XeA6JWfr0ctzezOl6Wx5RKDVDxWHn3pl1uJtz6ioLQFQ/h.jpg",
+          "quality": "360p",
+          "qualities": [
+            "360p"
+          ],
+          "audio": "dublado",
+          "audio_type": "dublado",
+          "verified_at": "2026-12-05T19:37:33.279Z"
+        }
+      ],
       "state": "resolved",
       "player_state": "resolved",
-      "players_valid": 3
+      "players_valid": 8
     },
     {
       "id": "ep-83a5490f8946d0368ea3d60b",
@@ -831,11 +1009,26 @@
       "kind": "episode",
       "thumbnail": "https://animesdigital.org/wp-content/uploads/2021/10/assistir-samurai-champloo-todos-os-episodios-online-animesdigital.jpg",
       "audio": "Dublado",
-      "audio_modes": [],
-      "players": [],
+      "audio_modes": [
+        "dublado"
+      ],
+      "players": [
+        {
+          "label": "Dublado · 360p",
+          "type": "hls",
+          "url": "https://akumast.net/i/qRNlkZ_rwffOH346czbDXpCVTw0MGbb3sIYeFWCO1CCyJjals8FMc4GW4QYO1KbBdNGgOok3I_UYwIA0iA/h.jpg",
+          "quality": "360p",
+          "qualities": [
+            "360p"
+          ],
+          "audio": "dublado",
+          "audio_type": "dublado",
+          "verified_at": "2026-12-05T19:37:56.335Z"
+        }
+      ],
       "state": "resolved",
       "player_state": "resolved",
-      "players_valid": 3
+      "players_valid": 8
     },
     {
       "id": "ep-da9c7e623fe06c30308f0e8b",
@@ -845,11 +1038,26 @@
       "kind": "episode",
       "thumbnail": "https://animesdigital.org/wp-content/uploads/2021/10/assistir-samurai-champloo-todos-os-episodios-online-animesdigital.jpg",
       "audio": "Dublado",
-      "audio_modes": [],
-      "players": [],
+      "audio_modes": [
+        "dublado"
+      ],
+      "players": [
+        {
+          "label": "Dublado · 360p",
+          "type": "hls",
+          "url": "https://akumast.net/i/M0t49yYjgEWucxc2OH46aMFzWkoepU0c13pMpK5iBOO6ZbXNvLMAX_FAT_DNxEnlFgo36sUuv-rx0K5q0A/h.jpg",
+          "quality": "360p",
+          "qualities": [
+            "360p"
+          ],
+          "audio": "dublado",
+          "audio_type": "dublado",
+          "verified_at": "2026-12-05T19:38:15.470Z"
+        }
+      ],
       "state": "resolved",
       "player_state": "resolved",
-      "players_valid": 3
+      "players_valid": 8
     }
   ],
   "chapters": []
