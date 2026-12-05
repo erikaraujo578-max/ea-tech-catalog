@@ -1,26 +1,26 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-05T04:07:06.449Z",
+  "generated_at": "2026-12-05T04:12:06.235Z",
   "source_schema": 3,
   "stats": {
-    "anime": 1848,
-    "episodes": 42829,
-    "entries": 7939,
+    "anime": 1850,
+    "episodes": 42853,
+    "entries": 7940,
     "dublado": 2145,
-    "legendado": 5794,
+    "legendado": 5795,
     "invalid": 0,
     "duplicate": 0
   },
   "playlists": [
     {
       "file": "playlists/EA-Reader-Animes.m3u",
-      "entries": 7939,
-      "bytes": 3862373
+      "entries": 7940,
+      "bytes": 3862791
     },
     {
       "file": "playlists/Legendados.m3u",
-      "entries": 5794,
-      "bytes": 2770561
+      "entries": 5795,
+      "bytes": 2770979
     },
     {
       "file": "playlists/Qualidade-480p.m3u",
@@ -39,8 +39,8 @@
     },
     {
       "file": "playlists/Qualidade-1080p.m3u",
-      "entries": 1585,
-      "bytes": 912347
+      "entries": 1586,
+      "bytes": 912765
     },
     {
       "file": "playlists/Por-Anime/100-coisas-para-fazer-antes-de-virar-zumbi.m3u",
@@ -61,6 +61,11 @@
       "file": "playlists/Qualidade-360p.m3u",
       "entries": 1679,
       "bytes": 680903
+    },
+    {
+      "file": "playlists/Por-Anime/a-certain-dark-item.m3u",
+      "entries": 1,
+      "bytes": 426
     },
     {
       "file": "playlists/Por-Anime/a-returner-s-magic-should-be-special.m3u",

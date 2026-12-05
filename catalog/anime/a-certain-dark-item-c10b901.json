@@ -21,14 +21,16 @@
   "year": 2026,
   "status": "ongoing",
   "audio": "Legendado",
-  "audio_modes": [],
+  "audio_modes": [
+    "legendado"
+  ],
   "cover": "https://image.tmdb.org/t/p/original/tAGKNFINnkQM73WbLFdQ7CvRdNN.jpg",
   "covers": [
     "https://image.tmdb.org/t/p/original/tAGKNFINnkQM73WbLFdQ7CvRdNN.jpg",
     "https://animesdigital.org/wp-content/uploads/2026/10/assistir-toaru-anbu-no-item-todos-os-episodios-online-animes-online.jpg"
   ],
   "cover_fallback": false,
-  "updated_at": "2026-12-04T10:07:10.450Z",
+  "updated_at": "2026-12-05T04:08:07.839Z",
   "episodes": [
     {
       "id": "ep-ca08faefb2535e2fedabbf9e",
@@ -42,7 +44,7 @@
       "players": [],
       "state": "resolved",
       "player_state": "resolved",
-      "players_valid": 4
+      "players_valid": 5
     },
     {
       "id": "ep-0924353151300841e1c5a0be",
@@ -56,7 +58,7 @@
       "players": [],
       "state": "resolved",
       "player_state": "resolved",
-      "players_valid": 4
+      "players_valid": 5
     },
     {
       "id": "ep-d79f2d97536cbfee0ea484aa",
@@ -70,7 +72,7 @@
       "players": [],
       "state": "resolved",
       "player_state": "resolved",
-      "players_valid": 4
+      "players_valid": 5
     },
     {
       "id": "ep-ad586901def7b99f3075be18",
@@ -84,7 +86,7 @@
       "players": [],
       "state": "resolved",
       "player_state": "resolved",
-      "players_valid": 4
+      "players_valid": 5
     },
     {
       "id": "ep-57b7d14cb0f9b73b8ada0bc5",
@@ -98,7 +100,7 @@
       "players": [],
       "state": "resolved",
       "player_state": "resolved",
-      "players_valid": 4
+      "players_valid": 5
     },
     {
       "id": "ep-b540344172d4273265dc2883",
@@ -112,7 +114,7 @@
       "players": [],
       "state": "resolved",
       "player_state": "resolved",
-      "players_valid": 4
+      "players_valid": 5
     },
     {
       "id": "ep-fb76bed77f2a57dd56199e4f",
@@ -126,7 +128,7 @@
       "players": [],
       "state": "resolved",
       "player_state": "resolved",
-      "players_valid": 4
+      "players_valid": 5
     },
     {
       "id": "ep-75a16b5239329891cc68c3eb",
@@ -140,7 +142,38 @@
       "players": [],
       "state": "resolved",
       "player_state": "resolved",
-      "players_valid": 4
+      "players_valid": 5
+    },
+    {
+      "id": "ep-214990ca75c0646157bee9bf",
+      "number": 9,
+      "season": 1,
+      "title": "Resgatar",
+      "kind": "episode",
+      "thumbnail": "https://image.tmdb.org/t/p/original/xfhfXmEAlLYNk4atM1Wr3VAZtPS.jpg",
+      "audio": "Legendado",
+      "audio_modes": [
+        "legendado"
+      ],
+      "players": [
+        {
+          "label": "Legendado · 1080p",
+          "type": "hls",
+          "url": "https://akumast.net/i/43te098U2aybtocORzuyRrdbKosLz_6wq1ADSolpq4JrykrMgIE3PnaydTwXJJxiH-ntzlPr6ZLk-LPiRd-XjKEeaCzRG78opzitaP1JA0DruQ/h.jpg",
+          "quality": "1080p",
+          "qualities": [
+            "480p",
+            "720p",
+            "1080p"
+          ],
+          "audio": "legendado",
+          "audio_type": "legendado",
+          "verified_at": "2026-12-05T04:08:07.836Z"
+        }
+      ],
+      "state": "resolved",
+      "player_state": "resolved",
+      "players_valid": 1
     }
   ],
   "chapters": []
