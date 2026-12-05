@@ -27,7 +27,7 @@
     "https://image.tmdb.org/t/p/original/rM1R8NyXcC2dp1U9rxmBn6vQYEJ.jpg"
   ],
   "cover_fallback": false,
-  "updated_at": "2026-12-05T18:48:23.125Z",
+  "updated_at": "2026-12-05T18:49:10.747Z",
   "episodes": [
     {
       "id": "ep-98b85678ad80b5cd76715aa8",
@@ -95,11 +95,26 @@
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/dAk4pfN6ywUl1GeRaaAw6rxu18T.jpg",
       "audio": "Dublado",
-      "audio_modes": [],
-      "players": [],
-      "state": "pending",
-      "player_state": "pending",
-      "players_valid": 0
+      "audio_modes": [
+        "dublado"
+      ],
+      "players": [
+        {
+          "label": "Dublado · 480p",
+          "type": "hls",
+          "url": "https://akumast.net/i/hPzhHQJyuxPVudMiV3Q_4JfdCcWl5pdJ5pPAzKBOaOt9apRG4dgAfUEXEfXF-DGRY6n6otyk-ljaAuhw5tbvSnojDnrxP0NB3ZcX4tk8KYvh/h.jpg",
+          "quality": "480p",
+          "qualities": [
+            "480p"
+          ],
+          "audio": "dublado",
+          "audio_type": "dublado",
+          "verified_at": "2026-12-05T18:48:47.768Z"
+        }
+      ],
+      "state": "resolved",
+      "player_state": "resolved",
+      "players_valid": 1
     },
     {
       "id": "ep-087726bbaa6a5beb802ab0b6",
@@ -109,11 +124,26 @@
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/zgfqwBS5qm2nrRG2Q8o09QF7DFq.jpg",
       "audio": "Dublado",
-      "audio_modes": [],
-      "players": [],
-      "state": "pending",
-      "player_state": "pending",
-      "players_valid": 0
+      "audio_modes": [
+        "dublado"
+      ],
+      "players": [
+        {
+          "label": "Dublado · 480p",
+          "type": "hls",
+          "url": "https://akumast.net/i/NDueuUvBbfbvXfwvRK6GKN_g5GC1CsnO8nh7UpuFgi-iD6DuniFWtk85n2n0mCbY27UpPmnDkrgEbTHYVKUiNXTz3BOCL5aGfZmjxUulRXKL/h.jpg",
+          "quality": "480p",
+          "qualities": [
+            "480p"
+          ],
+          "audio": "dublado",
+          "audio_type": "dublado",
+          "verified_at": "2026-12-05T18:48:54.826Z"
+        }
+      ],
+      "state": "resolved",
+      "player_state": "resolved",
+      "players_valid": 1
     },
     {
       "id": "ep-405c4561706aceae646463f8",
@@ -123,11 +153,26 @@
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/6WlU9GR7gt4uFsRaiAAg1yXAlTM.jpg",
       "audio": "Dublado",
-      "audio_modes": [],
-      "players": [],
-      "state": "pending",
-      "player_state": "pending",
-      "players_valid": 0
+      "audio_modes": [
+        "dublado"
+      ],
+      "players": [
+        {
+          "label": "Dublado · 480p",
+          "type": "hls",
+          "url": "https://akumast.net/i/vwnPgVtFUK7l3uLc-h3JpE2g8ZKSPIWXmPQuwvWbeio91mO3Fi0G2pQDEb1dLEwIstKXS4DhDa28EAOa0PRpilbIckeaLnYBVY4P9tWaqA-w/h.jpg",
+          "quality": "480p",
+          "qualities": [
+            "480p"
+          ],
+          "audio": "dublado",
+          "audio_type": "dublado",
+          "verified_at": "2026-12-05T18:49:02.848Z"
+        }
+      ],
+      "state": "resolved",
+      "player_state": "resolved",
+      "players_valid": 1
     },
     {
       "id": "ep-043611d5db84a3fa3c4d39aa",
@@ -137,11 +182,26 @@
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/bfnXlQfsApeh4pymA6ocbVdOvGr.jpg",
       "audio": "Dublado",
-      "audio_modes": [],
-      "players": [],
-      "state": "pending",
-      "player_state": "pending",
-      "players_valid": 0
+      "audio_modes": [
+        "dublado"
+      ],
+      "players": [
+        {
+          "label": "Dublado · 480p",
+          "type": "hls",
+          "url": "https://akumast.net/i/Vfu71jkWQwg8JPn8szw3QecbJYhQ9rf6TncebvMUJahnmW7GB8HUrtyCJAbRCH3BGdjkrOftXyrfGHPMoN5UcBkWI7B04pJ10AB26XeREblc/h.jpg",
+          "quality": "480p",
+          "qualities": [
+            "480p"
+          ],
+          "audio": "dublado",
+          "audio_type": "dublado",
+          "verified_at": "2026-12-05T18:49:10.747Z"
+        }
+      ],
+      "state": "resolved",
+      "player_state": "resolved",
+      "players_valid": 1
     }
   ],
   "chapters": []
