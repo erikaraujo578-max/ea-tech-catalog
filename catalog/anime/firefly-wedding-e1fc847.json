@@ -15,15 +15,17 @@
   ],
   "year": 2026,
   "status": "ongoing",
-  "audio": "Dublado & Legendado",
-  "audio_modes": [],
+  "audio": "Legendado",
+  "audio_modes": [
+    "legendado"
+  ],
   "cover": "https://image.tmdb.org/t/p/original/954dt0dTqoUhIW0EvMFZ0KvVQmk.jpg",
   "covers": [
     "https://image.tmdb.org/t/p/original/954dt0dTqoUhIW0EvMFZ0KvVQmk.jpg",
     "https://animesdigital.org/wp-content/uploads/2026/10/assistir-hotaru-no-yomeiri-todos-os-episodios-online-animes-online.jpg"
   ],
   "cover_fallback": false,
-  "updated_at": "2026-12-04T06:41:18.125Z",
+  "updated_at": "2026-12-05T02:08:17.755Z",
   "episodes": [
     {
       "id": "ep-668d29618b3e7ab7d6044168",
@@ -51,7 +53,7 @@
       "players": [],
       "state": "resolved",
       "player_state": "resolved",
-      "players_valid": 4
+      "players_valid": 5
     },
     {
       "id": "ep-0cbc98f7dc66d34f913e98a6",
@@ -65,7 +67,7 @@
       "players": [],
       "state": "resolved",
       "player_state": "resolved",
-      "players_valid": 4
+      "players_valid": 5
     },
     {
       "id": "ep-2b3cbb8e5d46a2e5c235c3db",
@@ -79,7 +81,7 @@
       "players": [],
       "state": "resolved",
       "player_state": "resolved",
-      "players_valid": 2
+      "players_valid": 3
     },
     {
       "id": "ep-f9889915a1fa9bb7858cb433",
@@ -93,7 +95,7 @@
       "players": [],
       "state": "resolved",
       "player_state": "resolved",
-      "players_valid": 4
+      "players_valid": 5
     },
     {
       "id": "ep-8291a5dd33b08a4721b4c3a8",
@@ -107,7 +109,7 @@
       "players": [],
       "state": "resolved",
       "player_state": "resolved",
-      "players_valid": 4
+      "players_valid": 5
     },
     {
       "id": "ep-dbd457dee025f5a120603563",
@@ -121,7 +123,7 @@
       "players": [],
       "state": "resolved",
       "player_state": "resolved",
-      "players_valid": 4
+      "players_valid": 5
     },
     {
       "id": "ep-e58766dde90147d2f0f16e45",
@@ -135,7 +137,38 @@
       "players": [],
       "state": "resolved",
       "player_state": "resolved",
-      "players_valid": 3
+      "players_valid": 4
+    },
+    {
+      "id": "ep-e198bd3c7814ef37ded1ba22",
+      "number": 9,
+      "season": 1,
+      "title": "Episódio 09",
+      "kind": "episode",
+      "thumbnail": "https://image.tmdb.org/t/p/original/kpa6mSrfARoDk8xTbTYw1PrZkFH.jpg",
+      "audio": "Legendado",
+      "audio_modes": [
+        "legendado"
+      ],
+      "players": [
+        {
+          "label": "Legendado · 1080p",
+          "type": "hls",
+          "url": "https://akumast.net/i/W6h4BPVzOEqoSrnvIF1JgCuvWyFidp71Us9rBLu0EHjZjWO_Ng8W1pNpMip5aokuodYyFgLRYCpk7GHHR_BgWbRkUKJSThwdFFEOnSKkax-wiw/h.jpg",
+          "quality": "1080p",
+          "qualities": [
+            "480p",
+            "720p",
+            "1080p"
+          ],
+          "audio": "legendado",
+          "audio_type": "legendado",
+          "verified_at": "2026-12-05T02:08:17.753Z"
+        }
+      ],
+      "state": "resolved",
+      "player_state": "resolved",
+      "players_valid": 1
     }
   ],
   "chapters": []
