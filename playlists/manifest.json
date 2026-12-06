@@ -1,26 +1,26 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-06T02:54:22.606Z",
+  "generated_at": "2026-12-06T02:59:22.585Z",
   "source_schema": 3,
   "stats": {
-    "anime": 1963,
-    "episodes": 44795,
-    "entries": 8204,
+    "anime": 1966,
+    "episodes": 44821,
+    "entries": 8205,
     "dublado": 2203,
-    "legendado": 6001,
+    "legendado": 6002,
     "invalid": 0,
     "duplicate": 0
   },
   "playlists": [
     {
       "file": "playlists/EA-Reader-Animes.m3u",
-      "entries": 8204,
-      "bytes": 3995187
+      "entries": 8205,
+      "bytes": 3995622
     },
     {
       "file": "playlists/Legendados.m3u",
-      "entries": 6001,
-      "bytes": 2873669
+      "entries": 6002,
+      "bytes": 2874104
     },
     {
       "file": "playlists/Qualidade-480p.m3u",
@@ -39,8 +39,8 @@
     },
     {
       "file": "playlists/Qualidade-1080p.m3u",
-      "entries": 1650,
-      "bytes": 947827
+      "entries": 1651,
+      "bytes": 948262
     },
     {
       "file": "playlists/Por-Anime/100-coisas-para-fazer-antes-de-virar-zumbi.m3u",
@@ -441,6 +441,11 @@
       "file": "playlists/Por-Anime/horimiya-the-missing-pieces.m3u",
       "entries": 26,
       "bytes": 13303
+    },
+    {
+      "file": "playlists/Por-Anime/horror-collector.m3u",
+      "entries": 1,
+      "bytes": 443
     },
     {
       "file": "playlists/Por-Anime/hotel-inhumans.m3u",

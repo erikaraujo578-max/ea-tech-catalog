@@ -18,14 +18,16 @@
   "year": 2026,
   "status": "ongoing",
   "audio": "Legendado",
-  "audio_modes": [],
+  "audio_modes": [
+    "legendado"
+  ],
   "cover": "https://image.tmdb.org/t/p/original/kUfHYJr89qvmwJSRKo4r4kMK1Mr.jpg",
   "covers": [
     "https://image.tmdb.org/t/p/original/kUfHYJr89qvmwJSRKo4r4kMK1Mr.jpg",
     "https://animesdigital.org/wp-content/uploads/2026/10/assistir-kyoufu-collector-todos-os-episodios-online-animes-online.jpg"
   ],
   "cover_fallback": false,
-  "updated_at": "2026-12-05T04:06:49.216Z",
+  "updated_at": "2026-12-06T02:58:09.450Z",
   "episodes": [
     {
       "id": "ep-00f884322201da2c1192c5d0",
@@ -39,7 +41,7 @@
       "players": [],
       "state": "resolved",
       "player_state": "resolved",
-      "players_valid": 5
+      "players_valid": 6
     },
     {
       "id": "ep-1322d60f8953175543cc0067",
@@ -53,7 +55,7 @@
       "players": [],
       "state": "resolved",
       "player_state": "resolved",
-      "players_valid": 5
+      "players_valid": 6
     },
     {
       "id": "ep-d6171bd821cb955104e74993",
@@ -67,7 +69,7 @@
       "players": [],
       "state": "resolved",
       "player_state": "resolved",
-      "players_valid": 5
+      "players_valid": 6
     },
     {
       "id": "ep-b696e3afdd77c27c6ce89aa7",
@@ -81,7 +83,7 @@
       "players": [],
       "state": "resolved",
       "player_state": "resolved",
-      "players_valid": 5
+      "players_valid": 6
     },
     {
       "id": "ep-46b6b03a0f8b9a02d4766b19",
@@ -95,7 +97,7 @@
       "players": [],
       "state": "resolved",
       "player_state": "resolved",
-      "players_valid": 5
+      "players_valid": 6
     },
     {
       "id": "ep-a4c26d848b79cfab3b48aac2",
@@ -109,7 +111,7 @@
       "players": [],
       "state": "resolved",
       "player_state": "resolved",
-      "players_valid": 5
+      "players_valid": 6
     },
     {
       "id": "ep-c54615fe81c1258e5edfb3d9",
@@ -123,7 +125,7 @@
       "players": [],
       "state": "resolved",
       "player_state": "resolved",
-      "players_valid": 5
+      "players_valid": 6
     },
     {
       "id": "ep-4bdab1ba096d76fa69e92720",
@@ -137,7 +139,38 @@
       "players": [],
       "state": "resolved",
       "player_state": "resolved",
-      "players_valid": 5
+      "players_valid": 6
+    },
+    {
+      "id": "ep-bce506a59382397e687612bc",
+      "number": 9,
+      "season": 1,
+      "title": "O Coração Capturado",
+      "kind": "episode",
+      "thumbnail": "https://image.tmdb.org/t/p/original/kUfHYJr89qvmwJSRKo4r4kMK1Mr.jpg",
+      "audio": "Legendado",
+      "audio_modes": [
+        "legendado"
+      ],
+      "players": [
+        {
+          "label": "Legendado · 1080p",
+          "type": "hls",
+          "url": "https://akumast.net/i/dSFKZKE8Mwgmzt-pFsslcfmLlJPqNlxLszu0-mM1L8ABRjpmGYQZZ3K_XRJxLIA1jO4MyeX5sro0z7ch9AITlicLb11HI4SzDAacjNdOVv8lng/h.jpg",
+          "quality": "1080p",
+          "qualities": [
+            "480p",
+            "720p",
+            "1080p"
+          ],
+          "audio": "legendado",
+          "audio_type": "legendado",
+          "verified_at": "2026-12-06T02:58:09.445Z"
+        }
+      ],
+      "state": "resolved",
+      "player_state": "resolved",
+      "players_valid": 1
     }
   ],
   "chapters": []
