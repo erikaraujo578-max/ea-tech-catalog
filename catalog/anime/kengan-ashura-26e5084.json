@@ -30,7 +30,7 @@
     "https://animesdigital.org/wp-content/uploads/2024/01/Kengan-Ashura-categoria.jpg"
   ],
   "cover_fallback": false,
-  "updated_at": "2026-12-06T07:29:37.188Z",
+  "updated_at": "2026-12-06T07:30:45.678Z",
   "episodes": [
     {
       "id": "ep-0f97e63765727fb0976793a5",
@@ -433,7 +433,7 @@
           ],
           "audio": "dublado",
           "audio_type": "dublado",
-          "verified_at": "2026-12-03T03:23:10.552Z"
+          "verified_at": "2026-12-06T07:30:08.227Z"
         },
         {
           "label": "Legendado · 360p",
@@ -445,7 +445,7 @@
           ],
           "audio": "legendado",
           "audio_type": "legendado",
-          "verified_at": "2026-12-03T03:23:11.518Z"
+          "verified_at": "2026-12-06T07:30:09.195Z"
         }
       ],
       "state": "resolved",
@@ -475,7 +475,7 @@
           ],
           "audio": "dublado",
           "audio_type": "dublado",
-          "verified_at": "2026-12-03T03:23:19.595Z"
+          "verified_at": "2026-12-06T07:30:23.802Z"
         },
         {
           "label": "Legendado · 360p",
@@ -487,7 +487,7 @@
           ],
           "audio": "legendado",
           "audio_type": "legendado",
-          "verified_at": "2026-12-03T03:23:20.987Z"
+          "verified_at": "2026-12-06T07:30:24.528Z"
         }
       ],
       "state": "resolved",
@@ -501,11 +501,24 @@
       "title": "Episódio 12",
       "kind": "episode",
       "thumbnail": "https://image.tmdb.org/t/p/original/mNaoUhhKfkOZTaJWOfGXzetspSH.jpg",
-      "audio": "Legendado",
+      "audio": "Dublado & Legendado",
       "audio_modes": [
+        "dublado",
         "legendado"
       ],
       "players": [
+        {
+          "label": "Dublado · 360p",
+          "type": "hls",
+          "url": "https://akumast.net/i/o32Ae5snv-FdLtBxJq_fCqV523iabnBT9fenHc_19lkrcgY3Q-OxNhnyt50zHtYMCsbWqIPIqTe_WsiHNw/h.jpg",
+          "quality": "360p",
+          "qualities": [
+            "360p"
+          ],
+          "audio": "dublado",
+          "audio_type": "dublado",
+          "verified_at": "2026-12-06T07:30:38.221Z"
+        },
         {
           "label": "Legendado · 360p",
           "type": "hls",
@@ -516,12 +529,12 @@
           ],
           "audio": "legendado",
           "audio_type": "legendado",
-          "verified_at": "2026-12-03T03:23:45.216Z"
+          "verified_at": "2026-12-06T07:30:38.805Z"
         }
       ],
       "state": "resolved",
       "player_state": "resolved",
-      "players_valid": 1
+      "players_valid": 2
     },
     {
       "id": "ep-34b44e395e19b4a42dc2f5e8",
