@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "mobile": {
+    "name": "EA Anime Mobile",
+    "version": "2.5.10",
+    "versionCode": 30,
+    "tag": "ea-anime-v30",
+    "url": "https://github.com/erikaraujo578-max/ea-tech-catalog/releases/download/ea-anime-v30/EA-AnimeMobile-2.5.10.apk",
+    "sha256": "beefc406d755771fa0108c110eb68f8b385e791dc2da2a21e3590082fb93f16d",
+    "size": 5920154,
+    "installMode": "android-confirm-install",
+    "releaseUrl": "https://github.com/erikaraujo578-max/ea-tech-catalog/releases/tag/ea-anime-v30",
+    "package": "br.com.ea.reader.mobile"
+  },
+  "androidTV": {
+    "name": "EA Reader TV",
+    "version": "2.5.10",
+    "versionCode": 30,
+    "tag": "ea-reader-v30",
+    "url": "https://github.com/erikaraujo578-max/ea-tech-catalog/releases/download/ea-reader-v30/EA-ReaderTV-2.5.10.apk",
+    "sha256": "717ed56c1fe9187946ad742eeecd5aba217b1907f3eb9e14498bdbd25d6c29b3",
+    "size": 5920154,
+    "installMode": "android-confirm-install",
+    "releaseUrl": "https://github.com/erikaraujo578-max/ea-tech-catalog/releases/tag/ea-reader-v30",
+    "package": "br.com.ea.reader"
+  },
+  "roku": {
+    "name": "EA Anime TV Roku",
+    "version": "1.4.2",
+    "versionCode": 10402,
+    "tag": "ea-roku-v10402",
+    "url": "https://github.com/erikaraujo578-max/ea-tech-catalog/releases/download/ea-roku-v10402/EA-AnimeTV-Roku-1.4.2.zip",
+    "sha256": "2dc0ba9074243a2f36ef114b2ccfdd634305a7b4a3b061524544ad67903312fd",
+    "size": 2278926,
+    "installMode": "roku-developer-sideload",
+    "releaseUrl": "https://github.com/erikaraujo578-max/ea-tech-catalog/releases/tag/ea-roku-v10402"
+  }
+}
