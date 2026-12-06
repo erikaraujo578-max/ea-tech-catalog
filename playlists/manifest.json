@@ -1,26 +1,36 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-06T04:59:33.527Z",
+  "generated_at": "2026-12-06T05:04:34.428Z",
   "source_schema": 3,
   "stats": {
     "anime": 1980,
-    "episodes": 44958,
-    "entries": 8207,
+    "episodes": 44959,
+    "entries": 8208,
     "dublado": 2204,
-    "legendado": 6003,
+    "legendado": 6004,
     "invalid": 0,
     "duplicate": 0
   },
   "playlists": [
     {
       "file": "playlists/EA-Reader-Animes.m3u",
-      "entries": 8207,
-      "bytes": 3996640
+      "entries": 8208,
+      "bytes": 3997115
     },
     {
       "file": "playlists/Legendados.m3u",
-      "entries": 6003,
-      "bytes": 2874615
+      "entries": 6004,
+      "bytes": 2875090
+    },
+    {
+      "file": "playlists/Qualidade-1080p.m3u",
+      "entries": 1654,
+      "bytes": 949755
+    },
+    {
+      "file": "playlists/Por-Anime/i-m-looking-for-a-zombie.m3u",
+      "entries": 1,
+      "bytes": 483
     },
     {
       "file": "playlists/Qualidade-480p.m3u",
@@ -36,11 +46,6 @@
       "file": "playlists/Dublados.m3u",
       "entries": 2204,
       "bytes": 1122033
-    },
-    {
-      "file": "playlists/Qualidade-1080p.m3u",
-      "entries": 1653,
-      "bytes": 949280
     },
     {
       "file": "playlists/Por-Anime/100-coisas-para-fazer-antes-de-virar-zumbi.m3u",
