@@ -1,28 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-06T15:46:25.591133+00:00",
-  "total": 2,
+  "generated_at": "2026-12-10T11:01:46.897585+00:00",
+  "total": 0,
   "counts": {
-    "anime": 2,
+    "anime": 0,
     "manga": 0
   },
-  "items": [
-    {
-      "slug": "roku-teste-audio",
-      "catalog_path": "catalog/teste-audio.json",
-      "type": "anime",
-      "title": "Teste de áudio Roku",
-      "synopsis": "Amostra pública do próprio projeto. Não é o episódio de Black Clover.",
-      "count": 1
-    },
-    {
-      "slug": "black-clover-5ac471f",
-      "title": "Black Clover",
-      "type": "anime",
-      "catalog_path": "catalog/black-clover.json",
-      "audio": "dublado",
-      "count": 1,
-      "synopsis": "Asta e Yuno. Teste Roku em MPEG-TS com AAC-LC estéreo."
-    }
-  ]
+  "items": []
 }
