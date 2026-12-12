@@ -1,17 +1,17 @@
 {
   "schema_version": 3,
-  "generated_at": "2026-12-12T15:51:14.431Z",
+  "generated_at": "2026-12-12T16:36:49.750Z",
   "catalog_contract": "ea-tech-catalog-v3",
   "counts": {
     "animeTitles": 1,
-    "mangaTitles": 11,
+    "mangaTitles": 21,
     "episodes": 12,
     "playableEpisodes": 12,
     "embedOnlyEpisodes": 0,
     "episodesWithoutPlayers": 0,
-    "chapters": 153,
-    "readyChapters": 151,
-    "pages": 4945
+    "chapters": 321,
+    "readyChapters": 319,
+    "pages": 7661
   },
   "cover_policy": "Every record has a cover URL. If three source image strategies fail, the EA TECH branded SVG is used.",
   "episode_policy": "Episodes are grouped by season and number; only verified direct HLS/MP4 players are exported. Embeds, source-site metadata and provider headers are omitted.",
