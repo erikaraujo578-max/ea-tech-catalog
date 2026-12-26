@@ -195,7 +195,9 @@
                 }
             ],
             "state": "complete",
-            "media_checked_at": "2026-12-27T00:38:19+08:00"
+            "media_checked_at": "2026-12-27T00:38:19+08:00",
+            "client_ready": false,
+            "reader_state": "client_not_verified"
         },
         {
             "id": "ch-1e37d053e097fa1f91692d24",
@@ -385,7 +387,9 @@
                 }
             ],
             "state": "complete",
-            "media_checked_at": "2026-12-27T00:38:19+08:00"
+            "media_checked_at": "2026-12-27T00:38:19+08:00",
+            "client_ready": false,
+            "reader_state": "client_not_verified"
         },
         {
             "id": "ch-af95442b552e0c48ed6a628e",
@@ -555,7 +559,9 @@
                 }
             ],
             "state": "complete",
-            "media_checked_at": "2026-12-27T00:38:19+08:00"
+            "media_checked_at": "2026-12-27T00:38:19+08:00",
+            "client_ready": false,
+            "reader_state": "client_not_verified"
         },
         {
             "id": "ch-75239479db0355551f778099",
@@ -690,7 +696,9 @@
                 }
             ],
             "state": "complete",
-            "media_checked_at": "2026-12-27T00:38:19+08:00"
+            "media_checked_at": "2026-12-27T00:38:19+08:00",
+            "client_ready": false,
+            "reader_state": "client_not_verified"
         },
         {
             "id": "ch-7644ac210a203cc0109e0293",
@@ -815,7 +823,9 @@
                 }
             ],
             "state": "complete",
-            "media_checked_at": "2026-12-27T00:38:19+08:00"
+            "media_checked_at": "2026-12-27T00:38:19+08:00",
+            "client_ready": false,
+            "reader_state": "client_not_verified"
         },
         {
             "id": "ch-9f40bd358af15a8c5ffa4a77",
@@ -1040,13 +1050,869 @@
                 }
             ],
             "state": "complete",
-            "media_checked_at": "2026-12-27T00:38:19+08:00"
+            "media_checked_at": "2026-12-27T00:38:19+08:00",
+            "client_ready": false,
+            "reader_state": "client_not_verified"
+        },
+        {
+            "id": "ch-ca9fc18f15b91e4f44d4464d",
+            "number": "7",
+            "title": "Capítulo 7",
+            "lang": "",
+            "url": "",
+            "state": "pending",
+            "client_ready": false,
+            "reader_mode": "native",
+            "images": [],
+            "images_count": 0,
+            "image_states": [],
+            "reader_state": "pending"
+        },
+        {
+            "id": "ch-071670d9fc7a5863e6b31da1",
+            "number": "8",
+            "title": "Capítulo 8",
+            "lang": "",
+            "url": "",
+            "state": "pending",
+            "client_ready": false,
+            "reader_mode": "native",
+            "images": [],
+            "images_count": 0,
+            "image_states": [],
+            "reader_state": "pending"
+        },
+        {
+            "id": "ch-754e724edf9e1776f008c8c8",
+            "number": "9",
+            "title": "Capítulo 9",
+            "lang": "",
+            "url": "",
+            "state": "pending",
+            "client_ready": false,
+            "reader_mode": "native",
+            "images": [],
+            "images_count": 0,
+            "image_states": [],
+            "reader_state": "pending"
+        },
+        {
+            "id": "ch-d2445be1f77096c51926440e",
+            "number": "10",
+            "title": "Capítulo 10",
+            "lang": "",
+            "url": "",
+            "state": "pending",
+            "client_ready": false,
+            "reader_mode": "native",
+            "images": [],
+            "images_count": 0,
+            "image_states": [],
+            "reader_state": "pending"
+        },
+        {
+            "id": "ch-884e60117b6532591e2557b9",
+            "number": "11",
+            "title": "Capítulo 11",
+            "lang": "",
+            "url": "",
+            "state": "pending",
+            "client_ready": false,
+            "reader_mode": "native",
+            "images": [],
+            "images_count": 0,
+            "image_states": [],
+            "reader_state": "pending"
+        },
+        {
+            "id": "ch-f071b332d6738e8e9e26668d",
+            "number": "12",
+            "title": "Capítulo 12",
+            "lang": "",
+            "url": "",
+            "state": "pending",
+            "client_ready": false,
+            "reader_mode": "native",
+            "images": [],
+            "images_count": 0,
+            "image_states": [],
+            "reader_state": "pending"
+        },
+        {
+            "id": "ch-ab99d0a34a85dbed63e0c4b1",
+            "number": "13",
+            "title": "Capítulo 13",
+            "lang": "",
+            "url": "",
+            "state": "pending",
+            "client_ready": false,
+            "reader_mode": "native",
+            "images": [],
+            "images_count": 0,
+            "image_states": [],
+            "reader_state": "pending"
+        },
+        {
+            "id": "ch-00a8f0bd0dfbeb44b5b2fa46",
+            "number": "14",
+            "title": "Capítulo 14",
+            "lang": "",
+            "url": "",
+            "state": "pending",
+            "client_ready": false,
+            "reader_mode": "native",
+            "images": [],
+            "images_count": 0,
+            "image_states": [],
+            "reader_state": "pending"
+        },
+        {
+            "id": "ch-937d7c69a95bc687bbdbd7c9",
+            "number": "15",
+            "title": "Capítulo 15",
+            "lang": "",
+            "url": "",
+            "state": "pending",
+            "client_ready": false,
+            "reader_mode": "native",
+            "images": [],
+            "images_count": 0,
+            "image_states": [],
+            "reader_state": "pending"
+        },
+        {
+            "id": "ch-51c3c05a10a6495c3a1192ee",
+            "number": "16",
+            "title": "Capítulo 16",
+            "lang": "",
+            "url": "",
+            "state": "pending",
+            "client_ready": false,
+            "reader_mode": "native",
+            "images": [],
+            "images_count": 0,
+            "image_states": [],
+            "reader_state": "pending"
+        },
+        {
+            "id": "ch-798132e21a097deb6cbdaa5c",
+            "number": "17",
+            "title": "Capítulo 17",
+            "lang": "",
+            "url": "",
+            "state": "pending",
+            "client_ready": false,
+            "reader_mode": "native",
+            "images": [],
+            "images_count": 0,
+            "image_states": [],
+            "reader_state": "pending"
+        },
+        {
+            "id": "ch-0cfeb8dba180e75059933caf",
+            "number": "18",
+            "title": "Capítulo 18",
+            "lang": "",
+            "url": "",
+            "state": "pending",
+            "client_ready": false,
+            "reader_mode": "native",
+            "images": [],
+            "images_count": 0,
+            "image_states": [],
+            "reader_state": "pending"
+        },
+        {
+            "id": "ch-aea99380c344a0647c738cca",
+            "number": "19",
+            "title": "Capítulo 19",
+            "lang": "",
+            "url": "",
+            "state": "pending",
+            "client_ready": false,
+            "reader_mode": "native",
+            "images": [],
+            "images_count": 0,
+            "image_states": [],
+            "reader_state": "pending"
+        },
+        {
+            "id": "ch-1988fa025f395ddbec7e3e60",
+            "number": "20",
+            "title": "Capítulo 20",
+            "lang": "",
+            "url": "",
+            "state": "pending",
+            "client_ready": false,
+            "reader_mode": "native",
+            "images": [],
+            "images_count": 0,
+            "image_states": [],
+            "reader_state": "pending"
+        },
+        {
+            "id": "ch-dc34579a5a2cbf2dc455cfa8",
+            "number": "21",
+            "title": "Capítulo 21",
+            "lang": "",
+            "url": "",
+            "state": "pending",
+            "client_ready": false,
+            "reader_mode": "native",
+            "images": [],
+            "images_count": 0,
+            "image_states": [],
+            "reader_state": "pending"
+        },
+        {
+            "id": "ch-aec0676a3f0b9fc7bfae9af1",
+            "number": "22",
+            "title": "Capítulo 22",
+            "lang": "",
+            "url": "",
+            "state": "pending",
+            "client_ready": false,
+            "reader_mode": "native",
+            "images": [],
+            "images_count": 0,
+            "image_states": [],
+            "reader_state": "pending"
+        },
+        {
+            "id": "ch-2349ca8fd92c449c53418f90",
+            "number": "23",
+            "title": "Capítulo 23",
+            "lang": "",
+            "url": "",
+            "state": "pending",
+            "client_ready": false,
+            "reader_mode": "native",
+            "images": [],
+            "images_count": 0,
+            "image_states": [],
+            "reader_state": "pending"
+        },
+        {
+            "id": "ch-c2ea9cb74d99a9e1c4c31c3c",
+            "number": "24",
+            "title": "Capítulo 24",
+            "lang": "",
+            "url": "",
+            "state": "pending",
+            "client_ready": false,
+            "reader_mode": "native",
+            "images": [],
+            "images_count": 0,
+            "image_states": [],
+            "reader_state": "pending"
+        },
+        {
+            "id": "ch-88f5a0a9ab974da2b9535a5f",
+            "number": "25",
+            "title": "Capítulo 25",
+            "lang": "",
+            "url": "",
+            "state": "pending",
+            "client_ready": false,
+            "reader_mode": "native",
+            "images": [],
+            "images_count": 0,
+            "image_states": [],
+            "reader_state": "pending"
+        },
+        {
+            "id": "ch-85207bf3155bc98e1ec3df52",
+            "number": "26",
+            "title": "Capítulo 26",
+            "lang": "",
+            "url": "",
+            "state": "pending",
+            "client_ready": false,
+            "reader_mode": "native",
+            "images": [],
+            "images_count": 0,
+            "image_states": [],
+            "reader_state": "pending"
+        },
+        {
+            "id": "ch-509d9cdb19a7abc49ade3f6c",
+            "number": "27",
+            "title": "Capítulo 27",
+            "lang": "",
+            "url": "",
+            "state": "pending",
+            "client_ready": false,
+            "reader_mode": "native",
+            "images": [],
+            "images_count": 0,
+            "image_states": [],
+            "reader_state": "pending"
+        },
+        {
+            "id": "ch-7e7c75c13cb2b5a958d69286",
+            "number": "28",
+            "title": "Capítulo 28",
+            "lang": "",
+            "url": "",
+            "state": "pending",
+            "client_ready": false,
+            "reader_mode": "native",
+            "images": [],
+            "images_count": 0,
+            "image_states": [],
+            "reader_state": "pending"
+        },
+        {
+            "id": "ch-83404ee5e8ddb652b84c97dc",
+            "number": "29",
+            "title": "Capítulo 29",
+            "lang": "",
+            "url": "",
+            "state": "pending",
+            "client_ready": false,
+            "reader_mode": "native",
+            "images": [],
+            "images_count": 0,
+            "image_states": [],
+            "reader_state": "pending"
+        },
+        {
+            "id": "ch-8a92c4933b677cfab2434652",
+            "number": "30",
+            "title": "Capítulo 30",
+            "lang": "",
+            "url": "",
+            "state": "pending",
+            "client_ready": false,
+            "reader_mode": "native",
+            "images": [],
+            "images_count": 0,
+            "image_states": [],
+            "reader_state": "pending"
+        },
+        {
+            "id": "ch-52d8fc22784c7639bd091bcd",
+            "number": "31",
+            "title": "Capítulo 31",
+            "lang": "",
+            "url": "",
+            "state": "pending",
+            "client_ready": false,
+            "reader_mode": "native",
+            "images": [],
+            "images_count": 0,
+            "image_states": [],
+            "reader_state": "pending"
+        },
+        {
+            "id": "ch-3c10131c12c4469633f164e2",
+            "number": "32",
+            "title": "Capítulo 32",
+            "lang": "",
+            "url": "",
+            "state": "pending",
+            "client_ready": false,
+            "reader_mode": "native",
+            "images": [],
+            "images_count": 0,
+            "image_states": [],
+            "reader_state": "pending"
+        },
+        {
+            "id": "ch-b14cb394f1133c6fae583992",
+            "number": "33",
+            "title": "Capítulo 33",
+            "lang": "",
+            "url": "",
+            "state": "pending",
+            "client_ready": false,
+            "reader_mode": "native",
+            "images": [],
+            "images_count": 0,
+            "image_states": [],
+            "reader_state": "pending"
+        },
+        {
+            "id": "ch-3507923f35c0fa986bcc8e5e",
+            "number": "34",
+            "title": "Capítulo 34",
+            "lang": "",
+            "url": "",
+            "state": "pending",
+            "client_ready": false,
+            "reader_mode": "native",
+            "images": [],
+            "images_count": 0,
+            "image_states": [],
+            "reader_state": "pending"
+        },
+        {
+            "id": "ch-aaba93bf8ebabf41030a2d02",
+            "number": "35",
+            "title": "Capítulo 35",
+            "lang": "",
+            "url": "",
+            "state": "pending",
+            "client_ready": false,
+            "reader_mode": "native",
+            "images": [],
+            "images_count": 0,
+            "image_states": [],
+            "reader_state": "pending"
+        },
+        {
+            "id": "ch-a1f304eae2fed534d78d5f5a",
+            "number": "36",
+            "title": "Capítulo 36",
+            "lang": "",
+            "url": "",
+            "state": "pending",
+            "client_ready": false,
+            "reader_mode": "native",
+            "images": [],
+            "images_count": 0,
+            "image_states": [],
+            "reader_state": "pending"
+        },
+        {
+            "id": "ch-ccbc7488471facc9c64ac4de",
+            "number": "37",
+            "title": "Capítulo 37",
+            "lang": "",
+            "url": "",
+            "state": "pending",
+            "client_ready": false,
+            "reader_mode": "native",
+            "images": [],
+            "images_count": 0,
+            "image_states": [],
+            "reader_state": "pending"
+        },
+        {
+            "id": "ch-16d97855ca4c50c4a7aee7b7",
+            "number": "38",
+            "title": "Capítulo 38",
+            "lang": "",
+            "url": "",
+            "state": "pending",
+            "client_ready": false,
+            "reader_mode": "native",
+            "images": [],
+            "images_count": 0,
+            "image_states": [],
+            "reader_state": "pending"
+        },
+        {
+            "id": "ch-3210b0ee5ea0fb9361a92576",
+            "number": "39",
+            "title": "Capítulo 39",
+            "lang": "",
+            "url": "",
+            "state": "pending",
+            "client_ready": false,
+            "reader_mode": "native",
+            "images": [],
+            "images_count": 0,
+            "image_states": [],
+            "reader_state": "pending"
+        },
+        {
+            "id": "ch-7dca2211092113200184319f",
+            "number": "40",
+            "title": "Capítulo 40",
+            "lang": "",
+            "url": "",
+            "state": "pending",
+            "client_ready": false,
+            "reader_mode": "native",
+            "images": [],
+            "images_count": 0,
+            "image_states": [],
+            "reader_state": "pending"
+        },
+        {
+            "id": "ch-d38abd274355a404b3c94b31",
+            "number": "41",
+            "title": "Capítulo 41",
+            "lang": "",
+            "url": "",
+            "state": "pending",
+            "client_ready": false,
+            "reader_mode": "native",
+            "images": [],
+            "images_count": 0,
+            "image_states": [],
+            "reader_state": "pending"
+        },
+        {
+            "id": "ch-7c7575803cc2e1f979f5928e",
+            "number": "42",
+            "title": "Capítulo 42",
+            "lang": "",
+            "url": "",
+            "state": "pending",
+            "client_ready": false,
+            "reader_mode": "native",
+            "images": [],
+            "images_count": 0,
+            "image_states": [],
+            "reader_state": "pending"
+        },
+        {
+            "id": "ch-e8835b2dcca20cbd031abe3b",
+            "number": "43",
+            "title": "Capítulo 43",
+            "lang": "",
+            "url": "",
+            "state": "pending",
+            "client_ready": false,
+            "reader_mode": "native",
+            "images": [],
+            "images_count": 0,
+            "image_states": [],
+            "reader_state": "pending"
+        },
+        {
+            "id": "ch-328a4c86d9ffc8492882e33d",
+            "number": "44",
+            "title": "Capítulo 44",
+            "lang": "",
+            "url": "",
+            "state": "pending",
+            "client_ready": false,
+            "reader_mode": "native",
+            "images": [],
+            "images_count": 0,
+            "image_states": [],
+            "reader_state": "pending"
+        },
+        {
+            "id": "ch-9f679f718873516fd5e21fcf",
+            "number": "45",
+            "title": "Capítulo 45",
+            "lang": "",
+            "url": "",
+            "state": "pending",
+            "client_ready": false,
+            "reader_mode": "native",
+            "images": [],
+            "images_count": 0,
+            "image_states": [],
+            "reader_state": "pending"
+        },
+        {
+            "id": "ch-3356ab4c2fb4b6557ab11fe0",
+            "number": "46",
+            "title": "Capítulo 46",
+            "lang": "",
+            "url": "",
+            "state": "pending",
+            "client_ready": false,
+            "reader_mode": "native",
+            "images": [],
+            "images_count": 0,
+            "image_states": [],
+            "reader_state": "pending"
+        },
+        {
+            "id": "ch-263c3443280965db1c69498a",
+            "number": "47",
+            "title": "Capítulo 47",
+            "lang": "",
+            "url": "",
+            "state": "pending",
+            "client_ready": false,
+            "reader_mode": "native",
+            "images": [],
+            "images_count": 0,
+            "image_states": [],
+            "reader_state": "pending"
+        },
+        {
+            "id": "ch-1a9437df781110be338a74af",
+            "number": "48",
+            "title": "Capítulo 48",
+            "lang": "",
+            "url": "",
+            "state": "pending",
+            "client_ready": false,
+            "reader_mode": "native",
+            "images": [],
+            "images_count": 0,
+            "image_states": [],
+            "reader_state": "pending"
+        },
+        {
+            "id": "ch-d72de43cbe7dd4a2cd5bbe09",
+            "number": "49",
+            "title": "Capítulo 49",
+            "lang": "",
+            "url": "",
+            "state": "pending",
+            "client_ready": false,
+            "reader_mode": "native",
+            "images": [],
+            "images_count": 0,
+            "image_states": [],
+            "reader_state": "pending"
+        },
+        {
+            "id": "ch-def1f805eeee53939481a1ed",
+            "number": "50",
+            "title": "Capítulo 50",
+            "lang": "",
+            "url": "",
+            "state": "pending",
+            "client_ready": false,
+            "reader_mode": "native",
+            "images": [],
+            "images_count": 0,
+            "image_states": [],
+            "reader_state": "pending"
+        },
+        {
+            "id": "ch-68846966ee22584fd7f7eb85",
+            "number": "51",
+            "title": "Capítulo 51",
+            "lang": "",
+            "url": "",
+            "state": "pending",
+            "client_ready": false,
+            "reader_mode": "native",
+            "images": [],
+            "images_count": 0,
+            "image_states": [],
+            "reader_state": "pending"
+        },
+        {
+            "id": "ch-71ae6eee6d3fffc1c0a83b18",
+            "number": "52",
+            "title": "Capítulo 52",
+            "lang": "",
+            "url": "",
+            "state": "pending",
+            "client_ready": false,
+            "reader_mode": "native",
+            "images": [],
+            "images_count": 0,
+            "image_states": [],
+            "reader_state": "pending"
+        },
+        {
+            "id": "ch-c11f7391e4c7fa543548d4d6",
+            "number": "53",
+            "title": "Capítulo 53",
+            "lang": "",
+            "url": "",
+            "state": "pending",
+            "client_ready": false,
+            "reader_mode": "native",
+            "images": [],
+            "images_count": 0,
+            "image_states": [],
+            "reader_state": "pending"
+        },
+        {
+            "id": "ch-1c9486022016db8d8ef10b75",
+            "number": "54",
+            "title": "Capítulo 54",
+            "lang": "",
+            "url": "",
+            "state": "pending",
+            "client_ready": false,
+            "reader_mode": "native",
+            "images": [],
+            "images_count": 0,
+            "image_states": [],
+            "reader_state": "pending"
+        },
+        {
+            "id": "ch-9254a56991f3eea20d5f517c",
+            "number": "55",
+            "title": "Capítulo 55",
+            "lang": "",
+            "url": "",
+            "state": "pending",
+            "client_ready": false,
+            "reader_mode": "native",
+            "images": [],
+            "images_count": 0,
+            "image_states": [],
+            "reader_state": "pending"
+        },
+        {
+            "id": "ch-80862040d2f1c8ea537bb2a4",
+            "number": "56",
+            "title": "Capítulo 56",
+            "lang": "",
+            "url": "",
+            "state": "pending",
+            "client_ready": false,
+            "reader_mode": "native",
+            "images": [],
+            "images_count": 0,
+            "image_states": [],
+            "reader_state": "pending"
+        },
+        {
+            "id": "ch-b6197914a9642f459a0f379d",
+            "number": "57",
+            "title": "Capítulo 57",
+            "lang": "",
+            "url": "",
+            "state": "pending",
+            "client_ready": false,
+            "reader_mode": "native",
+            "images": [],
+            "images_count": 0,
+            "image_states": [],
+            "reader_state": "pending"
+        },
+        {
+            "id": "ch-e18c054e6aef8b869fdb16c0",
+            "number": "58",
+            "title": "Capítulo 58",
+            "lang": "",
+            "url": "",
+            "state": "pending",
+            "client_ready": false,
+            "reader_mode": "native",
+            "images": [],
+            "images_count": 0,
+            "image_states": [],
+            "reader_state": "pending"
+        },
+        {
+            "id": "ch-f7b4505935a39e43140fc7ab",
+            "number": "59",
+            "title": "Capítulo 59",
+            "lang": "",
+            "url": "",
+            "state": "pending",
+            "client_ready": false,
+            "reader_mode": "native",
+            "images": [],
+            "images_count": 0,
+            "image_states": [],
+            "reader_state": "pending"
+        },
+        {
+            "id": "ch-2035859deb678d5995e9fd83",
+            "number": "60",
+            "title": "Capítulo 60",
+            "lang": "",
+            "url": "",
+            "state": "pending",
+            "client_ready": false,
+            "reader_mode": "native",
+            "images": [],
+            "images_count": 0,
+            "image_states": [],
+            "reader_state": "pending"
+        },
+        {
+            "id": "ch-39013f3ce6dc94d8eab3974e",
+            "number": "61",
+            "title": "Capítulo 61",
+            "lang": "",
+            "url": "",
+            "state": "pending",
+            "client_ready": false,
+            "reader_mode": "native",
+            "images": [],
+            "images_count": 0,
+            "image_states": [],
+            "reader_state": "pending"
+        },
+        {
+            "id": "ch-5c6d0fa295d21877910845af",
+            "number": "62",
+            "title": "Capítulo 62",
+            "lang": "",
+            "url": "",
+            "state": "pending",
+            "client_ready": false,
+            "reader_mode": "native",
+            "images": [],
+            "images_count": 0,
+            "image_states": [],
+            "reader_state": "pending"
+        },
+        {
+            "id": "ch-fa3126851c6aa005a9848b50",
+            "number": "63",
+            "title": "Capítulo 63",
+            "lang": "",
+            "url": "",
+            "state": "pending",
+            "client_ready": false,
+            "reader_mode": "native",
+            "images": [],
+            "images_count": 0,
+            "image_states": [],
+            "reader_state": "pending"
+        },
+        {
+            "id": "ch-196171c6ba51a3fa7f1d84e0",
+            "number": "64",
+            "title": "Capítulo 64",
+            "lang": "",
+            "url": "",
+            "state": "pending",
+            "client_ready": false,
+            "reader_mode": "native",
+            "images": [],
+            "images_count": 0,
+            "image_states": [],
+            "reader_state": "pending"
+        },
+        {
+            "id": "ch-37ee29ad4d2a620fef47ad98",
+            "number": "65",
+            "title": "Capítulo 65",
+            "lang": "",
+            "url": "",
+            "state": "pending",
+            "client_ready": false,
+            "reader_mode": "native",
+            "images": [],
+            "images_count": 0,
+            "image_states": [],
+            "reader_state": "pending"
+        },
+        {
+            "id": "ch-e18e651cfd6f595b8b943c49",
+            "number": "66",
+            "title": "Capítulo 66",
+            "lang": "",
+            "url": "",
+            "state": "pending",
+            "client_ready": false,
+            "reader_mode": "native",
+            "images": [],
+            "images_count": 0,
+            "image_states": [],
+            "reader_state": "pending"
+        },
+        {
+            "id": "ch-af14a790c0acfdc20d752c53",
+            "number": "67",
+            "title": "Capítulo 67",
+            "lang": "",
+            "url": "",
+            "state": "pending",
+            "client_ready": false,
+            "reader_mode": "native",
+            "images": [],
+            "images_count": 0,
+            "image_states": [],
+            "reader_state": "pending"
         }
     ],
     "source_url": "https://mangalivre.blog/manga/como-cuidar-de-viloes-da-forma-certa/",
     "manga_url": "https://mangalivre.blog/manga/como-cuidar-de-viloes-da-forma-certa/",
     "catalog_ready": false,
-    "updated_at": "2026-12-27T00:38:19+08:00",
+    "updated_at": "2026-12-27T00:49:02+08:00",
     "collector_progress": {
         "id": "manga-65c2faa4eb2a39ff",
         "complete": false,
@@ -1128,9 +1994,10 @@
             6
         ],
         "state_counts": {
-            "complete": 6
+            "complete": 6,
+            "pending": 61
         },
-        "last_run": "2026-12-27T00:38:19+08:00"
+        "last_run": "2026-12-27T00:49:02+08:00"
     },
     "web_ready": false,
     "items": [
@@ -1163,6 +2030,311 @@
             "number": 6,
             "state": "complete",
             "images": 42
+        },
+        {
+            "number": 7,
+            "state": "pending",
+            "images": 0
+        },
+        {
+            "number": 8,
+            "state": "pending",
+            "images": 0
+        },
+        {
+            "number": 9,
+            "state": "pending",
+            "images": 0
+        },
+        {
+            "number": 10,
+            "state": "pending",
+            "images": 0
+        },
+        {
+            "number": 11,
+            "state": "pending",
+            "images": 0
+        },
+        {
+            "number": 12,
+            "state": "pending",
+            "images": 0
+        },
+        {
+            "number": 13,
+            "state": "pending",
+            "images": 0
+        },
+        {
+            "number": 14,
+            "state": "pending",
+            "images": 0
+        },
+        {
+            "number": 15,
+            "state": "pending",
+            "images": 0
+        },
+        {
+            "number": 16,
+            "state": "pending",
+            "images": 0
+        },
+        {
+            "number": 17,
+            "state": "pending",
+            "images": 0
+        },
+        {
+            "number": 18,
+            "state": "pending",
+            "images": 0
+        },
+        {
+            "number": 19,
+            "state": "pending",
+            "images": 0
+        },
+        {
+            "number": 20,
+            "state": "pending",
+            "images": 0
+        },
+        {
+            "number": 21,
+            "state": "pending",
+            "images": 0
+        },
+        {
+            "number": 22,
+            "state": "pending",
+            "images": 0
+        },
+        {
+            "number": 23,
+            "state": "pending",
+            "images": 0
+        },
+        {
+            "number": 24,
+            "state": "pending",
+            "images": 0
+        },
+        {
+            "number": 25,
+            "state": "pending",
+            "images": 0
+        },
+        {
+            "number": 26,
+            "state": "pending",
+            "images": 0
+        },
+        {
+            "number": 27,
+            "state": "pending",
+            "images": 0
+        },
+        {
+            "number": 28,
+            "state": "pending",
+            "images": 0
+        },
+        {
+            "number": 29,
+            "state": "pending",
+            "images": 0
+        },
+        {
+            "number": 30,
+            "state": "pending",
+            "images": 0
+        },
+        {
+            "number": 31,
+            "state": "pending",
+            "images": 0
+        },
+        {
+            "number": 32,
+            "state": "pending",
+            "images": 0
+        },
+        {
+            "number": 33,
+            "state": "pending",
+            "images": 0
+        },
+        {
+            "number": 34,
+            "state": "pending",
+            "images": 0
+        },
+        {
+            "number": 35,
+            "state": "pending",
+            "images": 0
+        },
+        {
+            "number": 36,
+            "state": "pending",
+            "images": 0
+        },
+        {
+            "number": 37,
+            "state": "pending",
+            "images": 0
+        },
+        {
+            "number": 38,
+            "state": "pending",
+            "images": 0
+        },
+        {
+            "number": 39,
+            "state": "pending",
+            "images": 0
+        },
+        {
+            "number": 40,
+            "state": "pending",
+            "images": 0
+        },
+        {
+            "number": 41,
+            "state": "pending",
+            "images": 0
+        },
+        {
+            "number": 42,
+            "state": "pending",
+            "images": 0
+        },
+        {
+            "number": 43,
+            "state": "pending",
+            "images": 0
+        },
+        {
+            "number": 44,
+            "state": "pending",
+            "images": 0
+        },
+        {
+            "number": 45,
+            "state": "pending",
+            "images": 0
+        },
+        {
+            "number": 46,
+            "state": "pending",
+            "images": 0
+        },
+        {
+            "number": 47,
+            "state": "pending",
+            "images": 0
+        },
+        {
+            "number": 48,
+            "state": "pending",
+            "images": 0
+        },
+        {
+            "number": 49,
+            "state": "pending",
+            "images": 0
+        },
+        {
+            "number": 50,
+            "state": "pending",
+            "images": 0
+        },
+        {
+            "number": 51,
+            "state": "pending",
+            "images": 0
+        },
+        {
+            "number": 52,
+            "state": "pending",
+            "images": 0
+        },
+        {
+            "number": 53,
+            "state": "pending",
+            "images": 0
+        },
+        {
+            "number": 54,
+            "state": "pending",
+            "images": 0
+        },
+        {
+            "number": 55,
+            "state": "pending",
+            "images": 0
+        },
+        {
+            "number": 56,
+            "state": "pending",
+            "images": 0
+        },
+        {
+            "number": 57,
+            "state": "pending",
+            "images": 0
+        },
+        {
+            "number": 58,
+            "state": "pending",
+            "images": 0
+        },
+        {
+            "number": 59,
+            "state": "pending",
+            "images": 0
+        },
+        {
+            "number": 60,
+            "state": "pending",
+            "images": 0
+        },
+        {
+            "number": 61,
+            "state": "pending",
+            "images": 0
+        },
+        {
+            "number": 62,
+            "state": "pending",
+            "images": 0
+        },
+        {
+            "number": 63,
+            "state": "pending",
+            "images": 0
+        },
+        {
+            "number": 64,
+            "state": "pending",
+            "images": 0
+        },
+        {
+            "number": 65,
+            "state": "pending",
+            "images": 0
+        },
+        {
+            "number": 66,
+            "state": "pending",
+            "images": 0
+        },
+        {
+            "number": 67,
+            "state": "pending",
+            "images": 0
         }
     ]
 }

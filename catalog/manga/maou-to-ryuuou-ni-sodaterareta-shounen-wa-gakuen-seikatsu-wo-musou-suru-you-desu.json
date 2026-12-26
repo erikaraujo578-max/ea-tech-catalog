@@ -115,7 +115,9 @@
                 }
             ],
             "state": "complete",
-            "media_checked_at": "2026-12-27T00:37:30+08:00"
+            "media_checked_at": "2026-12-27T00:37:30+08:00",
+            "client_ready": false,
+            "reader_state": "client_not_verified"
         },
         {
             "id": "ch-d76272ca435c0ca8843c405c",
@@ -335,7 +337,9 @@
                 }
             ],
             "state": "complete",
-            "media_checked_at": "2026-12-27T00:37:30+08:00"
+            "media_checked_at": "2026-12-27T00:37:30+08:00",
+            "client_ready": false,
+            "reader_state": "client_not_verified"
         },
         {
             "id": "ch-5c466f03ad3e8cbe070e8026",
@@ -510,7 +514,9 @@
                 }
             ],
             "state": "complete",
-            "media_checked_at": "2026-12-27T00:37:30+08:00"
+            "media_checked_at": "2026-12-27T00:37:30+08:00",
+            "client_ready": false,
+            "reader_state": "client_not_verified"
         },
         {
             "id": "ch-0c4f1d5a270e202006dbb2e2",
@@ -730,7 +736,9 @@
                 }
             ],
             "state": "complete",
-            "media_checked_at": "2026-12-27T00:37:30+08:00"
+            "media_checked_at": "2026-12-27T00:37:30+08:00",
+            "client_ready": false,
+            "reader_state": "client_not_verified"
         },
         {
             "id": "ch-197000377d035b1e367757c2",
@@ -1115,7 +1123,9 @@
                 }
             ],
             "state": "complete",
-            "media_checked_at": "2026-12-27T00:37:31+08:00"
+            "media_checked_at": "2026-12-27T00:37:31+08:00",
+            "client_ready": false,
+            "reader_state": "client_not_verified"
         },
         {
             "id": "ch-25c12dd206a2dc1cf6422ea1",
@@ -1425,13 +1435,113 @@
                 }
             ],
             "state": "complete",
-            "media_checked_at": "2026-12-27T00:37:31+08:00"
+            "media_checked_at": "2026-12-27T00:37:31+08:00",
+            "client_ready": false,
+            "reader_state": "client_not_verified"
+        },
+        {
+            "id": "ch-eb7d1b497f412c89ad3fcde1",
+            "number": "7",
+            "title": "Capítulo 7",
+            "lang": "",
+            "url": "",
+            "state": "pending",
+            "client_ready": false,
+            "reader_mode": "native",
+            "images": [],
+            "images_count": 0,
+            "image_states": [],
+            "reader_state": "pending"
+        },
+        {
+            "id": "ch-70eff670b2c8be6b6c7b768c",
+            "number": "8",
+            "title": "Capítulo 8",
+            "lang": "",
+            "url": "",
+            "state": "pending",
+            "client_ready": false,
+            "reader_mode": "native",
+            "images": [],
+            "images_count": 0,
+            "image_states": [],
+            "reader_state": "pending"
+        },
+        {
+            "id": "ch-a04c63120bac3e6df1de3e65",
+            "number": "9",
+            "title": "Capítulo 9",
+            "lang": "",
+            "url": "",
+            "state": "pending",
+            "client_ready": false,
+            "reader_mode": "native",
+            "images": [],
+            "images_count": 0,
+            "image_states": [],
+            "reader_state": "pending"
+        },
+        {
+            "id": "ch-6f79934f941f51360986d2e1",
+            "number": "10",
+            "title": "Capítulo 10",
+            "lang": "",
+            "url": "",
+            "state": "pending",
+            "client_ready": false,
+            "reader_mode": "native",
+            "images": [],
+            "images_count": 0,
+            "image_states": [],
+            "reader_state": "pending"
+        },
+        {
+            "id": "ch-027594ba51e8b93feeeb6a60",
+            "number": "11",
+            "title": "Capítulo 11",
+            "lang": "",
+            "url": "",
+            "state": "pending",
+            "client_ready": false,
+            "reader_mode": "native",
+            "images": [],
+            "images_count": 0,
+            "image_states": [],
+            "reader_state": "pending"
+        },
+        {
+            "id": "ch-f3913e93eee3195490deed60",
+            "number": "12",
+            "title": "Capítulo 12",
+            "lang": "",
+            "url": "",
+            "state": "pending",
+            "client_ready": false,
+            "reader_mode": "native",
+            "images": [],
+            "images_count": 0,
+            "image_states": [],
+            "reader_state": "pending"
+        },
+        {
+            "id": "ch-13c095f412faac5ae072de51",
+            "number": "13",
+            "title": "Capítulo 13",
+            "lang": "",
+            "url": "",
+            "state": "pending",
+            "client_ready": false,
+            "reader_mode": "native",
+            "images": [],
+            "images_count": 0,
+            "image_states": [],
+            "reader_state": "pending"
         }
     ],
     "source_url": "https://mangalivre.blog/manga/maou-to-ryuuou-ni-sodaterareta-shounen-wa-gakuen-seikatsu-wo-musou-suru-you-desu/",
     "manga_url": "https://mangalivre.blog/manga/maou-to-ryuuou-ni-sodaterareta-shounen-wa-gakuen-seikatsu-wo-musou-suru-you-desu/",
     "catalog_ready": false,
-    "updated_at": "2026-12-27T00:37:31+08:00",
+    "updated_at": "2026-12-27T00:49:02+08:00",
     "collector_progress": {
         "id": "manga-f7e6dd88dda286cf",
         "complete": false,
@@ -1459,9 +1569,10 @@
             6
         ],
         "state_counts": {
-            "complete": 6
+            "complete": 6,
+            "pending": 7
         },
-        "last_run": "2026-12-27T00:37:31+08:00"
+        "last_run": "2026-12-27T00:49:02+08:00"
     },
     "web_ready": false,
     "items": [
@@ -1494,6 +1605,41 @@
             "number": 6,
             "state": "complete",
             "images": 59
+        },
+        {
+            "number": 7,
+            "state": "pending",
+            "images": 0
+        },
+        {
+            "number": 8,
+            "state": "pending",
+            "images": 0
+        },
+        {
+            "number": 9,
+            "state": "pending",
+            "images": 0
+        },
+        {
+            "number": 10,
+            "state": "pending",
+            "images": 0
+        },
+        {
+            "number": 11,
+            "state": "pending",
+            "images": 0
+        },
+        {
+            "number": 12,
+            "state": "pending",
+            "images": 0
+        },
+        {
+            "number": 13,
+            "state": "pending",
+            "images": 0
         }
     ]
 }
